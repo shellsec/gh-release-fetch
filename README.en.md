@@ -46,11 +46,11 @@ Open **Tools → Local MCP**. For a client on the same Windows computer, copy th
 
 ## Downloads
 
-Windows desktop release **20261127.14** · [Release notes](https://github.com/shellsec/gh-release-fetch/releases/tag/20261127.14)
+Windows desktop release **20261202.1** · [Release notes](https://github.com/shellsec/gh-release-fetch/releases/tag/20261202.1)
 
 | Host platform | Accelerated (gh-proxy.com) | GitHub direct |
 | --- | --- | --- |
-| Windows x64 | [EXE](https://gh-proxy.com/https://github.com/shellsec/gh-release-fetch/releases/download/20261127.14/GHReleaseFetch.exe) · [ZIP](https://gh-proxy.com/https://github.com/shellsec/gh-release-fetch/releases/download/20261127.14/gh-release-fetch-windows-20261127.14.zip) | [EXE](https://github.com/shellsec/gh-release-fetch/releases/download/20261127.14/GHReleaseFetch.exe) · [ZIP](https://github.com/shellsec/gh-release-fetch/releases/download/20261127.14/gh-release-fetch-windows-20261127.14.zip) · [SHA-256](https://github.com/shellsec/gh-release-fetch/releases/download/20261127.14/SHA256SUMS-20261127.14.txt) |
+| Windows x64 | [EXE](https://gh-proxy.com/https://github.com/shellsec/gh-release-fetch/releases/download/20261202.1/GHReleaseFetch.exe) · [ZIP](https://gh-proxy.com/https://github.com/shellsec/gh-release-fetch/releases/download/20261202.1/gh-release-fetch-windows-20261202.1.zip) | [EXE](https://github.com/shellsec/gh-release-fetch/releases/download/20261202.1/GHReleaseFetch.exe) · [ZIP](https://github.com/shellsec/gh-release-fetch/releases/download/20261202.1/gh-release-fetch-windows-20261202.1.zip) · [SHA-256](https://github.com/shellsec/gh-release-fetch/releases/download/20261202.1/SHA256SUMS-20261202.1.txt) |
 | macOS ARM64 / Apple Silicon | [tar.gz](https://gh-proxy.com/https://github.com/shellsec/gh-release-fetch/releases/download/20261028/gh-release-fetch-6bd1991-macos-arm64.tar.gz) | [tar.gz](https://github.com/shellsec/gh-release-fetch/releases/download/20261028/gh-release-fetch-6bd1991-macos-arm64.tar.gz) |
 | Linux x86_64 | [tar.gz](https://gh-proxy.com/https://github.com/shellsec/gh-release-fetch/releases/download/20261028/gh-release-fetch-6bd1991-linux-x86_64.tar.gz) | [tar.gz](https://github.com/shellsec/gh-release-fetch/releases/download/20261028/gh-release-fetch-6bd1991-linux-x86_64.tar.gz) |
 | Linux ARM64 | [tar.gz](https://gh-proxy.com/https://github.com/shellsec/gh-release-fetch/releases/download/20261028/gh-release-fetch-6bd1991-linux-arm64.tar.gz) | [tar.gz](https://github.com/shellsec/gh-release-fetch/releases/download/20261028/gh-release-fetch-6bd1991-linux-arm64.tar.gz) |

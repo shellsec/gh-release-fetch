@@ -454,6 +454,7 @@ ENGLISH = {
     '请先添加下载任务。': 'Add a download task first.',
     '{seconds} 秒后关机，取消勾选可停止': 'Shutting down in {seconds}s. Uncheck to cancel.',
     '无法自动关机': 'Could not shut down',
+    '推荐收录': 'Suggest a listing',
     '检查程序更新': 'Check for app updates',
     '正在检查程序更新…': 'Checking for app updates…',
     '正在准备下载新版…': 'Preparing the update download…',

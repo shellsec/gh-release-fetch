@@ -358,6 +358,9 @@ class App:
         menu.add_command(label="GitHub", command=lambda: webbrowser.open(
             "https://github.com/shellsec/gh-release-fetch"
         ))
+        menu.add_command(label=tr("推荐收录"), command=lambda: webbrowser.open(
+            "https://github.com/shellsec/gh-release-fetch/issues/new/choose"
+        ))
         menu.add_command(label=tr("检查程序更新"), command=self.check_program_update)
         self.window.configure(menu=menu)
         filters = ttk.Frame(browse)
