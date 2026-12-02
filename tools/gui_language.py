@@ -13,6 +13,23 @@ def tr(text):
 
 
 ENGLISH = {
+    '工具盒': 'Toolboxes',
+    '本地视频制作': 'Local video production',
+    'OPC 从调研到发布': 'Solo business: research to launch',
+    'Windows 换机装机': 'Set up a new Windows PC',
+    '录制素材': 'Record footage',
+    '剪切与合并': 'Cut and merge',
+    '准备媒体处理工具': 'Set up media processing',
+    '字幕与批量处理（需本机 FFmpeg）': 'Captions and batch processing (requires FFmpeg)',
+    '调研方向': 'Research opportunities',
+    '开发与验证': 'Build and verify',
+    '制作发布视频（需 Remotion）': 'Make a launch video (requires Remotion)',
+    '推广与复盘': 'Promote and review',
+    '解压归档': 'Extract archives',
+    '增强桌面操作': 'Enhance the desktop',
+    '配置版本控制': 'Set up version control',
+    '目录暂无条目': 'Unavailable in the catalog',
+    '打开官方页面': 'Open official page',
     '全部用途': 'All uses',
     '开发工作流': 'Development workflows',
     '调研与定位': 'Research and positioning',

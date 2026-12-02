@@ -370,6 +370,7 @@ class App:
         query.pack(side="left", fill="x", expand=True, padx=6)
         ttk.Button(filters, text=tr("清除搜索"), command=lambda: self.query.set("")).pack(side="left")
         ttk.Button(filters, text=tr("在线更新清单"), command=self.check_catalog).pack(side="left", padx=(5, 0))
+        ttk.Button(filters, text=tr("工具盒"), command=self.open_toolboxes).pack(side="left", padx=(5, 0))
         ttk.Checkbutton(filters, text=tr("可下载"), variable=self.downloadable_only, command=self.render).pack(side="left", padx=5)
         ttk.Checkbutton(filters, text=tr("已勾选"), variable=self.checked_only, command=self.render).pack(side="left")
         ttk.Label(browse, textvariable=self.catalog_status).pack(anchor="w")
@@ -645,6 +646,14 @@ class App:
                 if self.entries[key]["category"] == "Agent Skills"]
         if not rows:
             rows = [self.entries[self.visible[iid]] for iid in self.table.selection() if iid in self.visible]
+        self.copy_skill_instructions_for_rows(rows)
+
+    def open_toolboxes(self):
+        from tools.gui_toolboxes import open_toolboxes
+
+        open_toolboxes(self)
+
+    def copy_skill_instructions_for_rows(self, rows):
         repositories = {}
         for row in rows:
             if row["category"] != "Agent Skills":
