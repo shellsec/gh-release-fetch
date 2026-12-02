@@ -25,6 +25,15 @@ if ! "$python" -c 'import tkinter, _tkinter'; then
 fi
 "$python" -m pip install -r requirements.txt 'pyinstaller>=6.11,<7'
 
+icon="$root/$work/GHReleaseFetch.icns"
+"$python" - "$root/release/windows/gh-release-fetch-gui.ico" "$icon" <<'PY'
+import sys
+from PIL import Image
+
+with Image.open(sys.argv[1]) as source:
+    source.convert("RGBA").save(sys.argv[2], format="ICNS")
+PY
+
 printf '%s\n' "0.0" > "$work/ghrf-version.txt"
 data=(--add-data "$root/$work/ghrf-version.txt:.")
 for directory in apps apps-mobile apps-tv apps-switch apps-ps4 apps-ps5 apps-vita apps-xbox apps-handheld \
@@ -40,6 +49,7 @@ done
 
 "$python" -m PyInstaller --noconfirm --clean --windowed --onedir \
     --name GHReleaseFetch --osx-bundle-identifier com.shellsec.GHReleaseFetch \
+    --icon "$icon" \
     --target-arch "$arch" --distpath "dist/macos-$arch" --workpath "$work/pyinstaller" --specpath "$work" \
     --hidden-import tools.app_list --hidden-import tools.ghrf_runtime --hidden-import tools.apply_enabled_snapshot \
     "${data[@]}" windows_gui.py
