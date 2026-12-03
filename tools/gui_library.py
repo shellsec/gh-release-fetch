@@ -60,6 +60,7 @@ class Library:
             (tr("下载所选"), self.download_custom), (tr("导入"), self.import_custom), (tr("导出"), self.export_custom),
             (tr("撤销"), self.undo_custom), (tr("偏好"), self.preferences),
         ])
+        self.custom_table.bind("<Double-1>", self.edit_clicked_custom)
         converter = LinkConverter(link_tools, app)
         converter.pack(side="left", anchor="n")
 
@@ -77,6 +78,7 @@ class Library:
             (tr("旧版仓库记录"), self.import_repositories),
         ], history=True)
         self.history_table.bind("<Button-3>", self.history_menu)
+        self.history_table.bind("<Double-1>", self.open_clicked_history)
         self.refresh_personal()
         self.refresh_custom()
         self.refresh_history()
@@ -235,6 +237,13 @@ class Library:
             return
         row = self.custom_rows[selection[0]]
         self.add_custom(row)
+
+    def edit_clicked_custom(self, event):
+        iid = self.custom_table.identify_row(event.y)
+        row = self.custom_rows.get(iid)
+        if row is not None:
+            self.add_custom(row)
+        return "break"
 
     @guarded
     def add_custom(self, existing=None):
@@ -518,6 +527,13 @@ class Library:
         selected = self.selected_history()
         if selected:
             self.app.open_log(history_task=selected[0])
+
+    def open_clicked_history(self, event):
+        iid = self.history_table.identify_row(event.y)
+        task = self.records.get(iid)
+        if task and task.get("result"):
+            self.app.open_result(task)
+        return "break"
 
     def history_menu(self, event):
         iid = self.history_table.identify_row(event.y)

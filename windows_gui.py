@@ -424,6 +424,7 @@ class App:
         self.queue_table = self.tree(queue_frame, (("state", tr("状态"), 88), ("message", tr("进度 / 详情"), 550)), tr("任务"), height=6)
         self.queue_table.column("#0", width=325)
         self.queue_table.bind("<<TreeviewSelect>>", self.show_queue_detail)
+        self.queue_table.bind("<Double-1>", self.open_clicked_result)
         self.queue_table.bind("<Button-3>", self.queue_menu)
         actions = ttk.Frame(root)
         actions.pack(fill="x", pady=(6, 0))
@@ -812,6 +813,14 @@ class App:
         if task and task["state"] == "done" and task.get("result"):
             actions.insert(0, (tr("直接打开"), lambda: self.open_result(task)))
         return self.popup(event, actions)
+
+    def open_clicked_result(self, event):
+        iid = self.queue_table.identify_row(event.y)
+        if not iid:
+            return
+        task = next((task for task in self.tasks if task["id"] == iid), None)
+        if task and task["state"] == "done" and task.get("result"):
+            self.open_result(task)
 
     def open_result(self, task):
         path = Path(task["result"])
