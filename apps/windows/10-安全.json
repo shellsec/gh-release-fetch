@@ -1536,5 +1536,22 @@
     "子分类": "公开信息检索",
     "open_page_only": true,
     "open_page_url": "https://github.com/sherlock-project/sherlock#readme"
+  },
+  {
+    "id": "aig-skill-scan",
+    "简介": "AI-Infra-Guard · Skill Scan（本地 Agent Skill 静态检查）",
+    "分类": "安全",
+    "子分类": "AI 安全",
+    "enabled": false,
+    "releases_url": "https://github.com/Tencent/AI-Infra-Guard#skill-scan",
+    "open_page_url": "https://github.com/Tencent/AI-Infra-Guard#skill-scan",
+    "open_page_only": true,
+    "run_installer": false,
+    "aliases": [
+      "aig-skill-scan",
+      "AI-Infra-Guard",
+      "Skill 安全扫描",
+      "腾讯朱雀"
+    ]
   }
 ]
