@@ -207,5 +207,28 @@
     "save_name": "wireguard_android.apk",
     "releases_url": "https://bgithub.xyz/WireGuard/wireguard-android/releases",
     "repo_path": "WireGuard/wireguard-android"
+  },
+  {
+    "id": "tailcat",
+    "简介": "Tailcat（基于 WireGuard 的点对点连接工具，Android ARM64 命令行压缩包）",
+    "分类": "网络",
+    "enabled": false,
+    "repo_path": "tailscale/tailcat",
+    "releases_url": "https://github.com/tailscale/tailcat/releases/latest",
+    "run_installer": false,
+    "prefer_api_assets": true,
+    "version_tag_as_on_github": true,
+    "installer_filename_regex": "tailcat_[\\d.]+_android_arm64\\.tar\\.gz",
+    "installer_extensions": [
+      ".gz"
+    ],
+    "use_download_filename": true,
+    "aliases": [
+      "Tailcat",
+      "尾猫",
+      "Tailscale",
+      "WireGuard",
+      "点对点连接"
+    ]
   }
 ]

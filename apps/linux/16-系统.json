@@ -1099,59 +1099,210 @@
     "releases_url": "https://bgithub.xyz/AprilNEA/OpenLogi/releases",
     "repo_path": "AprilNEA/OpenLogi"
   },
-  {
-    "id": "mangodisk",
-    "简介": "MangoDisk（磁盘清理、空间分析与隐私清理；Linux x64 AppImage）",
-    "分类": "系统",
-    "enabled": false,
-    "prefer_api_assets": true,
-    "version_tag_as_on_github": true,
-    "windows_installer": false,
-    "process_name": "",
-    "kill_before_install": false,
-    "run_installer": false,
-    "use_download_filename": true,
-    "href_exclude_substrings": [
-      "source",
-      "src.",
-      "-src",
-      "symbols",
-      "debug",
-      "pdb",
-      "sha256",
-      ".sig",
-      ".asc",
-      ".json",
-      ".txt",
-      ".md",
-      "checksum",
-      ".yml",
-      ".blockmap",
-      ".minisig",
-      ".apk",
-      "arm64",
-      ".deb",
-      "-windows",
-      "-macos",
-      ".exe",
-      ".dmg",
-      ".tar.gz",
-      "-cli"
-    ],
-    "installer_markers_match_all": true,
-    "installer_markers": [
-      "MangoDisk-",
-      "-linux-x64.AppImage"
-    ],
-    "installer_extensions": [
-      ".AppImage"
-    ],
-    "aliases": [
-      "mangodisk",
-      "MangoDisk",
-      "芒果磁盘"
-    ],
-    "releases_url": "https://bgithub.xyz/harry0703/MangoDisk/releases",
-    "repo_path": "harry0703/MangoDisk"
+  {
+    "id": "mangodisk",
+    "简介": "MangoDisk（磁盘清理、空间分析与隐私清理；Linux x64 AppImage）",
+    "分类": "系统",
+    "enabled": false,
+    "prefer_api_assets": true,
+    "version_tag_as_on_github": true,
+    "windows_installer": false,
+    "process_name": "",
+    "kill_before_install": false,
+    "run_installer": false,
+    "use_download_filename": true,
+    "href_exclude_substrings": [
+      "source",
+      "src.",
+      "-src",
+      "symbols",
+      "debug",
+      "pdb",
+      "sha256",
+      ".sig",
+      ".asc",
+      ".json",
+      ".txt",
+      ".md",
+      "checksum",
+      ".yml",
+      ".blockmap",
+      ".minisig",
+      ".apk",
+      "arm64",
+      ".deb",
+      "-windows",
+      "-macos",
+      ".exe",
+      ".dmg",
+      ".tar.gz",
+      "-cli"
+    ],
+    "installer_markers_match_all": true,
+    "installer_markers": [
+      "MangoDisk-",
+      "-linux-x64.AppImage"
+    ],
+    "installer_extensions": [
+      ".AppImage"
+    ],
+    "aliases": [
+      "mangodisk",
+      "MangoDisk",
+      "芒果磁盘"
+    ],
+    "releases_url": "https://bgithub.xyz/harry0703/MangoDisk/releases",
+    "repo_path": "harry0703/MangoDisk"
+  },
+  {
+    "id": "topgrade-x64",
+    "简介": "Topgrade（软件更新任务管理 · Rust） · x64",
+    "分类": "系统",
+    "enabled": false,
+    "run_installer": false,
+    "windows_installer": false,
+    "repo_path": "topgrade-rs/topgrade",
+    "releases_url": "https://github.com/topgrade-rs/topgrade/releases/latest",
+    "prefer_api_assets": true,
+    "version_tag_as_on_github": true,
+    "installer_extensions": [
+      ".tar.gz"
+    ],
+    "installer_filename_regex": "^topgrade\\-v\\d+(?:\\.\\d+)+\\-x86_64\\-unknown\\-linux\\-gnu\\.tar\\.gz$",
+    "use_download_filename": true,
+    "aliases": [
+      "topgrade",
+      "Rust",
+      "topgrade"
+    ],
+    "_核查": {
+      "日期": "2026-11-18",
+      "来源": "https://github.com/topgrade-rs/topgrade/releases/tag/v17.17.0",
+      "发布标签": "v17.17.0",
+      "发布日期": "2026-11-17",
+      "附件": "topgrade-v17.17.0-x86_64-unknown-linux-gnu.tar.gz"
+    },
+    "使用说明": "命令行工具，解压后在终端使用，具体参数见上游文档。"
+  },
+  {
+    "id": "topgrade-arm64",
+    "简介": "Topgrade（软件更新任务管理 · Rust） · arm64",
+    "分类": "系统",
+    "enabled": false,
+    "run_installer": false,
+    "windows_installer": false,
+    "repo_path": "topgrade-rs/topgrade",
+    "releases_url": "https://github.com/topgrade-rs/topgrade/releases/latest",
+    "prefer_api_assets": true,
+    "version_tag_as_on_github": true,
+    "installer_extensions": [
+      ".tar.gz"
+    ],
+    "installer_filename_regex": "^topgrade\\-v\\d+(?:\\.\\d+)+\\-aarch64\\-unknown\\-linux\\-gnu\\.tar\\.gz$",
+    "use_download_filename": true,
+    "aliases": [
+      "topgrade",
+      "Rust",
+      "topgrade"
+    ],
+    "_核查": {
+      "日期": "2026-11-18",
+      "来源": "https://github.com/topgrade-rs/topgrade/releases/tag/v17.17.0",
+      "发布标签": "v17.17.0",
+      "发布日期": "2026-11-17",
+      "附件": "topgrade-v17.17.0-aarch64-unknown-linux-gnu.tar.gz"
+    },
+    "使用说明": "命令行工具，解压后在终端使用，具体参数见上游文档。"
+  },
+  {
+    "id": "wiztree",
+    "简介": "WizTree（扫描磁盘空间、查找大文件和重复文件）",
+    "分类": "系统",
+    "子分类": "磁盘分析",
+    "enabled": false,
+    "open_page_only": true,
+    "open_page_url": "https://diskanalyzer.com/download",
+    "run_installer": false,
+    "aliases": [
+      "磁盘空间",
+      "大文件",
+      "WizTreeMac",
+      "WizTreeNix"
+    ]
+  },
+  {
+    "id": "qdirstat",
+    "简介": "QDirStat（用矩形树图查看目录占用并定位大文件）",
+    "分类": "系统",
+    "子分类": "磁盘分析",
+    "enabled": false,
+    "open_page_only": true,
+    "open_page_url": "https://github.com/shundhammer/qdirstat",
+    "run_installer": false,
+    "aliases": [
+      "目录占用",
+      "磁盘清理",
+      "大文件"
+    ],
+    "repo_path": "shundhammer/qdirstat"
+  },
+  {
+    "id": "disktree",
+    "简介": "disktree（用矩形树图分析磁盘占用，支持通过 SSH 查看远端目录，Linux x64）",
+    "分类": "系统",
+    "子分类": "磁盘分析",
+    "repo_path": "tobi/disktree",
+    "enabled": false,
+    "run_installer": false,
+    "releases_url": "https://github.com/tobi/disktree/releases",
+    "prefer_api_assets": true,
+    "use_download_filename": true,
+    "installer_extensions": [
+      ".tar.gz"
+    ],
+    "installer_filename_regex": "^disktree-\\d+(?:\\.\\d+)+-x86_64\\-linux\\.tar\\.gz$",
+    "aliases": [
+      "磁盘占用",
+      "矩形树图",
+      "磁盘空间"
+    ]
+  },
+  {
+    "id": "nvdriver",
+    "简介": "nvdriver（实验性 Rust NVIDIA Linux 驱动项目）",
+    "分类": "系统",
+    "enabled": false,
+    "repo_path": "QuixiAI/nvdriver",
+    "releases_url": "https://github.com/QuixiAI/nvdriver",
+    "open_page_only": true,
+    "open_page_url": "https://github.com/QuixiAI/nvdriver",
+    "run_installer": false,
+    "aliases": [
+      "nvdriver",
+      "NVIDIA",
+      "Rust 驱动"
+    ]
+  },
+  {
+    "id": "kudu",
+    "简介": "Kudu（跨平台系统清理与扫描工具）",
+    "分类": "系统",
+    "enabled": false,
+    "repo_path": "AdventDevInc/kudu",
+    "releases_url": "https://github.com/AdventDevInc/kudu/releases/latest",
+    "run_installer": false,
+    "prefer_api_assets": true,
+    "version_tag_as_on_github": true,
+    "installer_extensions": [
+      ".AppImage"
+    ],
+    "installer_filename_regex": "Kudu-(?:arm64|x86_64)\\.AppImage",
+    "use_download_filename": true,
+    "aliases": [
+      "kudu",
+      "系统清理",
+      "缓存清理",
+      "磁盘清理"
+    ]
   }
 ]

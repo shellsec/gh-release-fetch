@@ -65,5 +65,23 @@
     "run_installer": false,
     "open_page_only": true,
     "使用说明": "下载完整压缩包后，按项目说明将内容合并到 SD 卡。"
+  },
+  {
+    "id": "arcropolis",
+    "简介": "ARCropolis（任天堂明星大乱斗模组管理器）",
+    "分类": "日常工具",
+    "enabled": false,
+    "aliases": [],
+    "run_installer": false,
+    "windows_installer": false,
+    "repo_path": "Raytwo/ARCropolis",
+    "releases_url": "https://github.com/Raytwo/ARCropolis/releases/latest",
+    "prefer_api_assets": true,
+    "version_tag_as_on_github": true,
+    "installer_filename_regex": "release\\.zip",
+    "use_download_filename": true,
+    "installer_extensions": [
+      ".zip"
+    ]
   }
 ]

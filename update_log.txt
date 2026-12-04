@@ -1,0 +1,55 @@
+2026-11-14 00:21:09,768 - INFO - 使用从页面解析的下载链接: https://github.com/shellsec/gh-release-fetch/releases/download/catalog-data/gh-release-fetch-page-index.zip
+2026-11-14 00:21:09,768 - INFO - 使用从页面解析的下载链接: https://github.com/shellsec/gh-release-fetch/releases/download/catalog-data/gh-release-fetch-page-index.zip?token=sample
+2026-11-19 18:22:38,936 - INFO - 已从配置目录合并：E:\GITHUB\已经发布\gh-release-fetch\dist\catalog-data\tmp36va0eyu\snapshot\apps — windows 1410 项
+2026-11-19 18:22:38,937 - INFO - 使用 platforms.windows（共 1410 项）
+2026-11-19 18:22:38,938 - INFO - === [copyparty] 开始 === [平台: windows] [下载目录: E:\GITHUB\已经发布\gh-release-fetch\dist\catalog-data\tmp36va0eyu\downloads\windows]
+2026-11-19 18:22:38,938 - INFO - 使用从页面解析的下载链接: https://github.com/9001/copyparty/releases/latest/download/copyparty.exe
+2026-11-19 18:22:38,939 - INFO - 开始下载安装程序到: E:\GITHUB\已经发布\gh-release-fetch\dist\catalog-data\tmp36va0eyu\downloads\windows\copyparty.exe [平台: windows]
+2026-11-19 18:22:50,882 - INFO - [copyparty] 安装包已下载: E:\GITHUB\已经发布\gh-release-fetch\dist\catalog-data\tmp36va0eyu\downloads\windows\copyparty.exe
+2026-11-19 18:25:38,427 - INFO - 已从配置目录合并：C:\Users\Administrator\AppData\Local\Temp\tmp4lk_l0qo\catalog\apps — darwin 1323 项
+2026-11-19 18:25:38,427 - INFO - 使用 platforms.darwin（共 1323 项）
+2026-11-19 18:25:38,429 - INFO - === [copyparty] 开始 === [平台: darwin] [下载目录: C:\Users\Administrator\AppData\Local\Temp\tmp4lk_l0qo\downloads\darwin]
+2026-11-19 18:25:38,430 - INFO - 使用从页面解析的下载链接: https://github.com/9001/copyparty/releases/latest/download/copyparty-sfx.py
+2026-11-19 18:25:38,430 - INFO - 开始下载安装程序到: C:\Users\Administrator\AppData\Local\Temp\tmp4lk_l0qo\downloads\darwin\copyparty-sfx.py [平台: darwin]
+2026-11-19 18:25:41,610 - INFO - [copyparty] 安装包已下载: C:\Users\Administrator\AppData\Local\Temp\tmp4lk_l0qo\downloads\darwin\copyparty-sfx.py
+2026-11-19 18:25:41,633 - INFO - 已从配置目录合并：C:\Users\Administrator\AppData\Local\Temp\tmp4lk_l0qo\catalog\apps — linux 1197 项
+2026-11-19 18:25:41,633 - INFO - 使用 platforms.linux（共 1197 项）
+2026-11-19 18:25:41,634 - INFO - === [copyparty] 开始 === [平台: linux] [下载目录: C:\Users\Administrator\AppData\Local\Temp\tmp4lk_l0qo\downloads\linux]
+2026-11-19 18:25:41,634 - INFO - 使用从页面解析的下载链接: https://github.com/9001/copyparty/releases/latest/download/copyparty-sfx.py
+2026-11-19 18:25:41,635 - INFO - 开始下载安装程序到: C:\Users\Administrator\AppData\Local\Temp\tmp4lk_l0qo\downloads\linux\copyparty-sfx.py [平台: linux]
+2026-11-19 18:25:44,250 - INFO - [copyparty] 安装包已下载: C:\Users\Administrator\AppData\Local\Temp\tmp4lk_l0qo\downloads\linux\copyparty-sfx.py
+2026-11-19 18:25:44,288 - INFO - 已从配置目录合并：C:\Users\Administrator\AppData\Local\Temp\tmp4lk_l0qo\catalog\apps — windows 1411 项
+2026-11-19 18:25:44,289 - INFO - 使用 platforms.windows（共 1411 项）
+2026-11-19 18:25:44,290 - INFO - === [coolapk-desktop-shellsec] 开始 === [平台: windows] [下载目录: C:\Users\Administrator\AppData\Local\Temp\tmp4lk_l0qo\downloads\windows]
+2026-11-19 18:25:44,290 - INFO - 使用从页面解析的下载链接: https://github.com/shellsec/coolapk-desktop/releases/latest/download/coolapk_desktop.exe
+2026-11-19 18:25:44,290 - INFO - 开始下载安装程序到: C:\Users\Administrator\AppData\Local\Temp\tmp4lk_l0qo\downloads\windows\setup-fixed.exe [平台: windows]
+2026-11-19 18:26:04,155 - INFO - [coolapk-desktop-shellsec] 安装包已下载: C:\Users\Administrator\AppData\Local\Temp\tmp4lk_l0qo\downloads\windows\setup-fixed.exe
+2026-11-19 18:26:37,613 - INFO - 已从配置目录合并：C:\Users\Administrator\AppData\Local\Temp\tmp2005f_pm\catalog\apps — darwin 1323 项
+2026-11-19 18:26:37,614 - INFO - 使用 platforms.darwin（共 1323 项）
+2026-11-19 18:26:37,615 - INFO - === [copyparty] 开始 === [平台: darwin] [下载目录: C:\Users\Administrator\AppData\Local\Temp\tmp2005f_pm\downloads\darwin]
+2026-11-19 18:26:37,615 - INFO - 使用从页面解析的下载链接: https://github.com/9001/copyparty/releases/latest/download/copyparty-sfx.py
+2026-11-19 18:26:37,616 - INFO - 开始下载安装程序到: C:\Users\Administrator\AppData\Local\Temp\tmp2005f_pm\downloads\darwin\copyparty-sfx.py [平台: darwin]
+2026-11-19 18:26:40,403 - INFO - [copyparty] 安装包已下载: C:\Users\Administrator\AppData\Local\Temp\tmp2005f_pm\downloads\darwin\copyparty-sfx.py
+2026-11-19 18:26:40,433 - INFO - 已从配置目录合并：C:\Users\Administrator\AppData\Local\Temp\tmp2005f_pm\catalog\apps — linux 1197 项
+2026-11-19 18:26:40,433 - INFO - 使用 platforms.linux（共 1197 项）
+2026-11-19 18:26:40,434 - INFO - === [copyparty] 开始 === [平台: linux] [下载目录: C:\Users\Administrator\AppData\Local\Temp\tmp2005f_pm\downloads\linux]
+2026-11-19 18:26:40,434 - INFO - 使用从页面解析的下载链接: https://github.com/9001/copyparty/releases/latest/download/copyparty-sfx.py
+2026-11-19 18:26:40,436 - INFO - 开始下载安装程序到: C:\Users\Administrator\AppData\Local\Temp\tmp2005f_pm\downloads\linux\copyparty-sfx.py [平台: linux]
+2026-11-19 18:26:43,078 - INFO - [copyparty] 安装包已下载: C:\Users\Administrator\AppData\Local\Temp\tmp2005f_pm\downloads\linux\copyparty-sfx.py
+2026-11-19 18:26:43,111 - INFO - 已从配置目录合并：C:\Users\Administrator\AppData\Local\Temp\tmp2005f_pm\catalog\apps — windows 1411 项
+2026-11-19 18:26:43,111 - INFO - 使用 platforms.windows（共 1411 项）
+2026-11-19 18:26:43,113 - INFO - === [coolapk-desktop-shellsec] 开始 === [平台: windows] [下载目录: C:\Users\Administrator\AppData\Local\Temp\tmp2005f_pm\downloads\windows]
+2026-11-19 18:26:43,113 - INFO - 使用从页面解析的下载链接: https://github.com/shellsec/coolapk-desktop/releases/latest/download/coolapk_desktop.exe
+2026-11-19 18:26:43,113 - INFO - 开始下载安装程序到: C:\Users\Administrator\AppData\Local\Temp\tmp2005f_pm\downloads\windows\coolapk_desktop.exe [平台: windows]
+2026-11-19 18:27:02,625 - INFO - [coolapk-desktop-shellsec] 安装包已下载: C:\Users\Administrator\AppData\Local\Temp\tmp2005f_pm\downloads\windows\coolapk_desktop.exe
+2026-11-20 13:25:33,826 - INFO - 已从配置目录合并：E:\GITHUB\已经发布\gh-release-fetch\apps — darwin 1358 项
+2026-11-20 13:25:33,827 - INFO - 使用 platforms.darwin（共 1358 项）
+2026-11-20 13:25:33,828 - INFO - === [openmtp] 开始 === [平台: darwin] [下载目录: C:\Users\Administrator\AppData\Local\Temp\tmp4u5jk3ks\darwin]
+2026-11-20 13:25:33,828 - INFO - 使用从页面解析的下载链接: http://127.0.0.1:4080/intel.dmg
+2026-11-20 13:25:33,828 - INFO - 开始下载安装程序到: C:\Users\Administrator\AppData\Local\Temp\tmp4u5jk3ks\darwin\intel.dmg [平台: darwin]
+2026-11-20 13:25:33,855 - INFO - [openmtp] 安装包已下载: C:\Users\Administrator\AppData\Local\Temp\tmp4u5jk3ks\darwin\intel.dmg
+2026-11-20 13:25:33,890 - INFO - 已从配置目录合并：E:\GITHUB\已经发布\gh-release-fetch\apps — darwin 1358 项
+2026-11-20 13:25:33,890 - INFO - 使用 platforms.darwin（共 1358 项）
+2026-11-20 13:25:33,891 - INFO - === [openmtp] 开始 === [平台: darwin] [下载目录: C:\Users\Administrator\AppData\Local\Temp\tmp4u5jk3ks\darwin]
+2026-11-20 13:25:33,891 - INFO - 使用从页面解析的下载链接: http://127.0.0.1:4080/intel.dmg
+2026-11-20 13:25:33,892 - INFO - 开始下载安装程序到: C:\Users\Administrator\AppData\Local\Temp\tmp4u5jk3ks\darwin\intel.dmg [平台: darwin]

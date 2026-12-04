@@ -1,40 +1,5 @@
 [
   {
-    "id": "spotube",
-    "简介": "Spotube（跨平台 Spotify 客户端）",
-    "分类": "多媒体",
-    "enabled": false,
-    "prefer_api_assets": true,
-    "version_tag_as_on_github": true,
-    "run_installer": false,
-    "kill_before_install": false,
-    "windows_installer": false,
-    "process_name": "",
-    "installer_extensions": [
-      ".apk"
-    ],
-    "installer_markers_match_all": true,
-    "installer_markers": [
-      "Spotube-android",
-      ".apk"
-    ],
-    "href_exclude_substrings": [
-      "x86",
-      "debug",
-      ".aab",
-      "debug",
-      "test",
-      "unsigned",
-      "sources",
-      ".json",
-      ".txt"
-    ],
-    "use_download_filename": true,
-    "save_name": "spotube.apk",
-    "releases_url": "https://bgithub.xyz/KRTirtho/spotube/releases",
-    "repo_path": "KRTirtho/spotube"
-  },
-  {
     "id": "seal",
     "简介": "Seal（yt-dlp 系 Android 下载器）",
     "分类": "多媒体",
@@ -598,5 +563,110 @@
     "kill_before_install": false,
     "windows_installer": false,
     "process_name": ""
+  },
+  {
+    "id": "boxplayer",
+    "简介": "BoxPlayer（网盘与媒体服务器播放器 · Android 官方 APK 下载页）",
+    "分类": "多媒体",
+    "enabled": false,
+    "repo_path": "gaozhangmin/boxplayer",
+    "run_installer": false,
+    "open_page_only": true,
+    "open_page_url": "https://xbyvideohub.com/",
+    "aliases": [
+      "BoxPlayer",
+      "媒体播放器",
+      "网盘播放器"
+    ]
+  },
+  {
+    "id": "spotube",
+    "简介": "Spotube（跨平台音乐客户端）",
+    "分类": "多媒体",
+    "enabled": false,
+    "aliases": [],
+    "run_installer": false,
+    "windows_installer": false,
+    "repo_path": "team-spotube/spotube",
+    "releases_url": "https://github.com/team-spotube/spotube/releases/latest",
+    "prefer_api_assets": true,
+    "version_tag_as_on_github": true,
+    "installer_filename_regex": "Spotube-android-all-arch\\.apk",
+    "use_download_filename": true,
+    "installer_extensions": [
+      ".apk"
+    ]
+  },
+  {
+    "id": "expanded-simpmusic",
+    "简介": "SimpMusic（音乐播放器）",
+    "分类": "音乐",
+    "enabled": false,
+    "aliases": [],
+    "run_installer": false,
+    "windows_installer": false,
+    "repo_path": "maxrave-dev/SimpMusic",
+    "releases_url": "https://github.com/maxrave-dev/SimpMusic/releases/latest",
+    "prefer_api_assets": true,
+    "version_tag_as_on_github": true,
+    "installer_filename_regex": "(?i)SimpMusic-foss-universal-release\\.apk",
+    "use_download_filename": true,
+    "installer_extensions": [
+      ".apk"
+    ]
+  },
+  {
+    "id": "expanded-venera-next",
+    "简介": "Venera Next（支持本地漫画与 WebDAV 的阅读器）",
+    "分类": "阅读",
+    "enabled": false,
+    "aliases": [],
+    "run_installer": false,
+    "windows_installer": false,
+    "repo_path": "CyrilPeng/Venera-Next",
+    "releases_url": "https://github.com/CyrilPeng/Venera-Next/releases/latest",
+    "prefer_api_assets": true,
+    "version_tag_as_on_github": true,
+    "installer_filename_regex": "(?i)VeneraNext-[\\d.]+-android-arm64-v8a\\.apk",
+    "use_download_filename": true,
+    "installer_extensions": [
+      ".apk"
+    ]
+  },
+  {
+    "id": "expanded-neriplayer",
+    "简介": "NeriPlayer（安卓音乐与歌词播放器）",
+    "分类": "音乐",
+    "enabled": false,
+    "aliases": [],
+    "run_installer": false,
+    "windows_installer": false,
+    "repo_path": "cwuom/NeriPlayer",
+    "releases_url": "https://github.com/cwuom/NeriPlayer/releases/latest",
+    "prefer_api_assets": true,
+    "version_tag_as_on_github": true,
+    "installer_filename_regex": "(?i)NeriPlayer-[a-f0-9]+\\.\\d+-arm64-v8a\\.apk",
+    "use_download_filename": true,
+    "installer_extensions": [
+      ".apk"
+    ]
+  },
+  {
+    "id": "expanded-pocket-casts-android",
+    "简介": "Pocket Casts（播客播放器）",
+    "分类": "播客",
+    "enabled": false,
+    "aliases": [],
+    "run_installer": false,
+    "windows_installer": false,
+    "repo_path": "Automattic/pocket-casts-android",
+    "releases_url": "https://github.com/Automattic/pocket-casts-android/releases/latest",
+    "prefer_api_assets": true,
+    "version_tag_as_on_github": true,
+    "installer_filename_regex": "(?i)app-[\\d.]+\\.apk",
+    "use_download_filename": true,
+    "installer_extensions": [
+      ".apk"
+    ]
   }
 ]

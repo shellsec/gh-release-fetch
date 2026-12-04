@@ -437,5 +437,193 @@
     ],
     "releases_url": "https://bgithub.xyz/gokcehan/lf/releases",
     "repo_path": "gokcehan/lf"
+  },
+  {
+    "id": "television-x64",
+    "简介": "Television（终端模糊搜索工具 · Rust） · x64",
+    "分类": "命令行",
+    "enabled": false,
+    "run_installer": false,
+    "windows_installer": false,
+    "repo_path": "alexpasmantier/television",
+    "releases_url": "https://github.com/alexpasmantier/television/releases/latest",
+    "prefer_api_assets": true,
+    "version_tag_as_on_github": true,
+    "installer_extensions": [
+      ".tar.gz"
+    ],
+    "installer_filename_regex": "^tv\\-\\d+(?:\\.\\d+)+\\-x86_64\\-unknown\\-linux\\-gnu\\.tar\\.gz$",
+    "use_download_filename": true,
+    "aliases": [
+      "television",
+      "Rust",
+      "television"
+    ],
+    "_核查": {
+      "日期": "2026-11-18",
+      "来源": "https://github.com/alexpasmantier/television/releases/tag/0.15.9",
+      "发布标签": "0.15.9",
+      "发布日期": "2026-06-14",
+      "附件": "tv-0.15.9-x86_64-unknown-linux-gnu.tar.gz"
+    },
+    "使用说明": "命令行工具，解压后在终端使用，具体参数见上游文档。"
+  },
+  {
+    "id": "television-arm64",
+    "简介": "Television（终端模糊搜索工具 · Rust） · arm64",
+    "分类": "命令行",
+    "enabled": false,
+    "run_installer": false,
+    "windows_installer": false,
+    "repo_path": "alexpasmantier/television",
+    "releases_url": "https://github.com/alexpasmantier/television/releases/latest",
+    "prefer_api_assets": true,
+    "version_tag_as_on_github": true,
+    "installer_extensions": [
+      ".tar.gz"
+    ],
+    "installer_filename_regex": "^tv\\-\\d+(?:\\.\\d+)+\\-aarch64\\-unknown\\-linux\\-gnu\\.tar\\.gz$",
+    "use_download_filename": true,
+    "aliases": [
+      "television",
+      "Rust",
+      "television"
+    ],
+    "_核查": {
+      "日期": "2026-11-18",
+      "来源": "https://github.com/alexpasmantier/television/releases/tag/0.15.9",
+      "发布标签": "0.15.9",
+      "发布日期": "2026-06-14",
+      "附件": "tv-0.15.9-aarch64-unknown-linux-gnu.tar.gz"
+    },
+    "使用说明": "命令行工具，解压后在终端使用，具体参数见上游文档。"
+  },
+  {
+    "id": "uutils-coreutils-x64",
+    "简介": "uutils coreutils（GNU coreutils 工具集的 Rust 重写实现） · x64",
+    "分类": "命令行",
+    "enabled": false,
+    "run_installer": false,
+    "windows_installer": false,
+    "repo_path": "uutils/coreutils",
+    "releases_url": "https://github.com/uutils/coreutils/releases/latest",
+    "prefer_api_assets": true,
+    "version_tag_as_on_github": true,
+    "installer_extensions": [
+      ".tar.gz"
+    ],
+    "installer_filename_regex": "^coreutils\\-\\d+(?:\\.\\d+)+\\-x86_64\\-unknown\\-linux\\-gnu\\.tar\\.gz$",
+    "use_download_filename": true,
+    "aliases": [
+      "uutils-coreutils",
+      "Rust",
+      "coreutils"
+    ],
+    "_核查": {
+      "日期": "2026-11-18",
+      "来源": "https://github.com/uutils/coreutils/releases/tag/0.12.0",
+      "发布标签": "0.12.0",
+      "发布日期": "2026-09-17",
+      "附件": "coreutils-0.12.0-x86_64-unknown-linux-gnu.tar.gz"
+    },
+    "使用说明": "命令行工具，解压后在终端使用，具体参数见上游文档。"
+  },
+  {
+    "id": "uutils-coreutils-arm64",
+    "简介": "uutils coreutils（GNU coreutils 工具集的 Rust 重写实现） · arm64",
+    "分类": "命令行",
+    "enabled": false,
+    "run_installer": false,
+    "windows_installer": false,
+    "repo_path": "uutils/coreutils",
+    "releases_url": "https://github.com/uutils/coreutils/releases/latest",
+    "prefer_api_assets": true,
+    "version_tag_as_on_github": true,
+    "installer_extensions": [
+      ".tar.gz"
+    ],
+    "installer_filename_regex": "^coreutils\\-\\d+(?:\\.\\d+)+\\-aarch64\\-unknown\\-linux\\-gnu\\.tar\\.gz$",
+    "use_download_filename": true,
+    "aliases": [
+      "uutils-coreutils",
+      "Rust",
+      "coreutils"
+    ],
+    "_核查": {
+      "日期": "2026-11-18",
+      "来源": "https://github.com/uutils/coreutils/releases/tag/0.12.0",
+      "发布标签": "0.12.0",
+      "发布日期": "2026-09-17",
+      "附件": "coreutils-0.12.0-aarch64-unknown-linux-gnu.tar.gz"
+    },
+    "使用说明": "命令行工具，解压后在终端使用，具体参数见上游文档。"
+  },
+  {
+    "id": "kiri-x64",
+    "简介": "Kiri（容器运行时，x64）",
+    "分类": "命令行",
+    "repo_path": "libracoder/kiri",
+    "releases_url": "https://github.com/libracoder/kiri/releases",
+    "enabled": false,
+    "run_installer": false,
+    "prefer_api_assets": true,
+    "version_tag_as_on_github": true,
+    "use_download_filename": true,
+    "installer_filename_regex": "kiri_\\d+(?:\\.\\d+)+_amd64\\.deb",
+    "aliases": [
+      "Kiri",
+      "容器"
+    ]
+  },
+  {
+    "id": "kiri-arm64",
+    "简介": "Kiri（容器运行时，ARM64）",
+    "分类": "命令行",
+    "repo_path": "libracoder/kiri",
+    "releases_url": "https://github.com/libracoder/kiri/releases",
+    "enabled": false,
+    "run_installer": false,
+    "prefer_api_assets": true,
+    "version_tag_as_on_github": true,
+    "use_download_filename": true,
+    "installer_filename_regex": "kiri_\\d+(?:\\.\\d+)+_arm64\\.deb",
+    "aliases": [
+      "Kiri",
+      "容器"
+    ]
+  },
+  {
+    "id": "rust-anything-x64",
+    "简介": "Rust Anything（逐步迁移到 Rust 的命令行工具，x64）",
+    "分类": "命令行",
+    "repo_path": "erkamyaman/rust-anything",
+    "releases_url": "https://github.com/erkamyaman/rust-anything/releases",
+    "enabled": false,
+    "run_installer": false,
+    "prefer_api_assets": true,
+    "version_tag_as_on_github": true,
+    "use_download_filename": true,
+    "installer_filename_regex": "rust\\-anything\\-v\\d+(?:\\.\\d+)+\\-x86_64\\-unknown\\-linux\\-gnu\\.tar\\.gz",
+    "aliases": [
+      "Rust Anything",
+      "Rust 重构"
+    ]
+  },
+  {
+    "id": "rust-anything-arm64",
+    "简介": "Rust Anything（逐步迁移到 Rust 的命令行工具，ARM64）",
+    "分类": "命令行",
+    "repo_path": "erkamyaman/rust-anything",
+    "releases_url": "https://github.com/erkamyaman/rust-anything/releases",
+    "enabled": false,
+    "run_installer": false,
+    "prefer_api_assets": true,
+    "version_tag_as_on_github": true,
+    "use_download_filename": true,
+    "installer_filename_regex": "rust\\-anything\\-v\\d+(?:\\.\\d+)+\\-aarch64\\-unknown\\-linux\\-gnu\\.tar\\.gz",
+    "aliases": [
+      "Rust Anything",
+      "Rust 重构"
+    ]
   }
 ]

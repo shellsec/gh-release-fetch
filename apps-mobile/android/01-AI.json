@@ -413,5 +413,227 @@
       "发布标签": "v1.3.5",
       "发布日期": "2026-11-08"
     }
+  },
+  {
+    "id": "mika",
+    "简介": "Mika（Android 手机操作 AI 助手 · ARM64）",
+    "分类": "AI",
+    "repo_path": "wangzan101/Mika",
+    "releases_url": "https://github.com/wangzan101/Mika/releases",
+    "prefer_api_assets": true,
+    "use_download_filename": true,
+    "run_installer": false,
+    "installer_extensions": [
+      ".apk"
+    ],
+    "installer_filename_regex": "^Mika-v\\d+(?:\\.\\d+)+-arm64\\.apk$",
+    "aliases": [
+      "Mika",
+      "手机智能体",
+      "Android AI Agent",
+      "手机操作助手"
+    ]
+  },
+  {
+    "id": "voicestudio",
+    "简介": "VoiceStudio（Android AI 音频创作）",
+    "分类": "AI",
+    "子分类": "音频创作",
+    "repo_path": "debpalash/VoiceStudio",
+    "aliases": [
+      "VoiceStudio",
+      "音频创作"
+    ],
+    "run_installer": false,
+    "releases_url": "https://github.com/debpalash/VoiceStudio/releases",
+    "prefer_api_assets": true,
+    "use_download_filename": true,
+    "installer_extensions": [
+      ".apk"
+    ],
+    "installer_filename_regex": "^VoiceStudio-\\d+(?:\\.\\d+)+-android\\.apk$"
+  },
+  {
+    "id": "airi",
+    "简介": "AIRI（开源 AI 虚拟角色与实时语音陪伴）",
+    "分类": "AI",
+    "子分类": "虚拟角色",
+    "repo_path": "moeru-ai/airi",
+    "releases_url": "https://github.com/moeru-ai/airi/releases",
+    "prefer_api_assets": true,
+    "use_download_filename": true,
+    "run_installer": false,
+    "installer_extensions": [
+      ".apk"
+    ],
+    "installer_filename_regex": "^AIRI-\\d+(?:\\.\\d+)+-android\\.apk$",
+    "aliases": [
+      "AIRI",
+      "AI 陪伴",
+      "虚拟角色",
+      "实时语音",
+      "Live2D",
+      "VRM"
+    ]
+  },
+  {
+    "id": "nowdex",
+    "简介": "Nowdex（追踪 Codex、Claude、Cursor 等 AI 服务的剩余额度与重置时间。支持主屏幕小组件）",
+    "分类": "AI",
+    "子分类": "用量与额度",
+    "enabled": false,
+    "open_page_only": true,
+    "open_page_url": "https://nowdex.app/android/",
+    "run_installer": false,
+    "aliases": [
+      "Codex 额度",
+      "Claude 额度",
+      "Cursor 用量",
+      "AI 额度小组件"
+    ]
+  },
+  {
+    "id": "pibot",
+    "简介": "PiBot（本地多 Agent 工作台的 Android 伴侣应用）",
+    "分类": "AI",
+    "子分类": "Agent 工作台",
+    "enabled": false,
+    "open_page_only": true,
+    "open_page_url": "https://pibot.space/",
+    "run_installer": false,
+    "repo_path": "w01fb0ss/PiBot",
+    "aliases": [
+      "Pi Bot",
+      "多 Agent",
+      "多智能体"
+    ]
+  },
+  {
+    "id": "toonflow-arm64",
+    "简介": "Toonflow（开源 AI 短剧与漫剧创作工具，arm64 apk）",
+    "分类": "AI",
+    "repo_path": "HBAI-Ltd/Toonflow-app",
+    "releases_url": "https://github.com/HBAI-Ltd/Toonflow-app/releases",
+    "enabled": false,
+    "run_installer": false,
+    "prefer_api_assets": true,
+    "version_tag_as_on_github": true,
+    "use_download_filename": true,
+    "installer_filename_regex": "toonflow-\\d+(?:\\.\\d+)+-android\\-arm64\\.apk",
+    "aliases": [
+      "Toonflow",
+      "Toonflow-app",
+      "AI短剧",
+      "AI漫剧",
+      "智能分镜"
+    ]
+  },
+  {
+    "id": "expanded-paseo",
+    "简介": "Paseo（多端编程 Agent 工作台）",
+    "分类": "AI",
+    "enabled": false,
+    "aliases": [],
+    "run_installer": false,
+    "windows_installer": false,
+    "repo_path": "getpaseo/paseo",
+    "releases_url": "https://github.com/getpaseo/paseo/releases/latest",
+    "prefer_api_assets": true,
+    "version_tag_as_on_github": true,
+    "installer_filename_regex": "(?i)paseo-v[\\d.]+-android\\.apk",
+    "use_download_filename": true,
+    "installer_extensions": [
+      ".apk"
+    ]
+  },
+  {
+    "id": "expanded-rikkahub",
+    "简介": "RikkaHub（多模型 Android AI 客户端）",
+    "分类": "AI",
+    "enabled": false,
+    "aliases": [],
+    "run_installer": false,
+    "windows_installer": false,
+    "repo_path": "rikkahub/rikkahub",
+    "releases_url": "https://github.com/rikkahub/rikkahub/releases/latest",
+    "prefer_api_assets": true,
+    "version_tag_as_on_github": true,
+    "installer_filename_regex": "(?i)rikkahub-[\\d.]+-arm64-v8a\\.apk",
+    "use_download_filename": true,
+    "installer_extensions": [
+      ".apk"
+    ]
+  },
+  {
+    "id": "expanded-cherry-studio-app",
+    "简介": "Cherry Studio 移动版（多模型 AI 客户端）",
+    "分类": "AI",
+    "enabled": false,
+    "aliases": [],
+    "run_installer": false,
+    "windows_installer": false,
+    "repo_path": "CherryHQ/cherry-studio-app",
+    "releases_url": "https://github.com/CherryHQ/cherry-studio-app/releases/latest",
+    "prefer_api_assets": true,
+    "version_tag_as_on_github": true,
+    "installer_filename_regex": "(?i)cherry-studio-[\\d.]+-android\\.apk",
+    "use_download_filename": true,
+    "installer_extensions": [
+      ".apk"
+    ]
+  },
+  {
+    "id": "stably-orca-mobile",
+    "简介": "Orca（桌面编码 Agent 的移动端配套）",
+    "分类": "AI",
+    "子分类": "Agent 工作区",
+    "enabled": false,
+    "repo_path": "stablyai/orca",
+    "releases_url": "https://play.google.com/store/apps/details?id=dev.orca.app",
+    "run_installer": false,
+    "aliases": [
+      "Orca",
+      "Agent 并行",
+      "Agent 编排"
+    ],
+    "open_page_only": true,
+    "open_page_url": "https://play.google.com/store/apps/details?id=dev.orca.app"
+  },
+  {
+    "id": "happy-agent",
+    "简介": "Happy（移动端加密同步与会话协作）",
+    "分类": "AI",
+    "子分类": "Agent 工作区",
+    "enabled": false,
+    "repo_path": "slopus/happy",
+    "releases_url": "https://play.google.com/store/apps/details?id=com.ex3ndr.happy",
+    "run_installer": false,
+    "aliases": [
+      "Happy",
+      "Claude Code",
+      "Codex",
+      "Agent 并行",
+      "Agent 编排"
+    ],
+    "open_page_only": true,
+    "open_page_url": "https://play.google.com/store/apps/details?id=com.ex3ndr.happy"
+  },
+  {
+    "id": "paradev-mobile",
+    "简介": "Paradev（移动端远程访问；需 Paradev Pro）",
+    "分类": "AI",
+    "子分类": "Agent 工作区",
+    "enabled": false,
+    "repo_path": "ParadevAI/Paradev",
+    "releases_url": "https://play.google.com/store/apps/details?id=com.paradev.mobile",
+    "run_installer": false,
+    "aliases": [
+      "Superset",
+      "Paradev",
+      "Agent 并行",
+      "Agent 编排"
+    ],
+    "open_page_only": true,
+    "open_page_url": "https://play.google.com/store/apps/details?id=com.paradev.mobile"
   }
 ]

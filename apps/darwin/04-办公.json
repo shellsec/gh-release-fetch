@@ -351,5 +351,219 @@
     "process_name": "",
     "kill_before_install": false,
     "run_installer": false
+  },
+  {
+    "id": "ocs-desktop-arm64",
+    "简介": "OCS 网课助手（桌面端 · Apple Silicon）",
+    "分类": "办公",
+    "enabled": false,
+    "repo_path": "ocsjs/ocs-desktop",
+    "releases_url": "https://github.com/ocsjs/ocs-desktop/releases/latest",
+    "aliases": [
+      "ocs-desktop"
+    ],
+    "prefer_api_assets": true,
+    "version_tag_as_on_github": true,
+    "installer_extensions": [
+      ".dmg"
+    ],
+    "installer_filename_regex": "^ocs\\-\\d+(?:\\.\\d+)+\\-setup\\-mac\\-arm64\\.dmg$",
+    "use_download_filename": true,
+    "windows_installer": false,
+    "run_installer": false
+  },
+  {
+    "id": "ocs-desktop-x64",
+    "简介": "OCS 网课助手（桌面端 · Intel Mac）",
+    "分类": "办公",
+    "enabled": false,
+    "repo_path": "ocsjs/ocs-desktop",
+    "releases_url": "https://github.com/ocsjs/ocs-desktop/releases/latest",
+    "aliases": [
+      "ocs-desktop"
+    ],
+    "prefer_api_assets": true,
+    "version_tag_as_on_github": true,
+    "installer_extensions": [
+      ".dmg"
+    ],
+    "installer_filename_regex": "^ocs\\-\\d+(?:\\.\\d+)+\\-setup\\-mac\\-x64\\.dmg$",
+    "use_download_filename": true,
+    "windows_installer": false,
+    "run_installer": false
+  },
+  {
+    "id": "xianyu-auto-reply-fix",
+    "简介": "闲鱼智能客服（自托管 Web 后台与回复管理）",
+    "分类": "办公",
+    "enabled": false,
+    "repo_path": "GuDong2003/xianyu-auto-reply-fix",
+    "run_installer": false,
+    "子分类": "电商客服",
+    "open_page_only": true,
+    "open_page_url": "https://github.com/GuDong2003/xianyu-auto-reply-fix#readme"
+  },
+  {
+    "id": "bob",
+    "简介": "Bob（划词翻译、截图翻译与 OCR）",
+    "分类": "办公",
+    "enabled": false,
+    "open_page_url": "https://bobtranslate.com/",
+    "run_installer": false,
+    "aliases": [
+      "Bob 翻译",
+      "OCR",
+      "截图翻译"
+    ],
+    "open_page_only": true
+  },
+  {
+    "id": "sure",
+    "简介": "Sure（可自托管的个人记账和预算工具）",
+    "分类": "办公",
+    "子分类": "个人财务",
+    "enabled": false,
+    "repo_path": "we-promise/sure",
+    "open_page_only": true,
+    "open_page_url": "https://github.com/we-promise/sure",
+    "run_installer": false
+  },
+  {
+    "id": "qiaomu-jot",
+    "简介": "乔木闪记 Jot（快捷记录文字、截图与来源到 Obsidian）",
+    "分类": "办公",
+    "子分类": "速记",
+    "enabled": false,
+    "repo_path": "joeseesun/qiaomu-jot",
+    "open_page_only": true,
+    "open_page_url": "https://github.com/joeseesun/qiaomu-jot",
+    "run_installer": false
+  },
+  {
+    "id": "qiaomu-reader",
+    "简介": "乔木阅读（Obsidian 阅读、划线与 AI 伴读）",
+    "分类": "办公",
+    "子分类": "Obsidian 插件",
+    "enabled": false,
+    "repo_path": "joeseesun/qiaomu-reader",
+    "open_page_only": true,
+    "open_page_url": "https://github.com/joeseesun/qiaomu-reader",
+    "run_installer": false
+  },
+  {
+    "id": "qiaomu-ai-rss",
+    "简介": "Qiaomu AI RSS（在 Obsidian 阅读订阅并转成笔记）",
+    "分类": "办公",
+    "子分类": "Obsidian 插件",
+    "enabled": false,
+    "repo_path": "joeseesun/qiaomu-ai-rss",
+    "open_page_only": true,
+    "open_page_url": "https://github.com/joeseesun/qiaomu-ai-rss",
+    "run_installer": false
+  },
+  {
+    "id": "qiaomu-publish",
+    "简介": "Qiaomu Publish（Obsidian 公众号排版与草稿发布）",
+    "分类": "办公",
+    "子分类": "Obsidian 插件",
+    "enabled": false,
+    "repo_path": "joeseesun/qiaomu-publish",
+    "open_page_only": true,
+    "open_page_url": "https://github.com/joeseesun/qiaomu-publish",
+    "run_installer": false
+  },
+  {
+    "id": "qiaomu-audio",
+    "简介": "Qiaomu Audio（Obsidian 朗读、语音输入与音频导出）",
+    "分类": "办公",
+    "子分类": "Obsidian 插件",
+    "enabled": false,
+    "repo_path": "joeseesun/qiaomu-audio",
+    "open_page_only": true,
+    "open_page_url": "https://github.com/joeseesun/qiaomu-audio",
+    "run_installer": false
+  },
+  {
+    "id": "yxcal",
+    "简介": "优效日历（日程、待办与日历同步）",
+    "分类": "办公",
+    "子分类": "日历与待办",
+    "enabled": false,
+    "run_installer": false,
+    "open_page_only": true,
+    "open_page_url": "https://www.yxcal.com/index.html",
+    "aliases": [
+      "优效日历",
+      "YXCal",
+      "桌面日历"
+    ]
+  },
+  {
+    "id": "mr-office-intel",
+    "简介": "MR Office（带 AI 助手的办公编辑套件，Intel）",
+    "分类": "办公",
+    "repo_path": "XinaTian/MROffice",
+    "releases_url": "https://github.com/XinaTian/MROffice/releases",
+    "enabled": false,
+    "run_installer": false,
+    "prefer_api_assets": true,
+    "version_tag_as_on_github": true,
+    "use_download_filename": true,
+    "installer_filename_regex": "MR\\-Office\\-\\d+(?:\\.\\d+)+\\-x64\\.dmg",
+    "aliases": [
+      "MR Office"
+    ]
+  },
+  {
+    "id": "mr-office-arm64",
+    "简介": "MR Office（带 AI 助手的办公编辑套件，ARM64）",
+    "分类": "办公",
+    "repo_path": "XinaTian/MROffice",
+    "releases_url": "https://github.com/XinaTian/MROffice/releases",
+    "enabled": false,
+    "run_installer": false,
+    "prefer_api_assets": true,
+    "version_tag_as_on_github": true,
+    "use_download_filename": true,
+    "installer_filename_regex": "MR\\-Office\\-\\d+(?:\\.\\d+)+\\-arm64\\.dmg",
+    "aliases": [
+      "MR Office"
+    ]
+  },
+  {
+    "id": "expanded-yogurt",
+    "简介": "Yogurt（本地 AI 会议笔记）",
+    "分类": "会议与转录",
+    "enabled": false,
+    "aliases": [],
+    "run_installer": false,
+    "windows_installer": false,
+    "repo_path": "FrigadeHQ/yogurt",
+    "releases_url": "https://github.com/FrigadeHQ/yogurt/releases/latest",
+    "prefer_api_assets": true,
+    "version_tag_as_on_github": true,
+    "installer_filename_regex": "(?i)Yogurt-mac-arm64\\.dmg",
+    "use_download_filename": true,
+    "installer_extensions": [
+      ".dmg"
+    ]
+  },
+  {
+    "id": "expanded-openoats",
+    "简介": "OpenOats（会议录音、转录与笔记）",
+    "分类": "会议与转录",
+    "enabled": false,
+    "aliases": [],
+    "run_installer": false,
+    "windows_installer": false,
+    "repo_path": "yazinsai/OpenOats",
+    "releases_url": "https://github.com/yazinsai/OpenOats/releases/latest",
+    "prefer_api_assets": true,
+    "version_tag_as_on_github": true,
+    "installer_filename_regex": "(?i)OpenOats\\.dmg",
+    "use_download_filename": true,
+    "installer_extensions": [
+      ".dmg"
+    ]
   }
 ]

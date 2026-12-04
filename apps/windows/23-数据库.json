@@ -712,5 +712,66 @@
     "aliases": [
       "based"
     ]
+  },
+  {
+    "id": "yzsind-mydb",
+    "简介": "MyDB（兼容 MySQL 的数据库，支持事务、分析与向量检索）",
+    "分类": "数据库",
+    "子分类": "关系型数据库",
+    "repo_path": "yzsind/mydb",
+    "enabled": false,
+    "run_installer": false,
+    "releases_url": "https://github.com/yzsind/mydb/releases",
+    "prefer_api_assets": true,
+    "use_download_filename": true,
+    "installer_extensions": [
+      ".zip"
+    ],
+    "installer_filename_regex": "^mydb-\\d+(?:\\.\\d+)+-windows\\-x86_64\\.zip$",
+    "aliases": [
+      "MyDB",
+      "HTAP",
+      "向量检索"
+    ]
+  },
+  {
+    "id": "expanded-dbdelve",
+    "简介": "DBDelve（Rust 数据库客户端）",
+    "分类": "数据库",
+    "enabled": false,
+    "aliases": [],
+    "run_installer": false,
+    "windows_installer": false,
+    "repo_path": "ShayanAbbas1/dbdelve",
+    "releases_url": "https://github.com/ShayanAbbas1/dbdelve/releases/latest",
+    "prefer_api_assets": true,
+    "version_tag_as_on_github": true,
+    "installer_filename_regex": "(?i)dbdelve-[\\d.]+-windows-x86_64-setup\\.exe",
+    "use_download_filename": true,
+    "installer_extensions": [
+      ".exe"
+    ]
+  },
+  {
+    "id": "navop",
+    "简介": "Navop（Rust 数据库与服务器工作台，支持 SSH / SFTP）",
+    "分类": "数据库",
+    "enabled": false,
+    "repo_path": "feigeCode/navop",
+    "releases_url": "https://github.com/feigeCode/navop/releases/latest",
+    "run_installer": false,
+    "prefer_api_assets": true,
+    "version_tag_as_on_github": true,
+    "installer_extensions": [
+      ".exe"
+    ],
+    "installer_filename_regex": "navop-[\\d.]+-(?:windows-x64|win32)\\.exe",
+    "use_download_filename": true,
+    "aliases": [
+      "navop",
+      "数据库客户端",
+      "SSH",
+      "SFTP"
+    ]
   }
 ]

@@ -110,17 +110,6 @@
     "url_hint": "tailscale"
   },
   {
-    "id": "vlc_ios",
-    "简介": "VLC（iOS · App Store；无 GitHub 安装包，勿启用 auto_update）",
-    "分类": "多媒体",
-    "enabled": false,
-    "prefer_api_assets": false,
-    "releases_url": "https://apps.apple.com/app/vlc-for-mobile/id650377962",
-    "repo_path": "videolan/vlc",
-    "run_installer": false,
-    "url_hint": "vlc"
-  },
-  {
     "id": "protonmail_ios",
     "简介": "Proton Mail（iOS · App Store；无 GitHub 安装包，勿启用 auto_update）",
     "分类": "安全",
@@ -495,17 +484,6 @@
     "url_hint": "shadowrocket"
   },
   {
-    "id": "ppsspp_ios",
-    "简介": "PPSSPP（iOS · App Store；勿启用 auto_update）",
-    "分类": "游戏",
-    "enabled": false,
-    "prefer_api_assets": false,
-    "releases_url": "https://apps.apple.com/app/ppsspp-psp-emulator/id407294374",
-    "repo_path": "hrydgard/ppsspp",
-    "run_installer": false,
-    "url_hint": "ppsspp"
-  },
-  {
     "id": "hop_to_desk_ios",
     "简介": "HopToDesk（iOS · App Store；勿启用 auto_update）",
     "分类": "远程与协作",
@@ -526,17 +504,6 @@
     "repo_path": "ish-app/ish",
     "run_installer": false,
     "url_hint": "ish"
-  },
-  {
-    "id": "altstore_ios",
-    "简介": "AltStore（iOS · App Store；勿启用 auto_update）",
-    "分类": "下载",
-    "enabled": false,
-    "prefer_api_assets": false,
-    "releases_url": "https://apps.apple.com/app/altstore/id1520648649",
-    "repo_path": "altstoreio/AltStore",
-    "run_installer": false,
-    "url_hint": "altstore"
   },
   {
     "id": "nextplayer_ios",
@@ -570,5 +537,18 @@
     "repo_path": "mpv-android/mpv-android",
     "run_installer": false,
     "url_hint": "mpv"
+  },
+  {
+    "id": "crest-browser-ios",
+    "简介": "Crest Browser（iOS / iPadOS 浏览器）",
+    "分类": "浏览器",
+    "enabled": false,
+    "aliases": [],
+    "run_installer": false,
+    "windows_installer": false,
+    "repo_path": "crest-browser/Crest",
+    "releases_url": "https://apps.apple.com/us/app/crest-browser/id6797335023",
+    "open_page_only": true,
+    "open_page_url": "https://apps.apple.com/us/app/crest-browser/id6797335023"
   }
 ]

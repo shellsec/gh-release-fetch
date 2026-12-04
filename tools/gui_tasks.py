@@ -1,5 +1,6 @@
 """Task dispatch for the Windows download queue."""
 from pathlib import Path
+from tempfile import TemporaryDirectory
 import re
 import sys
 from urllib.parse import quote, unquote, urlsplit
@@ -7,7 +8,7 @@ import webbrowser
 
 import auto_update
 from tools import chrome_store, repository_download as repository
-from tools.download_engine import available_target, check_pause, download, download_url
+from tools.download_engine import RouteHistory, available_target, check_pause, download, download_url
 
 
 def extract_links(text):
@@ -54,11 +55,36 @@ def release_assets(source, ref):
     return [(a["name"], a["browser_download_url"]) for a in assets]
 
 
-def execute(task, root, report, cancelled, resolved=lambda _: None, save_target=lambda _: None):
+def catalog_assets(app, platform):
+    """Return the catalog default and selectable files without downloading them."""
+    repo = app.get("repo_path")
+    special = (app.get("fixed_download_url") or auto_update.uses_github_pages_manifest(app)
+               or auto_update.uses_go_dev_json(app) or auto_update.uses_docker_desktop(app))
+    if repo and not special:
+        tag = auto_update.pinned_release_tag(app)
+        release = repository.api(repo + "/releases/" + ("tags/" + quote(tag, safe="") if tag else "latest"))
+        version = release["tag_name"]
+        files = [asset for asset in release.get("assets", []) if asset.get("name") and asset.get("browser_download_url")]
+        defaults = [a for a in files if auto_update.asset_targets_app(a["name"], a["browser_download_url"], app)]
+        extensions = (".exe", ".msi", ".msix", ".dmg", ".pkg", ".apk", ".ipa", ".appimage",
+                      ".deb", ".rpm", ".zip", ".7z", ".tar.gz", ".tar.xz", ".nro")
+        choices = [a for a in files if a in defaults or a["name"].lower().endswith(extensions)]
+        return version, choices, defaults[0]["browser_download_url"] if defaults else None
+    with TemporaryDirectory() as folder:
+        version, url = auto_update.check_latest_version(app, str(Path(folder) / "release.html"), platform_key=platform)
+    if not url:
+        return version, [], None
+    name = unquote(urlsplit(url).path.rsplit("/", 1)[-1])
+    return version, [{"name": name, "browser_download_url": url}], url
+
+
+def execute(task, root, report, cancelled, resolved=lambda _: None, save_target=lambda _: None,
+            on_status=None):
     check_pause(cancelled)
     output = Path(task["output"])
     threads = task["threads"]
-    transfer = dict(report=report, cancelled=cancelled)
+    transfer = dict(report=report, cancelled=cancelled, on_status=on_status)
+    history = RouteHistory(root / "catalog_downloads" / "route-history.json")
     kind = task["kind"]
 
     def destination(path):
@@ -79,8 +105,10 @@ def execute(task, root, report, cancelled, resolved=lambda _: None, save_target=
         if parsed.scheme == "https" and not parsed.query and parsed.netloc.lower() in (
             "github.com", "codeload.github.com", "raw.githubusercontent.com"
         ):
-            result = download(url, target, route=task.get("route", "auto"), threads=threads, **transfer)
+            result = download(url, target, route=task.get("route", "auto"), threads=threads, history=history, **transfer)
         else:
+            if on_status:
+                on_status("route", "direct")
             result = download_url(url, target, threads=threads, **transfer)
         return repository.extract_zip(result) if task.get("extract") else result
     if kind == "page":
@@ -108,10 +136,12 @@ def execute(task, root, report, cancelled, resolved=lambda _: None, save_target=
         if len(apps) != 1:
             raise ValueError("目录中找不到该条目")
         cfg = dict(cfg, download_subdir_by_platform=True)
+        selected = task.get("catalog_asset")
         return auto_update.update_one(
             apps[0], str(output), verify=auto_update.resolve_tls_verify(cfg, False),
             platform_key=platform, cfg=cfg, download_only=True,
-            transfer=dict(transfer, threads=threads, resolved=resolved, destination=destination),
+            transfer=dict(transfer, threads=threads, resolved=resolved, destination=destination, history=history),
+            selected_asset=selected,
         )
     source = task["source"]
     if kind == "release-latest":
@@ -132,6 +162,6 @@ def execute(task, root, report, cancelled, resolved=lambda _: None, save_target=
         output=task.get("target"), route=task.get("route", "auto"), threads=threads,
         shallow=task.get("shallow", False), submodules=task.get("submodules", False),
         lfs=task.get("lfs", False), extract=task.get("extract", False),
-        interactive=False, base_dir=root, transfer=dict(transfer, resolved=resolved, destination=destination),
+        interactive=False, base_dir=root, transfer=dict(transfer, resolved=resolved, destination=destination, history=history),
         download_dir=output / "repository",
     )

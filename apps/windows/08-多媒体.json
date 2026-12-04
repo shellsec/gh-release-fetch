@@ -212,7 +212,15 @@
     "kill_before_install": true,
     "run_installer": true,
     "version_tag_as_on_github": true,
-    "url_hint": "vlc"
+    "url_hint": "vlc",
+    "aliases": [
+      "IPTV",
+      "M3U",
+      "M3U8",
+      "直播播放器"
+    ],
+    "子分类": "IPTV 播放工具",
+    "使用说明": "播放 IPTV 时需自行导入直播源或播放列表。"
   },
   {
     "id": "audacity",
@@ -514,38 +522,6 @@
     ],
     "use_download_filename": true,
     "prefer_api_assets": true
-  },
-  {
-    "id": "spotube",
-    "简介": "Spotube（开源 Spotify 客户端，无 Premium 也可用）",
-    "分类": "多媒体",
-    "enabled": false,
-    "prefer_api_assets": true,
-    "version_tag_as_on_github": true,
-    "releases_url": "https://bgithub.xyz/KRTirtho/spotube/releases",
-    "repo_path": "KRTirtho/spotube",
-    "installer_markers_match_all": true,
-    "installer_markers": [
-      "Spotube-windows-x86_64-setup.exe"
-    ],
-    "href_exclude_substrings": [
-      ".nupkg",
-      "android",
-      "linux",
-      "macos",
-      "ipa",
-      "AppImage",
-      ".md5",
-      "sha256"
-    ],
-    "windows_installer": true,
-    "download_names": [
-      "Spotube-windows-x86_64-setup.exe"
-    ],
-    "save_name": "Spotube-windows-x86_64-setup.exe",
-    "process_name": "spotube.exe",
-    "kill_before_install": true,
-    "run_installer": true
   },
   {
     "id": "xmanager",
@@ -1439,5 +1415,86 @@
     ],
     "releases_url": "https://bgithub.xyz/qier222/YesPlayMusic/releases",
     "repo_path": "qier222/YesPlayMusic"
+  },
+  {
+    "id": "moneyprinterturbo",
+    "分类": "多媒体",
+    "子分类": "AI 视频",
+    "enabled": false,
+    "run_installer": false,
+    "repo_path": "harry0703/MoneyPrinterTurbo",
+    "aliases": [
+      "MoneyPrinterTurbo",
+      "AI 短视频",
+      "视频生成",
+      "自媒体"
+    ],
+    "简介": "MoneyPrinterTurbo（AI 短视频生成、配音和字幕 · Windows 便携包）",
+    "releases_url": "https://github.com/harry0703/MoneyPrinterTurbo/releases/latest",
+    "prefer_api_assets": true,
+    "version_tag_as_on_github": true,
+    "installer_extensions": [
+      ".7z"
+    ],
+    "installer_filename_regex": "^MoneyPrinterTurbo-Portable-Windows-\\d+(?:\\.\\d+)+\\.7z$",
+    "use_download_filename": true,
+    "windows_installer": false
+  },
+  {
+    "id": "boxplayer-x64",
+    "简介": "BoxPlayer（网盘与媒体服务器播放器 · x64）",
+    "分类": "多媒体",
+    "enabled": false,
+    "repo_path": "gaozhangmin/boxplayer",
+    "run_installer": false,
+    "releases_url": "https://github.com/gaozhangmin/boxplayer/releases/latest",
+    "prefer_api_assets": true,
+    "version_tag_as_on_github": true,
+    "installer_extensions": [
+      ".exe"
+    ],
+    "installer_filename_regex": "^boxplayer-\\d+(?:\\.\\d+)+-win-x64\\.exe$",
+    "use_download_filename": true,
+    "windows_installer": false,
+    "aliases": [
+      "BoxPlayer",
+      "媒体播放器",
+      "网盘播放器"
+    ]
+  },
+  {
+    "id": "autoclip-x64",
+    "简介": "AutoClip（AI 视频剪辑工具，x64）",
+    "分类": "多媒体",
+    "repo_path": "zhouxiaoka/autoclip",
+    "releases_url": "https://github.com/zhouxiaoka/autoclip/releases",
+    "enabled": false,
+    "run_installer": false,
+    "prefer_api_assets": true,
+    "version_tag_as_on_github": true,
+    "use_download_filename": true,
+    "installer_filename_regex": "AutoClip\\.Desktop_\\d+(?:\\.\\d+)+_x64\\-setup\\.exe",
+    "aliases": [
+      "AutoClip",
+      "AI 剪辑"
+    ]
+  },
+  {
+    "id": "spotube",
+    "简介": "Spotube（跨平台音乐客户端）",
+    "分类": "多媒体",
+    "enabled": false,
+    "aliases": [],
+    "run_installer": false,
+    "windows_installer": false,
+    "repo_path": "team-spotube/spotube",
+    "releases_url": "https://github.com/team-spotube/spotube/releases/latest",
+    "prefer_api_assets": true,
+    "version_tag_as_on_github": true,
+    "installer_filename_regex": "Spotube-windows-x86_64-setup\\.exe",
+    "use_download_filename": true,
+    "installer_extensions": [
+      ".exe"
+    ]
   }
 ]

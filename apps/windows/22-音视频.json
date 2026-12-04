@@ -306,7 +306,11 @@
     "分类": "音视频",
     "aliases": [
       "potplayer",
-      "PotPlayer"
+      "PotPlayer",
+      "IPTV",
+      "M3U",
+      "M3U8",
+      "直播播放器"
     ],
     "enabled": false,
     "open_page_only": true,
@@ -315,7 +319,9 @@
     "windows_installer": false,
     "process_name": "",
     "kill_before_install": false,
-    "run_installer": false
+    "run_installer": false,
+    "子分类": "IPTV 播放工具",
+    "使用说明": "播放 IPTV 时需自行导入直播源或播放列表。"
   },
   {
     "id": "spotify",
@@ -1375,5 +1381,282 @@
       "发布标签": "2.4.4",
       "发布日期": "2026-11-12"
     }
+  },
+  {
+    "id": "riplay",
+    "简介": "RiPlay（开源音乐播放器 · Windows MSI）",
+    "repo_path": "fast4x/RiPlay",
+    "releases_url": "https://github.com/fast4x/RiPlay/releases/latest",
+    "prefer_api_assets": true,
+    "version_tag_as_on_github": true,
+    "installer_extensions": [
+      ".msi"
+    ],
+    "installer_filename_regex": "^RiPlay\\-v\\d+(?:\\.\\d+)+\\-Windows\\.msi$",
+    "windows_installer": false,
+    "use_download_filename": true,
+    "save_subdir": "riplay",
+    "_核查": {
+      "日期": "2026-11-14",
+      "来源": "https://github.com/fast4x/RiPlay/releases/tag/v0.8.6",
+      "状态": "release"
+    },
+    "分类": "音视频",
+    "enabled": false,
+    "run_installer": false
+  },
+  {
+    "id": "folia-major",
+    "简介": "Folia Major（佛里音乐播放器 · Windows x64）",
+    "分类": "音视频",
+    "enabled": false,
+    "repo_path": "chthollyphile/folia-major",
+    "releases_url": "https://github.com/chthollyphile/folia-major/releases/latest",
+    "aliases": [
+      "佛里",
+      "Folia",
+      "Folia Major",
+      "folia-majar"
+    ],
+    "prefer_api_assets": true,
+    "version_tag_as_on_github": true,
+    "installer_extensions": [
+      ".exe"
+    ],
+    "installer_filename_regex": "^Folia\\-Setup\\-\\d+(?:\\.\\d+)+\\.exe$",
+    "use_download_filename": true,
+    "windows_installer": false,
+    "run_installer": false
+  },
+  {
+    "id": "bilimiao",
+    "简介": "哔哩喵",
+    "分类": "音视频",
+    "enabled": false,
+    "repo_path": "10miaomiao/bilimiao2",
+    "releases_url": "https://github.com/10miaomiao/bilimiao2/releases/latest",
+    "prefer_api_assets": true,
+    "version_tag_as_on_github": true,
+    "installer_extensions": [
+      ".msi"
+    ],
+    "installer_filename_regex": "^bilimiao\\-windows\\-\\d+(?:\\.\\d+)+\\.msi$",
+    "use_download_filename": true,
+    "windows_installer": false,
+    "run_installer": false
+  },
+  {
+    "id": "tinyplay",
+    "简介": "TinyPlay",
+    "分类": "音视频",
+    "enabled": false,
+    "repo_path": "YangHanqing/tinyplay",
+    "releases_url": "https://github.com/YangHanqing/tinyplay/releases/latest",
+    "prefer_api_assets": true,
+    "version_tag_as_on_github": true,
+    "installer_extensions": [
+      ".exe"
+    ],
+    "installer_filename_regex": "^TinyPlay\\-Setup\\-x64\\.exe$",
+    "use_download_filename": true,
+    "windows_installer": false,
+    "run_installer": false
+  },
+  {
+    "id": "kodi",
+    "简介": "Kodi（媒体库与 IPTV · Windows）",
+    "分类": "音视频",
+    "子分类": "IPTV 播放工具",
+    "aliases": [
+      "IPTV",
+      "M3U",
+      "M3U8",
+      "直播播放器"
+    ],
+    "enabled": false,
+    "run_installer": false,
+    "使用说明": "播放 IPTV 时需自行导入直播源或播放列表。",
+    "open_page_only": true,
+    "open_page_url": "https://kodi.tv/download/windows/",
+    "releases_url": "https://kodi.tv/download/windows/"
+  },
+  {
+    "id": "blackbird-player",
+    "简介": "黑鸟播放器（Windows）",
+    "分类": "音视频",
+    "子分类": "IPTV 播放工具",
+    "aliases": [
+      "IPTV",
+      "M3U",
+      "M3U8",
+      "直播播放器"
+    ],
+    "enabled": false,
+    "run_installer": false,
+    "使用说明": "播放 IPTV 时需自行导入直播源或播放列表。",
+    "open_page_only": true,
+    "open_page_url": "https://guihet.com/blackbird-player.html",
+    "releases_url": "https://guihet.com/blackbird-player.html"
+  },
+  {
+    "id": "micyou",
+    "简介": "MicYou（将手机用作电脑麦克风 · EXE）",
+    "分类": "音视频",
+    "repo_path": "MicYou-Dev/MicYou",
+    "releases_url": "https://github.com/MicYou-Dev/MicYou/releases",
+    "prefer_api_assets": true,
+    "use_download_filename": true,
+    "run_installer": false,
+    "installer_extensions": [
+      ".exe"
+    ],
+    "installer_filename_regex": "^MicYou\\-Win\\-\\d+(?:\\.\\d+)+\\-installer\\.exe$",
+    "aliases": [
+      "MicYou",
+      "手机麦克风",
+      "手机当麦克风",
+      "无线麦克风"
+    ]
+  },
+  {
+    "id": "ffmpeg-upstream",
+    "简介": "FFmpeg（官方源码 · 音视频转码与滤镜）",
+    "分类": "音视频",
+    "子分类": "多媒体处理",
+    "repo_path": "FFmpeg/FFmpeg",
+    "aliases": [
+      "FFmpeg",
+      "FFmpeg 官方",
+      "转码",
+      "滤镜"
+    ],
+    "run_installer": false,
+    "enabled": false,
+    "open_page_only": true,
+    "open_page_url": "https://github.com/FFmpeg/FFmpeg"
+  },
+  {
+    "id": "effectcraft",
+    "简介": "EffectCraft（Rust 动效与合成工具）",
+    "分类": "音视频",
+    "子分类": "视频制作",
+    "repo_path": "storytold/effectcraft",
+    "aliases": [
+      "effectcraft",
+      "动效",
+      "合成"
+    ],
+    "run_installer": false,
+    "releases_url": "https://github.com/storytold/effectcraft/releases",
+    "prefer_api_assets": true,
+    "use_download_filename": true,
+    "installer_extensions": [
+      ".msi"
+    ],
+    "installer_filename_regex": "^effectcraft-\\d+(?:\\.\\d+)+-windows\\-x64\\.msi$"
+  },
+  {
+    "id": "subcast-desktop",
+    "简介": "SubCast（播客与 YouTube 双语字幕、精读和 AI 问答，Windows x64）",
+    "分类": "音视频",
+    "子分类": "播客与字幕",
+    "repo_path": "joeseesun/subcast",
+    "enabled": false,
+    "run_installer": false,
+    "releases_url": "https://github.com/joeseesun/subcast/releases",
+    "prefer_api_assets": true,
+    "use_download_filename": true,
+    "installer_extensions": [
+      ".exe"
+    ],
+    "installer_filename_regex": "^SubCast\\-windows\\-setup\\.exe$",
+    "aliases": [
+      "双语字幕",
+      "播客精读",
+      "SubCast 桌面版"
+    ]
+  },
+  {
+    "id": "video-workflow-pyscenedetect",
+    "简介": "PySceneDetect（检测镜头切换并拆分视频）",
+    "分类": "音视频",
+    "子分类": "视频剪辑",
+    "repo_path": "Breakthrough/PySceneDetect",
+    "enabled": false,
+    "run_installer": false,
+    "open_page_only": true,
+    "open_page_url": "https://github.com/Breakthrough/PySceneDetect",
+    "aliases": [
+      "镜头切分",
+      "素材整理"
+    ]
+  },
+  {
+    "id": "video-workflow-auto-editor",
+    "简介": "Auto-Editor（按静音等条件自动粗剪视频）",
+    "分类": "音视频",
+    "子分类": "视频剪辑",
+    "repo_path": "WyattBlue/auto-editor",
+    "enabled": false,
+    "run_installer": false,
+    "open_page_only": true,
+    "open_page_url": "https://github.com/WyattBlue/auto-editor",
+    "aliases": [
+      "口播粗剪",
+      "去静音"
+    ]
+  },
+  {
+    "id": "video-workflow-pysubs2",
+    "简介": "pysubs2（批量编辑与转换 SRT、ASS 等字幕格式）",
+    "分类": "音视频",
+    "子分类": "字幕处理",
+    "repo_path": "tkarabela/pysubs2",
+    "enabled": false,
+    "run_installer": false,
+    "open_page_only": true,
+    "open_page_url": "https://github.com/tkarabela/pysubs2",
+    "aliases": [
+      "字幕校对",
+      "字幕格式转换"
+    ]
+  },
+  {
+    "id": "workflow-jianchang512-pyvideotrans",
+    "简介": "pyVideoTrans（视频转录、字幕翻译与配音）",
+    "分类": "音视频",
+    "子分类": "字幕与配音",
+    "repo_path": "jianchang512/pyvideotrans",
+    "enabled": false,
+    "run_installer": false,
+    "open_page_only": true,
+    "open_page_url": "https://github.com/jianchang512/pyvideotrans",
+    "aliases": [
+      "pyvideotrans",
+      "录音与配音",
+      "字幕与精剪"
+    ],
+    "视频流程": [
+      "录音与配音",
+      "字幕与精剪"
+    ]
+  },
+  {
+    "id": "expanded-hex",
+    "简介": "Hex（本地语音输入）",
+    "分类": "语音输入",
+    "enabled": false,
+    "aliases": [],
+    "run_installer": false,
+    "windows_installer": false,
+    "repo_path": "anomalyco/hex",
+    "releases_url": "https://github.com/anomalyco/hex/releases/latest",
+    "prefer_api_assets": true,
+    "version_tag_as_on_github": true,
+    "installer_filename_regex": "(?i)hex-setup-[\\d.]+-windows-(?:arm64|x64)\\.exe",
+    "use_download_filename": true,
+    "installer_extensions": [
+      ".exe"
+    ]
   }
 ]

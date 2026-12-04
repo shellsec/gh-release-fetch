@@ -1197,5 +1197,86 @@
     ],
     "releases_url": "https://bgithub.xyz/ActivityWatch/activitywatch/releases",
     "repo_path": "ActivityWatch/activitywatch"
+  },
+  {
+    "id": "damaihelper",
+    "简介": "DamaiHelper（大麦、淘票票、缤玩岛购票脚本）",
+    "分类": "效率",
+    "子分类": "票务工具",
+    "enabled": false,
+    "repo_path": "Guyungy/damaihelper",
+    "open_page_only": true,
+    "open_page_url": "https://github.com/Guyungy/damaihelper",
+    "run_installer": false,
+    "aliases": [
+      "damaihelper",
+      "多平台抢票",
+      "演唱会",
+      "大麦",
+      "淘票票",
+      "缤玩岛"
+    ]
+  },
+  {
+    "id": "damai-ticket-purchase",
+    "简介": "Ticket Purchase（大麦 Web 与移动端购票自动化脚本）",
+    "分类": "效率",
+    "子分类": "票务工具",
+    "enabled": false,
+    "repo_path": "WECENG/ticket-purchase",
+    "open_page_only": true,
+    "open_page_url": "https://github.com/WECENG/ticket-purchase",
+    "run_installer": false,
+    "aliases": [
+      "ticket-purchase",
+      "大麦抢票",
+      "Web 购票",
+      "移动端购票"
+    ]
+  },
+  {
+    "id": "selfuse-ticket-bot",
+    "简介": "Self-use Ticket Bot（海外场次余票辅助项目）",
+    "分类": "效率",
+    "子分类": "票务工具",
+    "enabled": false,
+    "repo_path": "brokenleg13/selfuse-ticket-bot",
+    "open_page_only": true,
+    "open_page_url": "https://github.com/brokenleg13/selfuse-ticket-bot",
+    "run_installer": false,
+    "aliases": [
+      "selfuse-ticket-bot",
+      "捡漏",
+      "余票",
+      "YES24",
+      "Melon Ticket",
+      "Interpark"
+    ]
+  },
+  {
+    "id": "blurt",
+    "简介": "Blurt / 口喷鸡（语音输入与远程控制，Linux x64 AppImage 测试版）",
+    "分类": "效率",
+    "repo_path": "AGIHunt/blurt",
+    "enabled": false,
+    "run_installer": false,
+    "prefer_api_assets": true,
+    "version_tag_as_on_github": true,
+    "use_download_filename": true,
+    "installer_extensions": [
+      ".AppImage"
+    ],
+    "installer_markers": [
+      "Blurt_",
+      "amd64.AppImage"
+    ],
+    "installer_markers_match_all": true,
+    "releases_url": "https://github.com/AGIHunt/blurt/releases",
+    "aliases": [
+      "Blurt",
+      "口喷鸡",
+      "语音输入"
+    ],
+    "pinned_release_tag": "v1.2.0"
   }
 ]

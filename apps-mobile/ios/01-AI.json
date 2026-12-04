@@ -193,5 +193,105 @@
     "kill_before_install": false,
     "run_installer": false,
     "releases_url": "https://apps.apple.com/app/id6450893458"
+  },
+  {
+    "id": "nowdex",
+    "简介": "Nowdex（追踪 Codex、Claude、Cursor 等 AI 服务的剩余额度与重置时间。免费版限一个账号，Pro 一次性买断）",
+    "分类": "AI",
+    "子分类": "用量与额度",
+    "enabled": false,
+    "open_page_only": true,
+    "open_page_url": "https://apps.apple.com/cn/app/nowdex/id6791450777",
+    "run_installer": false,
+    "aliases": [
+      "Codex 额度",
+      "Claude 额度",
+      "Cursor 用量",
+      "AI 额度小组件"
+    ]
+  },
+  {
+    "id": "hermes-conduit-ios",
+    "简介": "Hermes Conduit（Hermes Agent 移动客户端）",
+    "分类": "AI",
+    "enabled": false,
+    "aliases": [],
+    "run_installer": false,
+    "windows_installer": false,
+    "repo_path": "kaishi00/hermes-conduit",
+    "releases_url": "https://apps.apple.com/us/app/hermes-conduit/id6790977764",
+    "open_page_only": true,
+    "open_page_url": "https://apps.apple.com/us/app/hermes-conduit/id6790977764"
+  },
+  {
+    "id": "stably-orca-mobile",
+    "简介": "Orca（桌面编码 Agent 的移动端配套）",
+    "分类": "AI",
+    "子分类": "Agent 工作区",
+    "enabled": false,
+    "repo_path": "stablyai/orca",
+    "releases_url": "https://apps.apple.com/us/app/orca-ide/id6766130217",
+    "run_installer": false,
+    "aliases": [
+      "Orca",
+      "Agent 并行",
+      "Agent 编排"
+    ],
+    "open_page_only": true,
+    "open_page_url": "https://apps.apple.com/us/app/orca-ide/id6766130217"
+  },
+  {
+    "id": "expanded-paseo-ios",
+    "简介": "Paseo（自托管 Agent 工作台的 iOS 客户端）",
+    "分类": "AI",
+    "子分类": "Agent 工作区",
+    "enabled": false,
+    "repo_path": "getpaseo/paseo",
+    "releases_url": "https://paseo.sh/download",
+    "run_installer": false,
+    "aliases": [
+      "Paseo",
+      "Agent 并行",
+      "Agent 编排"
+    ],
+    "open_page_only": true,
+    "open_page_url": "https://paseo.sh/download"
+  },
+  {
+    "id": "happy-agent",
+    "简介": "Happy（移动端加密同步与会话协作）",
+    "分类": "AI",
+    "子分类": "Agent 工作区",
+    "enabled": false,
+    "repo_path": "slopus/happy",
+    "releases_url": "https://apps.apple.com/us/app/happy-codex-claude-code-app/id6748571505",
+    "run_installer": false,
+    "aliases": [
+      "Happy",
+      "Claude Code",
+      "Codex",
+      "Agent 并行",
+      "Agent 编排"
+    ],
+    "open_page_only": true,
+    "open_page_url": "https://apps.apple.com/us/app/happy-codex-claude-code-app/id6748571505"
+  },
+  {
+    "id": "paradev-mobile",
+    "简介": "Paradev（移动端远程访问；需 Paradev Pro）",
+    "分类": "AI",
+    "子分类": "Agent 工作区",
+    "enabled": false,
+    "repo_path": "ParadevAI/Paradev",
+    "releases_url": "https://apps.apple.com/app/id6788926383",
+    "run_installer": false,
+    "aliases": [
+      "Superset",
+      "Paradev",
+      "Agent 并行",
+      "Agent 编排"
+    ],
+    "open_page_only": true,
+    "open_page_url": "https://apps.apple.com/app/id6788926383"
   }
 ]

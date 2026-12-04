@@ -797,5 +797,60 @@
     ],
     "releases_url": "https://bgithub.xyz/microsoft/edit/releases",
     "repo_path": "microsoft/edit"
+  },
+  {
+    "id": "stably-orca",
+    "简介": "Orca（多 Agent 编程工作台）",
+    "分类": "编辑器",
+    "子分类": "AI 编程",
+    "repo_path": "stablyai/orca",
+    "aliases": [
+      "orca",
+      "AI 编程"
+    ],
+    "run_installer": false,
+    "releases_url": "https://github.com/stablyai/orca/releases",
+    "prefer_api_assets": true,
+    "use_download_filename": true,
+    "installer_extensions": [
+      ".appimage"
+    ],
+    "installer_filename_regex": "^orca\\-linux\\.AppImage$"
+  },
+  {
+    "id": "openidea-x64",
+    "简介": "OpenIDEA（Rust 开发的多语言 IDE，x64 AppImage）",
+    "分类": "编辑器",
+    "repo_path": "l0ng-ai/openidea",
+    "releases_url": "https://github.com/l0ng-ai/openidea/releases",
+    "enabled": false,
+    "run_installer": false,
+    "prefer_api_assets": true,
+    "version_tag_as_on_github": true,
+    "use_download_filename": true,
+    "installer_filename_regex": "OpenIDEA_\\d+(?:\\.\\d+)+_amd64\\.AppImage",
+    "aliases": [
+      "OpenIDEA",
+      "OpenIdea",
+      "Rust IDE"
+    ]
+  },
+  {
+    "id": "openidea-arm64",
+    "简介": "OpenIDEA（Rust 开发的多语言 IDE，arm64 AppImage）",
+    "分类": "编辑器",
+    "repo_path": "l0ng-ai/openidea",
+    "releases_url": "https://github.com/l0ng-ai/openidea/releases",
+    "enabled": false,
+    "run_installer": false,
+    "prefer_api_assets": true,
+    "version_tag_as_on_github": true,
+    "use_download_filename": true,
+    "installer_filename_regex": "OpenIDEA_\\d+(?:\\.\\d+)+_aarch64\\.AppImage",
+    "aliases": [
+      "OpenIDEA",
+      "OpenIdea",
+      "Rust IDE"
+    ]
   }
 ]

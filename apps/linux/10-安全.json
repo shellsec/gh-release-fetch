@@ -336,36 +336,62 @@
     ]
   },
   {
-    "id": "buttercup",
-    "简介": "开源免费跨平台密码管理软件 Buttercup 1.20.5 中文多语免费版",
+    "id": "artex",
+    "简介": "ARTEX v0.3.33（LLM 多 Agent 驱动的自主渗透测试系统，Go 单二进制内嵌 Next.js + PostgreSQL，双图架构；Docker 镜像 ruoji6/artex:v0.3.33 及 latest 支持 Linux AMD64/ARM64）",
     "分类": "安全",
+    "子分类": "自主攻击工作流",
     "enabled": false,
     "prefer_api_assets": true,
     "version_tag_as_on_github": true,
-    "releases_url": "https://bgithub.xyz/buttercup/buttercup-desktop/releases",
-    "repo_path": "buttercup/buttercup-desktop",
-    "windows_installer": false,
-    "process_name": "",
+    "releases_url": "https://github.com/RuoJi6/ARTEX/releases",
+    "repo_path": "RuoJi6/ARTEX",
+    "windows_installer": true,
+    "process_name": "artex",
     "kill_before_install": false,
     "run_installer": false,
-    "url_hint": "buttercup",
+    "url_hint": "artex",
     "installer_extensions": [
-      ".AppImage",
-      ".tar.gz",
-      ".deb",
-      ".rpm",
-      ".zip"
+      ".zip",
+      ".tar.gz"
     ],
     "href_exclude_substrings": [
-      "windows",
-      "win64",
-      "win32",
       "darwin",
       "macos",
       ".dmg",
       ".pkg",
-      ".exe",
-      ".msi"
+      ".deb",
+      ".rpm",
+      ".AppImage"
+    ]
+  },
+  {
+    "id": "strix",
+    "简介": "Strix v1.8.0（Apache-2.0 开源 AI 自主渗透测试 CLI：单 Agent 模板 + 运行时自组图 + 约 75 个 skill，Docker Kali 沙箱动态验证漏洞并产出 PoC，支持代码/URL/API spec/仓库多目标、CI 门禁与 SARIF 输出）",
+    "分类": "安全",
+    "子分类": "自主攻击工作流",
+    "enabled": false,
+    "prefer_api_assets": true,
+    "version_tag_as_on_github": true,
+    "releases_url": "https://github.com/usestrix/strix/releases",
+    "repo_path": "usestrix/strix",
+    "windows_installer": true,
+    "process_name": "strix",
+    "kill_before_install": false,
+    "run_installer": false,
+    "url_hint": "strix",
+    "installer_extensions": [
+      ".zip",
+      ".whl",
+      ".tar.gz"
+    ],
+    "href_exclude_substrings": [
+      "darwin",
+      "macos",
+      ".dmg",
+      ".pkg",
+      ".deb",
+      ".rpm",
+      ".AppImage"
     ]
   },
   {
@@ -929,5 +955,481 @@
     "url_hint": "keepass",
     "releases_url": "https://bgithub.xyz/KeePass/KeePass/releases",
     "repo_path": "KeePass/KeePass"
+  },
+  {
+    "id": "trafficeye",
+    "简介": "TrafficEye（网络流量与 Web 攻击检测 · Python 工具包）",
+    "分类": "安全",
+    "enabled": false,
+    "aliases": [
+      "TrafficEye",
+      "流量分析",
+      "蓝队"
+    ],
+    "repo_path": "CuriousLearnerDev/TrafficEye",
+    "releases_url": "https://github.com/CuriousLearnerDev/TrafficEye/releases/latest",
+    "prefer_api_assets": true,
+    "version_tag_as_on_github": true,
+    "installer_extensions": [
+      ".zip"
+    ],
+    "installer_filename_regex": "^TrafficEye_\\d+(?:\\.\\d+)+\\.zip$",
+    "use_download_filename": true,
+    "windows_installer": false,
+    "run_installer": false,
+    "使用说明": "解压后按上游 README 配置 Python 3.10+ 和依赖。Linux 的额外配置见 README。"
+  },
+  {
+    "id": "sherlock",
+    "简介": "Sherlock（按用户名查询公开账号的 Python CLI）",
+    "分类": "安全",
+    "enabled": false,
+    "repo_path": "sherlock-project/sherlock",
+    "run_installer": false,
+    "子分类": "公开信息检索",
+    "open_page_only": true,
+    "open_page_url": "https://github.com/sherlock-project/sherlock#readme"
+  },
+  {
+    "id": "defense-semgrep",
+    "简介": "Semgrep（代码安全）",
+    "分类": "安全",
+    "子分类": "代码安全",
+    "enabled": false,
+    "repo_path": "semgrep/semgrep",
+    "releases_url": "https://github.com/semgrep/semgrep",
+    "open_page_only": true,
+    "open_page_url": "https://github.com/semgrep/semgrep",
+    "run_installer": false,
+    "aliases": [
+      "Semgrep",
+      "代码安全",
+      "防御自动化"
+    ]
+  },
+  {
+    "id": "defense-codeql",
+    "简介": "CodeQL（代码安全）",
+    "分类": "安全",
+    "子分类": "代码安全",
+    "enabled": false,
+    "repo_path": "github/codeql",
+    "releases_url": "https://github.com/github/codeql",
+    "open_page_only": true,
+    "open_page_url": "https://github.com/github/codeql",
+    "run_installer": false,
+    "aliases": [
+      "CodeQL",
+      "代码安全",
+      "防御自动化"
+    ]
+  },
+  {
+    "id": "defense-bandit",
+    "简介": "Bandit（代码安全）",
+    "分类": "安全",
+    "子分类": "代码安全",
+    "enabled": false,
+    "repo_path": "PyCQA/bandit",
+    "releases_url": "https://github.com/PyCQA/bandit",
+    "open_page_only": true,
+    "open_page_url": "https://github.com/PyCQA/bandit",
+    "run_installer": false,
+    "aliases": [
+      "Bandit",
+      "代码安全",
+      "防御自动化"
+    ]
+  },
+  {
+    "id": "defense-gosec",
+    "简介": "Gosec（代码安全）",
+    "分类": "安全",
+    "子分类": "代码安全",
+    "enabled": false,
+    "repo_path": "securego/gosec",
+    "releases_url": "https://github.com/securego/gosec",
+    "open_page_only": true,
+    "open_page_url": "https://github.com/securego/gosec",
+    "run_installer": false,
+    "aliases": [
+      "Gosec",
+      "代码安全",
+      "防御自动化"
+    ]
+  },
+  {
+    "id": "defense-osv-scanner",
+    "简介": "OSV-Scanner（依赖与容器漏洞）",
+    "分类": "安全",
+    "子分类": "依赖与容器漏洞",
+    "enabled": false,
+    "repo_path": "google/osv-scanner",
+    "releases_url": "https://github.com/google/osv-scanner",
+    "open_page_only": true,
+    "open_page_url": "https://github.com/google/osv-scanner",
+    "run_installer": false,
+    "aliases": [
+      "OSV-Scanner",
+      "依赖与容器漏洞",
+      "防御自动化"
+    ]
+  },
+  {
+    "id": "defense-dependency-track",
+    "简介": "Dependency-Track（依赖与容器漏洞）",
+    "分类": "安全",
+    "子分类": "依赖与容器漏洞",
+    "enabled": false,
+    "repo_path": "DependencyTrack/dependency-track",
+    "releases_url": "https://github.com/DependencyTrack/dependency-track",
+    "open_page_only": true,
+    "open_page_url": "https://github.com/DependencyTrack/dependency-track",
+    "run_installer": false,
+    "aliases": [
+      "Dependency-Track",
+      "依赖与容器漏洞",
+      "防御自动化"
+    ]
+  },
+  {
+    "id": "defense-cyclonedx-cli",
+    "简介": "CycloneDX CLI（软件供应链）",
+    "分类": "安全",
+    "子分类": "软件供应链",
+    "enabled": false,
+    "repo_path": "CycloneDX/cyclonedx-cli",
+    "releases_url": "https://github.com/CycloneDX/cyclonedx-cli",
+    "open_page_only": true,
+    "open_page_url": "https://github.com/CycloneDX/cyclonedx-cli",
+    "run_installer": false,
+    "aliases": [
+      "CycloneDX CLI",
+      "软件供应链",
+      "防御自动化"
+    ]
+  },
+  {
+    "id": "defense-openssf-scorecard",
+    "简介": "OpenSSF Scorecard（软件供应链）",
+    "分类": "安全",
+    "子分类": "软件供应链",
+    "enabled": false,
+    "repo_path": "ossf/scorecard",
+    "releases_url": "https://github.com/ossf/scorecard",
+    "open_page_only": true,
+    "open_page_url": "https://github.com/ossf/scorecard",
+    "run_installer": false,
+    "aliases": [
+      "OpenSSF Scorecard",
+      "软件供应链",
+      "防御自动化"
+    ]
+  },
+  {
+    "id": "defense-detect-secrets",
+    "简介": "detect-secrets（凭据泄露检测）",
+    "分类": "安全",
+    "子分类": "凭据泄露检测",
+    "enabled": false,
+    "repo_path": "Yelp/detect-secrets",
+    "releases_url": "https://github.com/Yelp/detect-secrets",
+    "open_page_only": true,
+    "open_page_url": "https://github.com/Yelp/detect-secrets",
+    "run_installer": false,
+    "aliases": [
+      "detect-secrets",
+      "凭据泄露检测",
+      "防御自动化"
+    ]
+  },
+  {
+    "id": "defense-prowler",
+    "简介": "Prowler（云与基础设施加固）",
+    "分类": "安全",
+    "子分类": "云与基础设施加固",
+    "enabled": false,
+    "repo_path": "prowler-cloud/prowler",
+    "releases_url": "https://github.com/prowler-cloud/prowler",
+    "open_page_only": true,
+    "open_page_url": "https://github.com/prowler-cloud/prowler",
+    "run_installer": false,
+    "aliases": [
+      "Prowler",
+      "云与基础设施加固",
+      "防御自动化"
+    ]
+  },
+  {
+    "id": "defense-checkov",
+    "简介": "Checkov（云与基础设施加固）",
+    "分类": "安全",
+    "子分类": "云与基础设施加固",
+    "enabled": false,
+    "repo_path": "bridgecrewio/checkov",
+    "releases_url": "https://github.com/bridgecrewio/checkov",
+    "open_page_only": true,
+    "open_page_url": "https://github.com/bridgecrewio/checkov",
+    "run_installer": false,
+    "aliases": [
+      "Checkov",
+      "云与基础设施加固",
+      "防御自动化"
+    ]
+  },
+  {
+    "id": "defense-kube-bench",
+    "简介": "kube-bench（云与基础设施加固）",
+    "分类": "安全",
+    "子分类": "云与基础设施加固",
+    "enabled": false,
+    "repo_path": "aquasecurity/kube-bench",
+    "releases_url": "https://github.com/aquasecurity/kube-bench",
+    "open_page_only": true,
+    "open_page_url": "https://github.com/aquasecurity/kube-bench",
+    "run_installer": false,
+    "aliases": [
+      "kube-bench",
+      "云与基础设施加固",
+      "防御自动化"
+    ]
+  },
+  {
+    "id": "defense-kyverno",
+    "简介": "Kyverno（云与基础设施加固）",
+    "分类": "安全",
+    "子分类": "云与基础设施加固",
+    "enabled": false,
+    "repo_path": "kyverno/kyverno",
+    "releases_url": "https://github.com/kyverno/kyverno",
+    "open_page_only": true,
+    "open_page_url": "https://github.com/kyverno/kyverno",
+    "run_installer": false,
+    "aliases": [
+      "Kyverno",
+      "云与基础设施加固",
+      "防御自动化"
+    ]
+  },
+  {
+    "id": "defense-opa-gatekeeper",
+    "简介": "OPA Gatekeeper（云与基础设施加固）",
+    "分类": "安全",
+    "子分类": "云与基础设施加固",
+    "enabled": false,
+    "repo_path": "open-policy-agent/gatekeeper",
+    "releases_url": "https://github.com/open-policy-agent/gatekeeper",
+    "open_page_only": true,
+    "open_page_url": "https://github.com/open-policy-agent/gatekeeper",
+    "run_installer": false,
+    "aliases": [
+      "OPA Gatekeeper",
+      "云与基础设施加固",
+      "防御自动化"
+    ]
+  },
+  {
+    "id": "defense-wazuh",
+    "简介": "Wazuh（主机与网络检测）",
+    "分类": "安全",
+    "子分类": "主机与网络检测",
+    "enabled": false,
+    "repo_path": "wazuh/wazuh",
+    "releases_url": "https://github.com/wazuh/wazuh",
+    "open_page_only": true,
+    "open_page_url": "https://github.com/wazuh/wazuh",
+    "run_installer": false,
+    "aliases": [
+      "Wazuh",
+      "主机与网络检测",
+      "防御自动化"
+    ]
+  },
+  {
+    "id": "defense-falco",
+    "简介": "Falco（主机与网络检测）",
+    "分类": "安全",
+    "子分类": "主机与网络检测",
+    "enabled": false,
+    "repo_path": "falcosecurity/falco",
+    "releases_url": "https://github.com/falcosecurity/falco",
+    "open_page_only": true,
+    "open_page_url": "https://github.com/falcosecurity/falco",
+    "run_installer": false,
+    "aliases": [
+      "Falco",
+      "主机与网络检测",
+      "防御自动化"
+    ]
+  },
+  {
+    "id": "defense-suricata",
+    "简介": "Suricata（主机与网络检测）",
+    "分类": "安全",
+    "子分类": "主机与网络检测",
+    "enabled": false,
+    "repo_path": "OISF/suricata",
+    "releases_url": "https://github.com/OISF/suricata",
+    "open_page_only": true,
+    "open_page_url": "https://github.com/OISF/suricata",
+    "run_installer": false,
+    "aliases": [
+      "Suricata",
+      "主机与网络检测",
+      "防御自动化"
+    ]
+  },
+  {
+    "id": "defense-zeek",
+    "简介": "Zeek（主机与网络检测）",
+    "分类": "安全",
+    "子分类": "主机与网络检测",
+    "enabled": false,
+    "repo_path": "zeek/zeek",
+    "releases_url": "https://github.com/zeek/zeek",
+    "open_page_only": true,
+    "open_page_url": "https://github.com/zeek/zeek",
+    "run_installer": false,
+    "aliases": [
+      "Zeek",
+      "主机与网络检测",
+      "防御自动化"
+    ]
+  },
+  {
+    "id": "defense-misp",
+    "简介": "MISP（威胁情报）",
+    "分类": "安全",
+    "子分类": "威胁情报",
+    "enabled": false,
+    "repo_path": "MISP/MISP",
+    "releases_url": "https://github.com/MISP/MISP",
+    "open_page_only": true,
+    "open_page_url": "https://github.com/MISP/MISP",
+    "run_installer": false,
+    "aliases": [
+      "MISP",
+      "威胁情报",
+      "防御自动化"
+    ]
+  },
+  {
+    "id": "defense-opencti",
+    "简介": "OpenCTI（威胁情报）",
+    "分类": "安全",
+    "子分类": "威胁情报",
+    "enabled": false,
+    "repo_path": "OpenCTI-Platform/opencti",
+    "releases_url": "https://github.com/OpenCTI-Platform/opencti",
+    "open_page_only": true,
+    "open_page_url": "https://github.com/OpenCTI-Platform/opencti",
+    "run_installer": false,
+    "aliases": [
+      "OpenCTI",
+      "威胁情报",
+      "防御自动化"
+    ]
+  },
+  {
+    "id": "defense-shuffle",
+    "简介": "Shuffle（事件响应）",
+    "分类": "安全",
+    "子分类": "事件响应",
+    "enabled": false,
+    "repo_path": "Shuffle/Shuffle",
+    "releases_url": "https://github.com/Shuffle/Shuffle",
+    "open_page_only": true,
+    "open_page_url": "https://github.com/Shuffle/Shuffle",
+    "run_installer": false,
+    "aliases": [
+      "Shuffle",
+      "事件响应",
+      "防御自动化"
+    ]
+  },
+  {
+    "id": "defense-thehive",
+    "简介": "TheHive（事件响应）",
+    "分类": "安全",
+    "子分类": "事件响应",
+    "enabled": false,
+    "repo_path": "TheHive-Project/TheHive",
+    "releases_url": "https://docs.strangebee.com/thehive/overview/",
+    "open_page_only": true,
+    "open_page_url": "https://docs.strangebee.com/thehive/overview/",
+    "run_installer": false,
+    "aliases": [
+      "TheHive",
+      "事件响应",
+      "防御自动化"
+    ]
+  },
+  {
+    "id": "defense-cortex",
+    "简介": "Cortex（事件响应）",
+    "分类": "安全",
+    "子分类": "事件响应",
+    "enabled": false,
+    "repo_path": "TheHive-Project/Cortex",
+    "releases_url": "https://github.com/TheHive-Project/Cortex",
+    "open_page_only": true,
+    "open_page_url": "https://github.com/TheHive-Project/Cortex",
+    "run_installer": false,
+    "aliases": [
+      "Cortex",
+      "事件响应",
+      "防御自动化"
+    ]
+  },
+  {
+    "id": "defense-renovate",
+    "简介": "Renovate（依赖修复）",
+    "分类": "安全",
+    "子分类": "依赖修复",
+    "enabled": false,
+    "repo_path": "renovatebot/renovate",
+    "releases_url": "https://github.com/renovatebot/renovate",
+    "open_page_only": true,
+    "open_page_url": "https://github.com/renovatebot/renovate",
+    "run_installer": false,
+    "aliases": [
+      "Renovate",
+      "依赖修复",
+      "防御自动化"
+    ]
+  },
+  {
+    "id": "defense-dependabot",
+    "简介": "Dependabot（依赖修复）",
+    "分类": "安全",
+    "子分类": "依赖修复",
+    "enabled": false,
+    "repo_path": "dependabot/dependabot-core",
+    "releases_url": "https://docs.github.com/en/code-security/dependabot",
+    "open_page_only": true,
+    "open_page_url": "https://docs.github.com/en/code-security/dependabot",
+    "run_installer": false,
+    "aliases": [
+      "Dependabot",
+      "依赖修复",
+      "防御自动化"
+    ]
+  },
+  {
+    "id": "aig-skill-scan",
+    "简介": "AI-Infra-Guard · Skill Scan（本地 Agent Skill 静态检查）",
+    "分类": "安全",
+    "子分类": "AI 安全",
+    "enabled": false,
+    "releases_url": "https://github.com/Tencent/AI-Infra-Guard#skill-scan",
+    "open_page_url": "https://github.com/Tencent/AI-Infra-Guard#skill-scan",
+    "open_page_only": true,
+    "run_installer": false,
+    "aliases": [
+      "aig-skill-scan",
+      "AI-Infra-Guard",
+      "Skill 安全扫描",
+      "腾讯朱雀"
+    ]
   }
 ]

@@ -75,8 +75,8 @@
     "简介": "OpenCode（开源 AI 编程代理 / 桌面端；win-x64）",
     "分类": "AI",
     "enabled": false,
-    "releases_url": "https://bgithub.xyz/sst/opencode/releases",
-    "repo_path": "sst/opencode",
+    "releases_url": "https://github.com/anomalyco/opencode/releases/latest",
+    "repo_path": "anomalyco/opencode",
     "prefer_api_assets": true,
     "installer_markers_match_all": true,
     "installer_markers": [
@@ -104,7 +104,8 @@
     "installer_extensions": [
       ".exe"
     ],
-    "version_tag_as_on_github": true
+    "version_tag_as_on_github": true,
+    "installer_filename_regex": "^opencode\\-desktop\\-win\\-x64\\.exe$"
   },
   {
     "id": "goose_ai",
@@ -4301,5 +4302,798 @@
     "installer_filename_regex": "^textgen-portable-[\\d.]+-windows-cpu\\.zip$",
     "use_download_filename": true,
     "run_installer": false
+  },
+  {
+    "id": "cosyvoice",
+    "简介": "CosyVoice（文本转语音与多语种配音）",
+    "分类": "AI",
+    "enabled": false,
+    "repo_path": "QwenAudio/CosyVoice",
+    "run_installer": false,
+    "子分类": "语音与音频",
+    "open_page_only": true,
+    "open_page_url": "https://github.com/QwenAudio/CosyVoice#readme"
+  },
+  {
+    "id": "librosa",
+    "简介": "librosa（Python 音频、节拍和频谱分析）",
+    "分类": "AI",
+    "enabled": false,
+    "repo_path": "librosa/librosa",
+    "run_installer": false,
+    "子分类": "语音与音频",
+    "open_page_only": true,
+    "open_page_url": "https://github.com/librosa/librosa#readme"
+  },
+  {
+    "id": "whisperx",
+    "简介": "WhisperX（语音转写、词级对齐与说话人分离）",
+    "分类": "AI",
+    "enabled": false,
+    "repo_path": "m-bain/whisperX",
+    "run_installer": false,
+    "子分类": "语音与音频",
+    "open_page_only": true,
+    "open_page_url": "https://github.com/m-bain/whisperX#readme"
+  },
+  {
+    "id": "micrograd",
+    "简介": "micrograd（标量自动微分与神经网络入门）",
+    "分类": "AI",
+    "enabled": false,
+    "repo_path": "karpathy/micrograd",
+    "run_installer": false,
+    "子分类": "AI 学习",
+    "open_page_only": true,
+    "open_page_url": "https://github.com/karpathy/micrograd#readme"
+  },
+  {
+    "id": "nn-zero-to-hero",
+    "简介": "Neural Networks Zero to Hero（神经网络课程与笔记本）",
+    "分类": "AI",
+    "enabled": false,
+    "repo_path": "karpathy/nn-zero-to-hero",
+    "run_installer": false,
+    "子分类": "AI 学习",
+    "open_page_only": true,
+    "open_page_url": "https://github.com/karpathy/nn-zero-to-hero#readme"
+  },
+  {
+    "id": "minbpe",
+    "简介": "minbpe（字节级 BPE 分词教学）",
+    "分类": "AI",
+    "enabled": false,
+    "repo_path": "karpathy/minbpe",
+    "run_installer": false,
+    "子分类": "AI 学习",
+    "open_page_only": true,
+    "open_page_url": "https://github.com/karpathy/minbpe#readme"
+  },
+  {
+    "id": "nanogpt",
+    "简介": "nanoGPT（小型 GPT 训练代码）",
+    "分类": "AI",
+    "enabled": false,
+    "repo_path": "karpathy/nanoGPT",
+    "run_installer": false,
+    "子分类": "AI 学习",
+    "open_page_only": true,
+    "open_page_url": "https://github.com/karpathy/nanoGPT#readme"
+  },
+  {
+    "id": "llm-c",
+    "简介": "llm.c（C 与 CUDA 语言模型训练实现）",
+    "分类": "AI",
+    "enabled": false,
+    "repo_path": "karpathy/llm.c",
+    "run_installer": false,
+    "子分类": "AI 学习",
+    "open_page_only": true,
+    "open_page_url": "https://github.com/karpathy/llm.c#readme"
+  },
+  {
+    "id": "nanochat",
+    "简介": "nanochat（分词、训练、评估和推理的学习项目）",
+    "分类": "AI",
+    "enabled": false,
+    "repo_path": "karpathy/nanochat",
+    "run_installer": false,
+    "子分类": "AI 学习",
+    "open_page_only": true,
+    "open_page_url": "https://github.com/karpathy/nanochat#readme"
+  },
+  {
+    "id": "autoresearch",
+    "简介": "autoresearch（单 GPU nanochat 训练实验框架）",
+    "分类": "AI",
+    "enabled": false,
+    "repo_path": "karpathy/autoresearch",
+    "run_installer": false,
+    "子分类": "AI 学习",
+    "open_page_only": true,
+    "open_page_url": "https://github.com/karpathy/autoresearch#readme"
+  },
+  {
+    "id": "openmausbot",
+    "简介": "OpenMausBot（本地多 Agent 对话工作台）",
+    "分类": "AI",
+    "enabled": false,
+    "repo_path": "milind-soni/OpenMausBot",
+    "run_installer": false,
+    "子分类": "Agent 客户端",
+    "releases_url": "https://github.com/milind-soni/OpenMausBot/releases/latest",
+    "prefer_api_assets": true,
+    "version_tag_as_on_github": true,
+    "installer_extensions": [
+      ".exe"
+    ],
+    "installer_filename_regex": "^OpenMausBot\\-\\d+(?:[.-]\\d+)*\\-setup\\.exe$",
+    "use_download_filename": true,
+    "windows_installer": false
+  },
+  {
+    "id": "locmodel-windows-x64",
+    "简介": "LocModel 3.3.0（本地模型、GGUF 与图像视频生成 · Windows x64 安装包）",
+    "分类": "AI",
+    "子分类": "本地模型",
+    "enabled": false,
+    "fixed_download_url": "https://locmodel.com/LocModel_3.3.0_x64-setup.exe",
+    "open_page_url": "https://locmodel.com/",
+    "run_installer": false,
+    "use_download_filename": true,
+    "aliases": [
+      "LocModel",
+      "本地大模型",
+      "GGUF"
+    ]
+  },
+  {
+    "id": "craft-anything",
+    "简介": "Craft Anything（Rust AI 软件分析与开发工作台 · windows-x64.msi）",
+    "分类": "AI",
+    "repo_path": "storytold/craft-anything",
+    "releases_url": "https://github.com/storytold/craft-anything/releases",
+    "prefer_api_assets": true,
+    "use_download_filename": true,
+    "run_installer": false,
+    "installer_extensions": [
+      ".msi"
+    ],
+    "installer_filename_regex": "^craft-anything-\\d+(?:\\.\\d+)+-windows\\-x64\\.msi$",
+    "aliases": [
+      "Craft Anything",
+      "CraftAnything",
+      "Rust",
+      "软件分析",
+      "AI 开发",
+      "洁净室",
+      "行为验证",
+      "软件行为分析",
+      "MCP"
+    ]
+  },
+  {
+    "id": "vibe-research",
+    "简介": "Vibe-Research（AI 投研工作台 · Windows x64）",
+    "分类": "AI",
+    "repo_path": "simonlin1212/Vibe-Research",
+    "releases_url": "https://github.com/simonlin1212/Vibe-Research/releases",
+    "prefer_api_assets": true,
+    "use_download_filename": true,
+    "run_installer": false,
+    "installer_extensions": [
+      ".zip"
+    ],
+    "installer_filename_regex": "^VibeResearch-\\d+(?:\\.\\d+)+-win-x64\\.zip$",
+    "aliases": [
+      "Vibe Research",
+      "VibeResearch",
+      "投研",
+      "股票研究",
+      "财报分析",
+      "回测",
+      "company-research",
+      "earnings-analysis",
+      "valuation",
+      "industry-chain",
+      "data-access",
+      "catalyst-risk"
+    ]
+  },
+  {
+    "id": "minimax-speech",
+    "enabled": false,
+    "open_page_only": true,
+    "open_page_url": "https://www.minimax.io/audio",
+    "run_installer": false,
+    "aliases": [
+      "MiniMax Audio",
+      "语音合成",
+      "有声书",
+      "TTS"
+    ],
+    "简介": "MiniMax Speech（在线语音合成与配音）",
+    "分类": "AI"
+  },
+  {
+    "id": "qwen3-tts",
+    "enabled": false,
+    "open_page_only": true,
+    "open_page_url": "https://github.com/QwenLM/Qwen3-TTS",
+    "run_installer": false,
+    "aliases": [
+      "通义语音",
+      "音色设计",
+      "语音合成",
+      "声音克隆",
+      "TTS"
+    ],
+    "简介": "Qwen3-TTS（多语言语音合成与音色设计模型）",
+    "分类": "AI",
+    "repo_path": "QwenLM/Qwen3-TTS"
+  },
+  {
+    "id": "elevenlabs",
+    "enabled": false,
+    "open_page_only": true,
+    "open_page_url": "https://elevenlabs.io/",
+    "run_installer": false,
+    "aliases": [
+      "AI 配音",
+      "有声书",
+      "语音合成",
+      "TTS"
+    ],
+    "简介": "ElevenLabs（在线语音合成与旁白配音）",
+    "分类": "AI"
+  },
+  {
+    "id": "fish-speech",
+    "enabled": false,
+    "open_page_only": true,
+    "open_page_url": "https://github.com/fishaudio/fish-speech",
+    "run_installer": false,
+    "aliases": [
+      "Fish Audio",
+      "Fish Speech",
+      "声音克隆",
+      "流式语音",
+      "TTS"
+    ],
+    "简介": "Fish Audio / Fish Speech（多语言语音合成与流式生成）",
+    "分类": "AI",
+    "repo_path": "fishaudio/fish-speech"
+  },
+  {
+    "id": "vibevoice",
+    "enabled": false,
+    "open_page_only": true,
+    "open_page_url": "https://github.com/microsoft/VibeVoice",
+    "run_installer": false,
+    "aliases": [
+      "VibeVoice",
+      "微软语音",
+      "实时 TTS",
+      "ASR",
+      "长音频转写"
+    ],
+    "简介": "Microsoft VibeVoice（实时语音合成与长音频转写）",
+    "分类": "AI",
+    "repo_path": "microsoft/VibeVoice"
+  },
+  {
+    "id": "dsh-purge",
+    "简介": "dsh-purge Community（需要 DSH Desktop）",
+    "分类": "AI",
+    "子分类": "DSH 插件",
+    "enabled": false,
+    "repo_path": "kingcharleslzy-ai/dsh-purge",
+    "open_page_only": true,
+    "open_page_url": "https://github.com/kingcharleslzy-ai/dsh-purge",
+    "run_installer": false,
+    "aliases": [
+      "dsh-purge",
+      "Purge",
+      "DSH Desktop",
+      "DSH 插件",
+      "DeepSeek Harness"
+    ]
+  },
+  {
+    "id": "cindy",
+    "简介": "Cindy（开源 AI Agent · Windows x64 EXE · 中国版）",
+    "分类": "AI",
+    "repo_path": "makecindy/cindy",
+    "releases_url": "https://github.com/makecindy/cindy/releases",
+    "prefer_api_assets": true,
+    "use_download_filename": true,
+    "run_installer": false,
+    "installer_extensions": [
+      ".exe"
+    ],
+    "installer_filename_regex": "^cindy-\\d+(?:\\.\\d+)+-win32\\-x64\\-cn\\.exe$",
+    "aliases": [
+      "Cindy",
+      "Cindy AI",
+      "AI 助手",
+      "AI Agent",
+      "开源智能体"
+    ]
+  },
+  {
+    "id": "dsh-game-studio",
+    "简介": "DSH Game Studio（网页小游戏创作插件 · 需要 DSH Desktop）",
+    "分类": "AI",
+    "子分类": "DSH 插件",
+    "enabled": false,
+    "repo_path": "ZSeven-W/dsh-game-studio",
+    "open_page_only": true,
+    "open_page_url": "https://github.com/ZSeven-W/dsh-game-studio",
+    "run_installer": false,
+    "aliases": [
+      "DSH Game Studio",
+      "DeepSeek Harness",
+      "DSH 插件",
+      "小游戏开发",
+      "网页游戏",
+      "AI 游戏创作"
+    ]
+  },
+  {
+    "id": "voicestudio",
+    "简介": "VoiceStudio（本地 AI 配音、语音设计与转录）",
+    "分类": "AI",
+    "子分类": "音频创作",
+    "repo_path": "debpalash/VoiceStudio",
+    "aliases": [
+      "VoiceStudio",
+      "音频创作"
+    ],
+    "run_installer": false,
+    "releases_url": "https://github.com/debpalash/VoiceStudio/releases",
+    "prefer_api_assets": true,
+    "use_download_filename": true,
+    "installer_extensions": [
+      ".exe"
+    ],
+    "installer_filename_regex": "^VoiceStudio-\\d+(?:\\.\\d+)+-win\\-x64\\.exe$"
+  },
+  {
+    "id": "airi",
+    "简介": "AIRI（开源 AI 虚拟角色与实时语音陪伴）",
+    "分类": "AI",
+    "子分类": "虚拟角色",
+    "repo_path": "moeru-ai/airi",
+    "releases_url": "https://github.com/moeru-ai/airi/releases",
+    "prefer_api_assets": true,
+    "use_download_filename": true,
+    "run_installer": false,
+    "installer_extensions": [
+      ".exe"
+    ],
+    "installer_filename_regex": "^AIRI-\\d+(?:\\.\\d+)+-windows\\-x64\\-setup\\.exe$",
+    "aliases": [
+      "AIRI",
+      "AI 陪伴",
+      "虚拟角色",
+      "实时语音",
+      "Live2D",
+      "VRM"
+    ]
+  },
+  {
+    "id": "nowdex",
+    "简介": "Nowdex（追踪 Codex、Claude、Cursor 等 AI 服务的剩余额度与重置时间。免费，支持 x64 与 Arm64）",
+    "分类": "AI",
+    "子分类": "用量与额度",
+    "enabled": false,
+    "open_page_only": true,
+    "open_page_url": "https://nowdex.app/windows/",
+    "run_installer": false,
+    "aliases": [
+      "Codex 额度",
+      "Claude 额度",
+      "Cursor 用量",
+      "AI 额度小组件"
+    ]
+  },
+  {
+    "id": "pibot",
+    "简介": "PiBot（本地运行的多 Agent 协作工作台，支持角色分工、群聊和工具操作审批）",
+    "分类": "AI",
+    "子分类": "Agent 工作台",
+    "enabled": false,
+    "open_page_only": true,
+    "open_page_url": "https://pibot.space/",
+    "run_installer": false,
+    "repo_path": "w01fb0ss/PiBot",
+    "aliases": [
+      "Pi Bot",
+      "多 Agent",
+      "多智能体"
+    ]
+  },
+  {
+    "id": "earendil-pi",
+    "简介": "Pi（可用扩展和 Skills 定制的终端 AI 编程助手，x64）",
+    "分类": "AI",
+    "子分类": "AI 编程 CLI",
+    "enabled": false,
+    "run_installer": false,
+    "repo_path": "earendil-works/pi",
+    "aliases": [
+      "Pi Coding Agent",
+      "pi-coding-agent",
+      "pi-mono",
+      "earendil-works/pi"
+    ],
+    "releases_url": "https://github.com/earendil-works/pi/releases",
+    "prefer_api_assets": true,
+    "use_download_filename": true,
+    "installer_extensions": [
+      ".zip"
+    ],
+    "installer_filename_regex": "^pi\\-windows\\-x64\\.zip$"
+  },
+  {
+    "id": "dsh-superagent-prototype",
+    "简介": "DeepSeek SuperAgent（基于 DeepSeek Harness 的 GitHub 协作原型）",
+    "分类": "AI",
+    "子分类": "Agent 工作台",
+    "repo_path": "deepseek-ai/dsh-superagent-prototype",
+    "enabled": false,
+    "run_installer": false,
+    "open_page_only": true,
+    "open_page_url": "https://github.com/deepseek-ai/dsh-superagent-prototype",
+    "aliases": []
+  },
+  {
+    "id": "hermes-agent",
+    "简介": "Hermes Agent（可扩展的 AI 助手）",
+    "分类": "AI",
+    "子分类": "Agent 工作台",
+    "repo_path": "NousResearch/hermes-agent",
+    "enabled": false,
+    "run_installer": false,
+    "open_page_only": true,
+    "open_page_url": "https://github.com/NousResearch/hermes-agent",
+    "aliases": []
+  },
+  {
+    "id": "sherpa-onnx",
+    "简介": "Sherpa-ONNX（本地语音识别与语音处理工具包）",
+    "分类": "AI",
+    "子分类": "语音识别",
+    "repo_path": "k2-fsa/sherpa-onnx",
+    "enabled": false,
+    "run_installer": false,
+    "open_page_only": true,
+    "open_page_url": "https://github.com/k2-fsa/sherpa-onnx",
+    "aliases": []
+  },
+  {
+    "id": "sensevoice",
+    "简介": "SenseVoice（多语言语音识别与音频理解模型）",
+    "分类": "AI",
+    "子分类": "语音识别",
+    "repo_path": "FunAudioLLM/SenseVoice",
+    "enabled": false,
+    "run_installer": false,
+    "open_page_only": true,
+    "open_page_url": "https://github.com/FunAudioLLM/SenseVoice",
+    "aliases": []
+  },
+  {
+    "id": "x-asr",
+    "简介": "X-ASR（低延迟流式语音识别模型）",
+    "分类": "AI",
+    "子分类": "语音识别",
+    "repo_path": "Gilgamesh-J/X-ASR",
+    "enabled": false,
+    "run_installer": false,
+    "open_page_only": true,
+    "open_page_url": "https://github.com/Gilgamesh-J/X-ASR",
+    "aliases": []
+  },
+  {
+    "id": "fun-asr",
+    "简介": "FunASR-Nano（Fun-ASR 系列语音识别模型）",
+    "分类": "AI",
+    "子分类": "语音识别",
+    "repo_path": "QwenAudio/Fun-ASR",
+    "enabled": false,
+    "run_installer": false,
+    "open_page_only": true,
+    "open_page_url": "https://github.com/QwenAudio/Fun-ASR",
+    "aliases": [
+      "Fun-ASR-Nano",
+      "Fun-ASR-Nano-2512"
+    ]
+  },
+  {
+    "id": "silero-vad",
+    "简介": "Silero VAD（检测音频中的语音片段）",
+    "分类": "AI",
+    "子分类": "语音活动检测",
+    "repo_path": "snakers4/silero-vad",
+    "enabled": false,
+    "run_installer": false,
+    "open_page_only": true,
+    "open_page_url": "https://github.com/snakers4/silero-vad",
+    "aliases": []
+  },
+  {
+    "id": "libfvad",
+    "简介": "libfvad（基于 WebRTC 的 C 语言语音活动检测库）",
+    "分类": "AI",
+    "子分类": "语音活动检测",
+    "repo_path": "dpirch/libfvad",
+    "enabled": false,
+    "run_installer": false,
+    "open_page_only": true,
+    "open_page_url": "https://github.com/dpirch/libfvad",
+    "aliases": []
+  },
+  {
+    "id": "video-workflow-trendradar",
+    "简介": "TrendRadar（聚合多平台热点与 RSS，辅助选题）",
+    "分类": "AI",
+    "子分类": "信息聚合",
+    "repo_path": "sansan0/TrendRadar",
+    "enabled": false,
+    "run_installer": false,
+    "open_page_only": true,
+    "open_page_url": "https://github.com/sansan0/TrendRadar",
+    "aliases": [
+      "热点选题",
+      "舆情监控"
+    ]
+  },
+  {
+    "id": "video-workflow-kokoro",
+    "简介": "Kokoro（运行在本地的语音合成模型）",
+    "分类": "AI",
+    "子分类": "语音合成",
+    "repo_path": "hexgrad/kokoro",
+    "enabled": false,
+    "run_installer": false,
+    "open_page_only": true,
+    "open_page_url": "https://github.com/hexgrad/kokoro",
+    "aliases": [
+      "视频配音",
+      "文字转语音"
+    ]
+  },
+  {
+    "id": "video-workflow-faster-whisper",
+    "简介": "faster-whisper（基于 CTranslate2 的语音转录）",
+    "分类": "AI",
+    "子分类": "语音识别",
+    "repo_path": "SYSTRAN/faster-whisper",
+    "enabled": false,
+    "run_installer": false,
+    "open_page_only": true,
+    "open_page_url": "https://github.com/SYSTRAN/faster-whisper",
+    "aliases": [
+      "自动字幕",
+      "视频转录"
+    ]
+  },
+  {
+    "id": "video-workflow-comfyui",
+    "简介": "ComfyUI（节点式图像与视频生成工作台）",
+    "分类": "AI",
+    "子分类": "图像与视频生成",
+    "repo_path": "Comfy-Org/ComfyUI",
+    "enabled": false,
+    "run_installer": false,
+    "open_page_only": true,
+    "open_page_url": "https://github.com/Comfy-Org/ComfyUI",
+    "aliases": [
+      "视频素材",
+      "封面生成"
+    ]
+  },
+  {
+    "id": "toonflow-x64",
+    "简介": "Toonflow（开源 AI 短剧与漫剧创作工具，x64 exe）",
+    "分类": "AI",
+    "repo_path": "HBAI-Ltd/Toonflow-app",
+    "releases_url": "https://github.com/HBAI-Ltd/Toonflow-app/releases",
+    "enabled": false,
+    "run_installer": false,
+    "prefer_api_assets": true,
+    "version_tag_as_on_github": true,
+    "use_download_filename": true,
+    "installer_filename_regex": "toonflow-\\d+(?:\\.\\d+)+-Setup\\.exe",
+    "aliases": [
+      "Toonflow",
+      "Toonflow-app",
+      "AI短剧",
+      "AI漫剧",
+      "智能分镜"
+    ]
+  },
+  {
+    "id": "toonflow-arm64",
+    "简介": "Toonflow（开源 AI 短剧与漫剧创作工具，arm64 exe）",
+    "分类": "AI",
+    "repo_path": "HBAI-Ltd/Toonflow-app",
+    "releases_url": "https://github.com/HBAI-Ltd/Toonflow-app/releases",
+    "enabled": false,
+    "run_installer": false,
+    "prefer_api_assets": true,
+    "version_tag_as_on_github": true,
+    "use_download_filename": true,
+    "installer_filename_regex": "toonflow-\\d+(?:\\.\\d+)+-win\\-arm64\\-Setup\\.exe",
+    "aliases": [
+      "Toonflow",
+      "Toonflow-app",
+      "AI短剧",
+      "AI漫剧",
+      "智能分镜"
+    ]
+  },
+  {
+    "id": "linger-x64",
+    "简介": "Linger（本地运行的个人 AI 助手，x64）",
+    "分类": "AI",
+    "repo_path": "simplexai-labs/linger",
+    "releases_url": "https://github.com/simplexai-labs/linger/releases",
+    "enabled": false,
+    "run_installer": false,
+    "prefer_api_assets": true,
+    "version_tag_as_on_github": true,
+    "use_download_filename": true,
+    "installer_filename_regex": "Linger\\-\\d+(?:\\.\\d+)+\\-windows\\-x64\\-setup\\.exe",
+    "aliases": [
+      "Linger"
+    ]
+  },
+  {
+    "id": "expanded-paseo",
+    "简介": "Paseo（多端编程 Agent 工作台）",
+    "分类": "AI",
+    "enabled": false,
+    "aliases": [],
+    "run_installer": false,
+    "windows_installer": false,
+    "repo_path": "getpaseo/paseo",
+    "releases_url": "https://github.com/getpaseo/paseo/releases/latest",
+    "prefer_api_assets": true,
+    "version_tag_as_on_github": true,
+    "installer_filename_regex": "(?i)Paseo-Setup-[\\d.]+-(?:arm64|x64)\\.exe",
+    "use_download_filename": true,
+    "installer_extensions": [
+      ".exe"
+    ]
+  },
+  {
+    "id": "happy-agent",
+    "简介": "Happy（桌面端编码 Agent 协作）",
+    "分类": "AI",
+    "子分类": "Agent 工作区",
+    "enabled": false,
+    "repo_path": "slopus/happy-desktop",
+    "releases_url": "https://github.com/slopus/happy-desktop/releases/latest",
+    "run_installer": false,
+    "aliases": [
+      "Happy",
+      "slopus/happy",
+      "Agent 并行",
+      "Agent 编排"
+    ],
+    "prefer_api_assets": true,
+    "version_tag_as_on_github": true,
+    "installer_filename_regex": "Happy-[\\d.]+-x64\\.exe",
+    "use_download_filename": true,
+    "installer_extensions": [
+      ".exe"
+    ]
+  },
+  {
+    "id": "herdr",
+    "简介": "Herdr（Rust 终端会话管理，支持分离与重连）",
+    "分类": "AI",
+    "子分类": "Agent 工作区",
+    "enabled": false,
+    "repo_path": "herdrdev/herdr",
+    "releases_url": "https://github.com/herdrdev/herdr/releases/latest",
+    "run_installer": false,
+    "aliases": [
+      "Herdr",
+      "终端复用",
+      "Agent 并行",
+      "Agent 编排"
+    ],
+    "open_page_only": true,
+    "open_page_url": "https://github.com/herdrdev/herdr/releases/latest"
+  },
+  {
+    "id": "cua-driver",
+    "简介": "Cua Driver（Agent 桌面自动化与控件识别；需交互式桌面会话）",
+    "分类": "AI",
+    "enabled": false,
+    "repo_path": "trycua/cua",
+    "releases_url": "https://cua.ai/docs/cua-driver/quickstart",
+    "open_page_only": true,
+    "open_page_url": "https://cua.ai/docs/cua-driver/quickstart",
+    "run_installer": false,
+    "aliases": [
+      "Cua",
+      "Cua Driver",
+      "Computer Use",
+      "桌面自动化",
+      "后台操作",
+      "控件识别",
+      "无障碍树",
+      "MCP"
+    ]
+  },
+  {
+    "id": "ego-lite",
+    "简介": "Ego Lite（Agent 浏览器，独立 Space 支持后台任务，可选导入 Chrome 数据）",
+    "分类": "AI",
+    "enabled": false,
+    "repo_path": "citrolabs/ego-lite",
+    "releases_url": "https://github.com/citrolabs/ego-lite#quick-start",
+    "open_page_only": true,
+    "open_page_url": "https://github.com/citrolabs/ego-lite#quick-start",
+    "run_installer": false,
+    "aliases": [
+      "Ego Lite",
+      "ego-browser",
+      "Agent 浏览器",
+      "浏览器自动化",
+      "后台 Space"
+    ]
+  },
+  {
+    "id": "firecrawl",
+    "简介": "Firecrawl（网页内容提取与结构化数据工具）",
+    "分类": "AI",
+    "enabled": false,
+    "repo_path": "firecrawl/firecrawl",
+    "releases_url": "https://github.com/firecrawl/firecrawl",
+    "open_page_only": true,
+    "open_page_url": "https://github.com/firecrawl/firecrawl",
+    "run_installer": false,
+    "aliases": [
+      "firecrawl",
+      "网页提取",
+      "网页转 Markdown"
+    ]
+  },
+  {
+    "id": "nod",
+    "简介": "Nod（n8n 本地个人助手，Windows 11 预览）",
+    "分类": "AI",
+    "enabled": false,
+    "repo_path": "n8n-io/nod",
+    "releases_url": "https://github.com/n8n-io/nod",
+    "open_page_only": true,
+    "open_page_url": "https://github.com/n8n-io/nod",
+    "run_installer": false,
+    "aliases": [
+      "Nod",
+      "本地个人助手",
+      "网页助手"
+    ]
+  },
+  {
+    "id": "cursor-cli",
+    "简介": "Cursor CLI（终端编程智能体，官方产品页）",
+    "分类": "AI",
+    "enabled": false,
+    "releases_url": "https://cursor.com/cn/cli",
+    "open_page_url": "https://cursor.com/cn/cli",
+    "open_page_only": true,
+    "run_installer": false,
+    "aliases": [
+      "Cursor CLI",
+      "Cursor Agent",
+      "终端编程助手",
+      "编程智能体"
+    ]
   }
 ]

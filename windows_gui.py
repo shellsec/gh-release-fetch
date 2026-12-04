@@ -2,6 +2,7 @@
 from __future__ import annotations
 
 from contextlib import redirect_stderr, redirect_stdout
+import re
 from datetime import datetime
 from io import TextIOBase
 import json
@@ -24,20 +25,24 @@ from tools.app_download import is_app_downloadable, resolve_open_page_url
 from tools.app_list import CATALOGS
 from tools.chrome_store import extension_id, store_url
 from tools import catalog_update, page_index_update, program_update
-from tools.download_engine import DownloadPaused, ROUTES, atomic_json, normalize_route
+from tools.download_engine import DownloadPaused, ROUTES, atomic_json, failure_details, normalize_route
 from tools.ghrf_runtime import repo_root
 from tools.repository_download import parse_repository
+from tools.skill_filters import filter_options, matches_filter
 
 ROOT = Path(repo_root(__file__))
 BASE = Path(getattr(sys, "_MEIPASS", ROOT))
-PROFILE = Path(os.environ.get("LOCALAPPDATA", Path.home() / ".local" / "share")) / "GHReleaseFetch"
+if sys.platform == "darwin":
+    PROFILE = Path.home() / "Library" / "Application Support" / "GHReleaseFetch"
+else:
+    PROFILE = Path(os.environ.get("LOCALAPPDATA", Path.home() / ".local" / "share")) / "GHReleaseFetch"
 CUSTOM = PROFILE / "apps-custom"
 if __name__ == "__main__":
     os.environ["GHRF_CATALOG_PROFILE"] = str(PROFILE)
     os.environ["GHRF_CATALOG_BASE"] = str(BASE)
     PROFILE.mkdir(parents=True, exist_ok=True)
 
-from tools.gui_tasks import execute, extract_links, release_assets
+from tools.gui_tasks import catalog_assets, execute, extract_links, release_assets
 from tools.gui_language import set_language, tr
 LABELS = {platform: label for label, _, platform, _ in CATALOGS}
 LABELS["linux_handheld"] = "Linux 掌机"
@@ -48,6 +53,9 @@ CATEGORY_ICONS = {
     "写作": "writing", "办公": "office", "办公与设计": "design", "设计": "design",
     "加密货币": "finance", "金融与股票": "finance", "可观测": "monitor",
     "网络": "network", "网络与通讯": "network", "浏览器扩展": "chrome",
+    "开发与测试": "tools", "办公与知识管理": "office", "调研与数据分析": "monitor",
+    "写作与视觉创作": "design", "视频与自媒体": "writing",
+    "增长与运营": "finance", "发现技能": "cloud",
 }
 KINDS = {"按链接识别": "", "发布附件": "release", "源码 ZIP": "source", "Git 克隆": "git"}
 STATES = {"waiting": "等待", "active": "下载中", "paused": "已暂停", "done": "完成", "failed": "失败"}
@@ -90,8 +98,17 @@ class QueueStream(TextIOBase):
         return len(value)
 
 
-def catalog():
-    official = catalog_update.active_catalog(PROFILE, BASE)
+def sidebar_groups(official):
+    try:
+        config = json.loads((official / "apps/root.json").read_text(encoding="utf-8-sig"))
+        names = catalog_update.independent_categories(config)
+    except (OSError, ValueError, AttributeError):
+        names = catalog_update.independent_categories({})
+    return {f"independent-{name}": name for name in names}
+
+
+def catalog(official, independent):
+    groups_by_category = {name: key for key, name in independent.items()}
     directories = dict.fromkeys([directory for _, directory, _, _ in CATALOGS] + ["apps-custom"])
     for directory in directories:
         source = PROFILE if directory == "apps-custom" else official
@@ -112,9 +129,13 @@ def catalog():
                         pass
                 if not (chrome or page or is_app_downloadable(app)):
                     continue
-                yield dict(platform=platform, group="custom" if directory == "apps-custom" else platform,
+                category = app.get("分类") or shard_label_from_filename(Path(path).name)
+                group = "custom" if directory == "apps-custom" else platform
+                if directory != "apps-custom":
+                    group = groups_by_category.get(category, group)
+                yield dict(platform=platform, group=group,
                            directory=directory, catalog_root=str(source), app=app, url=page, chrome=chrome,
-                           category=app.get("分类") or shard_label_from_filename(Path(path).name),
+                           category=category,
                            subcategory=app.get("子分类") or "")
                 if directory == "apps" and platform == "windows" and (chrome or app.get("chrome_source_repo")):
                     yield dict(platform=platform, group="chrome", directory=directory, app=app,
@@ -163,10 +184,14 @@ class App:
         self.downloadable_only = tk.BooleanVar()
         self.checked_only = tk.BooleanVar()
         self.catalog_status = tk.StringVar()
+        self.program_update_status = tk.StringVar()
         self.settings_path = self.state_path.with_name("settings.json")
         self.language = "zh-CN"
         self.reload_language = False
         self.load_settings()
+        from tools.gui_mcp import DesktopMCP
+
+        self.mcp = DesktopMCP(self, PROFILE)
         set_language(self.language)
         self.kinds = {tr(label): key for label, key in KINDS.items()}
         self.route.set(tr(self.route.get()))
@@ -176,13 +201,16 @@ class App:
             self.update_task(task)
         window.protocol("WM_DELETE_WINDOW", self.close)
         window.after(80, self.poll)
+        self.mcp.start()
         window.after(250, lambda: self.check_catalog(automatic=True))
         if os.name == "nt" and getattr(sys, "frozen", False):
             window.after(2500, lambda: self.check_program_update(automatic=True))
 
     def load_catalog(self):
+        official = catalog_update.active_catalog(PROFILE, BASE)
+        self.independent = sidebar_groups(official)
         self.entries = {}
-        for row in catalog():
+        for row in catalog(official, self.independent):
             key = (row["group"], row["platform"], row["directory"], row["app"]["id"])
             self.entries.setdefault(key, row)
 
@@ -299,6 +327,7 @@ class App:
         ttk.Label(settings, text=tr("连接数")).pack(side="left", padx=(14, 4))
         ttk.Combobox(settings, textvariable=self.threads, values=("1", "2", "4", "8"), state="readonly", width=4).pack(side="left")
         tabs = ttk.Notebook(root)
+        ttk.Label(root, textvariable=self.program_update_status).pack(side="bottom", anchor="w")
         self.tabs = tabs
         tabs.pack(fill="both", expand=True)
         browse = ttk.Frame(tabs, padding=10)
@@ -314,12 +343,23 @@ class App:
         search_menu.add_command(label=tr("软件资讯搜索"), command=lambda: self.library.search_pages(False))
         search_menu.add_command(label=tr("游戏搜索"), command=lambda: self.library.search_pages(True))
         menu.add_cascade(label=tr("资讯与游戏"), menu=search_menu)
+        self.disk_cleanup = None
+        tools_menu = tk.Menu(menu, tearoff=False)
+        tools_menu.add_command(label=tr("本地 MCP"), command=self.mcp.settings)
+        if os.name == "nt":
+            from tools.gui_disk_cleanup import DiskCleanup
+
+            self.disk_cleanup = DiskCleanup(self, tools_menu, PROFILE)
+        menu.add_cascade(label=tr("工具"), menu=tools_menu)
         language_menu = tk.Menu(menu, tearoff=False)
         language_menu.add_command(label="简体中文", command=lambda: self.change_language("zh-CN"))
         language_menu.add_command(label="English", command=lambda: self.change_language("en"))
         menu.add_cascade(label=tr("语言"), menu=language_menu)
         menu.add_command(label="GitHub", command=lambda: webbrowser.open(
             "https://github.com/shellsec/gh-release-fetch"
+        ))
+        menu.add_command(label=tr("推荐收录"), command=lambda: webbrowser.open(
+            "https://github.com/shellsec/gh-release-fetch/issues/new/choose"
         ))
         menu.add_command(label=tr("检查程序更新"), command=self.check_program_update)
         self.window.configure(menu=menu)
@@ -330,6 +370,7 @@ class App:
         query.pack(side="left", fill="x", expand=True, padx=6)
         ttk.Button(filters, text=tr("清除搜索"), command=lambda: self.query.set("")).pack(side="left")
         ttk.Button(filters, text=tr("在线更新清单"), command=self.check_catalog).pack(side="left", padx=(5, 0))
+        ttk.Button(filters, text=tr("工具盒"), command=self.open_toolboxes).pack(side="left", padx=(5, 0))
         ttk.Checkbutton(filters, text=tr("可下载"), variable=self.downloadable_only, command=self.render).pack(side="left", padx=5)
         ttk.Checkbutton(filters, text=tr("已勾选"), variable=self.checked_only, command=self.render).pack(side="left")
         ttk.Label(browse, textvariable=self.catalog_status).pack(anchor="w")
@@ -339,6 +380,13 @@ class App:
         right = ttk.Frame(split)
         split.add(left, weight=0)
         split.add(right, weight=1)
+        self.skill_filter_category = None
+        self.skill_filter_bar = ttk.Frame(right)
+        self.skill_filter_label = ttk.Label(self.skill_filter_bar)
+        self.skill_filter_label.pack(side="left", padx=(0, 6))
+        self.skill_filter = ttk.Combobox(self.skill_filter_bar, state="readonly")
+        self.skill_filter.pack(side="left")
+        self.skill_filter.bind("<<ComboboxSelected>>", lambda _: self.render())
         self.categories = self.tree(left, (), tr("平台与分类"))
         self.populate_categories()
         self.categories.bind("<<TreeviewSelect>>", lambda _: self.render())
@@ -351,8 +399,12 @@ class App:
         self.table.bind("<Button-3>", self.catalog_menu)
         actions = ttk.Frame(browse)
         actions.pack(fill="x", pady=(8, 0))
+        self.skill_instruction_button = ttk.Button(actions, text=tr("复制安装指令"),
+                                                   command=self.copy_skill_instructions)
+        self.skill_instruction_button.pack(side="right", padx=(4, 0))
         ttk.Label(actions, textvariable=self.status).pack(side="left")
-        for label, callback in ((tr("批量下载"), self.enqueue_checked), (tr("导入清单"), self.import_saved_list),
+        for label, callback in ((tr("批量下载"), self.enqueue_checked), (tr("预览附件"), self.preview_selected_asset),
+                                (tr("导入清单"), self.import_saved_list),
                                 (tr("获取仓库"), self.open_repository),
                                 (tr("打开官网 / 商店"), self.open_selected),
                                 (tr("清空勾选"), self.clear_checks), (tr("勾选当前结果"), self.check_visible)):
@@ -372,6 +424,7 @@ class App:
         self.queue_table = self.tree(queue_frame, (("state", tr("状态"), 88), ("message", tr("进度 / 详情"), 550)), tr("任务"), height=6)
         self.queue_table.column("#0", width=325)
         self.queue_table.bind("<<TreeviewSelect>>", self.show_queue_detail)
+        self.queue_table.bind("<Double-1>", self.open_clicked_result)
         self.queue_table.bind("<Button-3>", self.queue_menu)
         actions = ttk.Frame(root)
         actions.pack(fill="x", pady=(6, 0))
@@ -390,16 +443,25 @@ class App:
         tree = self.categories
         selected = (tree.selection() or ("windows",))[0]
         group = selected.partition(":")[0]
-        category = tree.item(selected, "text") if ":" in selected else ""
-        opened = {key for key in LABELS if tree.exists(key) and tree.item(key, "open")}
+        category = getattr(self, "category_names", {}).get(selected)
+        self.category_names = {}
+        labels = {**LABELS}
+        custom_label = labels.pop("custom")
+        labels.update(self.independent)
+        labels["custom"] = custom_label
+        opened = {key for key in labels if tree.exists(key) and tree.item(key, "open")}
         tree.delete(*tree.get_children())
         tree.insert("", "end", iid="all", text=tr("所有平台"), image=self.icons["all"])
-        target = group
-        for key, label in LABELS.items():
-            tree.insert("", "end", iid=key, text=tr(label), image=self.icons[key], open=key in opened)
-            categories = sorted({row["category"] for row in self.entries.values() if row["group"] == key})
+        target = group if group in labels or group == "all" else "all"
+        for key, label in labels.items():
+            icon = self.icons.get(key, self.icons[CATEGORY_ICONS.get(label, "ai" if label == "Agent Skills" else "tools")])
+            tree.insert("", "end", iid=key, text=tr(label), image=icon, open=key in opened)
+            field = "subcategory" if key in self.independent else "category"
+            categories = sorted({row[field] for row in self.entries.values()
+                                 if row["group"] == key and row[field]})
             for index, name in enumerate(categories):
                 iid = f"{key}:{index}"
+                self.category_names[iid] = name
                 icon = self.icons[CATEGORY_ICONS.get(name, "tools")]
                 tree.insert(key, "end", iid=iid, text=tr(name), image=icon)
                 if key == group and name == category:
@@ -469,29 +531,62 @@ class App:
     def render(self):
         selected = self.categories.selection()
         group, _, _ = (selected[0] if selected else "all").partition(":")
-        category = self.categories.item(selected[0], "text") if selected and ":" in selected[0] else None
+        category = self.category_names.get(selected[0]) if selected else None
+        field = "subcategory" if group in self.independent else "category"
+        skill_category = category if self.independent.get(group) == "Agent Skills" else None
+        options = tuple(filter_options(skill_category))
+        video_category = skill_category == "视频与自媒体"
+        if options:
+            if self.skill_filter_category != skill_category:
+                self.skill_filter_label.configure(text=tr("制作环节" if video_category else "用途"))
+                self.skill_filter.configure(values=[tr("全部环节" if video_category else "全部用途"),
+                                                    *(tr(option) for option in options)])
+                self.skill_filter.current(0)
+                self.skill_filter_bar.pack(before=self.table.master, anchor="w", pady=(0, 5))
+        else:
+            self.skill_filter_bar.pack_forget()
+        self.skill_filter_category = skill_category
+        index = self.skill_filter.current() if options else 0
+        purpose = options[index - 1] if index > 0 else None
         query = self.query.get().strip()
         self.table.delete(*self.table.get_children())
         self.visible.clear()
         rows = []
+        seen_independent = set()
         for key, row in self.entries.items():
             if self.checked_only.get() and key not in self.checked:
                 continue
             if self.downloadable_only.get() and not (row["chrome"] or row["group"] == "chrome" or is_app_downloadable(row["app"])):
                 continue
-            if group != "all" and row["group"] != group or group == "all" and row["group"] == "chrome":
-                continue
-            if category and row["category"] != category:
+            if video_category and purpose:
+                if row["platform"] not in ("windows", "darwin", "linux") or row["group"] in ("chrome", "custom"):
+                    continue
+            else:
+                if group != "all" and row["group"] != group or group == "all" and row["group"] == "chrome":
+                    continue
+                if category and row[field] != category:
+                    continue
+            if purpose and not matches_filter(skill_category, purpose, row["app"]):
                 continue
             score = match_score(query, row["app"]) if query else 0
             if query and score < 40:
                 continue
+            if purpose or row["group"] in self.independent:
+                # Shared page entries are identical across desktop shards.
+                # Downloadable rows retain their platform and asset selection.
+                identity = (row["platform"] if is_app_downloadable(row["app"]) else "",
+                            json.dumps(row["app"], sort_keys=True, ensure_ascii=False))
+                if identity in seen_independent:
+                    continue
+                seen_independent.add(identity)
             rows.append((score, key, row))
         for _, key, row in sorted(rows, key=lambda item: (-item[0], item[1][-1].casefold())):
             app = row["app"]
             mode = tr("原版 CRX") if row["chrome"] else tr("Chrome 源码") if row["group"] == "chrome" else tr("下载附件") if is_app_downloadable(app) else tr("官方页面")
             iid = self.table.insert("", "end", text=self.row_title(key, row),
-                                    values=(tr(LABELS[row["platform"]]), tr(row["category"]),
+                                    values=(tr(LABELS[row["platform"]]), tr(
+                                        row["subcategory"] if row["group"] in self.independent else row["category"]
+                                    ) or tr(row["category"]),
                                             app.get("repo_path") or app["id"], mode))
             self.visible[iid] = key
         self.update_count()
@@ -547,6 +642,43 @@ class App:
             self.entries[self.visible[iid]] for iid in self.table.selection()
         ]
 
+    def copy_skill_instructions(self):
+        rows = [self.entries[key] for key in sorted(self.checked)
+                if self.entries[key]["category"] == "Agent Skills"]
+        if not rows:
+            rows = [self.entries[self.visible[iid]] for iid in self.table.selection() if iid in self.visible]
+        self.copy_skill_instructions_for_rows(rows)
+
+    def open_toolboxes(self):
+        from tools.gui_toolboxes import open_toolboxes
+
+        open_toolboxes(self)
+
+    def copy_skill_instructions_for_rows(self, rows):
+        repositories = {}
+        for row in rows:
+            if row["category"] != "Agent Skills":
+                continue
+            try:
+                repo = parse_repository(row["app"].get("repo_path") or row["url"] or "")["repo"]
+            except ValueError:
+                continue
+            repositories.setdefault(repo.casefold(), repo)
+        if not repositories:
+            messagebox.showinfo(tr("复制安装指令"), tr("请选中或勾选带有 GitHub 仓库的 Skill。"), parent=self.window)
+            return
+        sources = list(repositories.values())
+        if len(sources) == 1:
+            instruction = tr("帮我从 GitHub 安装 {repo} 这个 Skill 的最新版本。").format(repo=sources[0])
+        else:
+            instruction = tr("帮我从 GitHub 安装这些 Skill 的最新版本。") + "\n" + "\n".join(
+                f"- {repo}" for repo in sources
+            )
+        instruction += "\n" + tr("如果同一仓库里有多个 Skill，请先列出可安装项让我确认。")
+        self.window.clipboard_clear()
+        self.window.clipboard_append(instruction)
+        messagebox.showinfo(tr("复制安装指令"), tr("安装指令已复制。"), parent=self.window)
+
     def open_selected(self):
         self.open_rows(self.current_rows())
 
@@ -579,7 +711,91 @@ class App:
                    (tr("保存到个人清单并下载"), lambda: self.library.save_rows([row], download=True))]
         if row["chrome"] or row["group"] == "chrome" or is_app_downloadable(row["app"]):
             actions.insert(0, (tr("立即下载"), lambda: self.enqueue_rows([row], priority=True)))
+        if row["group"] != "chrome" and not row["chrome"] and is_app_downloadable(row["app"]):
+            actions.insert(1, (tr("预览附件"), lambda: self.preview_catalog_asset(row)))
         return self.popup(event, actions)
+
+    def preview_selected_asset(self):
+        selected = self.table.selection()
+        if len(selected) != 1:
+            messagebox.showinfo(tr("预览附件"), tr("请单击选中一条软件记录。"), parent=self.window)
+            return
+        self.preview_catalog_asset(self.entries[self.visible[selected[0]]])
+
+    def preview_catalog_asset(self, row):
+        title = tr("预览附件")
+        if row["group"] == "chrome" or row["chrome"] or not is_app_downloadable(row["app"]):
+            messagebox.showinfo(title, tr("该条目没有可预览的软件附件。"), parent=self.window)
+            return
+        try:
+            task = self.tasks_for_rows([row])[0]
+        except (OSError, ValueError) as exc:
+            messagebox.showerror(title, str(exc), parent=self.window)
+            return
+        dialog = tk.Toplevel(self.window)
+        dialog.title(f"{title} · {task['title']}")
+        dialog.geometry("790x365")
+        dialog.transient(self.window)
+        status = ttk.Label(dialog, text=tr("正在读取发布附件…"), wraplength=740)
+        status.pack(anchor="w", padx=12, pady=10)
+
+        def load():
+            try:
+                value = catalog_assets(row["app"], row["platform"])
+            except Exception as exc:
+                value = exc
+            self.events.put(("library", ready, value))
+
+        def ready(value):
+            if not dialog.winfo_exists():
+                return
+            if isinstance(value, Exception):
+                status.config(text=str(value))
+                return
+            version, assets, default_url = value
+            status.config(text=tr("版本 {version} · {status}").format(
+                version=version, status=tr("已选中目录默认附件") if default_url else tr("没有匹配的默认附件，请手动选择。")))
+            listing = ttk.Treeview(dialog, show="headings", selectmode="browse",
+                                   columns=("name", "architecture", "type", "size"))
+            for column, label, width in (("name", "附件文件名", 410), ("architecture", "架构", 110),
+                                         ("type", "包类型", 90),
+                                         ("size", "大小", 100)):
+                listing.heading(column, text=tr(label))
+                listing.column(column, width=width, stretch=column == "name")
+            listing.pack(fill="both", expand=True, padx=12)
+            for i, asset in enumerate(assets):
+                name = asset["name"]
+                architecture = re.search(r"(?i)(?<![a-z0-9])(x86[-_]?64|amd64|x64|arm64(?:-v8a)?|aarch64|universal(?:2)?|x86|armv7|i686)(?![a-z0-9])", name)
+                package = re.search(r"(?i)\.(tar\.[^.]+|[^.]+)$", name)
+                size = asset.get("size")
+                listing.insert("", "end", iid=str(i), values=(
+                    name, architecture[0] if architecture else "—", package[1] if package else "—",
+                    f"{size / 1048576:.1f} MiB" if isinstance(size, int) else "—"))
+                if asset["browser_download_url"] == default_url:
+                    listing.selection_set(str(i))
+                    listing.see(str(i))
+
+            def confirm():
+                selection = listing.selection()
+                if selection:
+                    asset = assets[int(selection[0])]
+                    task["catalog_asset"] = dict(version=version, name=asset["name"],
+                                                 url=asset["browser_download_url"], digest=asset.get("digest"))
+                    if self.enqueue([task]):
+                        dialog.destroy()
+
+            def download_clicked_asset(event):
+                iid = listing.identify_row(event.y)
+                if iid and listing.identify_region(event.x, event.y) == "cell":
+                    listing.selection_set(iid)
+                    confirm()
+                return "break"
+
+            ttk.Button(dialog, text=tr("加入下载队列"), command=confirm).pack(pady=9)
+            listing.bind("<Return>", lambda _: confirm())
+            listing.bind("<Double-Button-1>", download_clicked_asset)
+
+        Thread(target=load, daemon=True).start()
 
     def queue_menu(self, event):
         iid = self.queue_table.identify_row(event.y)
@@ -592,9 +808,19 @@ class App:
                                   (tr("暂停"), self.pause_tasks), (tr("移除任务"), self.remove_tasks),
                                   (tr("全部清空"), self.clear_queue)]
         task = next((task for task in self.tasks if task["id"] == iid), None)
+        if task:
+            actions.insert(0, (tr("任务诊断"), lambda: self.task_diagnostics(task)))
         if task and task["state"] == "done" and task.get("result"):
             actions.insert(0, (tr("直接打开"), lambda: self.open_result(task)))
         return self.popup(event, actions)
+
+    def open_clicked_result(self, event):
+        iid = self.queue_table.identify_row(event.y)
+        if not iid:
+            return
+        task = next((task for task in self.tasks if task["id"] == iid), None)
+        if task and task["state"] == "done" and task.get("result"):
+            self.open_result(task)
 
     def open_result(self, task):
         path = Path(task["result"])
@@ -759,7 +985,8 @@ class App:
     @staticmethod
     def task_key(task):
         return tuple(task.get(field) for field in ("kind", "source", "platform", "directory", "catalog", "output",
-                                                    "target", "ref", "extract", "shallow", "submodules", "lfs"))
+                                                    "target", "ref", "extract", "shallow", "submodules", "lfs")) + (
+            (task.get("catalog_asset") or {}).get("url"),)
 
     def enqueue(self, tasks, *, priority=False):
         existing = {self.task_key(task): task for task in self.tasks if task["state"] != "done"}
@@ -851,6 +1078,40 @@ class App:
         except (OSError, ValueError) as exc:
             messagebox.showerror(tr("无法加入下载队列"), str(exc))
 
+    def converter_download(self, url, route):
+        address = urlsplit(url)
+        # Keep signed URLs intact and never send their query to a mirror.
+        parts = address.path.strip("/").split("/")
+        resource = parts[2:]
+        release_asset = (
+            len(resource) >= 4 and resource[:2] == ["releases", "download"]
+            or len(resource) == 4 and resource[:3] == ["releases", "latest", "download"]
+        )
+        is_file = (
+            address.hostname in {"codeload.github.com", "raw.githubusercontent.com",
+                                 "objects.githubusercontent.com", "release-assets.githubusercontent.com"}
+            or address.hostname == "github.com"
+            and (release_asset or len(resource) >= 2 and resource[0] in ("archive", "raw"))
+        )
+        if is_file:
+            title = address.path.rsplit("/", 1)[-1] or url
+            self.enqueue([self.make_task(title, "direct", url, route=route,
+                                         release_asset=release_asset)])
+            return tr("已加入下载队列")
+
+        if self.resolver_busy:
+            raise ValueError(tr("正在读取其他仓库的发布附件，请稍后再试。"))
+        repository_url = address._replace(query="", fragment="").geturl()
+        parsed = parse_repository(repository_url)
+        if parsed["kind"] == "source":
+            raise ValueError(tr("请使用仓库首页、发布页或附件直链。"))
+        self.pending_releases = [
+            self.make_task(parsed["repo"], "release", repository_url, ref=parsed["ref"],
+                           route=route, target=None, require_asset_choice=True)
+        ]
+        self.next_release()
+        return tr("正在读取 {title} 的发布附件…").format(title=parsed["repo"])
+
     def extract_sources(self):
         links = extract_links(self.source.get("1.0", "end-1c"))
         if not links:
@@ -884,7 +1145,7 @@ class App:
                 self.enqueue([dict(task, kind="source")])
             self.next_release()
             return
-        if len(assets) == 1:
+        if len(assets) == 1 and not task.get("require_asset_choice"):
             self.enqueue_assets(task, assets)
             self.next_release()
             return
@@ -912,6 +1173,7 @@ class App:
         dialog.protocol("WM_DELETE_WINDOW", close_dialog)
         ttk.Button(dialog, text=tr("加入下载队列"), command=confirm).pack(pady=10)
         listing.bind("<Return>", lambda _: confirm())
+        listing.bind("<Double-1>", lambda _: confirm())
 
     def enqueue_assets(self, task, assets):
         try:
@@ -939,6 +1201,64 @@ class App:
         selected = self.selected_tasks()
         task = selected[0] if selected else {}
         self.detail.set(task.get("result") or task.get("target") or task.get("output", ""))
+
+    def task_diagnostics(self, task):
+        dialog = tk.Toplevel(self.window)
+        dialog.title(tr("任务诊断"))
+        panel = ttk.Frame(dialog, padding=12)
+        panel.pack(fill="both", expand=True)
+        body = tk.Text(panel, width=72, height=14, wrap="word")
+        body.pack(fill="both", expand=True)
+        detail = {
+            "state": task["state"],
+            "phase": task.get("transfer_phase"),
+            "downloaded_bytes": task.get("downloaded_bytes"),
+            "total_bytes": task.get("total_bytes"),
+            "speed_mib_s": task.get("speed_mib_s"),
+            "attempts": task.get("transfer_attempts", []),
+            "error": task.get("transfer_error"),
+        }
+        export = json.dumps(detail, ensure_ascii=False, indent=2)
+        reasons = {"http": tr("HTTP 错误"), "timeout": tr("连接或读取超时"), "tls": tr("TLS 验证失败"),
+                   "dns": tr("域名解析失败"), "connection": tr("连接中断"), "validation": tr("响应或文件校验失败"),
+                   "storage": tr("本地文件操作失败"), "other": tr("其他错误")}
+
+        def error_text(error):
+            result = reasons.get(error.get("reason"), "")
+            if error.get("http_status"):
+                result += f" {error['http_status']}"
+            if error.get("retry_after"):
+                result += " · " + tr("重试等待 {value}").format(value=error["retry_after"])
+            return result
+
+        summary = [tr(STATES.get(task["state"], task["state"]))]
+        for attempt in detail["attempts"]:
+            line = attempt["route"]
+            if attempt.get("resumed_bytes"):
+                line += " · " + tr("已复用 {bytes:,} 字节").format(bytes=attempt["resumed_bytes"])
+            if attempt.get("error"):
+                line += " · " + error_text(attempt["error"])
+            summary.append(line)
+        if detail["error"]:
+            summary.append(error_text(detail["error"]))
+        if detail["total_bytes"] and detail["downloaded_bytes"] is not None:
+            summary.append(f'{detail["downloaded_bytes"]:,} / {detail["total_bytes"]:,} B')
+        body.insert("1.0", "\n".join(summary))
+        body.configure(state="disabled")
+
+        def copy():
+            self.window.clipboard_clear()
+            self.window.clipboard_append(export)
+
+        def retry():
+            self.resume_rows([task])
+            dialog.destroy()
+
+        actions = ttk.Frame(panel)
+        actions.pack(fill="x", pady=(8, 0))
+        ttk.Button(actions, text=tr("复制诊断"), command=copy).pack(side="left")
+        ttk.Button(actions, text=tr("继续 / 重试"), command=retry,
+                   state="normal" if task["state"] in ("paused", "failed") else "disabled").pack(side="right")
 
     def copy_path(self):
         selected = self.selected_tasks()
@@ -1004,8 +1324,10 @@ class App:
         clear_button.pack(anchor="e", padx=8, pady=(0, 8))
 
     def pause_tasks(self):
-        selected = self.selected_tasks() or self.tasks
-        for task in selected:
+        self.pause_rows(self.selected_tasks() or self.tasks)
+
+    def pause_rows(self, rows):
+        for task in rows:
             if task["state"] == "waiting":
                 task.update(state="paused", message=tr("已暂停"))
                 self.update_task(task)
@@ -1181,11 +1503,13 @@ class App:
             stream = QueueStream(report)
             with redirect_stdout(stream), redirect_stderr(stream):
                 result = execute(task, PROFILE, report, self.stop.is_set,
-                                 lambda url: self.events.put(("resolved", task, url)), reserve)
+                                 lambda url: self.events.put(("resolved", task, url)), reserve,
+                                 lambda *status: self.events.put(("transfer-status", task, status)))
             self.events.put(("finished", task, ("done", str(result or ""))))
         except DownloadPaused as exc:
             self.events.put(("finished", task, ("paused", str(exc))))
         except Exception as exc:
+            self.events.put(("transfer-status", task, ("error", failure_details(exc))))
             self.events.put(("finished", task, ("failed", str(exc))))
 
     def check_program_update(self, automatic=False):
@@ -1211,6 +1535,7 @@ class App:
             self.program_update_busy = False
             if isinstance(value, Exception):
                 if not quiet:
+                    self.program_update_status.set(tr("程序更新失败"))
                     messagebox.showerror(title, str(value), parent=self.window)
             else:
                 callback(value)
@@ -1218,20 +1543,44 @@ class App:
         def ready(folder):
             self.pending_program_update = (folder, executable)
             self.cancel_shutdown()
+            self.program_update_status.set(tr("更新已校验，等待空闲后重启…"))
             if not self.program_update_idle():
                 messagebox.showinfo(title, tr("更新已校验，将在下载队列空闲后安装。"), parent=self.window)
 
         def offer(result):
+            self.program_update_status.set("")
             if result is None:
                 if not automatic:
                     messagebox.showinfo(title, tr("当前已是最新程序版本。"), parent=self.window)
                 return
-            tag, notes = result
+            tag, notes, digest = result
             prompt = tr("发现新版 {version}，下载并更新？").format(version=tag)
             if messagebox.askyesno(title, f"{prompt}\n\n{notes}", default="no", parent=self.window):
                 self.program_update_busy = True
-                work(lambda: program_update.prepare(tag, executable), ready)
+                self.program_update_status.set(tr("正在准备下载新版…"))
+                work(lambda: program_update.prepare(tag, executable, digest, on_status=report), ready)
 
+        route = ""
+
+        def report(stage, *args):
+            nonlocal route
+            if stage == "route":
+                route = args[0]
+                status = tr("正在连接 · {route}").format(route=route)
+            elif stage == "progress":
+                done, total, speed = args
+                amount = f"{done / 1048576:.2f} MiB"
+                if total:
+                    amount += f" / {total / 1048576:.2f} MiB ({done / total:.0%})"
+                status = f"{route} · {amount} · {speed:.2f} MiB/s"
+            elif stage == "verify":
+                status = tr("正在校验新版 SHA-256…")
+            else:
+                status = tr("正在测速选择下载线路…")
+            self.events.put(("library", self.program_update_status.set, status))
+
+        if not automatic:
+            self.program_update_status.set(tr("正在检查程序更新…"))
         work(program_update.check, offer, quiet=automatic)
 
     def program_update_idle(self):
@@ -1246,8 +1595,11 @@ class App:
         try:
             self.save()
             self.save_settings()
+            self.program_update_status.set(tr("正在替换程序并重启…"))
+            self.window.update_idletasks()
             program_update.launch(folder, executable)
         except OSError as exc:
+            self.program_update_status.set(tr("程序更新失败"))
             messagebox.showerror(tr("检查程序更新"), str(exc), parent=self.window)
             return False
         self.window.destroy()
@@ -1297,6 +1649,15 @@ class App:
                 event, task, value = self.events.get_nowait()
             except Empty:
                 break
+            if event == "mcp":
+                if task.set_running_or_notify_cancel():
+                    try:
+                        if self.closing:
+                            raise RuntimeError("GH Release Fetch is closing.")
+                        task.set_result(self.mcp.on_gui(*value))
+                    except Exception as exc:
+                        task.set_exception(exc)
+                continue
             if event == "assets":
                 if not self.closing:
                     self.choose_assets(task, value)
@@ -1353,6 +1714,24 @@ class App:
             if event == "resolved":
                 task["resolved_commit" if task["kind"] == "git" else "resolved_url"] = value
                 continue
+            if event == "transfer-status":
+                stage, *details = value
+                if stage == "route":
+                    task.update(transfer_route=details[0], downloaded_bytes=None, total_bytes=None, speed_mib_s=None)
+                    attempts = task.setdefault("transfer_attempts", [])
+                    attempts.append({"route": details[0]})
+                    del attempts[:-32]
+                elif stage == "progress":
+                    task["downloaded_bytes"], task["total_bytes"], task["speed_mib_s"] = details
+                elif stage in ("resume", "route-error") and task.get("transfer_attempts"):
+                    key = "resumed_bytes" if stage == "resume" else "error"
+                    task["transfer_attempts"][-1][key] = details[0]
+                elif stage == "error":
+                    attempts = task.get("transfer_attempts", [])
+                    task["transfer_error"] = (attempts[-1].get("error", details[0])
+                                              if attempts and details[0]["reason"] == "other" else details[0])
+                task["transfer_phase"] = stage
+                continue
             if event == "progress":
                 task["message"] = value
                 if not value.startswith("下载进度"):
@@ -1362,6 +1741,8 @@ class App:
                 task.update(state=state, message=message or tr("已打开官方页面"))
                 if state == "done" and message:
                     task["result"] = message
+                    if task.get("total_bytes"):
+                        task["downloaded_bytes"] = task["total_bytes"]
                     self.library.record(task)
                 self.write_log(task, f"{STATES[state]} · {task['message']}")
                 self.active = None
@@ -1375,27 +1756,31 @@ class App:
                 self.save()
             self.update_task(task)
         self.show_queue_detail()
-        if self.closing and self.active is None:
+        cleaning = self.disk_cleanup is not None and self.disk_cleanup.busy
+        if self.closing and self.active is None and not cleaning:
             self.window.destroy()
             return
-        if not self.closing and self.active is None:
+        if not self.closing and self.active is None and not cleaning:
             self.active = next((task for task in self.tasks if task["state"] == "waiting"), None)
             if self.active:
+                self.active.pop("transfer_error", None)
                 self.active.update(state="active", message=tr("正在解析下载地址…"))
                 self.write_log(self.active, tr("开始任务"))
                 self.update_task(self.active)
                 self.save()
                 self.stop.clear()
                 Thread(target=self.worker, args=(self.active,), daemon=True).start()
-        if self.install_pending_program_update():
-            return
-        self.check_shutdown()
+        if not cleaning:
+            if self.install_pending_program_update():
+                return
+            self.check_shutdown()
         self.window.after(80, self.poll)
 
     def close(self):
         if self.closing:
             return
         self.closing = True
+        self.mcp.stop()
         self.cancel_shutdown()
         self.pause_tasks_on_close()
         try:
@@ -1472,7 +1857,7 @@ def run_window(window):
 
 if __name__ == "__main__":
     mode = sys.argv[1] if len(sys.argv) > 1 else ""
-    if mode in ("--gui-updater", "--gui-lookup"):
+    if mode in ("--gui-updater", "--gui-lookup", "--mcp-stdio"):
         import io
 
 
@@ -1489,6 +1874,9 @@ if __name__ == "__main__":
                 inherited.reconfigure(encoding="utf-8")
                 continue
             if getattr(sys, name) is None:
+                if os.name != "nt":
+                    setattr(sys, name, io.StringIO())
+                    continue
                 try:
                     import ctypes
                     import msvcrt
@@ -1505,6 +1893,10 @@ if __name__ == "__main__":
                     stream = io.StringIO()
                 setattr(sys, name, stream)
         sys.argv.pop(1)
+        if mode == "--mcp-stdio":
+            from tools.mcp_pipe import run_stdio
+
+            sys.exit(run_stdio(PROFILE, sys.stdin, sys.stdout))
         if mode == "--gui-updater":
             from auto_update import main as updater
             sys.exit(updater(resumable=True))

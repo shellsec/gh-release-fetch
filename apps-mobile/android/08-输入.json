@@ -191,5 +191,30 @@
     "process_name": "",
     "kill_before_install": false,
     "run_installer": false
+  },
+  {
+    "id": "blurt",
+    "简介": "Blurt / 口喷鸡（远程键盘、语音输入，Android 8+）",
+    "分类": "输入",
+    "repo_path": "AGIHunt/blurt",
+    "enabled": false,
+    "run_installer": false,
+    "prefer_api_assets": true,
+    "version_tag_as_on_github": true,
+    "use_download_filename": true,
+    "installer_extensions": [
+      ".apk"
+    ],
+    "installer_markers": [
+      "Blurt-",
+      "-android.apk"
+    ],
+    "installer_markers_match_all": true,
+    "releases_url": "https://github.com/AGIHunt/blurt/releases",
+    "aliases": [
+      "Blurt",
+      "口喷鸡",
+      "语音输入"
+    ]
   }
 ]

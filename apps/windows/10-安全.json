@@ -1403,7 +1403,7 @@
       "HEU_KMS_Activator_v{ver}.rar"
     ],
     "save_name": "HEU_KMS_Activator_v{ver}.rar",
-    "releases_url": "https://bgithub.xyz/zbezj/HEU_KMS_Activator/releases",
+    "releases_url": "https://github.com/zbezj/HEU_KMS_Activator/releases/latest",
     "repo_path": "zbezj/HEU_KMS_Activator"
   },
   {
@@ -1436,8 +1436,10 @@
       ".zip",
       ".7z"
     ],
-    "releases_url": "https://bgithub.xyz/massgravel/Microsoft-Activation-Scripts/releases",
-    "repo_path": "massgravel/Microsoft-Activation-Scripts"
+    "releases_url": "https://github.com/massgravel/Microsoft-Activation-Scripts/releases/latest",
+    "repo_path": "massgravel/Microsoft-Activation-Scripts",
+    "open_page_only": true,
+    "open_page_url": "https://github.com/massgravel/Microsoft-Activation-Scripts/releases/latest"
   },
   {
     "id": "inject_lib",
@@ -1500,5 +1502,175 @@
     ],
     "releases_url": "https://bgithub.xyz/shellsec/RDS_Grace_Period_Reset/releases",
     "repo_path": "shellsec/RDS_Grace_Period_Reset"
+  },
+  {
+    "id": "trafficeye",
+    "简介": "TrafficEye（网络流量与 Web 攻击检测 · Python 工具包）",
+    "分类": "安全",
+    "enabled": false,
+    "aliases": [
+      "TrafficEye",
+      "流量分析",
+      "蓝队"
+    ],
+    "repo_path": "CuriousLearnerDev/TrafficEye",
+    "releases_url": "https://github.com/CuriousLearnerDev/TrafficEye/releases/latest",
+    "prefer_api_assets": true,
+    "version_tag_as_on_github": true,
+    "installer_extensions": [
+      ".zip"
+    ],
+    "installer_filename_regex": "^TrafficEye_\\d+(?:\\.\\d+)+\\.zip$",
+    "use_download_filename": true,
+    "windows_installer": false,
+    "run_installer": false,
+    "使用说明": "解压后按上游 README 配置 Python 3.10+ 和依赖。Linux 的额外配置见 README。"
+  },
+  {
+    "id": "sherlock",
+    "简介": "Sherlock（按用户名查询公开账号的 Python CLI）",
+    "分类": "安全",
+    "enabled": false,
+    "repo_path": "sherlock-project/sherlock",
+    "run_installer": false,
+    "子分类": "公开信息检索",
+    "open_page_only": true,
+    "open_page_url": "https://github.com/sherlock-project/sherlock#readme"
+  },
+  {
+    "id": "defense-semgrep",
+    "简介": "Semgrep（代码安全）",
+    "分类": "安全",
+    "子分类": "代码安全",
+    "enabled": false,
+    "repo_path": "semgrep/semgrep",
+    "releases_url": "https://github.com/semgrep/semgrep",
+    "open_page_only": true,
+    "open_page_url": "https://github.com/semgrep/semgrep",
+    "run_installer": false,
+    "aliases": [
+      "Semgrep",
+      "代码安全",
+      "防御自动化"
+    ]
+  },
+  {
+    "id": "defense-codeql",
+    "简介": "CodeQL（代码安全）",
+    "分类": "安全",
+    "子分类": "代码安全",
+    "enabled": false,
+    "repo_path": "github/codeql",
+    "releases_url": "https://github.com/github/codeql",
+    "open_page_only": true,
+    "open_page_url": "https://github.com/github/codeql",
+    "run_installer": false,
+    "aliases": [
+      "CodeQL",
+      "代码安全",
+      "防御自动化"
+    ]
+  },
+  {
+    "id": "defense-bandit",
+    "简介": "Bandit（代码安全）",
+    "分类": "安全",
+    "子分类": "代码安全",
+    "enabled": false,
+    "repo_path": "PyCQA/bandit",
+    "releases_url": "https://github.com/PyCQA/bandit",
+    "open_page_only": true,
+    "open_page_url": "https://github.com/PyCQA/bandit",
+    "run_installer": false,
+    "aliases": [
+      "Bandit",
+      "代码安全",
+      "防御自动化"
+    ]
+  },
+  {
+    "id": "defense-gosec",
+    "简介": "Gosec（代码安全）",
+    "分类": "安全",
+    "子分类": "代码安全",
+    "enabled": false,
+    "repo_path": "securego/gosec",
+    "releases_url": "https://github.com/securego/gosec",
+    "open_page_only": true,
+    "open_page_url": "https://github.com/securego/gosec",
+    "run_installer": false,
+    "aliases": [
+      "Gosec",
+      "代码安全",
+      "防御自动化"
+    ]
+  },
+  {
+    "id": "defense-osv-scanner",
+    "简介": "OSV-Scanner（依赖与容器漏洞）",
+    "分类": "安全",
+    "子分类": "依赖与容器漏洞",
+    "enabled": false,
+    "repo_path": "google/osv-scanner",
+    "releases_url": "https://github.com/google/osv-scanner",
+    "open_page_only": true,
+    "open_page_url": "https://github.com/google/osv-scanner",
+    "run_installer": false,
+    "aliases": [
+      "OSV-Scanner",
+      "依赖与容器漏洞",
+      "防御自动化"
+    ]
+  },
+  {
+    "id": "defense-cyclonedx-cli",
+    "简介": "CycloneDX CLI（软件供应链）",
+    "分类": "安全",
+    "子分类": "软件供应链",
+    "enabled": false,
+    "repo_path": "CycloneDX/cyclonedx-cli",
+    "releases_url": "https://github.com/CycloneDX/cyclonedx-cli",
+    "open_page_only": true,
+    "open_page_url": "https://github.com/CycloneDX/cyclonedx-cli",
+    "run_installer": false,
+    "aliases": [
+      "CycloneDX CLI",
+      "软件供应链",
+      "防御自动化"
+    ]
+  },
+  {
+    "id": "defense-detect-secrets",
+    "简介": "detect-secrets（凭据泄露检测）",
+    "分类": "安全",
+    "子分类": "凭据泄露检测",
+    "enabled": false,
+    "repo_path": "Yelp/detect-secrets",
+    "releases_url": "https://github.com/Yelp/detect-secrets",
+    "open_page_only": true,
+    "open_page_url": "https://github.com/Yelp/detect-secrets",
+    "run_installer": false,
+    "aliases": [
+      "detect-secrets",
+      "凭据泄露检测",
+      "防御自动化"
+    ]
+  },
+  {
+    "id": "aig-skill-scan",
+    "简介": "AI-Infra-Guard · Skill Scan（本地 Agent Skill 静态检查）",
+    "分类": "安全",
+    "子分类": "AI 安全",
+    "enabled": false,
+    "releases_url": "https://github.com/Tencent/AI-Infra-Guard#skill-scan",
+    "open_page_url": "https://github.com/Tencent/AI-Infra-Guard#skill-scan",
+    "open_page_only": true,
+    "run_installer": false,
+    "aliases": [
+      "aig-skill-scan",
+      "AI-Infra-Guard",
+      "Skill 安全扫描",
+      "腾讯朱雀"
+    ]
   }
 ]

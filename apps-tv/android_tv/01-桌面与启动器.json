@@ -138,5 +138,75 @@
     "download_url_templates": [
       "https://github.com/CVasilakis/luncher/releases/download/{ver}/luncher-{ver}.apk"
     ]
+  },
+  {
+    "id": "gentv",
+    "简介": "GenTV",
+    "分类": "桌面与启动器",
+    "enabled": false,
+    "repo_path": "Elaine-Lynn/GenTV",
+    "releases_url": "https://github.com/Elaine-Lynn/GenTV/releases/latest",
+    "prefer_api_assets": true,
+    "version_tag_as_on_github": true,
+    "installer_extensions": [
+      ".apk"
+    ],
+    "installer_filename_regex": "^gentv\\-tv\\-\\d+(?:\\.\\d+)+\\.apk$",
+    "use_download_filename": true,
+    "windows_installer": false,
+    "run_installer": false
+  },
+  {
+    "id": "tigris",
+    "简介": "Tigris",
+    "分类": "桌面与启动器",
+    "enabled": false,
+    "repo_path": "lesnolie/Tigris",
+    "releases_url": "https://github.com/lesnolie/Tigris/releases/latest",
+    "prefer_api_assets": true,
+    "version_tag_as_on_github": true,
+    "installer_extensions": [
+      ".apk"
+    ],
+    "installer_filename_regex": "^Tigris\\-v\\d+(?:\\.\\d+)+\\.apk$",
+    "use_download_filename": true,
+    "windows_installer": false,
+    "run_installer": false
+  },
+  {
+    "id": "couch-tv",
+    "简介": "Couch TV（Android TV 启动器）",
+    "分类": "桌面与启动器",
+    "enabled": false,
+    "aliases": [],
+    "run_installer": false,
+    "windows_installer": false,
+    "repo_path": "Seagey/couch-tv",
+    "releases_url": "https://github.com/Seagey/couch-tv/releases/latest",
+    "prefer_api_assets": true,
+    "version_tag_as_on_github": true,
+    "installer_filename_regex": "couch-tv-home\\.apk",
+    "use_download_filename": true,
+    "installer_extensions": [
+      ".apk"
+    ]
+  },
+  {
+    "id": "halo-tv",
+    "简介": "HaloTV（Android TV 启动器）",
+    "分类": "桌面与启动器",
+    "enabled": false,
+    "aliases": [],
+    "run_installer": false,
+    "windows_installer": false,
+    "repo_path": "Null9797/halo-tv",
+    "releases_url": "https://github.com/Null9797/halo-tv/releases/latest",
+    "prefer_api_assets": true,
+    "version_tag_as_on_github": true,
+    "installer_filename_regex": "HaloTV-[\\d.]+-standard\\.apk",
+    "use_download_filename": true,
+    "installer_extensions": [
+      ".apk"
+    ]
   }
 ]

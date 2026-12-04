@@ -929,5 +929,25 @@
       "发布标签": "v1.12.0",
       "发布日期": "2026-11-11"
     }
+  },
+  {
+    "id": "piko",
+    "简介": "Piko（第三方 PikPak 网盘客户端，支持云端文件管理与播放，Apple Silicon，实验性）",
+    "分类": "下载",
+    "子分类": "网盘客户端",
+    "enabled": false,
+    "run_installer": false,
+    "repo_path": "NihilDigit/piko",
+    "aliases": [
+      "PikPak",
+      "网盘客户端"
+    ],
+    "releases_url": "https://github.com/NihilDigit/piko/releases",
+    "prefer_api_assets": true,
+    "use_download_filename": true,
+    "installer_extensions": [
+      ".dmg"
+    ],
+    "installer_filename_regex": "^piko\\-macos\\-arm64\\-\\d+(?:\\.\\d+)+\\.dmg$"
   }
 ]

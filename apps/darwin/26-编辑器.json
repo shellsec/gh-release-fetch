@@ -961,5 +961,60 @@
     ],
     "releases_url": "https://bgithub.xyz/1lck/Lithe-IDEA/releases",
     "repo_path": "1lck/Lithe-IDEA"
+  },
+  {
+    "id": "stably-orca",
+    "简介": "Orca（多 Agent 编程工作台）",
+    "分类": "编辑器",
+    "子分类": "AI 编程",
+    "repo_path": "stablyai/orca",
+    "aliases": [
+      "orca",
+      "AI 编程"
+    ],
+    "run_installer": false,
+    "releases_url": "https://github.com/stablyai/orca/releases",
+    "prefer_api_assets": true,
+    "use_download_filename": true,
+    "installer_extensions": [
+      ".dmg"
+    ],
+    "installer_filename_regex": "^orca\\-macos\\-arm64\\.dmg$"
+  },
+  {
+    "id": "openidea-intel",
+    "简介": "OpenIDEA（Rust 开发的多语言 IDE，intel dmg）",
+    "分类": "编辑器",
+    "repo_path": "l0ng-ai/openidea",
+    "releases_url": "https://github.com/l0ng-ai/openidea/releases",
+    "enabled": false,
+    "run_installer": false,
+    "prefer_api_assets": true,
+    "version_tag_as_on_github": true,
+    "use_download_filename": true,
+    "installer_filename_regex": "OpenIDEA_\\d+(?:\\.\\d+)+_x64\\.dmg",
+    "aliases": [
+      "OpenIDEA",
+      "OpenIdea",
+      "Rust IDE"
+    ]
+  },
+  {
+    "id": "openidea-apple-silicon",
+    "简介": "OpenIDEA（Rust 开发的多语言 IDE，apple-silicon dmg）",
+    "分类": "编辑器",
+    "repo_path": "l0ng-ai/openidea",
+    "releases_url": "https://github.com/l0ng-ai/openidea/releases",
+    "enabled": false,
+    "run_installer": false,
+    "prefer_api_assets": true,
+    "version_tag_as_on_github": true,
+    "use_download_filename": true,
+    "installer_filename_regex": "OpenIDEA_\\d+(?:\\.\\d+)+_aarch64\\.dmg",
+    "aliases": [
+      "OpenIDEA",
+      "OpenIdea",
+      "Rust IDE"
+    ]
   }
 ]

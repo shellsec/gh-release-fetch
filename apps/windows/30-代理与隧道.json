@@ -592,5 +592,22 @@
     ],
     "releases_url": "https://bgithub.xyz/GUI-for-Cores/GUI.for.Clash/releases",
     "repo_path": "GUI-for-Cores/GUI.for.Clash"
+  },
+  {
+    "id": "agent-deploy-memory-muse",
+    "简介": "Agent Deploy Memory（Muse 版 · 代理节点部署参考文档）",
+    "分类": "代理与隧道",
+    "子分类": "部署文档",
+    "enabled": false,
+    "repo_path": "free-dam-man/agent-deploy-memory-muse",
+    "open_page_only": true,
+    "open_page_url": "https://github.com/free-dam-man/agent-deploy-memory-muse",
+    "run_installer": false,
+    "aliases": [
+      "Agent Deploy Memory",
+      "Muse",
+      "代理部署文档",
+      "代理节点"
+    ]
   }
 ]

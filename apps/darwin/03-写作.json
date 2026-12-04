@@ -611,5 +611,38 @@
       "VicDiary",
       "vic-diary"
     ]
+  },
+  {
+    "id": "luobo-gzh-design",
+    "简介": "萝卜公众号排版（Markdown 实时预览、公众号复制、长图导出）",
+    "分类": "写作",
+    "enabled": false,
+    "repo_path": "zhouwei713/luobo-gzh-design",
+    "run_installer": false,
+    "open_page_only": true,
+    "open_page_url": "https://gzh.chatgptdaily.com.cn/",
+    "aliases": [
+      "萝卜排版",
+      "微信公众号",
+      "Markdown"
+    ]
+  },
+  {
+    "id": "typewords",
+    "简介": "TypeWords（英语打字练习与背单词）",
+    "分类": "写作",
+    "子分类": "语言学习",
+    "enabled": false,
+    "open_page_only": true,
+    "open_page_url": "https://typewords.cc/",
+    "run_installer": false,
+    "aliases": [
+      "TypeWords",
+      "英语打字",
+      "背单词",
+      "英语学习",
+      "打字练习"
+    ],
+    "repo_path": "zyronon/TypeWords"
   }
 ]

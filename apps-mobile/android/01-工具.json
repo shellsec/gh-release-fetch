@@ -367,5 +367,21 @@
       "状态": "release",
       "发布日期": "2026-11-01"
     }
+  },
+  {
+    "id": "sdmaid-se",
+    "简介": "SD Maid SE（Android 存储分析、应用残留清理和重复文件查找）",
+    "分类": "工具",
+    "子分类": "系统清理",
+    "enabled": false,
+    "open_page_only": true,
+    "open_page_url": "https://github.com/d4rken-org/sdmaid-se/releases",
+    "run_installer": false,
+    "aliases": [
+      "SD Maid 2",
+      "存储清理",
+      "残留文件"
+    ],
+    "repo_path": "d4rken-org/sdmaid-se"
   }
 ]

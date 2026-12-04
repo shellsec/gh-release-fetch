@@ -726,5 +726,217 @@
     "aliases": [
       "Kensaku"
     ]
+  },
+  {
+    "id": "filee-x64",
+    "简介": "Filee（文件转换 · Linux x64）",
+    "分类": "工具",
+    "enabled": false,
+    "run_installer": false,
+    "repo_path": "KnifeLemon/Filee",
+    "releases_url": "https://github.com/KnifeLemon/Filee/releases/latest",
+    "prefer_api_assets": true,
+    "version_tag_as_on_github": true,
+    "installer_extensions": [
+      ".tar.gz"
+    ],
+    "installer_filename_regex": "^Filee\\-\\d+(?:\\.\\d+)+\\-linux\\-x64\\.tar\\.gz$",
+    "use_download_filename": true,
+    "windows_installer": false
+  },
+  {
+    "id": "filee-arm64",
+    "简介": "Filee（文件转换 · Linux ARM64）",
+    "分类": "工具",
+    "enabled": false,
+    "run_installer": false,
+    "repo_path": "KnifeLemon/Filee",
+    "releases_url": "https://github.com/KnifeLemon/Filee/releases/latest",
+    "prefer_api_assets": true,
+    "version_tag_as_on_github": true,
+    "installer_extensions": [
+      ".tar.gz"
+    ],
+    "installer_filename_regex": "^Filee\\-\\d+(?:\\.\\d+)+\\-linux\\-arm64\\.tar\\.gz$",
+    "use_download_filename": true,
+    "windows_installer": false
+  },
+  {
+    "id": "ouch-x64",
+    "简介": "Ouch（压缩与解压命令行工具 · Rust） · x64",
+    "分类": "工具",
+    "enabled": false,
+    "run_installer": false,
+    "windows_installer": false,
+    "repo_path": "ouch-org/ouch",
+    "releases_url": "https://github.com/ouch-org/ouch/releases/latest",
+    "prefer_api_assets": true,
+    "version_tag_as_on_github": true,
+    "installer_extensions": [
+      ".tar.gz"
+    ],
+    "installer_filename_regex": "^ouch\\-x86_64\\-unknown\\-linux\\-gnu\\.tar\\.gz$",
+    "use_download_filename": true,
+    "aliases": [
+      "ouch",
+      "Rust",
+      "ouch"
+    ],
+    "_核查": {
+      "日期": "2026-11-18",
+      "来源": "https://github.com/ouch-org/ouch/releases/tag/0.8.3",
+      "发布标签": "0.8.3",
+      "发布日期": "2026-09-13",
+      "附件": "ouch-x86_64-unknown-linux-gnu.tar.gz"
+    },
+    "使用说明": "命令行工具，解压后在终端使用，具体参数见上游文档。"
+  },
+  {
+    "id": "ouch-arm64",
+    "简介": "Ouch（压缩与解压命令行工具 · Rust） · arm64",
+    "分类": "工具",
+    "enabled": false,
+    "run_installer": false,
+    "windows_installer": false,
+    "repo_path": "ouch-org/ouch",
+    "releases_url": "https://github.com/ouch-org/ouch/releases/latest",
+    "prefer_api_assets": true,
+    "version_tag_as_on_github": true,
+    "installer_extensions": [
+      ".tar.gz"
+    ],
+    "installer_filename_regex": "^ouch\\-aarch64\\-unknown\\-linux\\-gnu\\.tar\\.gz$",
+    "use_download_filename": true,
+    "aliases": [
+      "ouch",
+      "Rust",
+      "ouch"
+    ],
+    "_核查": {
+      "日期": "2026-11-18",
+      "来源": "https://github.com/ouch-org/ouch/releases/tag/0.8.3",
+      "发布标签": "0.8.3",
+      "发布日期": "2026-09-13",
+      "附件": "ouch-aarch64-unknown-linux-gnu.tar.gz"
+    },
+    "使用说明": "命令行工具，解压后在终端使用，具体参数见上游文档。"
+  },
+  {
+    "id": "keel-x64",
+    "简介": "Keel（图形文件管理器 · Rust） · x64",
+    "分类": "工具",
+    "enabled": false,
+    "run_installer": false,
+    "windows_installer": false,
+    "repo_path": "Runitupshawty/keel",
+    "releases_url": "https://github.com/Runitupshawty/keel/releases/latest",
+    "prefer_api_assets": true,
+    "version_tag_as_on_github": true,
+    "installer_extensions": [
+      ".tar.gz"
+    ],
+    "installer_filename_regex": "^keel\\-v\\d+(?:\\.\\d+)+\\-linux\\-x64\\.tar\\.gz$",
+    "use_download_filename": true,
+    "aliases": [
+      "keel",
+      "Rust",
+      "keel"
+    ],
+    "_核查": {
+      "日期": "2026-11-18",
+      "来源": "https://github.com/Runitupshawty/keel/releases/tag/v0.22.1",
+      "发布标签": "v0.22.1",
+      "发布日期": "2026-10-12",
+      "附件": "keel-v0.22.1-linux-x64.tar.gz"
+    }
+  },
+  {
+    "id": "anytxt-searcher",
+    "简介": "AnyTXT Searcher（本地文件全文搜索，官网提供 OCR 版本）",
+    "分类": "工具",
+    "子分类": "文件搜索",
+    "enabled": false,
+    "run_installer": false,
+    "open_page_only": true,
+    "open_page_url": "https://anytxt.net/download/",
+    "aliases": [
+      "AnyTXT",
+      "全文搜索",
+      "OCR 搜索"
+    ]
+  },
+  {
+    "id": "winehq",
+    "简介": "Wine（在 Linux 或 macOS 运行 Windows 应用的兼容层）",
+    "分类": "工具",
+    "子分类": "Windows 应用兼容",
+    "enabled": false,
+    "run_installer": false,
+    "open_page_only": true,
+    "open_page_url": "https://www.winehq.org/?page=download",
+    "aliases": [
+      "Wine",
+      "WineHQ",
+      "Windows 兼容层"
+    ]
+  },
+  {
+    "id": "expanded-ardia",
+    "简介": "Ardia（Chromium 浏览器，带侧栏标签页）",
+    "分类": "浏览器",
+    "enabled": false,
+    "aliases": [],
+    "run_installer": false,
+    "windows_installer": false,
+    "repo_path": "ardia-browser/ardia",
+    "releases_url": "https://github.com/ardia-browser/ardia/releases/latest",
+    "prefer_api_assets": true,
+    "version_tag_as_on_github": true,
+    "installer_filename_regex": "(?i)Ardia-[\\d.]+-linux-x64\\.AppImage",
+    "use_download_filename": true,
+    "installer_extensions": [
+      ".AppImage"
+    ]
+  },
+  {
+    "id": "pake",
+    "简介": "Pake（把网站打包成轻量桌面应用；官方 CLI 使用说明）",
+    "分类": "工具",
+    "enabled": false,
+    "repo_path": "tw93/Pake",
+    "open_page_only": true,
+    "open_page_url": "https://github.com/tw93/Pake",
+    "releases_url": "https://github.com/tw93/Pake",
+    "run_installer": false,
+    "aliases": [
+      "Pake",
+      "网页转桌面",
+      "网站打包",
+      "Web App",
+      "网页转应用"
+    ]
+  },
+  {
+    "id": "pake-twitter",
+    "简介": "X / Twitter 桌面版（由 Pake 打包）",
+    "分类": "工具",
+    "enabled": false,
+    "repo_path": "tw93/Pake",
+    "releases_url": "https://github.com/tw93/Pake/releases/latest",
+    "run_installer": false,
+    "prefer_api_assets": true,
+    "version_tag_as_on_github": true,
+    "installer_extensions": [
+      ".AppImage",
+      ".deb"
+    ],
+    "installer_filename_regex": "(?:Twitter_x86_64\\.AppImage|Twitter_x86_64\\.deb)",
+    "use_download_filename": true,
+    "aliases": [
+      "X 桌面版",
+      "Twitter 桌面版",
+      "推特客户端",
+      "Pake Twitter"
+    ]
   }
 ]

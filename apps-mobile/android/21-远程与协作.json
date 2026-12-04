@@ -309,5 +309,58 @@
       "发布标签": "v12.4.12",
       "发布日期": "2026-11-12"
     }
+  },
+  {
+    "id": "netease-uu-remote",
+    "简介": "网易 UU 远程（官方 · Android）",
+    "分类": "远程与协作",
+    "enabled": false,
+    "run_installer": false,
+    "aliases": [
+      "UU远程",
+      "UU 远程",
+      "UU Remote"
+    ],
+    "open_page_only": true,
+    "open_page_url": "https://uuyc.163.com/download/",
+    "releases_url": "https://uuyc.163.com/download/"
+  },
+  {
+    "id": "crossdesk",
+    "简介": "CrossDesk（跨平台远程桌面与设备协作）",
+    "分类": "远程与协作",
+    "子分类": "远程桌面",
+    "repo_path": "kunkundi/crossdesk",
+    "releases_url": "https://github.com/kunkundi/crossdesk/releases",
+    "prefer_api_assets": true,
+    "use_download_filename": true,
+    "run_installer": false,
+    "installer_extensions": [
+      ".apk"
+    ],
+    "installer_filename_regex": "^crossdesk-android-arm64-v\\d+(?:\\.\\d+)+-\\d{8}\\.apk$",
+    "aliases": [
+      "CrossDesk",
+      "远程桌面",
+      "远程控制"
+    ]
+  },
+  {
+    "id": "phonebox-apk",
+    "简介": "PhoneBox（用安卓手机做电脑状态面板和触控台，APK）",
+    "分类": "远程与协作",
+    "repo_path": "ersinkoc/phonebox",
+    "releases_url": "https://github.com/ersinkoc/phonebox/releases",
+    "enabled": false,
+    "run_installer": false,
+    "prefer_api_assets": true,
+    "version_tag_as_on_github": true,
+    "use_download_filename": true,
+    "installer_filename_regex": "PhoneBox\\-\\d+(?:\\.\\d+)+\\.apk",
+    "aliases": [
+      "PhoneBox",
+      "触控台",
+      "系统状态面板"
+    ]
   }
 ]

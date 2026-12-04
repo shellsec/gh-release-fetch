@@ -128,5 +128,23 @@
       "状态": "release",
       "发布日期": "2026-11-09"
     }
+  },
+  {
+    "id": "expanded-meshtastic-android",
+    "简介": "Meshtastic（LoRa 网状通信设备客户端）",
+    "分类": "网络与通讯",
+    "enabled": false,
+    "aliases": [],
+    "run_installer": false,
+    "windows_installer": false,
+    "repo_path": "meshtastic/Meshtastic-Android",
+    "releases_url": "https://github.com/meshtastic/Meshtastic-Android/releases/latest",
+    "prefer_api_assets": true,
+    "version_tag_as_on_github": true,
+    "installer_filename_regex": "(?i)androidApp-fdroid-universal-release\\.apk",
+    "use_download_filename": true,
+    "installer_extensions": [
+      ".apk"
+    ]
   }
 ]

@@ -10,12 +10,16 @@ GH Release Fetch 是按平台浏览和下载软件的工具，支持 GitHub Rele
 
 ![GH Release Fetch Windows 主界面](docs/images/windows-main.png)
 
+![加速链接转换与二维码识别](docs/images/windows-link-tools.png)
+
 - 双击 `GHReleaseFetch.exe` 即可使用，无需另装 Python。
 - 在菜单选择 **语言 → 简体中文** 或 **Language → English**。偏好会保存。下载或后台任务进行中、或有其他窗口打开时，重启后生效。
 - **平台目录**支持分类浏览、搜索和勾选批量下载。**链接加速下载**支持 GitHub 仓库、发布附件、直链和 Chrome 商店链接或 ID。GitHub 下载可自动测速选线路，服务器支持时可使用多线程和断点续传。
+- **平台目录 → 工具盒**内置本地视频制作、OPC 从调研到发布、Windows 换机装机三套模板。按步骤勾选后可批量下载软件、打开官方页面或复制 Skill 安装指令。工具盒使用当前在线或内置清单。
 - **我的清单**管理个人和自定义条目。「一键识别导入」可从粘贴的文字提取链接，预览后入库。**下载历史**支持重下原附件或获取最新版，具体取决于来源。
 - 下载完成后可在队列右键直接打开文件或打开所在目录。清空队列、清理下载文件和清空日志各有独立入口。
 - 首次启动和之后每隔七天后台检查目录更新，也可点「在线更新清单」。设置、个人清单、队列、历史、日志和目录缓存保存在 `%LOCALAPPDATA%\GHReleaseFetch`。
+- 发布在线清单时，`python tools/pack_catalog_update.py` 从 BoleSync 同步独立 NRO 的条目和分类，按上游仓库合并并保留已有 ID。Switch 的多文件整包、系统组件和固件由本项目维护。构建离线时可用 `--bolesync-snapshot` 指定已保存的目录快照。
 - 英文适用于桌面控件和对话框。软件目录简介、上游报错和已有日志保留原文。
 
 
@@ -25,17 +29,32 @@ GH Release Fetch 是按平台浏览和下载软件的工具，支持 GitHub Rele
 
 本地预览：`python -m website.build`，再运行 `python -m http.server 8080 --bind 127.0.0.1 --directory dist/site`。
 
+## Agent Skills 与一人公司（OPC）
+
+在桌面端「平台目录」或在线软件导航中打开 **Agent Skills**，可以按工作场景浏览，也可以搜索仓库名、子技能名和中文别名。适合按手头任务选用技能，例如验证一个产品点子、运营内容渠道，或把一次客户交付沉淀成可复用流程。
+
+| 工作环节 | 分类与典型任务 |
+| --- | --- |
+| 找方向 | **调研与数据分析** · 做用户访谈、竞品调研，验证需求 |
+| 做产品 | **开发与测试** · 梳理需求、做原型、实现功能、测试和上线 |
+| 做内容 | **写作与视觉创作**、**视频与自媒体** · 写文案、做配图、剪视频、准备发布素材 |
+| 做增长 | **增长与运营** · 做 SEO / GEO / AEO、渠道运营、售前咨询、转化和留存 |
+| 做交付 | **办公与知识管理** · 客户接入、交付验收、售后客服、知识库和 SOP |
+| 做复盘 | **增长与运营**、**调研与数据分析** · 看渠道归因、漏斗和实验结果，决定下一轮优先事项 |
+
+例如，独立开发者可以先调研竞品，做出可用原型，再准备发布视频和搜索内容。拿到客户后，整理接入与验收清单，把常见售后问题写进知识库，最后用渠道和漏斗数据决定下一轮改什么。**发现技能**可在任一环节用来查找技能或合集。安装方式、依赖以及支持的 Agent 以项目说明为准。
+
 ## 下载与加速下载
 
-Windows 桌面版 **20261114.3** · [版本说明](https://github.com/shellsec/gh-release-fetch/releases/tag/20261114.3)
+Windows 桌面版 **20261119.6** · [版本说明](https://github.com/shellsec/gh-release-fetch/releases/tag/20261119.6)
 
-| 运行平台 | 加速下载（gh-proxy.com） | GitHub 原始下载 |
-| --- | --- | --- |
-| Windows x64 | [EXE](https://gh-proxy.com/https://github.com/shellsec/gh-release-fetch/releases/download/20261114.3/GHReleaseFetch.exe) · [ZIP](https://gh-proxy.com/https://github.com/shellsec/gh-release-fetch/releases/download/20261114.3/gh-release-fetch-windows-20261114.3.zip) | [EXE](https://github.com/shellsec/gh-release-fetch/releases/download/20261114.3/GHReleaseFetch.exe) · [ZIP](https://github.com/shellsec/gh-release-fetch/releases/download/20261114.3/gh-release-fetch-windows-20261114.3.zip) · [SHA-256](https://github.com/shellsec/gh-release-fetch/releases/download/20261114.3/SHA256SUMS-20261114.3.txt) |
-| macOS ARM64 / Apple Silicon | [tar.gz](https://gh-proxy.com/https://github.com/shellsec/gh-release-fetch/releases/download/20261028/gh-release-fetch-6bd1991-macos-arm64.tar.gz) | [tar.gz](https://github.com/shellsec/gh-release-fetch/releases/download/20261028/gh-release-fetch-6bd1991-macos-arm64.tar.gz) |
-| Linux x86_64 | [tar.gz](https://gh-proxy.com/https://github.com/shellsec/gh-release-fetch/releases/download/20261028/gh-release-fetch-6bd1991-linux-x86_64.tar.gz) | [tar.gz](https://github.com/shellsec/gh-release-fetch/releases/download/20261028/gh-release-fetch-6bd1991-linux-x86_64.tar.gz) |
-| Linux ARM64 | [tar.gz](https://gh-proxy.com/https://github.com/shellsec/gh-release-fetch/releases/download/20261028/gh-release-fetch-6bd1991-linux-arm64.tar.gz) | [tar.gz](https://github.com/shellsec/gh-release-fetch/releases/download/20261028/gh-release-fetch-6bd1991-linux-arm64.tar.gz) |
-| macOS / Linux SHA256SUMS | [校验文件](https://gh-proxy.com/https://github.com/shellsec/gh-release-fetch/releases/download/20261028/SHA256SUMS) | [校验文件](https://github.com/shellsec/gh-release-fetch/releases/download/20261028/SHA256SUMS) |
+| 运行平台 | GitHub 原始下载 | ghfast.top | cors.isteed.cc | gh.monlor.com | gh-proxy.com |
+| --- | --- | --- | --- | --- | --- |
+| Windows x64 | [EXE](https://github.com/shellsec/gh-release-fetch/releases/download/20261119.6/GHReleaseFetch.exe) · [ZIP](https://github.com/shellsec/gh-release-fetch/releases/download/20261119.6/gh-release-fetch-windows-20261119.6.zip) · [SHA-256](https://github.com/shellsec/gh-release-fetch/releases/download/20261119.6/SHA256SUMS-20261119.6.txt) | [EXE](https://ghfast.top/https://github.com/shellsec/gh-release-fetch/releases/download/20261119.6/GHReleaseFetch.exe) · [ZIP](https://ghfast.top/https://github.com/shellsec/gh-release-fetch/releases/download/20261119.6/gh-release-fetch-windows-20261119.6.zip) | [EXE](https://cors.isteed.cc/https://github.com/shellsec/gh-release-fetch/releases/download/20261119.6/GHReleaseFetch.exe) · [ZIP](https://cors.isteed.cc/https://github.com/shellsec/gh-release-fetch/releases/download/20261119.6/gh-release-fetch-windows-20261119.6.zip) | [EXE](https://gh.monlor.com/https://github.com/shellsec/gh-release-fetch/releases/download/20261119.6/GHReleaseFetch.exe) · [ZIP](https://gh.monlor.com/https://github.com/shellsec/gh-release-fetch/releases/download/20261119.6/gh-release-fetch-windows-20261119.6.zip) | [EXE](https://gh-proxy.com/https://github.com/shellsec/gh-release-fetch/releases/download/20261119.6/GHReleaseFetch.exe) · [ZIP](https://gh-proxy.com/https://github.com/shellsec/gh-release-fetch/releases/download/20261119.6/gh-release-fetch-windows-20261119.6.zip) |
+| macOS ARM64 / Apple Silicon | [tar.gz](https://github.com/shellsec/gh-release-fetch/releases/download/20261028/gh-release-fetch-6bd1991-macos-arm64.tar.gz) | [tar.gz](https://ghfast.top/https://github.com/shellsec/gh-release-fetch/releases/download/20261028/gh-release-fetch-6bd1991-macos-arm64.tar.gz) | [tar.gz](https://cors.isteed.cc/https://github.com/shellsec/gh-release-fetch/releases/download/20261028/gh-release-fetch-6bd1991-macos-arm64.tar.gz) | [tar.gz](https://gh.monlor.com/https://github.com/shellsec/gh-release-fetch/releases/download/20261028/gh-release-fetch-6bd1991-macos-arm64.tar.gz) | [tar.gz](https://gh-proxy.com/https://github.com/shellsec/gh-release-fetch/releases/download/20261028/gh-release-fetch-6bd1991-macos-arm64.tar.gz) |
+| Linux x86_64 | [tar.gz](https://github.com/shellsec/gh-release-fetch/releases/download/20261028/gh-release-fetch-6bd1991-linux-x86_64.tar.gz) | [tar.gz](https://ghfast.top/https://github.com/shellsec/gh-release-fetch/releases/download/20261028/gh-release-fetch-6bd1991-linux-x86_64.tar.gz) | [tar.gz](https://cors.isteed.cc/https://github.com/shellsec/gh-release-fetch/releases/download/20261028/gh-release-fetch-6bd1991-linux-x86_64.tar.gz) | [tar.gz](https://gh.monlor.com/https://github.com/shellsec/gh-release-fetch/releases/download/20261028/gh-release-fetch-6bd1991-linux-x86_64.tar.gz) | [tar.gz](https://gh-proxy.com/https://github.com/shellsec/gh-release-fetch/releases/download/20261028/gh-release-fetch-6bd1991-linux-x86_64.tar.gz) |
+| Linux ARM64 | [tar.gz](https://github.com/shellsec/gh-release-fetch/releases/download/20261028/gh-release-fetch-6bd1991-linux-arm64.tar.gz) | [tar.gz](https://ghfast.top/https://github.com/shellsec/gh-release-fetch/releases/download/20261028/gh-release-fetch-6bd1991-linux-arm64.tar.gz) | [tar.gz](https://cors.isteed.cc/https://github.com/shellsec/gh-release-fetch/releases/download/20261028/gh-release-fetch-6bd1991-linux-arm64.tar.gz) | [tar.gz](https://gh.monlor.com/https://github.com/shellsec/gh-release-fetch/releases/download/20261028/gh-release-fetch-6bd1991-linux-arm64.tar.gz) | [tar.gz](https://gh-proxy.com/https://github.com/shellsec/gh-release-fetch/releases/download/20261028/gh-release-fetch-6bd1991-linux-arm64.tar.gz) |
+| macOS / Linux SHA256SUMS | [校验文件](https://github.com/shellsec/gh-release-fetch/releases/download/20261028/SHA256SUMS) | — | — | — | [校验文件](https://gh-proxy.com/https://github.com/shellsec/gh-release-fetch/releases/download/20261028/SHA256SUMS) |
 
 macOS 和 Linux 安装包基于 `6bd1991`，自带运行环境，无需另装 Python。加速入口不可用时，请使用原始下载。macOS 包未签名或公证；Linux 需要 glibc，不适用于 Alpine/musl，尚未实机验证。具体测试范围见版本说明。
 
@@ -242,6 +261,8 @@ python tools/run_saved_apps.py --help
 
 Windows 打包运行 `pack_windows_release.bat`，输出位于 `dist/release/`。详见 [Windows 打包说明](release/windows/PACKAGING.md)。macOS/Linux 当前发布包采用自带 CPython 的便携目录格式，需完整保留运行时目录。
 
+如果要在 Mac 上编译桌面版，使用带 Tk 的 Python 3.10 或更新版本，在仓库根目录运行 `bash tools/build_macos.sh`。构建架构跟随 Python 解释器，产物位于 `dist/macos-arm64/GHReleaseFetch.app` 或 `dist/macos-x86_64/GHReleaseFetch.app`。双击打开时无需另装 Python。设置和下载记录保存在 `~/Library/Application Support/GHReleaseFetch`。此脚本用于本机编译，不包含 Developer ID 签名或 Apple 公证，程序自更新和下载完关机目前是 Windows 功能。
+
 配置字段、镜像回退、下载目录、日志及维护脚本见 [配置与维护参考](docs/reference.zh-CN.md)。桌面全局配置见 [apps/root.json](apps/root.json)，同平台各 JSON 分片的应用 `id` 不可重复。
 
 
@@ -250,6 +271,10 @@ Windows 打包运行 `pack_windows_release.bat`，输出位于 `dist/release/`�
 `windows_gui.py` 是桌面入口，`lookup_app.py` 和 `auto_update.py` 提供命令行查询和下载流程。共用模块在 `tools/`，平台清单在 `apps*/`，静态导航网站在 `website/`。测试在 `tests/`，打包脚本和资源分别在 `tools/` 和 `release/windows/`。
 
 在 Windows 上运行 `python windows_gui.py` 可从源码启动桌面版。运行 `powershell -ExecutionPolicy Bypass -File tools/build_exe.ps1` 生成 `dist/exe/GHReleaseFetch.exe`。构建产物、打包依赖和本机日志不纳入源码版本管理。
+
+## 开源许可证
+
+GH Release Fetch 以 [GNU AGPLv3](LICENSE) 发布。MCP 握手提供对应源码入口。发布 EXE 时，发布标签应指向构建该 EXE 所用的源码。磁盘清理组件的第三方声明见 [Apache-2.0](tools/disk_cleanup.LICENSE.txt) 和 [MIT](tools/disk_cleanup.LICENSE-MIT.txt)。
 
 ## 相关项目与支持
 

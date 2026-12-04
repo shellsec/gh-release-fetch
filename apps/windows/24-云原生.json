@@ -760,5 +760,21 @@
     ],
     "releases_url": "https://bgithub.xyz/pulumi/pulumi/releases",
     "repo_path": "pulumi/pulumi"
+  },
+  {
+    "id": "kiri",
+    "简介": "Kiri（兼容 Docker 与 Compose 的容器运行时，Beta；Windows 10/11，需 WSL2）",
+    "分类": "云原生",
+    "enabled": false,
+    "open_page_only": true,
+    "open_page_url": "https://runkiri.com/download/",
+    "releases_url": "https://runkiri.com/download/",
+    "run_installer": false,
+    "aliases": [
+      "RunKiri",
+      "Kiri",
+      "Docker Desktop 替代",
+      "容器运行时"
+    ]
   }
 ]

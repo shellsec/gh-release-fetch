@@ -17,5 +17,20 @@
     "kill_before_install": false,
     "windows_installer": false,
     "process_name": ""
+  },
+  {
+    "id": "piko",
+    "简介": "Piko（第三方 PikPak 网盘客户端，支持云端文件管理与播放，未签名 IPA，实验性）",
+    "分类": "下载",
+    "子分类": "网盘客户端",
+    "enabled": false,
+    "run_installer": false,
+    "repo_path": "NihilDigit/piko",
+    "aliases": [
+      "PikPak",
+      "网盘客户端"
+    ],
+    "open_page_only": true,
+    "open_page_url": "https://github.com/NihilDigit/piko/releases"
   }
 ]

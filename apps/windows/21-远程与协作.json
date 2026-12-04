@@ -136,27 +136,21 @@
   },
   {
     "id": "rustdesk_server",
-    "简介": "RustDesk Server（hbbs/hbbr）",
+    "repo_path": "rustdesk/rustdesk-server",
+    "简介": "RustDesk Server（官方中继与 ID 服务 · x64 · 未签名）",
     "分类": "远程与协作",
+    "子分类": "远程桌面服务端",
     "enabled": false,
+    "run_installer": false,
+    "releases_url": "https://github.com/rustdesk/rustdesk-server/releases/latest",
     "prefer_api_assets": true,
     "version_tag_as_on_github": true,
-    "windows_installer": false,
-    "process_name": "",
-    "kill_before_install": false,
-    "run_installer": false,
+    "installer_extensions": [
+      ".zip"
+    ],
+    "installer_filename_regex": "^rustdesk\\-server\\-windows\\-x86_64\\-unsigned\\.zip$",
     "use_download_filename": true,
-    "href_exclude_substrings": [
-      "client",
-      "android",
-      "ios"
-    ],
-    "installer_markers_match_all": true,
-    "installer_markers": [
-      "rustdesk-server"
-    ],
-    "releases_url": "https://bgithub.xyz/rustdesk/rustdesk-server/releases",
-    "repo_path": "rustdesk/rustdesk-server"
+    "windows_installer": false
   },
   {
     "id": "mstsc_manager",
@@ -750,5 +744,245 @@
       "发布标签": "v12.4.12",
       "发布日期": "2026-11-12"
     }
+  },
+  {
+    "id": "netease-uu-remote",
+    "简介": "网易 UU 远程（官方 · Windows）",
+    "分类": "远程与协作",
+    "enabled": false,
+    "run_installer": false,
+    "aliases": [
+      "UU远程",
+      "UU 远程",
+      "UU Remote"
+    ],
+    "open_page_only": true,
+    "open_page_url": "https://uuyc.163.com/download/",
+    "releases_url": "https://uuyc.163.com/download/"
+  },
+  {
+    "id": "rustdesk-api-lejianwen-x64",
+    "repo_path": "lejianwen/rustdesk-api",
+    "简介": "RustDesk API（社区 Web 管理端 · x64）",
+    "分类": "远程与协作",
+    "子分类": "远程桌面服务端",
+    "enabled": false,
+    "run_installer": false,
+    "releases_url": "https://github.com/lejianwen/rustdesk-api/releases/latest",
+    "prefer_api_assets": true,
+    "version_tag_as_on_github": true,
+    "installer_extensions": [
+      ".zip"
+    ],
+    "installer_filename_regex": "^windows\\-amd64\\.zip$",
+    "use_download_filename": true,
+    "windows_installer": false
+  },
+  {
+    "id": "rustdesk-server-lejianwen-x64",
+    "repo_path": "lejianwen/rustdesk-server",
+    "简介": "RustDesk Server（lejianwen API 兼容分支 · x64 · 未签名）",
+    "分类": "远程与协作",
+    "子分类": "远程桌面服务端",
+    "enabled": false,
+    "run_installer": false,
+    "releases_url": "https://github.com/lejianwen/rustdesk-server/releases/latest",
+    "prefer_api_assets": true,
+    "version_tag_as_on_github": true,
+    "installer_extensions": [
+      ".zip"
+    ],
+    "installer_filename_regex": "^rustdesk\\-server\\-windows\\-x86_64\\-unsigned\\.zip$",
+    "use_download_filename": true,
+    "windows_installer": false
+  },
+  {
+    "id": "cc-desk-tunnel",
+    "简介": "CC Desk Tunnel（连接自有服务器与桌面环境的 Claude Code 客户端）",
+    "分类": "远程与协作",
+    "子分类": "远程开发",
+    "repo_path": "sun168567/cc-desk-tunnel",
+    "aliases": [
+      "cc-desk-tunnel",
+      "CC Desk Tunnel",
+      "Claude Code",
+      "远程开发"
+    ],
+    "run_installer": false,
+    "releases_url": "https://github.com/sun168567/cc-desk-tunnel/releases",
+    "prefer_api_assets": true,
+    "use_download_filename": true,
+    "installer_extensions": [
+      ".exe"
+    ],
+    "installer_filename_regex": "^CC-Desk-Tunnel-Setup\\-\\d+(?:\\.\\d+)+\\-x64\\.exe$"
+  },
+  {
+    "id": "crossdesk",
+    "简介": "CrossDesk（跨平台远程桌面与设备协作）",
+    "分类": "远程与协作",
+    "子分类": "远程桌面",
+    "repo_path": "kunkundi/crossdesk",
+    "releases_url": "https://github.com/kunkundi/crossdesk/releases",
+    "prefer_api_assets": true,
+    "use_download_filename": true,
+    "run_installer": false,
+    "installer_extensions": [
+      ".exe"
+    ],
+    "installer_filename_regex": "^crossdesk-win-x64-v\\d+(?:\\.\\d+)+-\\d{8}\\.exe$",
+    "aliases": [
+      "CrossDesk",
+      "远程桌面",
+      "远程控制"
+    ]
+  },
+  {
+    "id": "win32-openssh-x64",
+    "简介": "Win32-OpenSSH（SSH 客户端与服务端，Windows x64 MSI，预览版）",
+    "分类": "远程与协作",
+    "repo_path": "PowerShell/Win32-OpenSSH",
+    "enabled": false,
+    "run_installer": false,
+    "releases_url": "https://github.com/PowerShell/Win32-OpenSSH/releases",
+    "prefer_api_assets": true,
+    "version_tag_as_on_github": true,
+    "use_download_filename": true,
+    "installer_markers": [
+      "OpenSSH-Win64-",
+      ".msi"
+    ],
+    "installer_markers_match_all": true,
+    "installer_extensions": [
+      ".msi"
+    ],
+    "aliases": [
+      "OpenSSH",
+      "Win32-OpenSSH",
+      "SSH",
+      "SFTP",
+      "SCP"
+    ]
+  },
+  {
+    "id": "win32-openssh-arm64",
+    "简介": "Win32-OpenSSH（SSH 客户端与服务端，Windows ARM64 MSI，预览版）",
+    "分类": "远程与协作",
+    "repo_path": "PowerShell/Win32-OpenSSH",
+    "enabled": false,
+    "run_installer": false,
+    "releases_url": "https://github.com/PowerShell/Win32-OpenSSH/releases",
+    "prefer_api_assets": true,
+    "version_tag_as_on_github": true,
+    "use_download_filename": true,
+    "installer_markers": [
+      "OpenSSH-ARM64-",
+      ".msi"
+    ],
+    "installer_markers_match_all": true,
+    "installer_extensions": [
+      ".msi"
+    ],
+    "aliases": [
+      "OpenSSH",
+      "Win32-OpenSSH",
+      "SSH",
+      "SFTP",
+      "SCP"
+    ]
+  },
+  {
+    "id": "win32-openssh-x86",
+    "简介": "Win32-OpenSSH（SSH 客户端与服务端，Windows x86 MSI，预览版）",
+    "分类": "远程与协作",
+    "repo_path": "PowerShell/Win32-OpenSSH",
+    "enabled": false,
+    "run_installer": false,
+    "releases_url": "https://github.com/PowerShell/Win32-OpenSSH/releases",
+    "prefer_api_assets": true,
+    "version_tag_as_on_github": true,
+    "use_download_filename": true,
+    "installer_markers": [
+      "OpenSSH-Win32-",
+      ".msi"
+    ],
+    "installer_markers_match_all": true,
+    "installer_extensions": [
+      ".msi"
+    ],
+    "aliases": [
+      "OpenSSH",
+      "Win32-OpenSSH",
+      "SSH",
+      "SFTP",
+      "SCP"
+    ]
+  },
+  {
+    "id": "snugwin",
+    "简介": "SnugWin（远程 Windows 的显示与触控增强，支持 UU 远程和 CrossDesk，x64 安装包）",
+    "分类": "远程与协作",
+    "repo_path": "nicocart/snug-win",
+    "releases_url": "https://github.com/nicocart/snug-win/releases",
+    "enabled": false,
+    "run_installer": false,
+    "prefer_api_assets": true,
+    "version_tag_as_on_github": true,
+    "use_download_filename": true,
+    "installer_markers": [
+      "SnugWin-",
+      "win-x64-setup.exe"
+    ],
+    "installer_markers_match_all": true,
+    "installer_extensions": [
+      ".exe"
+    ],
+    "aliases": [
+      "Snug",
+      "SnugWin",
+      "远程显示",
+      "远程触控"
+    ]
+  },
+  {
+    "id": "phonebox-x64",
+    "简介": "PhoneBox（用安卓手机做电脑状态面板和触控台，x64）",
+    "分类": "远程与协作",
+    "repo_path": "ersinkoc/phonebox",
+    "releases_url": "https://github.com/ersinkoc/phonebox/releases",
+    "enabled": false,
+    "run_installer": false,
+    "prefer_api_assets": true,
+    "version_tag_as_on_github": true,
+    "use_download_filename": true,
+    "installer_filename_regex": "PhoneBox\\-\\d+(?:\\.\\d+)+\\-win\\-x64\\-setup\\.exe",
+    "aliases": [
+      "PhoneBox",
+      "触控台",
+      "系统状态面板"
+    ]
+  },
+  {
+    "id": "phonebox-arm64",
+    "简介": "PhoneBox Agent（用安卓手机做电脑状态面板和触控台，Windows ARM64 便携包）",
+    "分类": "远程与协作",
+    "repo_path": "ersinkoc/phonebox",
+    "releases_url": "https://github.com/ersinkoc/phonebox/releases",
+    "enabled": false,
+    "run_installer": false,
+    "prefer_api_assets": true,
+    "version_tag_as_on_github": true,
+    "use_download_filename": true,
+    "installer_filename_regex": "PhoneBoxAgent-[\\d.]+-win-arm64\\.zip",
+    "aliases": [
+      "PhoneBox",
+      "触控台",
+      "系统状态面板",
+      "旧手机",
+      "ARM64"
+    ],
+    "installer_extensions": [
+      ".zip"
+    ]
   }
 ]

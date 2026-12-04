@@ -226,5 +226,20 @@
     "process_name": "",
     "kill_before_install": false,
     "run_installer": false
+  },
+  {
+    "id": "yxcal",
+    "简介": "优效日历（日程、待办与日历同步）",
+    "分类": "办公",
+    "子分类": "日历与待办",
+    "enabled": false,
+    "run_installer": false,
+    "open_page_only": true,
+    "open_page_url": "https://www.yxcal.com/index.html",
+    "aliases": [
+      "优效日历",
+      "YXCal",
+      "桌面日历"
+    ]
   }
 ]

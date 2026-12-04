@@ -1061,5 +1061,201 @@
       "狐径",
       "FoxPath"
     ]
+  },
+  {
+    "id": "trippy-x64",
+    "简介": "Trippy（网络路由跟踪与诊断 · Rust） · x64",
+    "分类": "网络",
+    "enabled": false,
+    "run_installer": false,
+    "windows_installer": false,
+    "repo_path": "fujiapple852/trippy",
+    "releases_url": "https://github.com/fujiapple852/trippy/releases/latest",
+    "prefer_api_assets": true,
+    "version_tag_as_on_github": true,
+    "installer_extensions": [
+      ".zip"
+    ],
+    "installer_filename_regex": "^trippy\\-\\d+(?:\\.\\d+)+\\-x86_64\\-pc\\-windows\\-msvc\\.zip$",
+    "use_download_filename": true,
+    "aliases": [
+      "trippy",
+      "Rust",
+      "trippy"
+    ],
+    "_核查": {
+      "日期": "2026-11-18",
+      "来源": "https://github.com/fujiapple852/trippy/releases/tag/0.13.0",
+      "发布标签": "0.13.0",
+      "发布日期": "2025-05-05",
+      "附件": "trippy-0.13.0-x86_64-pc-windows-msvc.zip"
+    },
+    "使用说明": "命令行工具，解压后在终端使用，具体参数见上游文档。"
+  },
+  {
+    "id": "trippy-arm64",
+    "简介": "Trippy（网络路由跟踪与诊断 · Rust） · arm64",
+    "分类": "网络",
+    "enabled": false,
+    "run_installer": false,
+    "windows_installer": false,
+    "repo_path": "fujiapple852/trippy",
+    "releases_url": "https://github.com/fujiapple852/trippy/releases/latest",
+    "prefer_api_assets": true,
+    "version_tag_as_on_github": true,
+    "installer_extensions": [
+      ".zip"
+    ],
+    "installer_filename_regex": "^trippy\\-\\d+(?:\\.\\d+)+\\-aarch64\\-pc\\-windows\\-msvc\\.zip$",
+    "use_download_filename": true,
+    "aliases": [
+      "trippy",
+      "Rust",
+      "trippy"
+    ],
+    "_核查": {
+      "日期": "2026-11-18",
+      "来源": "https://github.com/fujiapple852/trippy/releases/tag/0.13.0",
+      "发布标签": "0.13.0",
+      "发布日期": "2025-05-05",
+      "附件": "trippy-0.13.0-aarch64-pc-windows-msvc.zip"
+    },
+    "使用说明": "命令行工具，解压后在终端使用，具体参数见上游文档。"
+  },
+  {
+    "id": "frpmgr",
+    "简介": "FRP Manager（Windows 图形化 FRP 客户端，默认 x64 安装包）",
+    "分类": "网络",
+    "子分类": "代理与隧道",
+    "repo_path": "koho/frpmgr",
+    "enabled": false,
+    "run_installer": false,
+    "releases_url": "https://github.com/koho/frpmgr/releases",
+    "prefer_api_assets": true,
+    "use_download_filename": true,
+    "installer_extensions": [
+      ".exe"
+    ],
+    "installer_filename_regex": "^frpmgr-\\d+(?:\\.\\d+)+-setup-x64\\.exe$",
+    "aliases": [
+      "FRP Manager",
+      "frpc",
+      "内网穿透"
+    ]
+  },
+  {
+    "id": "tailcat",
+    "简介": "Tailcat（基于 WireGuard 的点对点连接工具，Windows CLI）",
+    "分类": "网络",
+    "enabled": false,
+    "repo_path": "tailscale/tailcat",
+    "releases_url": "https://github.com/tailscale/tailcat/releases/latest",
+    "run_installer": false,
+    "prefer_api_assets": true,
+    "version_tag_as_on_github": true,
+    "installer_filename_regex": "tailcat_[\\d.]+_windows_(?:amd64|arm64)\\.zip",
+    "installer_extensions": [
+      ".zip"
+    ],
+    "use_download_filename": true,
+    "aliases": [
+      "Tailcat",
+      "尾猫",
+      "Tailscale",
+      "WireGuard",
+      "点对点连接"
+    ]
+  },
+  {
+    "id": "gost",
+    "简介": "GOST（TCP / UDP 端口转发与代理）",
+    "分类": "网络",
+    "子分类": "端口转发",
+    "enabled": false,
+    "repo_path": "go-gost/gost",
+    "releases_url": "https://github.com/go-gost/gost/releases/latest",
+    "run_installer": false,
+    "prefer_api_assets": true,
+    "version_tag_as_on_github": true,
+    "installer_extensions": [
+      ".zip"
+    ],
+    "installer_filename_regex": "gost_\\d+(?:\\.\\d+)+_windows_(?:386|amd64|amd64v3|arm64)\\.zip",
+    "use_download_filename": true,
+    "aliases": [
+      "gost",
+      "端口转发",
+      "端口映射",
+      "隧道"
+    ]
+  },
+  {
+    "id": "chisel",
+    "简介": "Chisel（HTTP 隧道与正反向端口转发）",
+    "分类": "网络",
+    "子分类": "端口转发",
+    "enabled": false,
+    "repo_path": "jpillora/chisel",
+    "releases_url": "https://github.com/jpillora/chisel/releases/latest",
+    "run_installer": false,
+    "prefer_api_assets": true,
+    "version_tag_as_on_github": true,
+    "installer_extensions": [
+      ".zip"
+    ],
+    "installer_filename_regex": "chisel_\\d+(?:\\.\\d+)+_windows_(?:386|amd64|arm64)\\.zip",
+    "use_download_filename": true,
+    "aliases": [
+      "chisel",
+      "端口转发",
+      "端口映射",
+      "隧道"
+    ]
+  },
+  {
+    "id": "rathole",
+    "简介": "rathole（Rust 自建反向隧道）",
+    "分类": "网络",
+    "子分类": "端口转发",
+    "enabled": false,
+    "repo_path": "rathole-org/rathole",
+    "releases_url": "https://github.com/rathole-org/rathole/releases/latest",
+    "run_installer": false,
+    "prefer_api_assets": true,
+    "version_tag_as_on_github": true,
+    "installer_extensions": [
+      ".zip"
+    ],
+    "installer_filename_regex": "rathole-x86_64-pc-windows-msvc\\.zip",
+    "use_download_filename": true,
+    "aliases": [
+      "rathole",
+      "端口转发",
+      "端口映射",
+      "隧道"
+    ]
+  },
+  {
+    "id": "bore",
+    "简介": "bore（轻量 TCP 端口转发与自建中继）",
+    "分类": "网络",
+    "子分类": "端口转发",
+    "enabled": false,
+    "repo_path": "ekzhang/bore",
+    "releases_url": "https://github.com/ekzhang/bore/releases/latest",
+    "run_installer": false,
+    "prefer_api_assets": true,
+    "version_tag_as_on_github": true,
+    "installer_extensions": [
+      ".zip"
+    ],
+    "installer_filename_regex": "bore-v\\d+(?:\\.\\d+)+-(?:i686|x86_64)-pc-windows-msvc\\.zip",
+    "use_download_filename": true,
+    "aliases": [
+      "bore",
+      "端口转发",
+      "端口映射",
+      "隧道"
+    ]
   }
 ]

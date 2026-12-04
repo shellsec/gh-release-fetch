@@ -578,5 +578,43 @@
     "process_name": "",
     "kill_before_install": false,
     "run_installer": false
+  },
+  {
+    "id": "mithka",
+    "简介": "Mithka（开源第三方 Telegram 客户端，x64 安装包）",
+    "分类": "网络与通讯",
+    "子分类": "即时通讯",
+    "enabled": false,
+    "run_installer": false,
+    "repo_path": "iebb/mithka",
+    "aliases": [
+      "Telegram 客户端",
+      "即时通讯"
+    ],
+    "releases_url": "https://github.com/iebb/mithka/releases",
+    "prefer_api_assets": true,
+    "use_download_filename": true,
+    "installer_extensions": [
+      ".exe"
+    ],
+    "installer_filename_regex": "^mithka-[0-9.]+-\\d{8}-windows\\-x64\\-setup\\.exe$"
+  },
+  {
+    "id": "expanded-nectarlink",
+    "简介": "Nectarlink（手机与电脑之间的文件传输和设备协作）",
+    "分类": "设备互联",
+    "enabled": false,
+    "aliases": [],
+    "run_installer": false,
+    "windows_installer": false,
+    "repo_path": "thtbee/nectarlink",
+    "releases_url": "https://github.com/thtbee/nectarlink/releases/latest",
+    "prefer_api_assets": true,
+    "version_tag_as_on_github": true,
+    "installer_filename_regex": "(?i)Nectarlink-[\\d.]+-(?:arm64|x64)-setup\\.exe",
+    "use_download_filename": true,
+    "installer_extensions": [
+      ".exe"
+    ]
   }
 ]
