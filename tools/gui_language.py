@@ -13,6 +13,14 @@ def tr(text):
 
 
 ENGLISH = {
+    '转换历史': 'Conversion history',
+    '识别历史': 'Scan history',
+    '保存历史记录': 'Save history',
+    '无法保存历史记录。': 'Could not save history.',
+    '清空此处的历史记录？': 'Clear this history?',
+    '清空历史': 'Clear history',
+    '回填': 'Restore',
+    '已回填历史记录。': 'Restored from history.',
     '工具盒': 'Toolboxes',
     '本地视频制作': 'Local video production',
     'OPC 从调研到发布': 'Solo business: research to launch',

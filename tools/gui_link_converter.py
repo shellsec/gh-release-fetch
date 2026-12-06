@@ -13,6 +13,7 @@ import requests
 
 from tools.download_engine import HEADERS, ROUTES
 from tools.gui_language import tr
+from tools.gui_link_history import LinkHistory
 
 
 GITHUB_HOSTS = {
@@ -96,9 +97,11 @@ def choose_route(url, probe=test_route):
 
 
 class LinkConverter(ttk.LabelFrame):
-    def __init__(self, parent, app):
+    def __init__(self, parent, app, profile):
         super().__init__(parent, text=tr("加速链接转换"), padding=8)
         self.app = app
+        self.history = LinkHistory(profile, "converted.json", "转换历史")
+        self.refilling = False
         self.input = tk.StringVar(self)
         self.original = tk.StringVar(self)
         self.result = tk.StringVar(self)
@@ -120,6 +123,8 @@ class LinkConverter(ttk.LabelFrame):
         ttk.Button(paste_bar, text=tr("粘贴"), command=self.paste).pack(side="left")
         ttk.Button(paste_bar, text=tr("粘贴并复制加速链接"),
                    command=lambda: self.paste(copy=True)).pack(side="left", padx=(4, 0))
+        ttk.Button(paste_bar, text=tr("转换历史"),
+                   command=lambda: self.history.show(self, self.refill_history)).pack(side="left", padx=(4, 0))
         self.input_box = ttk.Entry(self, textvariable=self.input, width=66)
         self.input_box.grid(row=1, column=0, columnspan=2, sticky="ew", pady=(2, 4))
         self.link_actions(2, self.original)
@@ -207,6 +212,8 @@ class LinkConverter(ttk.LabelFrame):
         self.convert_now()
 
     def changed(self, *_):
+        if self.refilling:
+            return
         self.generation += 1
         self.pending = None
         self.copy_request = None
@@ -217,6 +224,25 @@ class LinkConverter(ttk.LabelFrame):
         if self.timer:
             self.after_cancel(self.timer)
         self.timer = self.after(300, self.convert_now)
+
+    def refill_history(self, row):
+        self.generation += 1
+        self.pending = None
+        self.copy_request = None
+        if self.timer:
+            self.after_cancel(self.timer)
+            self.timer = None
+        self.refilling = True
+        try:
+            self.input.set(row["url"])
+            self.original.set(row["url"])
+            self.result.set(row.get("result", ""))
+            name = row.get("route", "")
+            self.route.set(self.direct if name == "direct" else name if name in dict(ROUTES) else self.auto)
+        finally:
+            self.refilling = False
+        self.status.set(tr("已回填历史记录。"))
+        self.render_qr()
 
     def convert_now(self):
         if self.timer:
@@ -269,6 +295,7 @@ class LinkConverter(ttk.LabelFrame):
 
     def complete(self, name, url, message=""):
         self.result.set(url)
+        self.history.record(self.original.get(), result=url, route=name)
         self.status.set(message or tr("当前线路：{route}").format(route=self.direct if name == "direct" else name))
         clipboard = self.copy_request
         self.copy_request = None

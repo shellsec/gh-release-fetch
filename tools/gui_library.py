@@ -61,7 +61,7 @@ class Library:
             (tr("撤销"), self.undo_custom), (tr("偏好"), self.preferences),
         ])
         self.custom_table.bind("<Double-1>", self.edit_clicked_custom)
-        converter = LinkConverter(link_tools, app)
+        converter = LinkConverter(link_tools, app, self.root)
         converter.pack(side="left", anchor="n")
 
         def convert_qr_link(url):
@@ -69,7 +69,8 @@ class Library:
             converter.input.set(url)
             converter.convert_now()
 
-        QRReader(link_tools, app, convert_qr_link).pack(side="left", fill="both", expand=True, padx=(12, 0))
+        QRReader(link_tools, app, convert_qr_link, self.root).pack(
+            side="left", fill="both", expand=True, padx=(12, 0))
         self.history_table = self.panel(history, [
             (tr("批量重新下载"), lambda: self.replay(False)),
             (tr("批量获取最新版"), lambda: self.replay(True)),
