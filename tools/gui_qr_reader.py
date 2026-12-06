@@ -44,7 +44,7 @@ class QRReader(ttk.LabelFrame):
         self.app = app
         from tools.gui_link_history import LinkHistory
 
-        self.history = LinkHistory(profile, "qr.json", "识别历史")
+        self.history = LinkHistory(profile, "qr.json", "识别历史", decoded_text=True)
         self.convert = convert
         self.values = []
         self.busy = False
@@ -137,10 +137,6 @@ class QRReader(ttk.LabelFrame):
             history_status = tr("历史记录已关闭。")
         elif "failed" in outcomes:
             history_status = tr("部分或全部历史记录写入失败。")
-        elif "skipped" in outcomes:
-            history_status = tr("已保存 {count} 条。含参数、登录类链接和非网址内容会跳过。").format(
-                count=outcomes.count("saved")
-            )
         else:
             history_status = tr("已保存到识别历史。")
         self.status.set(f"{self.status.get()} {history_status}")

@@ -295,7 +295,7 @@ class LinkConverter(ttk.LabelFrame):
 
     def complete(self, name, url, message=""):
         self.result.set(url)
-        self.history.record(self.original.get(), result=url, route=name)
+        history_status = self.history.record(self.original.get(), result=url, route=name)
         self.status.set(message or tr("当前线路：{route}").format(route=self.direct if name == "direct" else name))
         clipboard = self.copy_request
         self.copy_request = None
@@ -312,6 +312,8 @@ class LinkConverter(ttk.LabelFrame):
                     self.status.set(self.status.get() + " " + tr("已复制加速链接。"))
                 else:
                     self.status.set(self.status.get() + " " + tr("剪贴板已变化，请手动复制结果。"))
+        if history_status == "failed":
+            self.status.set(f'{self.status.get()} {tr("无法保存历史记录。")}')
         self.render_qr()
 
     def act(self, source, copy):

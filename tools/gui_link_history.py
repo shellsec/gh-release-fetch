@@ -3,34 +3,32 @@
 from datetime import datetime
 import json
 from pathlib import Path
-import re
 import tkinter as tk
 from tkinter import messagebox, ttk
-from urllib.parse import unquote, urlsplit
+from urllib.parse import urlsplit
 
 from tools.download_engine import atomic_json
 from tools.gui_language import tr
 
 
 def recordable_url(value):
-    if not isinstance(value, str) or not value or len(value) > 2048:
+    if not isinstance(value, str) or not value:
         return False
-    if any(c.isspace() or ord(c) < 32 for c in value) or any(c in value for c in "\\?#"):
+    if any(c.isspace() or ord(c) < 32 for c in value) or "\\" in value:
         return False
     try:
         url = urlsplit(value)
         return (url.scheme in {"http", "https"} and bool(url.hostname)
-                and url.username is None and (url.port is None or 0 < url.port <= 65535)
-                and not re.search(r"(?i)(?:^|/)(?:login|signin|oauth2?|authorize|token|sso)(?:/|$)",
-                                  unquote(url.path)))
+                and url.username is None and (url.port is None or 0 < url.port <= 65535))
     except ValueError:
         return False
 
 
 class LinkHistory:
-    def __init__(self, profile, filename, title):
+    def __init__(self, profile, filename, title, *, decoded_text=False):
         self.path = Path(profile) / "link_history" / filename
         self.title = title
+        self.decoded_text = decoded_text
         try:
             data = json.loads(self.path.read_text(encoding="utf-8"))
         except (OSError, ValueError):
@@ -40,12 +38,16 @@ class LinkHistory:
         self.enabled = data.get("enabled") is not False
         rows = data.get("items")
         self.items = [row for row in rows if isinstance(row, dict)
-                      and recordable_url(row.get("url"))
-                      and recordable_url(row.get("result", row["url"]))
+                      and self.accepts(row.get("url"), row.get("result"))
                       and isinstance(row.get("time"), str)
                       and isinstance(row.get("route", ""), str)][:50] if isinstance(rows, list) else []
         self.window = None
         self.refresh = None
+
+    def accepts(self, value, result=None):
+        if self.decoded_text:
+            return isinstance(value, str) and bool(value)
+        return recordable_url(value) and (result is None or recordable_url(result))
 
     def save(self):
         try:
@@ -56,7 +58,7 @@ class LinkHistory:
         return True
 
     def record(self, url, **fields):
-        if not self.enabled or not recordable_url(url) or not recordable_url(fields.get("result", url)):
+        if not self.enabled or not self.accepts(url, fields.get("result")):
             return "skipped"
         previous = self.items
         self.items = ([dict(url=url, time=datetime.now().astimezone().isoformat(timespec="seconds"), **fields)]
@@ -97,7 +99,7 @@ class LinkHistory:
         table_frame.pack(fill="both", expand=True, pady=6)
         table = ttk.Treeview(table_frame, columns=("time", "url"), show="headings", selectmode="browse")
         table.heading("time", text=tr("时间"))
-        table.heading("url", text=tr("原链接"))
+        table.heading("url", text=tr("识别内容" if self.decoded_text else "原链接"))
         table.column("time", width=160, stretch=False)
         table.column("url", width=510)
         scroll = ttk.Scrollbar(table_frame, orient="vertical", command=table.yview)
@@ -105,7 +107,7 @@ class LinkHistory:
         scroll.pack(side="right", fill="y")
         table.pack(side="left", fill="both", expand=True)
         snapshot = []
-        if self.path.name == "converted.json":
+        if not self.decoded_text:
             detail = ttk.Label(pane, wraplength=670)
             detail.pack(fill="x", pady=(0, 6))
 
@@ -123,7 +125,8 @@ class LinkHistory:
             snapshot[:] = self.items
             table.delete(*table.get_children())
             for i, row in enumerate(snapshot):
-                table.insert("", "end", iid=str(i), values=(row["time"][:19].replace("T", " "), row["url"]))
+                preview = row["url"].replace("\n", " ").replace("\r", " ").replace("\x00", "\\0")
+                table.insert("", "end", iid=str(i), values=(row["time"][:19].replace("T", " "), preview))
 
         self.refresh = refresh
         refresh()
