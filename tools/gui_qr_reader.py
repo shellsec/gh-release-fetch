@@ -119,8 +119,7 @@ class QRReader(ttk.LabelFrame):
             self.status.set(tr("无法读取图片：{error}").format(error=value))
             return
         self.set_results(value)
-        for link in value:
-            self.history.record(link)
+        outcomes = [self.history.record(link) for link in value]
         if not value:
             self.status.set(tr("没有识别到二维码。"))
         elif len(value) == 1:
@@ -132,6 +131,19 @@ class QRReader(ttk.LabelFrame):
                 self.status.set(tr("已识别二维码。"))
         else:
             self.status.set(tr("识别到 {count} 个结果，请选择一条。").format(count=len(value)))
+        if not outcomes:
+            return
+        if not self.history.enabled:
+            history_status = tr("历史记录已关闭。")
+        elif "failed" in outcomes:
+            history_status = tr("部分或全部历史记录写入失败。")
+        elif "skipped" in outcomes:
+            history_status = tr("已保存 {count} 条。含参数、登录类链接和非网址内容会跳过。").format(
+                count=outcomes.count("saved")
+            )
+        else:
+            history_status = tr("已保存到识别历史。")
+        self.status.set(f"{self.status.get()} {history_status}")
 
     def refill_history(self, row):
         if self.busy:

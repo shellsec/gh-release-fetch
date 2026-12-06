@@ -45,6 +45,7 @@ class LinkHistory:
                       and isinstance(row.get("time"), str)
                       and isinstance(row.get("route", ""), str)][:50] if isinstance(rows, list) else []
         self.window = None
+        self.refresh = None
 
     def save(self):
         try:
@@ -56,10 +57,16 @@ class LinkHistory:
 
     def record(self, url, **fields):
         if not self.enabled or not recordable_url(url) or not recordable_url(fields.get("result", url)):
-            return
+            return "skipped"
+        previous = self.items
         self.items = ([dict(url=url, time=datetime.now().astimezone().isoformat(timespec="seconds"), **fields)]
                       + [row for row in self.items if row["url"] != url])[:50]
-        self.save()
+        if not self.save():
+            self.items = previous
+            return "failed"
+        if self.window is not None and self.window.winfo_exists():
+            self.refresh()
+        return "saved"
 
     def show(self, parent, refill):
         if self.window is not None and self.window.winfo_exists():
@@ -97,11 +104,8 @@ class LinkHistory:
         table.configure(yscrollcommand=scroll.set)
         scroll.pack(side="right", fill="y")
         table.pack(side="left", fill="both", expand=True)
-        snapshot = self.items[:]
-        for i, row in enumerate(snapshot):
-            table.insert("", "end", iid=str(i), values=(row["time"][:19].replace("T", " "), row["url"]))
-
-        if any("result" in row for row in snapshot):
+        snapshot = []
+        if self.path.name == "converted.json":
             detail = ttk.Label(pane, wraplength=670)
             detail.pack(fill="x", pady=(0, 6))
 
@@ -114,6 +118,15 @@ class LinkHistory:
                 detail.configure(text=f"{label} · {result}" if label and result else result)
 
             table.bind("<<TreeviewSelect>>", show_result)
+
+        def refresh():
+            snapshot[:] = self.items
+            table.delete(*table.get_children())
+            for i, row in enumerate(snapshot):
+                table.insert("", "end", iid=str(i), values=(row["time"][:19].replace("T", " "), row["url"]))
+
+        self.refresh = refresh
+        refresh()
 
         def fill(iid):
             if iid and refill(snapshot[int(iid)]) is not False:
@@ -128,7 +141,7 @@ class LinkHistory:
                 previous = self.items
                 self.items = []
                 if save_settings():
-                    table.delete(*table.get_children())
+                    refresh()
                 else:
                     self.items = previous
 
