@@ -374,7 +374,6 @@ class App:
         ttk.Checkbutton(filters, text=tr("已勾选"), variable=self.checked_only, command=self.render).pack(side="left")
         ttk.Label(browse, textvariable=self.catalog_status).pack(anchor="w")
         split = ttk.Panedwindow(browse, orient="horizontal")
-        split.pack(fill="both", expand=True)
         left = ttk.Frame(split, width=210)
         right = ttk.Frame(split)
         split.add(left, weight=0)
@@ -397,11 +396,10 @@ class App:
         self.table.bind("<Button-1>", self.checkbox_click)
         self.table.bind("<Button-3>", self.catalog_menu)
         actions = ttk.Frame(browse)
-        actions.pack(fill="x", pady=(8, 0))
+        actions.pack(side="bottom", fill="x", pady=(8, 0))
         self.skill_instruction_button = ttk.Button(actions, text=tr("复制安装指令"),
                                                    command=self.copy_skill_instructions)
         self.skill_instruction_button.pack(side="right", padx=(4, 0))
-        ttk.Label(actions, textvariable=self.status).pack(side="left")
         for label, callback in ((tr("批量下载"), self.enqueue_checked), (tr("预览附件"), self.preview_selected_asset),
                                 (tr("导入清单"), self.import_saved_list),
                                 (tr("获取仓库"), self.open_repository),
@@ -409,6 +407,8 @@ class App:
                                 (tr("清空勾选"), self.clear_checks), (tr("勾选当前结果"), self.check_visible)):
             style_name = "Accent.TButton" if label == tr("批量下载") else "TButton"
             ttk.Button(actions, text=label, command=callback, style=style_name).pack(side="right", padx=(4, 0))
+        ttk.Label(actions, textvariable=self.status).pack(side="left")
+        split.pack(fill="both", expand=True)
         self.query.trace_add("write", self.filter_changed)
         self.external_panel(external)
         queue_frame = ttk.LabelFrame(root, text=tr("下载队列"), padding=8)
