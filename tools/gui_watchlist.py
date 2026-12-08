@@ -158,7 +158,8 @@ class Watchlist:
 
     @staticmethod
     def repo_for(data):
-        for value in (data.get("repo_path"), data.get("source"), data.get("url"),
+        for value in (data.get("repo_path"), data.get("custom_source"), data.get("source"), data.get("url"),
+                      data.get("fixed_download_url"),
                       data.get("open_page_url"), data.get("releases_url")):
             if not value:
                 continue
@@ -352,7 +353,15 @@ class Watchlist:
             except (OSError, ValueError) as exc:
                 messagebox.showerror(tr("无法加入下载队列"), str(exc), parent=dialog)
 
-        ttk.Button(dialog, text=tr("加入下载队列"), command=enqueue).pack(pady=7)
+        def copy_selected():
+            urls = [assets[index]["browser_download_url"] for index in listing.curselection()]
+            if urls:
+                self.app.copy_link("\n".join(urls))
+
+        buttons = ttk.Frame(dialog)
+        buttons.pack(pady=7)
+        ttk.Button(buttons, text=tr("复制附件链接"), command=copy_selected).pack(side="left", padx=4)
+        ttk.Button(buttons, text=tr("加入下载队列"), command=enqueue).pack(side="left", padx=4)
         listing.bind("<Return>", lambda _: enqueue())
 
     @staticmethod

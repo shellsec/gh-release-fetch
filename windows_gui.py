@@ -699,6 +699,22 @@ class App:
             if urlsplit(page).scheme in ("http", "https"):
                 webbrowser.open(page)
 
+    def copy_link(self, url):
+        self.window.clipboard_clear()
+        self.window.clipboard_append(url)
+
+    def link_actions(self, row):
+        page = store_url(row["chrome"]) if row["chrome"] else row["url"]
+        actions = []
+        if page and urlsplit(page).scheme in ("http", "https"):
+            actions.append((tr("复制链接"), lambda: self.copy_link(page)))
+        watchlist = self.library.watchlist
+        if repo := watchlist.repo_for(row["app"]):
+            tag = row["app"].get("pinned_release_tag") or row["app"].get("release_tag_hint") or ""
+            actions.extend(((tr("复制仓库地址"), lambda: self.copy_link(f"https://github.com/{repo}")),
+                            (tr("关注项目"), lambda: watchlist.add(repo, row["platform"], tag))))
+        return actions
+
     @staticmethod
     def popup(event, actions):
         menu = tk.Menu(event.widget, tearoff=False)
@@ -724,10 +740,7 @@ class App:
             actions.insert(0, (tr("立即下载"), lambda: self.enqueue_rows([row], priority=True)))
         if row["group"] != "chrome" and not row["chrome"] and is_app_downloadable(row["app"]):
             actions.insert(1, (tr("预览附件"), lambda: self.preview_catalog_asset(row)))
-        watchlist = self.library.watchlist
-        if repo := watchlist.repo_for(row["app"]):
-            tag = row["app"].get("pinned_release_tag") or row["app"].get("release_tag_hint") or ""
-            actions.append((tr("关注项目"), lambda: watchlist.add(repo, row["platform"], tag)))
+        actions[1:1] = self.link_actions(row)
         return self.popup(event, actions)
 
     def preview_selected_asset(self):
@@ -806,7 +819,14 @@ class App:
                     confirm()
                 return "break"
 
-            ttk.Button(dialog, text=tr("加入下载队列"), command=confirm).pack(pady=9)
+            def copy_selected():
+                if selected := listing.selection():
+                    self.copy_link(assets[int(selected[0])]["browser_download_url"])
+
+            buttons = ttk.Frame(dialog)
+            buttons.pack(pady=9)
+            ttk.Button(buttons, text=tr("复制附件链接"), command=copy_selected).pack(side="left", padx=4)
+            ttk.Button(buttons, text=tr("加入下载队列"), command=confirm).pack(side="left", padx=4)
             listing.bind("<Return>", lambda _: confirm())
             listing.bind("<Double-Button-1>", download_clicked_asset)
 

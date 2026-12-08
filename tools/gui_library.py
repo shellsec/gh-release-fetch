@@ -62,7 +62,9 @@ class Library:
             (tr("下载所选"), self.download_custom), (tr("导入"), self.import_custom), (tr("导出"), self.export_custom),
             (tr("撤销"), self.undo_custom), (tr("偏好"), self.preferences),
         ])
+        self.personal_table.bind("<Button-3>", lambda event: self.list_menu(event, personal=True))
         self.custom_table.bind("<Double-1>", self.edit_clicked_custom)
+        self.custom_table.bind("<Button-3>", self.list_menu)
         converter = LinkConverter(link_tools, app, self.root)
         converter.pack(side="left", anchor="n")
 
@@ -97,6 +99,25 @@ class Library:
             ttk.Button(bar, text=label, command=command).pack(side="left", padx=(0, 4))
         columns = (("platform", tr("平台 / 类型"), 116), ("detail", tr("保存路径") if history else tr("清单 / 分类"), 520))
         return self.app.tree(parent, columns, tr("名称"))
+
+    @guarded
+    def list_menu(self, event, personal=False):
+        table = event.widget
+        iid = table.identify_row(event.y)
+        if not iid:
+            return
+        table.selection_set(iid)
+        table.focus(iid)
+        if personal:
+            _, item, platform = self.personal[iid]
+            directory = item.get("path", "").replace("\\", "/").split("/")[0]
+            row = self.match_row(platform, item["id"], directory)
+        else:
+            item = self.custom_rows[iid]
+            row = self.match_row(item["platform"], item["id"], "apps-custom")
+        actions = self.app.link_actions(row)
+        if actions:
+            return self.app.popup(event, actions)
 
     def official_rows(self):
         return {(row["platform"], row["directory"], row["app"]["id"]): row

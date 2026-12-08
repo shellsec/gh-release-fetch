@@ -15,6 +15,8 @@ def tr(text):
 ENGLISH = {
     '我的关注': 'Following',
     '关注项目': 'Follow project',
+    '复制仓库地址': 'Copy repository URL',
+    '复制附件链接': 'Copy asset link',
     '立即检查': 'Check now',
     '检查所选': 'Check selected',
     '检查全部': 'Check all',
