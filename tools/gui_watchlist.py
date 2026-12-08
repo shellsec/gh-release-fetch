@@ -73,17 +73,17 @@ class Watchlist:
         ttk.Checkbutton(toolbar, text=tr("每 24 小时检查"), variable=self.automatic,
                         command=self.toggle_schedule).pack(side="left", padx=8)
         ttk.Label(self.frame, text=tr("粘贴 GitHub 仓库地址或 owner/repo")).pack(anchor="w", pady=(4, 0))
-        self.table = ttk.Treeview(self.frame, show="headings", columns=("project", "tag", "seen", "date", "status"),
+        table_frame = ttk.Frame(self.frame)
+        table_frame.pack(fill="both", expand=True, pady=5)
+        self.table = ttk.Treeview(table_frame, show="headings", columns=("project", "tag", "seen", "date", "status"),
                                   height=7, selectmode="browse")
         for key, title, width in (("project", "项目", 235), ("tag", "最新版本", 150), ("seen", "上次已读版本", 150),
                                   ("date", "发布时间", 110), ("status", "检查状态", 170)):
             self.table.heading(key, text=tr(title))
             self.table.column(key, width=width)
-        table_frame = ttk.Frame(self.frame)
-        table_frame.pack(fill="both", expand=True, pady=5)
         scrollbar = ttk.Scrollbar(table_frame, orient="vertical", command=self.table.yview)
         self.table.configure(yscrollcommand=scrollbar.set)
-        self.table.pack(in_=table_frame, side="left", fill="both", expand=True)
+        self.table.pack(side="left", fill="both", expand=True)
         scrollbar.pack(side="right", fill="y")
         self.table.bind("<<TreeviewSelect>>", lambda _: self.details())
         self.table.bind("<Double-1>", self.preview_clicked)
