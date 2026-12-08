@@ -713,6 +713,10 @@ class App:
             actions.insert(0, (tr("立即下载"), lambda: self.enqueue_rows([row], priority=True)))
         if row["group"] != "chrome" and not row["chrome"] and is_app_downloadable(row["app"]):
             actions.insert(1, (tr("预览附件"), lambda: self.preview_catalog_asset(row)))
+        watchlist = self.library.watchlist
+        if repo := watchlist.repo_for(row["app"]):
+            tag = row["app"].get("pinned_release_tag") or row["app"].get("release_tag_hint") or ""
+            actions.append((tr("关注项目"), lambda: watchlist.add(repo, row["platform"], tag)))
         return self.popup(event, actions)
 
     def preview_selected_asset(self):

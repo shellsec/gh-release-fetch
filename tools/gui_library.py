@@ -17,6 +17,7 @@ from tools.gui_tasks import extract_links
 from tools.gui_language import tr
 from tools.gui_link_converter import LinkConverter
 from tools.gui_qr_reader import QRReader
+from tools.gui_watchlist import Watchlist
 from tools.repository_download import finish_action, parse_repository
 
 
@@ -39,6 +40,7 @@ class Library:
         history = ttk.Frame(tabs, padding=8)
         link_tools = ttk.Frame(tabs, padding=8)
         tabs.add(lists, text=tr("我的清单"))
+        self.watchlist = Watchlist(app, tabs, root, labels)
         tabs.add(history, text=tr("下载历史"))
         tabs.add(link_tools, text=tr("加速链接转换"))
         subtabs = ttk.Notebook(lists)
@@ -558,6 +560,15 @@ class Library:
             label = tr("文件已不存在 · 获取最新版") if latest else tr("文件已不存在 · 重新下载")
             actions.append((label, lambda: self.replay(latest, task)))
         actions.append((tr("查看日志"), lambda: self.app.open_log(history_task=task)))
+        project = task
+        if task.get("kind") == "catalog":
+            project = next((row["app"] for row in self.app.entries.values()
+                            if row["platform"] == task.get("platform")
+                            and row["directory"] == task.get("directory")
+                            and row["app"]["id"] == task.get("source")), task)
+        if repo := self.watchlist.repo_for(project):
+            tag = project.get("pinned_release_tag") or project.get("release_tag_hint") or ""
+            actions.append((tr("关注项目"), lambda: self.watchlist.add(repo, task.get("platform"), tag)))
         return self.app.popup(event, actions)
 
     @guarded
