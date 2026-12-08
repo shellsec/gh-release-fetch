@@ -318,8 +318,10 @@ class App:
             font.nametofont(name).configure(family="Microsoft YaHei UI", size=10)
         root = ttk.Frame(self.window, padding=12)
         root.pack(fill="both", expand=True)
+        root.columnconfigure(0, weight=1)
+        root.rowconfigure(1, weight=1)
         settings = ttk.Frame(root)
-        settings.pack(fill="x", pady=(0, 9))
+        settings.grid(row=0, column=0, sticky="ew", pady=(0, 9))
         ttk.Label(settings, text=tr("保存位置")).pack(side="left")
         ttk.Entry(settings, textvariable=self.output).pack(side="left", fill="x", expand=True, padx=6)
         ttk.Button(settings, text=tr("选择目录"), command=self.choose_output).pack(side="left")
@@ -327,9 +329,9 @@ class App:
         ttk.Label(settings, text=tr("连接数")).pack(side="left", padx=(14, 4))
         ttk.Combobox(settings, textvariable=self.threads, values=("1", "2", "4", "8"), state="readonly", width=4).pack(side="left")
         tabs = ttk.Notebook(root)
-        ttk.Label(root, textvariable=self.program_update_status).pack(side="bottom", anchor="w")
+        ttk.Label(root, textvariable=self.program_update_status).grid(row=5, column=0, sticky="w")
         self.tabs = tabs
-        tabs.pack(fill="both", expand=True)
+        tabs.grid(row=1, column=0, sticky="nsew")
         browse = ttk.Frame(tabs, padding=10)
         external = ttk.Frame(tabs, padding=12)
         tabs.add(browse, text=tr("平台目录"))
@@ -339,10 +341,7 @@ class App:
 
         self.library = Library(self, tabs, PROFILE, BASE, CUSTOM, {key: tr(label) for key, label in LABELS.items()})
         menu = tk.Menu(self.window)
-        search_menu = tk.Menu(menu, tearoff=False)
-        search_menu.add_command(label=tr("软件资讯搜索"), command=lambda: self.library.search_pages(False))
-        search_menu.add_command(label=tr("游戏搜索"), command=lambda: self.library.search_pages(True))
-        menu.add_cascade(label=tr("资讯与游戏"), menu=search_menu)
+        menu.add_command(label=tr("软件资讯搜索"), command=lambda: self.library.search_pages(False))
         self.disk_cleanup = None
         tools_menu = tk.Menu(menu, tearoff=False)
         tools_menu.add_command(label=tr("本地 MCP"), command=self.mcp.settings)
@@ -420,16 +419,16 @@ class App:
             ttk.Checkbutton(queue_heading, textvariable=self.shutdown_label,
                             variable=self.shutdown_enabled, command=self.toggle_shutdown).pack(side="left", padx=8)
             queue_frame.configure(labelwidget=queue_heading)
-        queue_frame.pack(fill="x", pady=(10, 0))
+        queue_frame.grid(row=2, column=0, sticky="ew", pady=(10, 0))
         self.queue_table = self.tree(queue_frame, (("state", tr("状态"), 88), ("message", tr("进度 / 详情"), 550)), tr("任务"), height=6)
         self.queue_table.column("#0", width=325)
         self.queue_table.bind("<<TreeviewSelect>>", self.show_queue_detail)
         self.queue_table.bind("<Double-1>", self.open_clicked_result)
         self.queue_table.bind("<Button-3>", self.queue_menu)
         actions = ttk.Frame(root)
-        actions.pack(fill="x", pady=(6, 0))
+        actions.grid(row=4, column=0, sticky="ew", pady=(4, 0))
         self.detail = tk.StringVar()
-        ttk.Label(actions, textvariable=self.detail, wraplength=585).pack(side="left", fill="x", expand=True)
+        ttk.Label(root, textvariable=self.detail, width=1).grid(row=3, column=0, sticky="ew", pady=(4, 0))
         for label, callback in ((tr("下载日志"), self.open_log), (tr("打开目录"), self.open_folder),
                                 (tr("清理下载目录"), self.clean_downloads), (tr("全部清空"), self.clear_queue),
                                 (tr("移除任务"), self.remove_tasks),
@@ -450,12 +449,20 @@ class App:
         labels.update(self.independent)
         labels["custom"] = custom_label
         opened = {key for key in labels if tree.exists(key) and tree.item(key, "open")}
+        game_branch_open = tree.exists("independent-游戏资讯:news") and tree.item("independent-游戏资讯:news", "open")
         tree.delete(*tree.get_children())
         tree.insert("", "end", iid="all", text=tr("所有平台"), image=self.icons["all"])
         target = group if group in labels or group == "all" else "all"
         for key, label in labels.items():
             icon = self.icons.get(key, self.icons[CATEGORY_ICONS.get(label, "ai" if label == "Agent Skills" else "tools")])
-            tree.insert("", "end", iid=key, text=tr(label), image=icon, open=key in opened)
+            game_news = label == "游戏资讯" and key in self.independent
+            tree.insert("", "end", iid=key, text=tr("游戏" if game_news else label), image=icon, open=key in opened)
+            parent = key
+            if game_news:
+                parent = f"{key}:news"
+                tree.insert(key, "end", iid=parent, text=tr(label), image=icon, open=game_branch_open)
+                if selected == parent:
+                    target = parent
             field = "subcategory" if key in self.independent else "category"
             categories = sorted({row[field] for row in self.entries.values()
                                  if row["group"] == key and row[field]})
@@ -463,7 +470,7 @@ class App:
                 iid = f"{key}:{index}"
                 self.category_names[iid] = name
                 icon = self.icons[CATEGORY_ICONS.get(name, "tools")]
-                tree.insert(key, "end", iid=iid, text=tr(name), image=icon)
+                tree.insert(parent, "end", iid=iid, text=tr(name), image=icon)
                 if key == group and name == category:
                     target = iid
         tree.selection_set(target)
@@ -582,7 +589,7 @@ class App:
             rows.append((score, key, row))
         for _, key, row in sorted(rows, key=lambda item: (-item[0], item[1][-1].casefold())):
             app = row["app"]
-            mode = tr("原版 CRX") if row["chrome"] else tr("Chrome 源码") if row["group"] == "chrome" else tr("下载附件") if is_app_downloadable(app) else tr("官方页面")
+            mode = tr("原版 CRX") if row["chrome"] else tr("Chrome 源码") if row["group"] == "chrome" else tr("下载附件") if is_app_downloadable(app) else tr("打开网页" if row["category"] == "游戏资讯" else "官方页面")
             iid = self.table.insert("", "end", text=self.row_title(key, row),
                                     values=(tr(LABELS[row["platform"]]), tr(
                                         row["subcategory"] if row["group"] in self.independent else row["category"]
@@ -607,7 +614,11 @@ class App:
     def toggle_clicked(self, event):
         iid = self.table.identify_row(event.y)
         if iid and event.x >= 31:
-            self.toggle((iid,))
+            row = self.entries[self.visible[iid]]
+            if row["category"] == "游戏资讯" and row["app"].get("open_page_only"):
+                self.open_rows([row])
+            else:
+                self.toggle((iid,))
         return "break"
 
     def toggle(self, iids):

@@ -14,7 +14,14 @@ from tools.download_engine import atomic_json
 from tools.gui_language import tr
 
 
-INTERVAL = 24 * 60 * 60
+DEFAULT_INTERVAL_HOURS = 24
+INTERVAL_LABELS = {
+    6: "每 6 小时",
+    12: "每 12 小时",
+    24: "每 24 小时",
+    72: "每 3 天",
+    168: "每 7 天",
+}
 DESKTOP_PLATFORMS = ("windows", "darwin", "linux")
 
 
@@ -59,6 +66,11 @@ class Watchlist:
         self.items = {row["repo"].casefold(): row for row in (stored if isinstance(stored, list) else [])
                       if isinstance(row, dict) and isinstance(row.get("repo"), str)}
         self.automatic = tk.BooleanVar(value=data.get("automatic") is True)
+        stored_interval = data.get("interval_hours")
+        self.interval_hours = (stored_interval if isinstance(stored_interval, int)
+                               and stored_interval in INTERVAL_LABELS else DEFAULT_INTERVAL_HOURS)
+        self.interval_choices = {tr(label): hours for hours, label in INTERVAL_LABELS.items()}
+        self.interval_choice = tk.StringVar(value=tr(INTERVAL_LABELS[self.interval_hours]))
         self.busy = False
         self.frame = ttk.Frame(tabs, padding=8)
         tabs.add(self.frame, text=tr("我的关注"))
@@ -69,9 +81,16 @@ class Watchlist:
         field.pack(side="left", fill="x", expand=True)
         field.bind("<Return>", lambda _: self.add_input())
         ttk.Button(toolbar, text=tr("关注项目"), command=self.add_input).pack(side="left", padx=4)
-        ttk.Button(toolbar, text=tr("立即检查"), command=self.check).pack(side="left")
-        ttk.Checkbutton(toolbar, text=tr("每 24 小时检查"), variable=self.automatic,
+        self.check_selected_button = ttk.Button(toolbar, text=tr("检查所选"), command=self.check_selected)
+        self.check_selected_button.pack(side="left")
+        ttk.Button(toolbar, text=tr("检查全部"), command=self.check).pack(side="left", padx=(4, 0))
+        ttk.Checkbutton(toolbar, text=tr("定期检查"), variable=self.automatic,
                         command=self.toggle_schedule).pack(side="left", padx=8)
+        self.interval_picker = ttk.Combobox(toolbar, textvariable=self.interval_choice,
+                                            values=list(self.interval_choices), width=12)
+        self.interval_picker.pack(side="left")
+        self.interval_picker.bind("<<ComboboxSelected>>", self.change_interval)
+        self.update_interval_picker()
         ttk.Label(self.frame, text=tr("粘贴 GitHub 仓库地址或 owner/repo")).pack(anchor="w", pady=(4, 0))
         table_frame = ttk.Frame(self.frame)
         table_frame.pack(fill="both", expand=True, pady=5)
@@ -102,7 +121,8 @@ class Watchlist:
     def save(self):
         try:
             self.path.parent.mkdir(parents=True, exist_ok=True)
-            atomic_json(self.path, {"automatic": self.automatic.get(), "items": list(self.items.values())})
+            atomic_json(self.path, {"automatic": self.automatic.get(), "interval_hours": self.interval_hours,
+                                    "items": list(self.items.values())})
         except OSError as exc:
             messagebox.showerror(tr("我的关注"), str(exc), parent=self.app.window)
             return False
@@ -112,6 +132,21 @@ class Watchlist:
         if not self.save():
             self.automatic.set(not self.automatic.get())
         elif self.automatic.get():
+            self.check(due_only=True)
+        self.update_interval_picker()
+
+    def update_interval_picker(self):
+        self.interval_picker.configure(state="readonly" if self.automatic.get() else "disabled")
+
+    def change_interval(self, _event=None):
+        if not self.automatic.get():
+            return
+        previous = self.interval_hours
+        self.interval_hours = self.interval_choices[self.interval_choice.get()]
+        if not self.save():
+            self.interval_hours = previous
+            self.interval_choice.set(tr(INTERVAL_LABELS[previous]))
+        else:
             self.check(due_only=True)
 
     def tick(self):
@@ -187,18 +222,24 @@ class Watchlist:
 
     def details(self):
         item = self.items.get(self.selection(), {})
+        self.check_selected_button.state(["!disabled"] if item else ["disabled"])
         content = "\n\n".join(filter(None, (item.get("error"), item.get("body"))))
         self.notes.configure(state="normal")
         self.notes.delete("1.0", "end")
         self.notes.insert("1.0", content)
         self.notes.configure(state="disabled")
 
-    def check(self, due_only=False):
+    def check_selected(self):
+        if key := self.selection():
+            self.check(selected_key=key)
+
+    def check(self, due_only=False, selected_key=None):
         if self.busy or self.app.closing:
             return
         now = time.time()
         pending = [(key, item, dict(item)) for key, item in self.items.items()
-                   if not due_only or now - item.get("checked_at", 0) >= INTERVAL]
+                   if (selected_key is None or key == selected_key)
+                   and (not due_only or now - item.get("checked_at", 0) >= self.interval_hours * 3600)]
         if not pending:
             return
         self.busy = True

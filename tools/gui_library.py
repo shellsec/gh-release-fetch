@@ -670,6 +670,8 @@ class Library:
             scopes = frozenset({"gamer520"}) if games else None
             def work():
                 index = page_index_update.read(self.root, games)
+                if index is not None and not games:
+                    index = pages.repair_hybase_titles(index)
                 hits = pages.search(index if index is not None else pages.build_index(scopes), queries, scope_filter)
                 return hits[:100] or pages._gamer520_live_fallback(queries, scope_filter, scopes, 40)
             self.background(work, render)

@@ -1,5 +1,5 @@
 {
-  "independent_categories": ["Agent Skills"],
+  "independent_categories": ["Agent Skills", "游戏资讯"],
   "_说明": {
     "independent_categories": "桌面左侧独立入口，按数组顺序显示；名称须与官方条目的「分类」完全相同。空数组表示不配置独立入口。",
     "简介": "本文件供 auto_update.py 读取；除 platforms 内条目外，以下划线开头的键仅作说明，脚本不使用。",

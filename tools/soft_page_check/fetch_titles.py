@@ -2,6 +2,7 @@
 from __future__ import annotations
 
 import argparse
+import codecs
 import json
 import re
 import ssl
@@ -102,20 +103,39 @@ def latest_path(scope: str) -> Path:
     return HISTORY_DIR / f"titles_latest_{scope.upper()}.json"
 
 
+def decode_page(raw: bytes, header_charset: str | None) -> str:
+    if raw.startswith(codecs.BOM_UTF8):
+        return codecs.getincrementaldecoder("utf-8-sig")().decode(raw, final=False)
+    meta = re.search(rb"<meta\b[^>]*\bcharset\s*=\s*['\"]?([\w-]+)", raw[:8192], re.IGNORECASE)
+    declared = meta[1].decode("ascii") if meta else None
+    for charset in dict.fromkeys((header_charset, declared, "utf-8", "gb18030")):
+        if not charset:
+            continue
+        if charset.lower() in {"gb2312", "gbk", "gb18030"}:
+            charset = "gb18030"
+        try:
+            return codecs.getincrementaldecoder(charset)().decode(raw, final=False)
+        except (LookupError, UnicodeError):
+            continue
+    raise UnicodeError("无法识别网页编码")
+
+
 def fetch_title(url: str) -> dict:
     req = Request(url, headers={"User-Agent": USER_AGENT})
     ctx = ssl.create_default_context()
     try:
         with urlopen(req, timeout=TIMEOUT, context=ctx) as resp:
             raw = resp.read(256 * 1024)
-            charset = resp.headers.get_content_charset() or "utf-8"
-        html = raw.decode(charset, errors="replace")
+            charset = resp.headers.get_content_charset()
+        html = decode_page(raw, charset)
         parser = TitleParser()
         parser.feed(html)
         title = normalize_title(parser.title) or "(无 title 标签)"
         return {"url": url, "title": title, "status": "ok", "error": ""}
     except HTTPError as exc:
         return {"url": url, "title": "", "status": "http_error", "error": str(exc)}
+    except UnicodeError as exc:
+        return {"url": url, "title": "", "status": "decode_error", "error": str(exc)}
     except URLError as exc:
         return {"url": url, "title": "", "status": "url_error", "error": str(exc.reason)}
     except Exception as exc:  # noqa: BLE001
