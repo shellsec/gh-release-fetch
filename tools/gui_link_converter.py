@@ -2,10 +2,15 @@
 from concurrent.futures import ThreadPoolExecutor
 from io import BytesIO
 import os
+from pathlib import Path
+import shutil
+import subprocess
+import sys
+from tempfile import TemporaryDirectory
 from threading import Thread
 import time
 import tkinter as tk
-from tkinter import ttk
+from tkinter import filedialog, messagebox, ttk
 from urllib.parse import urljoin, urlsplit
 import webbrowser
 
@@ -109,13 +114,11 @@ class LinkConverter(ttk.LabelFrame):
         self.auto = tr("自动选线")
         self.direct = tr("GitHub 直连")
         self.route = tk.StringVar(self, self.auto)
-        self.qr_source = tk.StringVar(self, tr("加速链接"))
         self.timer = None
         self.generation = 0
         self.running = False
         self.pending = None
         self.copy_request = None
-        self.qr_visible = False
 
         ttk.Label(self, text=tr("原链接")).grid(row=0, column=0, sticky="w")
         paste_bar = ttk.Frame(self)
@@ -138,16 +141,6 @@ class LinkConverter(ttk.LabelFrame):
         ttk.Entry(self, textvariable=self.result, state="readonly", width=66).grid(
             row=6, column=0, columnspan=2, sticky="ew", pady=(2, 4))
         self.link_actions(7, self.result)
-        ttk.Button(self, text=tr("转二维码"), command=self.show_qr).grid(row=7, column=1, sticky="e")
-        self.qr_frame = ttk.Frame(self)
-        self.qr_frame.grid(row=8, column=0, columnspan=2, sticky="ew", pady=(6, 0))
-        self.qr_frame.grid_remove()
-        for label in (tr("加速链接"), tr("原链接")):
-            ttk.Radiobutton(self.qr_frame, text=label, value=label, variable=self.qr_source,
-                            command=self.render_qr).pack(side="left", anchor="n")
-        self.qr_image = ttk.Label(self)
-        self.qr_image.grid(row=9, column=0, columnspan=2, pady=(4, 0))
-        self.qr_image.grid_remove()
         self.input.trace_add("write", self.changed)
         self.route.trace_add("write", self.changed)
         self.input_box.bind("<Return>", lambda _: self.convert_now())
@@ -187,6 +180,18 @@ class LinkConverter(ttk.LabelFrame):
         ttk.Button(bar, text=tr("复制"), width=7, command=lambda: self.act(source, True)).pack(side="left", padx=(4, 0))
         if source is self.result:
             ttk.Button(bar, text=tr("下载"), width=7, command=self.download_link).pack(side="left", padx=(4, 0))
+        accelerated = source is self.result
+        qr_button = ttk.Button(
+            self, text=tr("加速链接转二维码" if accelerated else "转二维码"),
+            command=lambda: self.show_qr(source),
+        )
+        qr_button.grid(row=row, column=1, sticky="e", padx=(4, 0))
+        if accelerated:
+            def update_qr_button(*_):
+                qr_button.state(["!disabled"] if source.get() else ["disabled"])
+
+            source.trace_add("write", update_qr_button)
+            update_qr_button()
 
     def download_link(self):
         try:
@@ -220,7 +225,6 @@ class LinkConverter(ttk.LabelFrame):
         self.result.set("")
         self.original.set("")
         self.status.set("")
-        self.render_qr()
         if self.timer:
             self.after_cancel(self.timer)
         self.timer = self.after(300, self.convert_now)
@@ -242,7 +246,6 @@ class LinkConverter(ttk.LabelFrame):
         finally:
             self.refilling = False
         self.status.set(tr("已回填历史记录。"))
-        self.render_qr()
 
     def convert_now(self):
         if self.timer:
@@ -266,7 +269,6 @@ class LinkConverter(ttk.LabelFrame):
         else:
             name = "direct" if selected == self.direct else selected
             self.complete(name, dict(ROUTES)[name] + url)
-        self.render_qr()
 
     def start_probe(self):
         if self.running or self.pending is None:
@@ -314,7 +316,6 @@ class LinkConverter(ttk.LabelFrame):
                     self.status.set(self.status.get() + " " + tr("剪贴板已变化，请手动复制结果。"))
         if history_status == "failed":
             self.status.set(f'{self.status.get()} {tr("无法保存历史记录。")}')
-        self.render_qr()
 
     def act(self, source, copy):
         url = source.get()
@@ -326,32 +327,118 @@ class LinkConverter(ttk.LabelFrame):
         else:
             webbrowser.open(url)
 
-    def show_qr(self):
-        self.qr_visible = not self.qr_visible
-        if self.qr_visible:
-            self.qr_frame.grid()
-            self.qr_image.grid()
-        else:
-            self.qr_frame.grid_remove()
-            self.qr_image.grid_remove()
-        self.render_qr()
-
-    def render_qr(self):
-        if not self.qr_visible:
-            return
-        url = self.original.get() if self.qr_source.get() == tr("原链接") else self.result.get()
-        self.qr_photo = None
-        self.qr_image.configure(image="", text="")
-        if not url:
-            return
+    def show_qr(self, source):
         from segno import DataOverflowError, make_qr
 
         try:
-            qr = make_qr(url, error="m")
+            url = source.get().strip() if source is self.result else self.input.get().strip()
+            parsed = urlsplit(url)
+            if parsed.scheme.lower() not in {"http", "https"} or not parsed.hostname or any(c.isspace() for c in url):
+                raise ValueError(tr("请输入有效的 HTTP 或 HTTPS 链接。"))
+            qr = make_qr(url, error="m", encoding="utf-8", eci=True)
         except DataOverflowError:
-            self.qr_image.configure(text=tr("链接太长，无法生成二维码。"))
+            messagebox.showerror(tr("二维码"), tr("链接太长，无法生成二维码。"), parent=self)
+            return
+        except ValueError as exc:
+            messagebox.showerror(tr("二维码"), str(exc), parent=self)
             return
         buffer = BytesIO()
-        qr.save(buffer, kind="png", scale=max(1, min(5, 148 // qr.symbol_size()[0])))
-        self.qr_photo = tk.PhotoImage(master=self, data=buffer.getvalue(), format="png")
-        self.qr_image.configure(image=self.qr_photo)
+        qr.save(buffer, kind="png", scale=max(2, 320 // qr.symbol_size()[0]))
+        png = buffer.getvalue()
+        dialog = tk.Toplevel(self)
+        dialog.title(tr("二维码"))
+        dialog.transient(self.winfo_toplevel())
+        frame = ttk.Frame(dialog, padding=12)
+        frame.pack(fill="both", expand=True)
+        photo = tk.PhotoImage(master=dialog, data=png, format="png")
+        preview = ttk.Label(frame, image=photo)
+        preview.image = photo
+        preview.pack(pady=(0, 8))
+        ttk.Label(frame, text=tr("二维码中的链接")).pack(anchor="w")
+        address = ttk.Entry(frame, width=65)
+        address.insert(0, url)
+        address.state(["readonly"])
+        address.pack(fill="x", pady=(2, 8))
+        status = tk.StringVar(dialog)
+
+        def copy():
+            try:
+                copy_qr_image(dialog, png)
+                status.set(tr("已复制二维码"))
+            except (OSError, subprocess.SubprocessError) as exc:
+                messagebox.showerror(tr("复制二维码"), str(exc), parent=dialog)
+
+        def save():
+            path = filedialog.asksaveasfilename(parent=dialog, initialfile="qrcode.png",
+                                                defaultextension=".png", filetypes=[("PNG", "*.png")])
+            if path:
+                try:
+                    Path(path).write_bytes(png)
+                    status.set(tr("已保存 PNG"))
+                except OSError as exc:
+                    messagebox.showerror(tr("保存 PNG"), str(exc), parent=dialog)
+
+        actions = ttk.Frame(frame)
+        actions.pack(fill="x")
+        ttk.Button(actions, text=tr("复制二维码"), command=copy).pack(side="left")
+        ttk.Button(actions, text=tr("保存 PNG"), command=save).pack(side="left", padx=(6, 0))
+        ttk.Label(actions, textvariable=status).pack(side="left", padx=(8, 0))
+
+
+def copy_qr_image(owner, png):
+    if os.name == "nt":
+        from ctypes import WinDLL, WinError, c_size_t, memmove, wintypes
+        from PIL import Image
+
+        with Image.open(BytesIO(png)) as image:
+            bitmap = BytesIO()
+            image.convert("RGB").save(bitmap, format="BMP")
+        dib = bitmap.getvalue()[14:]
+        user = WinDLL("user32", use_last_error=True)
+        kernel = WinDLL("kernel32", use_last_error=True)
+        user.OpenClipboard.argtypes = [wintypes.HWND]
+        user.SetClipboardData.argtypes = [wintypes.UINT, wintypes.HANDLE]
+        user.SetClipboardData.restype = wintypes.HANDLE
+        kernel.GlobalAlloc.argtypes = [wintypes.UINT, c_size_t]
+        kernel.GlobalAlloc.restype = wintypes.HGLOBAL
+        for function in (kernel.GlobalLock, kernel.GlobalUnlock, kernel.GlobalFree):
+            function.argtypes = [wintypes.HGLOBAL]
+        kernel.GlobalLock.restype = wintypes.LPVOID
+        kernel.GlobalFree.restype = wintypes.HGLOBAL
+        handle = kernel.GlobalAlloc(2, len(dib))
+        if not handle:
+            raise WinError()
+        try:
+            address = kernel.GlobalLock(handle)
+            if not address:
+                raise WinError()
+            try:
+                memmove(address, dib, len(dib))
+            finally:
+                kernel.GlobalUnlock(handle)
+            if not user.OpenClipboard(owner.winfo_id()):
+                raise WinError()
+            try:
+                if not user.EmptyClipboard() or not user.SetClipboardData(8, handle):
+                    raise WinError()
+                handle = None
+            finally:
+                user.CloseClipboard()
+        finally:
+            if handle:
+                kernel.GlobalFree(handle)
+    elif sys.platform == "darwin":
+        with TemporaryDirectory() as directory:
+            path = Path(directory) / "qrcode.png"
+            path.write_bytes(png)
+            subprocess.run(["osascript", "-e",
+                            'on run argv\nset the clipboard to (read (POSIX file (item 1 of argv)) as «class PNGf»)\nend run',
+                            str(path)], check=True, timeout=10)
+    else:
+        if os.environ.get("WAYLAND_DISPLAY") and shutil.which("wl-copy"):
+            command = ["wl-copy", "--type", "image/png"]
+        elif shutil.which("xclip"):
+            command = ["xclip", "-selection", "clipboard", "-t", "image/png"]
+        else:
+            raise OSError(tr("未找到图片剪贴板工具，请使用「保存 PNG」。"))
+        subprocess.run(command, input=png, check=True, timeout=10)
