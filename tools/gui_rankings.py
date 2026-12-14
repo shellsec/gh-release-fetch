@@ -28,17 +28,26 @@ def show(app, profile, labels, initial):
     scope = ttk.Combobox(header, state="readonly", values=list(groups.values()), width=20)
     scope.pack(side="left")
     scope.current(keys.index(initial) if initial in keys else 0)
-    mode = ttk.Combobox(header, state="readonly", values=[tr("本周上升"), tr("最近更新")], width=16)
+    recent, rising_mode, trending_mode = tr("最近更新"), tr("本周上升"), "GitHub Trending"
+    mode = ttk.Combobox(header, state="readonly", values=[recent, trending_mode], width=18)
     mode.pack(side="left", padx=6)
     mode.current(0)
     status = tk.StringVar(window, tr("正在读取榜单…"))
     ttk.Label(frame, textvariable=status, wraplength=680).pack(fill="x", pady=5)
     body = ttk.Frame(frame)
     body.pack(fill="both", expand=True)
-    table = ttk.Treeview(body, columns=("repo", "score"), show="headings", height=15, selectmode="browse")
+    table = ttk.Treeview(body, columns=("repo", "intro", "released", "language", "score"),
+                         show="headings", height=15, selectmode="browse")
     table.heading("repo", text=tr("项目"))
-    table.column("repo", width=360)
-    table.column("score", width=170)
+    table.heading("intro", text=tr("介绍"))
+    table.heading("released", text=tr("发布时间"))
+    table.heading("language", text=tr("语言"))
+    table.heading("score", text=tr("7 天新增 Star"))
+    table.column("repo", width=225, minwidth=130)
+    table.column("intro", width=370, minwidth=130)
+    table.column("released", width=105, minwidth=90, stretch=False)
+    table.column("language", width=105, minwidth=90, stretch=False)
+    table.column("score", width=120, minwidth=90, stretch=False)
     table.pack(side="left", fill="both", expand=True)
     scroll = ttk.Scrollbar(body, orient="vertical", command=table.yview)
     scroll.pack(side="right", fill="y")
@@ -65,9 +74,13 @@ def show(app, profile, labels, initial):
             webbrowser.open(f"https://github.com/{repo}")
 
     def follow():
-        if row := selected_row():
-            app.library.watchlist.add(selected_repo(), row["platform"],
-                                      row["app"].get("pinned_release_tag") or row["app"].get("release_tag_hint") or "")
+        repo = selected_repo()
+        if not repo:
+            return
+        row = selected_row()
+        config = row["app"] if row else {}
+        app.library.watchlist.add(repo, row["platform"] if row else None,
+                                  config.get("pinned_release_tag") or config.get("release_tag_hint") or "")
 
     def preview():
         if row := selected_row():
@@ -88,7 +101,8 @@ def show(app, profile, labels, initial):
         row = selected_row()
         chrome = row and (row["chrome"] or row["group"] == "chrome")
         downloadable = row and is_app_downloadable(row["app"])
-        for label, enabled in (("打开 GitHub 仓库", row), ("关注项目", row),
+        repo = selected_repo()
+        for label, enabled in (("打开 GitHub 仓库", repo), ("关注项目", repo),
                                ("预览附件", downloadable and not chrome),
                                ("立即下载", downloadable or chrome)):
             buttons[label].state(["!disabled"] if enabled else ["disabled"])
@@ -106,23 +120,43 @@ def show(app, profile, labels, initial):
     def render(_=None):
         group = keys[max(scope.current(), 0)]
         projects = data.get("projects", {})
+        modes = [recent, trending_mode]
+        if any("gain" in project for project in projects.values()):
+            modes.insert(1, rising_mode)
+        mode.configure(values=modes)
+        if mode.get() not in modes:
+            mode.set(recent)
+        external = mode.get() == trending_mode
+        scope.configure(state="disabled" if external else "readonly")
+        trending = data.get("trending", {})
+        official_rows = trending.get("rows", [])
+        repos = {row["repo"].lower() for row in official_rows} if external else projects
         by_repo.clear()
         for row in app.entries.values():
-            if group != "all" and group != row["group"] and group != row["platform"]:
+            if not external and group != "all" and group != row["group"] and group != row["platform"]:
                 continue
             repo = (row["app"].get("repo_path") or "").lower()
-            if repo in projects:
+            if repo in repos:
                 by_repo.setdefault(repo, []).append(row)
-        rising = mode.current() == 0
-        fallback = rising and not any("gain" in projects[repo] for repo in by_repo)
-        field = "gain" if rising and not fallback else "released"
-        table.heading("score", text=tr("7 天新增 Star" if field == "gain" else "发布时间"))
+        field = "gain" if mode.get() == rising_mode else "released"
         table.delete(*table.get_children())
-        ranked = sorted((repo for repo in by_repo if projects[repo].get(field)),
-                        key=lambda repo: (projects[repo][field], repo), reverse=True)
-        for repo in ranked:
-            score = projects[repo][field]
-            table.insert("", "end", iid=repo, values=(repo, f"{score:+d}" if field == "gain" else score[:10]))
+        if external:
+            table.configure(displaycolumns=("repo", "intro", "language", "score"))
+            for project in official_rows:
+                repo = project["repo"]
+                table.insert("", "end", iid=repo.lower(), values=(
+                    repo, project["intro"] or "—", "", project["language"] or "—", f"+{project['gain']}"))
+        else:
+            columns = ("repo", "intro", "released")
+            table.configure(displaycolumns=(*columns, "score") if field == "gain" else columns)
+            ranked = sorted((repo for repo in by_repo if projects[repo].get(field)),
+                            key=lambda repo: (projects[repo][field], repo), reverse=True)
+            for repo in ranked:
+                project = projects[repo]
+                intro = next((row["app"]["简介"] for row in by_repo[repo] if row["app"].get("简介")), "—")
+                released = project.get("released", "")[:10] or "—"
+                gain = f"{project['gain']:+d}" if field == "gain" else ""
+                table.insert("", "end", iid=repo, values=(repo, " ".join(intro.split()), released, "", gain))
         children = table.get_children()
         if children:
             table.selection_set(children[0])
@@ -131,13 +165,16 @@ def show(app, profile, labels, initial):
             hint = "榜单刷新失败，继续显示缓存。" if data else "榜单暂不可用。"
         elif not data:
             hint = "正在读取榜单…"
-        elif fallback:
-            hint = "涨星历史不足，先显示最近更新。"
-        elif not ranked:
+        elif external and not children:
+            hint = "GitHub Trending 暂无数据。"
+        elif not children:
             hint = "当前分类暂无榜单项目。"
         else:
             hint = ""
-        status.set(" · ".join(value for value in (tr(hint) if hint else "", data.get("date", "")) if value))
+        timestamp = trending.get("updated", "").replace("T", " ")[:16] if external else data.get("date", "")
+        if external and timestamp:
+            timestamp = tr("抓取时间") + " " + timestamp + " UTC"
+        status.set(" · ".join(value for value in (tr(hint) if hint else "", timestamp) if value))
 
     def ready(result):
         nonlocal data, failed

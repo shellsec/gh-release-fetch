@@ -355,9 +355,14 @@ class App:
         language_menu.add_command(label="简体中文", command=lambda: self.change_language("zh-CN"))
         language_menu.add_command(label="English", command=lambda: self.change_language("en"))
         menu.add_cascade(label=tr("语言"), menu=language_menu)
-        menu.add_command(label="GitHub", command=lambda: webbrowser.open(
+        github_menu = tk.Menu(menu, tearoff=False)
+        github_menu.add_command(label=tr("打开 GitHub 仓库"), command=lambda: webbrowser.open(
             "https://github.com/shellsec/gh-release-fetch"
         ))
+        github_menu.add_command(label=tr("GitHub Trending · 本周热门"), command=lambda: webbrowser.open(
+            "https://github.com/trending?since=weekly"
+        ))
+        menu.add_cascade(label="GitHub", menu=github_menu)
         menu.add_command(label=tr("推荐收录"), command=lambda: webbrowser.open(
             "https://github.com/shellsec/gh-release-fetch/issues/new/choose"
         ))

@@ -49,5 +49,18 @@ def load(profile, *, fetch_bytes=fetch, now=None):
                 or not isinstance(row.get("released", ""), str)
                 or type(row.get("gain", 0)) is not int):
                 raise ValueError("Invalid rankings entry")
+        trending = data.get("trending", {"updated": "", "rows": []})
+        if (not isinstance(trending, dict) or not isinstance(trending.get("updated"), str)
+            or not isinstance(trending.get("rows"), list)):
+            raise ValueError("Invalid Trending data")
+        repos = set()
+        for row in trending["rows"]:
+            if (not isinstance(row, dict)
+                or not all(isinstance(row.get(key), str) for key in ("repo", "intro", "language"))
+                or not REPOSITORY.fullmatch(row["repo"])
+                or type(row.get("gain")) is not int or row["gain"] < 0
+                or row["repo"].lower() in repos):
+                raise ValueError("Invalid Trending entry")
+            repos.add(row["repo"].lower())
     atomic_json(Path(profile) / "rankings-cache.json", {"checked_at": now, "sha256": sha, "data": data})
     return data
