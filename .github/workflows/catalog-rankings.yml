@@ -19,6 +19,9 @@ jobs:
       GH_TOKEN: ${{ github.token }}
     steps:
       - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
       - name: Collect and upload rankings
         run: |
           mkdir -p rankings-work/previous
@@ -29,5 +32,7 @@ jobs:
             (cd rankings-work/previous && sha256sum -c rankings.json.sha256)
           fi
           python tools/collect_catalog_rankings.py rankings-work/gh-release-fetch-catalog.zip rankings-work/rankings.json --previous rankings-work/previous/rankings.json
+          python -m pip install beautifulsoup4
+          python tools/collect_github_trending.py rankings-work/rankings.json rankings-work/previous/rankings.json
           (cd rankings-work && sha256sum -c rankings.json.sha256)
           gh release upload catalog-data rankings-work/rankings.json rankings-work/rankings.json.sha256 --clobber
