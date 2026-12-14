@@ -1,0 +1,33 @@
+name: Update catalog rankings
+
+on:
+  workflow_dispatch:
+  schedule:
+    - cron: '15 3 * * *'
+
+permissions:
+  contents: write
+
+concurrency:
+  group: catalog-rankings
+  cancel-in-progress: false
+
+jobs:
+  publish:
+    runs-on: ubuntu-latest
+    env:
+      GH_TOKEN: ${{ github.token }}
+    steps:
+      - uses: actions/checkout@v4
+      - name: Collect and upload rankings
+        run: |
+          mkdir -p rankings-work/previous
+          gh release download catalog-data -p gh-release-fetch-catalog.zip -p gh-release-fetch-catalog.zip.sha256 -D rankings-work
+          (cd rankings-work && sha256sum -c gh-release-fetch-catalog.zip.sha256)
+          if gh release view catalog-data --json assets --jq '.assets[].name' | grep -Fxq rankings.json; then
+            gh release download catalog-data -p rankings.json -p rankings.json.sha256 -D rankings-work/previous
+            (cd rankings-work/previous && sha256sum -c rankings.json.sha256)
+          fi
+          python tools/collect_catalog_rankings.py rankings-work/gh-release-fetch-catalog.zip rankings-work/rankings.json --previous rankings-work/previous/rankings.json
+          (cd rankings-work && sha256sum -c rankings.json.sha256)
+          gh release upload catalog-data rankings-work/rankings.json rankings-work/rankings.json.sha256 --clobber

@@ -25,6 +25,7 @@ from tools.app_download import is_app_downloadable, resolve_open_page_url
 from tools.app_list import CATALOGS
 from tools.chrome_store import extension_id, store_url
 from tools import catalog_update, page_index_update, program_update
+from tools import gui_rankings
 from tools.download_engine import DownloadPaused, ROUTES, atomic_json, failure_details, normalize_route
 from tools.ghrf_runtime import repo_root
 from tools.repository_download import parse_repository
@@ -369,6 +370,7 @@ class App:
         query.pack(side="left", fill="x", expand=True, padx=6)
         ttk.Button(filters, text=tr("清除搜索"), command=lambda: self.query.set("")).pack(side="left")
         ttk.Button(filters, text=tr("在线更新清单"), command=self.check_catalog).pack(side="left", padx=(5, 0))
+        ttk.Button(filters, text=tr("热门榜单"), command=self.show_rankings).pack(side="left", padx=(5, 0))
         ttk.Button(filters, text=tr("工具盒"), command=self.open_toolboxes).pack(side="left", padx=(5, 0))
         ttk.Checkbutton(filters, text=tr("可下载"), variable=self.downloadable_only, command=self.render).pack(side="left", padx=5)
         ttk.Checkbutton(filters, text=tr("已勾选"), variable=self.checked_only, command=self.render).pack(side="left")
@@ -524,6 +526,11 @@ class App:
         ttk.Button(actions, text=tr("打开 Chrome 商店"), command=self.external_open).pack(side="left", padx=6)
         self.external_status = tk.StringVar()
         ttk.Label(frame, textvariable=self.external_status, wraplength=820).pack(anchor="w")
+
+    def show_rankings(self):
+        selected = self.categories.selection()
+        group = selected[0].partition(":")[0] if selected else "all"
+        gui_rankings.show(self, PROFILE, {key: tr(label) for key, label in LABELS.items()}, group)
 
     def filter_changed(self, *_):
         pending = getattr(self, "filter_timer", None)
