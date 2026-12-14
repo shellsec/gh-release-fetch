@@ -1,6 +1,7 @@
 """Local GitHub release subscriptions for the desktop client."""
 
 import json
+import webbrowser
 from pathlib import Path
 import time
 from threading import Thread
@@ -106,9 +107,15 @@ class Watchlist:
         scrollbar.pack(side="right", fill="y")
         self.table.bind("<<TreeviewSelect>>", lambda _: self.details())
         self.table.bind("<Double-1>", self.preview_clicked)
+        self.repository_menu = tk.Menu(self.table, tearoff=False)
+        self.table.bind("<Button-3>", self.project_menu)
+        if self.table.tk.call("tk", "windowingsystem") == "aqua":
+            self.table.bind("<Button-2>", self.project_menu)
+            self.table.bind("<Control-Button-1>", self.project_menu)
         actions = ttk.Frame(self.frame)
         actions.pack(fill="x")
-        for title, action in (("标为已读", self.mark_read), ("预览附件", self.preview), ("关注设置", self.configure),
+        for title, action in (("标为已读", self.mark_read), ("全部标为已读", self.mark_all_read),
+                              ("预览附件", self.preview), ("关注设置", self.configure),
                               ("取消关注", self.remove)):
             ttk.Button(actions, text=tr(title), command=action).pack(side="left", padx=(0, 4))
         self.summary = tk.StringVar()
@@ -274,15 +281,49 @@ class Watchlist:
         self.summary.set(tr("检查结束"))
         self.refresh()
 
+    def project_menu(self, event):
+        key = self.table.identify_row(event.y)
+        if not key or key not in self.items:
+            return
+        self.table.selection_set(key)
+        self.table.focus(key)
+        url = f"https://github.com/{self.items[key]['repo']}"
+        menu = self.repository_menu
+        menu.delete(0, "end")
+        menu.add_command(label=tr("打开 GitHub 仓库"), command=lambda: webbrowser.open(url))
+        menu.add_command(label=tr("复制仓库链接"), command=lambda: self.copy_project_url(url))
+        try:
+            menu.tk_popup(event.x_root, event.y_root)
+        finally:
+            menu.grab_release()
+        return "break"
+
+    def copy_project_url(self, url):
+        self.table.clipboard_clear()
+        self.table.clipboard_append(url)
+
     def mark_read(self):
         key = self.selection()
-        if key and self.items[key].get("tag"):
+        if key:
+            self.mark_items_read((key,), key)
+
+    def mark_all_read(self):
+        self.mark_items_read(self.items, self.selection())
+
+    def mark_items_read(self, keys, selected):
+        previous = {}
+        for key in keys:
             item = self.items[key]
-            previous = item.get("seen", "")
+            if not item.get("tag") or item.get("seen") == item["tag"]:
+                continue
+            previous[key] = item.get("seen", "")
             item["seen"] = item["tag"]
-            if not self.save():
-                item["seen"] = previous
-            self.refresh(key)
+        if not previous:
+            return
+        if not self.save():
+            for key, seen in previous.items():
+                self.items[key]["seen"] = seen
+        self.refresh(selected)
 
     def configure(self):
         key = self.selection()
