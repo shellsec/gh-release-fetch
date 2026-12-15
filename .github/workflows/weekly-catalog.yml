@@ -1,0 +1,74 @@
+name: Weekly Trending catalog
+on:
+  schedule:
+    - cron: '0 1 * * 1'
+  workflow_dispatch:
+    inputs:
+      publish:
+        description: Publish verified catalog changes
+        type: boolean
+        default: false
+permissions:
+  contents: read
+  models: read
+concurrency:
+  group: catalog-rankings
+  cancel-in-progress: false
+jobs:
+  review:
+    outputs:
+      changed: ${{ steps.build.outputs.changed }}
+    runs-on: ubuntu-latest
+    timeout-minutes: 25
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: python -m pip install requests beautifulsoup4
+      - id: build
+        name: Verify sources and build catalog
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          mkdir base
+          gh release download catalog-data -p 'gh-release-fetch-catalog.zip*' -p 'rankings.json*' -D base
+          python -m tools.weekly_catalog
+      - uses: actions/upload-artifact@v4
+        if: success() && hashFiles('out/*.zip') != ''
+        with:
+          name: verified-catalog
+          path: out/
+          retention-days: 14
+  publish:
+    needs: review
+    if: github.ref == 'refs/heads/master' && (github.event_name == 'schedule' || inputs.publish) && needs.review.outputs.changed == 'yes'
+    runs-on: ubuntu-latest
+    permissions:
+      contents: write
+      actions: write
+    steps:
+      - uses: actions/download-artifact@v4
+        with:
+          name: verified-catalog
+      - name: Compare baseline, publish and verify
+        env:
+          GH_TOKEN: ${{ github.token }}
+          GH_REPO: ${{ github.repository }}
+        run: |
+          set -euo pipefail
+          name=gh-release-fetch-catalog.zip
+          gh release download catalog-data -p "$name*" -D old
+          cmp old/$name.sha256 baseline.txt
+          (cd old && sha256sum -c "$name.sha256")
+          sha256sum -c "$name.sha256"
+          rollback() { gh release upload catalog-data old/$name old/$name.sha256 --clobber; }
+          trap rollback ERR
+          gh release upload catalog-data "$name" "$name.sha256" --clobber
+          gh release download catalog-data -p "$name*" -D check
+          cmp check/$name.sha256 "$name.sha256"
+          (cd check && sha256sum -c "$name.sha256")
+          trap - ERR
+          gh workflow run website.yml
