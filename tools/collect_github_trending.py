@@ -47,6 +47,21 @@ def parse_trending(html, period="weekly"):
     return list(projects.values())
 
 
+def recent_history(old, data):
+    # Store only repository names. A fallback keeps its original observation date.
+    history = dict(old.get("trending_history", {}))
+    for source in (old, data):
+        for key in PERIODS.values():
+            board = source.get(key, {})
+            day = board.get("updated", "")[:10]
+            if day and board.get("rows"):
+                periods = history.setdefault(day, {})
+                repos = {repo.lower(): repo for repo in periods.get(key, [])}
+                repos.update((row["repo"].lower(), row["repo"]) for row in board["rows"])
+                periods[key] = list(repos.values())
+    return {day: history[day] for day in sorted(history)[-7:]}
+
+
 def main():
     path = Path(sys.argv[1])
     data = json.loads(path.read_text("utf-8"))
@@ -69,6 +84,7 @@ def main():
             print(f"{period} Trending refresh failed: {error}")
     if not any(data.get(key, {}).get("rows") for key in PERIODS.values()):
         raise ValueError("No Trending data")
+    data["trending_history"] = recent_history(old, data)
     raw = (json.dumps(data, ensure_ascii=False, separators=(",", ":")) + "\n").encode("utf-8")
     path.write_bytes(raw)
     path.with_suffix(".json.sha256").write_text(
