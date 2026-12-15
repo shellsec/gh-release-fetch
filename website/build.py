@@ -229,7 +229,7 @@ class Site:
         (self.out/'assets/catalog.json').write_text(json.dumps(payload,ensure_ascii=False,separators=(',',':')),encoding='utf-8')
 
 
-def build(output, site_url='', *, refresh_downloads=False):
+def build(output, site_url='', *, refresh_downloads=False, catalog_root=ROOT):
     if site_url:
         parsed = urlsplit(site_url)
         if not safe_url(site_url) or parsed.query or parsed.fragment or re.search(r'[^a-zA-Z0-9/_:.-]', site_url):
@@ -238,7 +238,7 @@ def build(output, site_url='', *, refresh_downloads=False):
     # No recursive deletion: rebuilding only replaces generated files.
     output.mkdir(parents=True,exist_ok=True)
     shutil.copytree(HERE/'assets',output/'assets',dirs_exist_ok=True)
-    products = collect()
+    products = collect(catalog_root)
     cache_path = output/'downloads.json'
     records = json.loads(cache_path.read_text(encoding='utf-8')) if cache_path.exists() else {}
     if refresh_downloads:
@@ -262,8 +262,9 @@ def main():
     parser.add_argument('--output',type=Path,default=ROOT/'dist/site')
     parser.add_argument('--site-url',default='')
     parser.add_argument('--refresh-downloads',action='store_true')
+    parser.add_argument('--catalog-root',type=Path,default=ROOT)
     args = parser.parse_args()
-    build(args.output,args.site_url,refresh_downloads=args.refresh_downloads)
+    build(args.output,args.site_url,refresh_downloads=args.refresh_downloads,catalog_root=args.catalog_root)
 
 
 if __name__ == '__main__':

@@ -51,7 +51,31 @@ def classify(batch):
         json={"model":"openai/gpt-4.1-mini","temperature":0,"response_format":{"type":"json_object"},
               "messages":[{"role":"system","content":instruction},{"role":"user","content":json.dumps(batch,ensure_ascii=False)}]})
     resp.raise_for_status()
-    return json.loads(resp.json()["choices"][0]["message"]["content"])
+    print("Models response",resp.status_code,resp.headers.get("content-type"),len(resp.content))
+    result=json.loads(resp.json()["choices"][0]["message"]["content"])
+    if not isinstance(result,dict):
+        raise ValueError("Invalid selection")
+    return result
+
+
+def rules(group):
+    curated=json.loads(Path(__file__).with_name("trending_zh.json").read_bytes())
+    choices={}
+    for repo, (desc,lang,topics) in group.items():
+        text=" ".join([repo,desc,*topics]).lower()
+        for pattern,cat,title,systems in [
+            (r"agent.skills|claude.skills|skills? for (?:ai|claude|codex)", "Agent Skills", "智能体技能合集", DESKTOP),
+            (r"self.hosted.*(?:helpdesk|customer support)", "办公", "可自托管的客服工单服务", ["linux"]),
+            (r"local inference engine|local llm|llm inference", "AI", "本地大模型推理工具", ["linux"]),
+            (r"agent memory|memory for ai agents", "AI", "智能体记忆管理服务", ["linux"]),
+            (r"generative ui|react component library", "开发", "前端界面开发组件", DESKTOP),
+            (r"markdown editor", "效率", "Markdown 编辑器", []),
+        ]:
+            if re.search(pattern,text):
+                platforms=[k for k,w in zip(DESKTOP,["windows","macos","linux"]) if w in text]
+                choices[repo]=[cat,curated.get(repo.lower(),title),platforms or systems]
+                break
+    return choices
 
 
 def binary(row, platform, assets):
@@ -123,7 +147,12 @@ def review(root, rankings, report):
         batch[repo]=[desc,meta["language"],meta["topics"][:10]]
     for offset in range(0,len(batch),12):
         group=dict(list(batch.items())[offset:offset+12])
-        choices=classify(group)
+        try:
+            choices=classify(group)
+        except (requests.RequestException, ValueError, IndexError, KeyError, TypeError) as exc:
+            print("::warning::Models unavailable, using conservative rules:",type(exc).__name__)
+            report.append("模型不可用，本批采用规则筛选")
+            choices=rules(group)
         for repo in group:
             result=choices.get(repo)
             if not isinstance(result,list) or len(result)!=3:
@@ -169,6 +198,7 @@ def review(root, rankings, report):
                 report.append(repo+" 新增 "+platform+" "+cat+" "+("主页" if row["open_page_only"] else "下载"))
             if repo not in new:
                 report.append(repo+" 平台不明确")
+    print("Reviewed",len(candidates),"new",len(new))
     for path in dirty:
         path.write_text(json.dumps(shards[path],indent=2,ensure_ascii=False)+"\n",encoding="utf8")
     return new
