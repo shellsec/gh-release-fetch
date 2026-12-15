@@ -1,4 +1,4 @@
-"""Add GitHub's public weekly Trending list to a rankings asset."""
+"""Add GitHub's public Trending list to a rankings asset."""
 
 from datetime import datetime, timezone
 import hashlib
@@ -11,10 +11,14 @@ from urllib.request import Request, urlopen
 from bs4 import BeautifulSoup
 
 
-URL = "https://github.com/trending?since=weekly"
+URL = "https://github.com/trending?since={}"
 
 
-def parse_trending(html):
+PERIODS = {"daily": "trending_daily", "weekly": "trending", "monthly": "trending_monthly"}
+
+
+def parse_trending(html, period="weekly"):
+    suffix = {"daily": "today", "weekly": "this week", "monthly": "this month"}[period]
     projects = {}
     for item in BeautifulSoup(html, "html.parser").select("article.Box-row"):
         link = item.select_one("h2 a[href]")
@@ -22,19 +26,24 @@ def parse_trending(html):
         if not link or not stars:
             continue
         repo = link["href"].strip("/")
-        count = re.search(r"([\d,]+)\s+stars?\s+this week", stars.get_text(" ", strip=True), re.I)
+        count = re.search(r"([\d,]+)\s+stars?\s+" + suffix, stars.get_text(" ", strip=True), re.I)
         if not re.fullmatch(r"[\w.-]+/[\w.-]+", repo, re.ASCII) or not count:
+            continue
+        total = item.select_one('a[href$="/stargazers"]')
+        stars_text = total.get_text(strip=True).replace(",", "") if total else ""
+        if not stars_text.isdecimal():
             continue
         intro = item.select_one("p")
         language = item.select_one('[itemprop="programmingLanguage"]')
         projects.setdefault(repo.lower(), {
             "repo": repo,
+            "total": int(stars_text),
             "intro": " ".join(intro.stripped_strings) if intro else "",
             "language": language.get_text(strip=True) if language else "",
             "gain": int(count[1].replace(",", "")),
         })
     if not projects:
-        raise ValueError("No weekly Trending projects found")
+        raise ValueError("No Trending projects found")
     return list(projects.values())
 
 
@@ -42,18 +51,24 @@ def main():
     path = Path(sys.argv[1])
     data = json.loads(path.read_text("utf-8"))
     previous = Path(sys.argv[2]) if len(sys.argv) > 2 else None
-    try:
-        request = Request(URL, headers={"User-Agent": "GHReleaseFetch-rankings", "Accept-Language": "en"})
-        with urlopen(request, timeout=20) as response:
-            rows = parse_trending(response.read(2 * 1024 * 1024))
-        data["trending"] = {"updated": datetime.now(timezone.utc).isoformat(timespec="minutes"), "rows": rows}
-    except (OSError, ValueError) as error:
-        if not previous or not previous.exists():
-            raise
-        trending = json.loads(previous.read_text("utf-8")).get("trending")
-        if trending:
-            data["trending"] = trending
-        print(f"GitHub Trending refresh failed: {error}")
+    old = json.loads(previous.read_text("utf-8")) if previous and previous.exists() else {}
+    zh = json.loads(Path(__file__).with_name("trending_zh.json").read_text("utf-8"))
+    for period, key in PERIODS.items():
+        try:
+            request = Request(URL.format(period), headers={"User-Agent": "GHReleaseFetch-rankings", "Accept-Language": "en"})
+            with urlopen(request, timeout=20) as response:
+                rows = parse_trending(response.read(2 * 1024 * 1024), period)
+            for row in rows:
+                if row["repo"].lower() in zh:
+                    row["zh"] = zh[row["repo"].lower()]
+            data[key] = {"updated": datetime.now(timezone.utc).isoformat(timespec="minutes"), "rows": rows}
+            print(period, len(rows))
+        except (OSError, ValueError) as error:
+            if old.get(key):
+                data[key] = old[key]
+            print(f"{period} Trending refresh failed: {error}")
+    if not any(data.get(key, {}).get("rows") for key in PERIODS.values()):
+        raise ValueError("No Trending data")
     raw = (json.dumps(data, ensure_ascii=False, separators=(",", ":")) + "\n").encode("utf-8")
     path.write_bytes(raw)
     path.with_suffix(".json.sha256").write_text(

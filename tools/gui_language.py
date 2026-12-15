@@ -13,6 +13,16 @@ def tr(text):
 
 
 ENGLISH = {
+    '复制链接': 'Copy link',
+    '在线翻译介绍': 'Translate description online',
+    '已关注': 'Following',
+    '已收录': 'In catalog',
+    '新增 Star': 'New stars',
+    '总 Star': 'Total stars',
+    '中文介绍': 'Chinese descriptions',
+    '本月': 'This month',
+    '本周': 'This week',
+    '今日': 'Today',
     '我的关注': 'Following',
     '关注项目': 'Follow project',
     '复制仓库地址': 'Copy repository URL',

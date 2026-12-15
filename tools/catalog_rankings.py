@@ -25,17 +25,40 @@ def read_cache(profile):
     return {}
 
 
-def load(profile, *, fetch_bytes=fetch, now=None):
+BOARDS = ("trending_daily", "trending", "trending_monthly")
+
+
+def validate_board(trending):
+    if (not isinstance(trending, dict) or not isinstance(trending.get("updated"), str)
+        or not isinstance(trending.get("rows"), list)):
+        raise ValueError("Invalid Trending data")
+    repos = set()
+    for row in trending["rows"]:
+        if (not isinstance(row, dict)
+            or not all(isinstance(row.get(key), str) for key in ("repo", "intro", "language"))
+            or not isinstance(row.get("zh", ""), str)
+            or not REPOSITORY.fullmatch(row["repo"])
+            or type(row.get("gain")) is not int or row["gain"] < 0
+            or type(row.get("total", 0)) is not int or row.get("total", 0) < 0
+            or row["repo"].lower() in repos):
+            raise ValueError("Invalid Trending entry")
+        repos.add(row["repo"].lower())
+
+
+def load(profile, *, fetch_bytes=fetch, now=None, force=False):
     now = time.time() if now is None else now
     cached = read_cache(profile)
-    if cached.get("checked_at", 0) + DAY > now and "data" in cached:
-        return cached["data"]
+    previous = cached.get("data", {})
+    complete = all(isinstance(previous.get(k), dict) and previous[k].get("rows") for k in BOARDS)
+    ttl = DAY if complete and cached.get("sha256") else 900
+    if not force and (complete or cached.get("partial_v2")) and 0 <= now - cached["checked_at"] < ttl:
+        return previous
     digest = fetch_bytes(RELEASE + ASSET + ".sha256", 4096).decode("ascii").strip()
     match = re.fullmatch(r"([a-fA-F0-9]{64})[ \t]+\*?rankings\.json", digest)
     if not match:
         raise ValueError("Invalid rankings checksum")
     sha = match[1].lower()
-    if sha == cached.get("sha256") and "data" in cached:
+    if complete and sha == cached.get("sha256"):
         data = cached["data"]
     else:
         raw = fetch_bytes(RELEASE + ASSET, 2 * 1024 * 1024)
@@ -49,18 +72,14 @@ def load(profile, *, fetch_bytes=fetch, now=None):
                 or not isinstance(row.get("released", ""), str)
                 or type(row.get("gain", 0)) is not int):
                 raise ValueError("Invalid rankings entry")
-        trending = data.get("trending", {"updated": "", "rows": []})
-        if (not isinstance(trending, dict) or not isinstance(trending.get("updated"), str)
-            or not isinstance(trending.get("rows"), list)):
-            raise ValueError("Invalid Trending data")
-        repos = set()
-        for row in trending["rows"]:
-            if (not isinstance(row, dict)
-                or not all(isinstance(row.get(key), str) for key in ("repo", "intro", "language"))
-                or not REPOSITORY.fullmatch(row["repo"])
-                or type(row.get("gain")) is not int or row["gain"] < 0
-                or row["repo"].lower() in repos):
-                raise ValueError("Invalid Trending entry")
-            repos.add(row["repo"].lower())
-    atomic_json(Path(profile) / "rankings-cache.json", {"checked_at": now, "sha256": sha, "data": data})
+        for key in BOARDS:
+            board = data.get(key, {"updated": "", "rows": []})
+            validate_board(board)
+            old = previous.get(key)
+            if not board["rows"] and isinstance(old, dict) and old.get("rows"):
+                validate_board(old)
+                data[key] = old
+                sha = ""
+    atomic_json(Path(profile) / "rankings-cache.json", {"checked_at": now, "sha256": sha, "data": data,
+                                                       "partial_v2": True})
     return data
