@@ -251,3 +251,12 @@ GH Release Fetch uses [GNU AGPLv3](LICENSE). The MCP handshake links to the sour
 [AI tools directory: aiv123.com](https://aiv123.com/) · [ofox.ai](https://ofox.io/x/aiv123) · [Buy me a Coke / Afdian](https://ifdian.net/a/shellsec)
 
 Optional independent catalogs: [VibeCodingToolsDown](VibeCodingToolsDown/README.md) · [GiteeExploreHot](GiteeExploreHot/README.md). These are outside the main menu's all-catalog search.
+
+## Windows disk space manager
+
+Tools → Disk cleanup offers immediate C: cleanup for thumbnails, graphics caches, closed browsers' caches and .tmp/.temp files created and last modified more than seven days ago. Logs, dumps, restore points and hibernation are excluded from quick cleanup.
+
+The manager starts with no selection. Double-click or press Space to select. Selections persist across filters and are listed before confirmation. Optional cleanup covers old pip, npm, Yarn, Go build and Cargo download caches in default locations. Stop builds first. Dependencies may need downloading again. Playwright, Docker WSL, models and dependency stores are analysis only.
+
+Space analysis reports logical sizes. Nested directories overlap. Changes compare entries in both top 100 lists with identical filters. The last 90 days of receipts are available in disk_cleanup/history.json under the user profile. Detailed logs are separate. Other programs can affect free space. Reports are copied locally, so review file names before sharing.
+

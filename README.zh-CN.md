@@ -279,3 +279,12 @@ GH Release Fetch 以 [GNU AGPLv3](LICENSE) 发布。MCP 握手提供对应版本
 [AI 工具导航 aiv123.com](https://aiv123.com/) · [ofox.ai](https://ofox.io/x/aiv123) · [请我喝可乐 / 爱发电](https://ifdian.net/a/shellsec)
 
 可选独立清单：[VibeCodingToolsDown](VibeCodingToolsDown/README.md) · [GiteeExploreHot](GiteeExploreHot/README.md)。它们不属于主菜单「搜全部清单」的默认范围。
+
+## Windows 磁盘空间管理
+
+在「工具 → 磁盘清理」中，一键清理 C 盘会立即清理缩略图、显卡缓存、已关闭浏览器的缓存，以及已知临时目录中创建和修改均超过 7 天的 .tmp、.temp 文件。保留日志、转储、还原点及休眠文件。
+
+「磁盘空间管理」默认不勾选。双击或空格选择，跨筛选保留勾选，确认时会列出所有项目。开发缓存只处理默认目录内超过 7 天的 pip、npm、Yarn、Go 编译和 Cargo 下载缓存。请先退出相关工具，后续构建可能需要重新下载。Playwright、模型、Docker WSL 和依赖库只分析。系统高级项沿用 Windows 权限和确认流程。
+
+空间分析按磁盘统计逻辑大小，父子目录可能重叠，不能累加。相同筛选下两次均进入前 100 的项目才显示变化。近 90 天回执保存在用户数据目录 disk_cleanup/history.json，明细日志独立保存。其他程序读写会影响磁盘净变化。复制报告仅写入剪贴板，分享前请检查文件名。
+

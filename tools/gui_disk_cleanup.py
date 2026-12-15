@@ -1,6 +1,7 @@
 """Windows disk cleanup menu and preview."""
 
 import os
+from threading import Event
 import stat
 import subprocess
 import sys
@@ -43,7 +44,7 @@ class DiskCleanup:
         self.report = profile / "disk_cleanup" / "cleanup.log"
         self.busy = False
         actions = tk.Menu(tools, tearoff=False)
-        actions.add_command(label=tr("磁盘清理预览…"), command=self.preview)
+        actions.add_command(label=tr("磁盘空间管理…"), command=self.preview)
         actions.add_separator()
         actions.add_command(label=tr("一键清理 C 盘"), command=self.quick)
         actions.add_command(label=tr("查看磁盘清理日志"), command=self.open_log)
@@ -54,11 +55,14 @@ class DiskCleanup:
         roots = [Path(task["output"])] if task.get("output") else []
         if task.get("target"):
             roots.append(Path(task["target"]).parent)
-        return tuple(path for path in roots if path.is_absolute())
+        for queued in getattr(self.app,"tasks",()):
+            if queued.get("state") != "done" and queued.get("output"):
+                roots.append(Path(queued["output"]))
+        return tuple(set(path for path in roots if path.is_absolute()))
 
-    def scan(self, *, quick=False, protected=()):
+    def scan(self, *, quick=False, protected=(), tick=lambda: None):
         return disk_cleanup.scan(
-            self.profile, self.app.log_path, quick=quick,
+            self.profile, self.app.log_path, quick=quick, tick=tick,
             active_log=self.app.active is not None,
             protected=protected, temp_protected=tuple(
                 Path(path) for path in (getattr(sys, "_MEIPASS", ""), self.profile) if path),
@@ -113,7 +117,7 @@ class DiskCleanup:
         protected = self.task_paths()
         self.job(
             lambda: disk_cleanup.clean(self.scan(quick=True, protected=protected), self.report,
-                                       quick=True, active_log=active_log, protected=protected),
+                                       quick=True, active_log=active_log, protected=self.task_paths()),
             lambda value, error: self.result(value, error, self.window),
         )
 
@@ -121,13 +125,39 @@ class DiskCleanup:
         if self.busy:
             return
         dialog = tk.Toplevel(self.window)
-        dialog.title(tr("磁盘清理预览…"))
-        dialog.geometry("1050x460")
+        dialog.title(tr("磁盘空间管理…"))
+        dialog.geometry("1100x600")
         dialog.transient(self.window)
         dialog.grab_set()
+        from tools.gui_disk_usage import analysis_tabs
+        tabs = ttk.Notebook(dialog)
+        tabs.pack(fill="both", expand=True, padx=6, pady=6)
+        panel = ttk.Frame(tabs)
+        tabs.add(panel, text=tr("清理预览"))
+        cancelled = Event()
+        counter = [0]
+
+        def tick():
+            counter[0] += 1
+            if cancelled.is_set():
+                raise RuntimeError(tr("已取消扫描"))
+
+        def close():
+            if self.busy:
+                cancelled.set()
+                return
+            dialog.destroy()
+
+        dialog.protocol("WM_DELETE_WINDOW", close)
         status = tk.StringVar(value=tr("正在扫描已知位置…"))
-        ttk.Label(dialog, textvariable=status, padding=8).pack(anchor="w")
-        frame = ttk.Frame(dialog)
+        ttk.Label(panel, textvariable=status, padding=8).pack(anchor="w")
+        bar = ttk.Frame(panel)
+        bar.pack(fill="x", padx=8, pady=4)
+        choices = [tr(x) for x in ("安全清理", "开发缓存", "系统高级", "全部")]
+        group = ttk.Combobox(bar, values=choices, state="readonly", width=15)
+        group.current(0)
+        group.pack(side="left")
+        frame = ttk.Frame(panel)
         frame.pack(fill="both", expand=True, padx=8)
         tree = ttk.Treeview(frame, columns=("check", "name", "size", "path", "impact"), show="headings")
         for key, label, width in [
@@ -143,14 +173,48 @@ class DiskCleanup:
         rows = {}
         checked = set()
 
+        def update_summary():
+            estimate = sum(rows[i].size for i in checked)
+            status.set(tr("已选择 {n} 项 · 预计 {size:.2f} MiB · 双击或空格勾选").format(
+                n=len(checked), size=estimate/1048576))
+            button.state(["!disabled"] if checked and not self.busy else ["disabled"])
+
+        def filter_rows(event=None):
+            view = group.current()
+            for ident, cache in rows.items():
+                section = 0 if cache.kind in disk_cleanup.SAFE else 1 if cache.kind in ("dev","info") else 2
+                if view in (section,3):
+                    tree.move(ident, "", "end")
+                else:
+                    tree.detach(ident)
+            if not self.busy:
+                update_summary()
+
+        group.bind("<<ComboboxSelected>>",filter_rows)
+
+        def choose(recommended):
+            if self.busy:
+                return
+            checked.clear()
+            for ident, cache in rows.items():
+                if recommended and cache.kind in disk_cleanup.SAFE and cache.files:
+                    checked.add(ident)
+                if cache.kind not in ("notice","info"):
+                    tree.set(ident, "check", "☑" if ident in checked else "☐")
+            if recommended:
+                group.current(0)
+            filter_rows()
+
         def toggle(ids):
+            if self.busy:
+                return "break"
             for ident in ids:
                 cache = rows.get(ident)
-                if not cache or (not cache.files and cache.kind != "restore"):
+                if not cache or cache.kind in ("notice","info") or (not cache.files and cache.kind != "restore"):
                     continue
                 checked.symmetric_difference_update((ident,))
                 tree.set(ident, "check", "☑" if ident in checked else "☐")
-            button.state(["!disabled"] if checked and not self.busy else ["disabled"])
+            update_summary()
             return "break"
 
         tree.bind("<Double-1>", lambda event: toggle((tree.identify_row(event.y),)))
@@ -260,13 +324,18 @@ class DiskCleanup:
         def finish(value, error):
             if dialog.winfo_exists():
                 self.result(value, error, dialog)
-                dialog.destroy()
+                choose(False)
+                refresh_history()
+                rescan()
 
         def clean_checked():
             if self.busy or not checked:
                 return
             targets = [cache for ident, cache in rows.items() if ident in checked]
             prompt = tr("确认永久清理勾选的项目？")
+            prompt += "\n" + "\n".join(f"{tr(c.name)} · {c.size/1048576:.2f} MiB" for c in targets)
+            if any(c.kind=="dev" for c in targets):
+                prompt += "\n" + tr("请先停止构建和安装任务。下次使用可能需要重新下载。")
             if any(cache.kind in ("restore", "hibernate") for cache in targets):
                 prompt += "\n\n" + tr("删除还原点会失去对应的恢复机会。关闭休眠也会关闭快速启动。所选系统操作需要管理员权限。")
             if not messagebox.askyesno(dialog.title(), prompt, default=messagebox.NO, parent=dialog):
@@ -278,7 +347,18 @@ class DiskCleanup:
             self.job(lambda: disk_cleanup.clean(targets, self.report, active_log=active_log,
                                                 protected=protected), finish)
 
-        button = ttk.Button(dialog, text=tr("清理勾选项目"), command=clean_checked)
+        def copy_report():
+            report = [f"{tr(c.name)} · {c.size/1048576:.2f} MiB · {tr('仅分析') if c.kind=='info' else c.kind}"
+                      for c in rows.values() if c.kind not in ("notice","restore")]
+            dialog.clipboard_clear()
+            dialog.clipboard_append("\n".join(report))
+
+        for label,command in (("重新扫描",lambda: rescan()),("取消扫描",cancelled.set),
+                              ("推荐选择",lambda:choose(True)),("取消全选",lambda:choose(False)),
+                              ("复制 AI 报告",copy_report)):
+            ttk.Button(bar,text=tr(label),command=command).pack(side="left",padx=3)
+        ttk.Button(bar,text=tr("Windows 存储设置"),command=lambda:os.startfile("ms-settings:storagesense")).pack(side="right")
+        button = ttk.Button(panel, text=tr("清理勾选项目"), command=clean_checked)
         button.pack(anchor="e", padx=8, pady=8)
         button.state(["disabled"])
 
@@ -289,6 +369,9 @@ class DiskCleanup:
                 status.set(str(error))
                 return
             impacts = {
+                "dev": "仅清理超过 7 天的缓存，后续可能重新下载",
+                "info": "仅分析",
+                "temp": "仅清理超过 7 天的 .tmp 和 .temp 文件",
                 "logs": "失去下载任务日志",
                 "dumps": "失去崩溃排查资料",
                 "prefetch": "下次启动可能变慢，受系统权限限制",
@@ -302,10 +385,29 @@ class DiskCleanup:
                 if cache.kind == "logs" and not cache.files:
                     impact = "任务正在使用日志或日志无法访问"
                 ident = tree.insert("", "end", values=(
-                    "☐", tr(cache.name), size, str(cache.path), tr(impact),
+                    "—" if cache.kind in ("notice","info") else "☐", tr(cache.name), size, str(cache.path), tr(impact),
                 ))
                 rows[ident] = cache
-            status.set(tr("扫描完成。双击项目或按空格勾选。") if rows else tr("没有可显示的清理项目。"))
+            filter_rows()
 
-        protected = self.task_paths()
-        self.job(lambda: self.scan(protected=protected), scanned)
+        def progress():
+            if dialog.winfo_exists() and self.busy:
+                status.set(tr("已扫描 {n:,} 项").format(n=counter[0]))
+                dialog.after(250,progress)
+
+        def rescan():
+            if self.busy:
+                return
+            cancelled.clear()
+            counter[0]=0
+            for ident in rows:
+                tree.delete(ident)
+            rows.clear()
+            checked.clear()
+            button.state(["disabled"])
+            protected = self.task_paths()
+            self.job(lambda: self.scan(protected=protected,tick=tick),scanned)
+            progress()
+
+        refresh_history = analysis_tabs(self, dialog, tabs, cancelled)
+        rescan()

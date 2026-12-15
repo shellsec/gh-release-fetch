@@ -1,6 +1,8 @@
 """Windows cleanup for known locations. Adapted from WindowsBatchScriptManager (Apache-2.0)."""
 from dataclasses import dataclass, field
 import os
+import time
+import heapq
 from pathlib import Path
 import stat
 import base64
@@ -20,10 +22,11 @@ class Cache:
     kind: str = "cache"
     restore_id: int | None = None
     issues: list[str] = field(default_factory=list)
+    observed: int = 0
 
     @property
     def size(self):
-        return sum(info.st_size for _, info in self.files)
+        return self.observed + sum(info.st_size for _, info in self.files)
 
 
 def fixed_drives():
@@ -90,14 +93,70 @@ def cache_roots():
             continue
 
 
-def scan_cache(name, root, *, kind="cache", excluded=(), protected=()):
+def delete_verified(path, expected):
+    """Lock the original object, verify file index, write time and final name before disposition."""
+    import ctypes as c
+    from ctypes import wintypes as w
+    api = c.WinDLL("kernel32", use_last_error=True)
+    create = api.CreateFileW
+    create.argtypes = [w.LPCWSTR, w.DWORD, w.DWORD, c.c_void_p, w.DWORD, w.DWORD, w.HANDLE]
+    create.restype = w.HANDLE
+    handle = create(str(path), 0x10080, 0, None, 3, 0x200000, None)
+    if handle == w.HANDLE(-1).value:
+        raise c.WinError(c.get_last_error())
+    h = w.HANDLE(handle)
+    try:
+        data = (w.DWORD * 13)()
+        buf = c.create_unicode_buffer(32768)
+        if not api.GetFileInformationByHandle(h, data) or not api.GetFinalPathNameByHandleW(h, buf, len(buf), 0):
+            raise c.WinError(c.get_last_error())
+        stamp = ((data[6] << 32 | data[5]) - 116444736000000000) * 100
+        if (data[0] & 0x1454 or data[10] != 1 or
+                [data[11] << 32 | data[12], data[8] << 32 | data[9], stamp] != expected[1:] or
+                Path(buf.value.removeprefix("\\\\?\\")) != path):
+            raise ValueError("Changed")
+        if not api.SetFileInformationByHandle(h, 4, c.byref(w.BOOL(True)), 4):
+            raise c.WinError(c.get_last_error())
+    finally:
+        api.CloseHandle(h)
+
+
+SAFE = ("temp", "cache", "thumbnails")
+DAY = 86400
+
+
+def development():
+    local, home = Path(os.environ["LOCALAPPDATA"]), Path.home()
+    for name, path in (
+        ("pip HTTP", local/"pip/Cache/http-v2"), ("pip wheels", local/"pip/Cache/wheels"),
+        ("npm", local/"npm-cache/_cacache"), ("Go build", local/"go-build"),
+        ("Yarn", local/"Yarn/Cache"), ("Cargo", home/".cargo/registry/cache"),
+    ):
+        yield name, path, "dev"
+    for name, path in (
+        ("uv",local/"uv/cache"), ("pnpm",local/"pnpm/store"), ("Maven",home/".m2/repository"),
+        ("Gradle",home/".gradle/caches"), ("NuGet",home/".nuget/packages"),
+        ("Go modules",home/"go/pkg/mod"), ("Playwright",local/"ms-playwright"),
+        ("Docker WSL",local/"Docker/wsl"), ("Hugging Face",home/".cache/huggingface"),
+        ("Ollama",home/".ollama/models"),
+    ):
+        yield name,path,"info"
+
+
+def guarded(path):
+    return any(p.lower().startswith(("_mei", "ghrf-update", "ghreleasefetch-update")) for p in path.parts)
+
+
+def scan_cache(name, root, *, kind="cache", excluded=(), protected=(), tick=lambda: None):
     cache = Cache(name, root, [], kind=kind)
     excluded = {os.path.normcase(str(Path(path).absolute())) for path in excluded}
     pending = [root]
+    cutoff = time.time() - 7 * DAY
     while pending:
         directory = pending.pop()
         try:
-            if any(directory == path or path in directory.parents for path in protected):
+            tick()
+            if guarded(directory) or any(directory == path or path in directory.parents for path in protected):
                 cache.skipped += 1
                 cache.issues.append(f"{directory}: protected path")
                 continue
@@ -107,6 +166,7 @@ def scan_cache(name, root, *, kind="cache", excluded=(), protected=()):
                 continue
             with os.scandir(directory) as entries:
                 for entry in entries:
+                    tick()
                     try:
                         info = Path(entry.path).lstat()
                         if stat.S_ISLNK(info.st_mode) or getattr(info, "st_file_attributes", 0) & stat.FILE_ATTRIBUTE_REPARSE_POINT:
@@ -115,6 +175,12 @@ def scan_cache(name, root, *, kind="cache", excluded=(), protected=()):
                             pending.append(Path(entry.path))
                         elif stat.S_ISREG(info.st_mode):
                             if os.path.normcase(str(Path(entry.path).absolute())) in excluded:
+                                continue
+                            if kind != "info" and (info.st_nlink != 1 or guarded(Path(entry.path))):
+                                cache.skipped += 1
+                                continue
+                            if kind in ("temp", "dev") and max(info.st_ctime, info.st_mtime) > cutoff:
+                                cache.skipped += 1
                                 continue
                             if kind == "temp" and not entry.name.lower().endswith((".tmp", ".temp")):
                                 continue
@@ -125,6 +191,9 @@ def scan_cache(name, root, *, kind="cache", excluded=(), protected=()):
                             if kind == "dumps" and not entry.name.lower().endswith(".dmp"):
                                 continue
                             if kind == "prefetch" and not entry.name.lower().endswith(".pf"):
+                                continue
+                            if kind == "info":
+                                cache.observed += info.st_size
                                 continue
                             cache.files.append((Path(entry.path), info))
                     except OSError as exc:
@@ -163,7 +232,7 @@ def scan_restore_points():
     ]
 
 
-def scan(profile, task_log, *, quick=False, active_log=False, protected=(), temp_protected=()):
+def scan(profile, task_log, *, quick=False, active_log=False, protected=(), temp_protected=(), tick=lambda: None):
     windows = Path(os.environ.get("SystemRoot") or r"C:\Windows")
     local = Path(os.environ["LOCALAPPDATA"])
     results = []
@@ -174,15 +243,17 @@ def scan(profile, task_log, *, quick=False, active_log=False, protected=(), temp
         ("Thumbnail cache", local / "Microsoft/Windows/Explorer", "thumbnails"),
         ("GH Release Fetch crash dumps", profile / "CrashDumps", "dumps"),
     ])
+    if not quick:
+        targets.extend(development())
     fixed = {path.drive.upper() for path in fixed_drives()}
     for name, path, kind in targets:
-        if path.drive.upper() not in fixed or quick and path.drive.upper() != "C:":
+        if path.drive.upper() not in fixed or quick and (path.drive.upper() != "C:" or kind not in SAFE):
             continue
         guard = (*protected, *temp_protected) if kind == "temp" else protected
-        cache = scan_cache(name, path, kind=kind, protected=guard)
-        if cache.files or cache.skipped:
+        cache = scan_cache(name, path, kind=kind, protected=guard, tick=tick)
+        if cache.files or cache.skipped or cache.observed:
             results.append(cache)
-    if task_log.drive.upper() in fixed and (not quick or task_log.drive.upper() == "C:"):
+    if task_log.drive.upper() in fixed and not quick:
         try:
             info = task_log.lstat()
             if plain_path(task_log.parent) and stat.S_ISREG(info.st_mode) and not getattr(info, "st_file_attributes", 0) & stat.FILE_ATTRIBUTE_REPARSE_POINT:
@@ -206,7 +277,7 @@ def scan(profile, task_log, *, quick=False, active_log=False, protected=(), temp
         except OSError as exc:
             results.append(Cache("Hibernation", hibernation, [], skipped=1,
                                  kind="hibernate", issues=[str(exc)]))
-        prefetch = scan_cache("Prefetch", windows / "Prefetch", kind="prefetch", protected=protected)
+        prefetch = scan_cache("Prefetch", windows / "Prefetch", kind="prefetch", protected=protected, tick=tick)
         if prefetch.files or prefetch.skipped:
             results.append(prefetch)
         try:
@@ -243,7 +314,7 @@ def run_admin(script):
 
 
 def remove(cache, note=lambda message: None, *, protected=()):
-    if cache.kind == "notice":
+    if cache.kind in ("notice", "info"):
         return 0, 0, 1
     if cache.kind == "hibernate":
         expected = Path(Path(system_command("powercfg.exe")).anchor) / "hiberfil.sys"
@@ -261,6 +332,15 @@ def remove(cache, note=lambda message: None, *, protected=()):
                   'Add-Type -MemberDefinition \'[DllImport("SrClient.dll")] public static extern uint SRRemoveRestorePoint(uint id);\' -Name Restore -Namespace Cleanup;'
                   f"if ([Cleanup.Restore]::SRRemoveRestorePoint({point}) -ne 0) {{ exit 1 }}")
         return 1, 0, 0
+    if cache.kind == "dev":
+        processes = {"pip HTTP": ("pip.exe","python.exe","pythonw.exe","uv.exe"),
+                     "pip wheels": ("pip.exe","python.exe","pythonw.exe","uv.exe"),
+                     "npm": ("node.exe","npm.exe"), "Yarn": ("node.exe","yarn.exe"),
+                     "Go build": ("go.exe","compile.exe"), "Cargo": ("cargo.exe","rustc.exe")}
+        listing = run_command([system_command("tasklist.exe"),"/FO","CSV","/NH"]).lower()
+        if any(f'"{exe}"'.encode() in listing for exe in processes[cache.name]):
+            note("Development tools are running; skipped.")
+            return 0,0,len(cache.files)+cache.skipped
     browser = {"Chrome": "chrome.exe", "Edge": "msedge.exe", "Firefox": "firefox.exe"}.get(cache.name)
     if browser:
         try:
@@ -291,10 +371,18 @@ def remove(cache, note=lambda message: None, *, protected=()):
                 skipped += 1
                 note(f"{path}: file changed after scanning or is a reparse point")
                 continue
-            path.unlink()
+            if guarded(path) or current.st_nlink != 1 or current.st_dev != before.st_dev:
+                skipped += 1
+                note(f"{path}: protected")
+                continue
+            if cache.kind in ("temp", "dev") and max(current.st_mtime,current.st_ctime) > time.time()-7*DAY:
+                skipped += 1
+                note(f"{path}: recent")
+                continue
+            delete_verified(path, [before.st_dev, before.st_ino, before.st_size, before.st_mtime_ns])
             removed += 1
             size += before.st_size
-        except OSError as exc:
+        except (OSError, ValueError) as exc:
             skipped += 1
             note(f"{path}: {exc}")
     return removed, size, skipped
@@ -302,10 +390,22 @@ def remove(cache, note=lambda message: None, *, protected=()):
 
 def clean(targets, report_path, *, quick=False, active_log=False, protected=()):
     report_path.parent.mkdir(parents=True, exist_ok=True)
+    targets = [item for item in targets if item.kind != "info" and
+               (not quick or item.kind in SAFE and item.path.drive.upper()=="C:")]
+    start = time.time()
     totals = [0, 0, 0]
+    drives = {"C:"+os.sep} if quick else {item.path.anchor for item in targets}
+    def free():
+        result = {}
+        for drive in drives:
+            try:
+                result[drive] = shutil.disk_usage(drive).free
+            except OSError:
+                pass
+        return result
+    initial = free()
     with report_path.open("a", encoding="utf-8") as report:
         print(f"\n[{datetime.now().isoformat(timespec='seconds')}] {'C: cleanup' if quick else 'Checked items'}", file=report, flush=True)
-        before = shutil.disk_usage("C:/").free if quick else None
         for cache in targets:
             def note(message):
                 print(f"{cache.name} | {cache.path} | {message}", file=report)
@@ -323,13 +423,83 @@ def clean(targets, report_path, *, quick=False, active_log=False, protected=()):
                 result = (0, 0, max(1, len(cache.files)))
             print(f"{cache.name} | {cache.path} | removed={result[0]}, bytes={result[1]}, skipped={result[2]}", file=report, flush=True)
             totals = [left + right for left, right in zip(totals, result)]
-        if quick:
-            try:
-                run_command([system_command("ipconfig.exe"), "/flushdns"])
-                print("DNS cache flushed.", file=report)
-            except (OSError, subprocess.TimeoutExpired) as exc:
-                totals[2] += 1
-                print(f"DNS cache: {exc}", file=report)
-        change = shutil.disk_usage("C:/").free - before if before is not None else None
-        print(f"Removed={totals[0]}, bytes={totals[1]}, skipped={totals[2]}, C: free space change={change}", file=report)
+        final = free()
+        changes = {k:final[k]-v for k,v in initial.items() if k in final}
+        change = changes.get("C:"+os.sep)
+        record = dict(time=start, seconds=round(time.time()-start,2), quick=quick,
+                      estimated=sum(item.size for item in targets), removed=totals[0],
+                      bytes=totals[1], skipped=totals[2], before=initial, after=final,
+                      changes=changes, items=[item.name for item in targets])
+        print(json.dumps(record, ensure_ascii=False), file=report)
+    from tools.download_engine import atomic_json
+    atomic_json(report_path.with_name("history.json"), [record]+history(report_path))
     return *totals, change
+
+
+def history(report):
+    try:
+        records=json.loads(report.with_name("history.json").read_bytes())
+        return [r for r in records if r["time"] > time.time()-90*DAY]
+    except (OSError, ValueError, KeyError, TypeError):
+        return []
+
+
+def usage(root, minimum, days, folder, tick):
+    """Read-only, post-order walk; retain bounded rankings, never follow junctions."""
+    from tools.download_engine import atomic_json
+    stacks=[(root, False)]
+    totals={}
+    files, dirs=[], []
+    skipped=0
+    cutoff=time.time()-days*DAY
+    def rank(heap, size, path):
+        if size >= minimum:
+            heapq.heappush(heap,(size,str(path)))
+            if len(heap)>100:
+                heapq.heappop(heap)
+    while stacks:
+        tick()
+        path, done=stacks.pop()
+        if done:
+            size=totals.pop(path)
+            if path != root:
+                totals[path.parent]+=size
+                rank(dirs,size,path)
+            continue
+        try:
+            if not plain_path(path):
+                skipped+=1
+                continue
+            totals[path]=0
+            stacks.append((path,True))
+            with os.scandir(path) as entries:
+                for e in entries:
+                    tick()
+                    try:
+                        info=e.stat(follow_symlinks=False)
+                        if info.st_file_attributes & stat.FILE_ATTRIBUTE_REPARSE_POINT:
+                            skipped+=1
+                        elif stat.S_ISDIR(info.st_mode):
+                            stacks.append((Path(e.path),False))
+                        elif stat.S_ISREG(info.st_mode) and (not days or info.st_mtime<=cutoff):
+                            totals[path]+=info.st_size
+                            rank(files,info.st_size,e.path)
+                    except OSError:
+                        skipped+=1
+        except OSError:
+            skipped+=1
+    snapshot=folder/("usage-"+root.drive[0]+".json")
+    try:
+        old=json.loads(snapshot.read_bytes())
+    except (OSError, ValueError):
+        old={}
+    result=[]
+    for kind,heap in (("directory",dirs),("file",files)):
+        for size,path in sorted(heap,reverse=True):
+            before=old.get("sizes",{}).get(path) if old.get("filter")==[minimum,days] else None
+            result.append((kind,path,size,None if before is None else size-before))
+    tick()
+    folder.mkdir(parents=True,exist_ok=True)
+    if result:
+        atomic_json(snapshot,dict(filter=[minimum,days],sizes={r[1]:r[2] for r in result}))
+    return result,skipped
