@@ -30,6 +30,8 @@ $IconName = "gh-release-fetch-gui.ico"
 $Icon = Join-Path $Root "release\windows\$IconName"
 $Common = @(
     "--noconfirm", "--clean",
+    # Expanded by the Windows bootloader at launch, outside the shared Temp folder.
+    "--runtime-tmpdir", '%LOCALAPPDATA%\GHReleaseFetch\runtime',
     "--distpath", $Dist,
     "--workpath", $Work,
     "--specpath", $Work,
