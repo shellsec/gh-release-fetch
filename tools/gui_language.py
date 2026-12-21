@@ -618,3 +618,14 @@ ENGLISH = {
     '包类型': 'Package type',
     '发现新版 {version}，下载并更新？': 'Version {version} is available. Download and install it?',
 }
+
+ENGLISH.update({
+    "一键垃圾清理": "Clean junk",
+    "取消清理": "Cancel cleanup",
+    "正在取消…": "Cancelling…",
+    "清理已取消": "Cleanup cancelled",
+    "垃圾清理完成": "Cleanup complete",
+    "查看清理日志？": "View cleanup log?",
+    "C 盘净可用空间变化：{:+,.2f} MiB\n已删除文件：{:,}\n已跳过项目：{:,}\n清理耗时：{:.1f} 秒\nC 盘剩余空间：{:.2f} GiB":
+        "Net free space change on C: {:+,.2f} MiB\nFiles deleted: {:,}\nItems skipped: {:,}\nElapsed: {:.1f} s\nFree on C: {:.2f} GiB",
+})

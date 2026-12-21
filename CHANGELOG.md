@@ -1,5 +1,14 @@
 # 更新日志
 
+## 20261221.1 — Windows 一键垃圾清理
+
+- 主窗口新增「一键垃圾清理」，点击立即执行，再次点击取消。移除旧磁盘管理入口，无定时任务。
+- 按保留期处理临时文件、浏览器、显卡、开发及应用缓存和下载工具残留。保留已下载文件和可续传分片。
+- 记录分类日志、文件数、跳过项、耗时和 C 盘实测净空间变化。无需管理员权限，权限不足时跳过。
+- Windows only. Manual, cancellable cleanup with scoped cache rules, download protection and per-run logs.
+
+[上一个含 macOS 和 Linux 安装包的版本](https://github.com/shellsec/gh-release-fetch/releases/tag/20261217.1)
+
 ## 20261217.1（2026-12-17）
 
 - 修复 Windows 单文件版长时间运行时，系统临时目录中的 CA 证书被清理后，在线更新清单等 HTTPS 请求失败的问题。

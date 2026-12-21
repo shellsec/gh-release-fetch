@@ -349,7 +349,7 @@ class App:
         if os.name == "nt":
             from tools.gui_disk_cleanup import DiskCleanup
 
-            self.disk_cleanup = DiskCleanup(self, tools_menu, PROFILE)
+            self.disk_cleanup = DiskCleanup(self, settings, PROFILE)
         menu.add_cascade(label=tr("工具"), menu=tools_menu)
         language_menu = tk.Menu(menu, tearoff=False)
         language_menu.add_command(label="简体中文", command=lambda: self.change_language("zh-CN"))
@@ -1807,7 +1807,7 @@ class App:
         if self.closing and self.active is None and not cleaning:
             self.window.destroy()
             return
-        if not self.closing and self.active is None and not cleaning:
+        if not self.closing and self.active is None:
             self.active = next((task for task in self.tasks if task["state"] == "waiting"), None)
             if self.active:
                 self.active.pop("transfer_error", None)
@@ -1827,6 +1827,8 @@ class App:
         if self.closing:
             return
         self.closing = True
+        if self.disk_cleanup and self.disk_cleanup.busy:
+            self.disk_cleanup.stop.set()
         self.mcp.stop()
         self.cancel_shutdown()
         self.pause_tasks_on_close()
@@ -1904,6 +1906,9 @@ def run_window(window):
 
 if __name__ == "__main__":
     mode = sys.argv[1] if len(sys.argv) > 1 else ""
+    if mode == "--cleanup-self-test" and os.name == "nt":
+        from tools.cleanup_smoke import run
+        sys.exit(run())
     if mode in ("--gui-updater", "--gui-lookup", "--mcp-stdio"):
         import io
 
