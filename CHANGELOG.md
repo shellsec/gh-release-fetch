@@ -1,5 +1,14 @@
 # 更新日志
 
+## 20261221.1 — Windows 一键垃圾清理
+
+- 主窗口新增「一键垃圾清理」，点击立即执行，再次点击取消。移除旧磁盘管理入口，无定时任务。
+- 按保留期处理临时文件、浏览器、显卡、开发及应用缓存和下载工具残留。保留已下载文件和可续传分片。
+- 记录分类日志、文件数、跳过项、耗时和 C 盘实测净空间变化。无需管理员权限，权限不足时跳过。
+- Windows only. Manual, cancellable cleanup with scoped cache rules, download protection and per-run logs.
+
+[上一个含 macOS 和 Linux 安装包的版本](https://github.com/shellsec/gh-release-fetch/releases/tag/20261217.1)
+
 ## 20261126.5（2026-11-26）
 
 - 在隔离环境重新打包 Windows 单 EXE，移除多带入的 NumPy、lxml 和 cryptography。EXE 从 20261126.4 的 41.1 MiB 降至 21.0 MiB，缩小约 49%，ZIP 约 20.8 MiB。

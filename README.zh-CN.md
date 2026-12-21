@@ -42,11 +42,11 @@ GH Release Fetch 是按平台浏览和下载软件的工具，支持 GitHub Rele
 
 ## 下载与加速下载
 
-Windows 桌面版 **20261114.3** · [版本说明](https://github.com/shellsec/gh-release-fetch/releases/tag/20261114.3)
+Windows 桌面版 **20261221.1** · [版本说明](https://github.com/shellsec/gh-release-fetch/releases/tag/20261221.1)
 
 | 运行平台 | 加速下载（gh-proxy.com） | GitHub 原始下载 |
 | --- | --- | --- |
-| Windows x64 | [EXE](https://gh-proxy.com/https://github.com/shellsec/gh-release-fetch/releases/download/20261114.3/GHReleaseFetch.exe) · [ZIP](https://gh-proxy.com/https://github.com/shellsec/gh-release-fetch/releases/download/20261114.3/gh-release-fetch-windows-20261114.3.zip) | [EXE](https://github.com/shellsec/gh-release-fetch/releases/download/20261114.3/GHReleaseFetch.exe) · [ZIP](https://github.com/shellsec/gh-release-fetch/releases/download/20261114.3/gh-release-fetch-windows-20261114.3.zip) · [SHA-256](https://github.com/shellsec/gh-release-fetch/releases/download/20261114.3/SHA256SUMS-20261114.3.txt) |
+| Windows x64 | [EXE](https://gh-proxy.com/https://github.com/shellsec/gh-release-fetch/releases/download/20261221.1/GHReleaseFetch.exe) · [ZIP](https://gh-proxy.com/https://github.com/shellsec/gh-release-fetch/releases/download/20261221.1/gh-release-fetch-windows-20261221.1.zip) | [EXE](https://github.com/shellsec/gh-release-fetch/releases/download/20261221.1/GHReleaseFetch.exe) · [ZIP](https://github.com/shellsec/gh-release-fetch/releases/download/20261221.1/gh-release-fetch-windows-20261221.1.zip) · [SHA-256](https://github.com/shellsec/gh-release-fetch/releases/download/20261221.1/SHA256SUMS-20261221.1.txt) |
 | macOS ARM64 / Apple Silicon | [tar.gz](https://gh-proxy.com/https://github.com/shellsec/gh-release-fetch/releases/download/20261028/gh-release-fetch-6bd1991-macos-arm64.tar.gz) | [tar.gz](https://github.com/shellsec/gh-release-fetch/releases/download/20261028/gh-release-fetch-6bd1991-macos-arm64.tar.gz) |
 | Linux x86_64 | [tar.gz](https://gh-proxy.com/https://github.com/shellsec/gh-release-fetch/releases/download/20261028/gh-release-fetch-6bd1991-linux-x86_64.tar.gz) | [tar.gz](https://github.com/shellsec/gh-release-fetch/releases/download/20261028/gh-release-fetch-6bd1991-linux-x86_64.tar.gz) |
 | Linux ARM64 | [tar.gz](https://gh-proxy.com/https://github.com/shellsec/gh-release-fetch/releases/download/20261028/gh-release-fetch-6bd1991-linux-arm64.tar.gz) | [tar.gz](https://github.com/shellsec/gh-release-fetch/releases/download/20261028/gh-release-fetch-6bd1991-linux-arm64.tar.gz) |
@@ -275,3 +275,12 @@ GH Release Fetch 以 [GNU AGPLv3](LICENSE) 发布。MCP 握手提供对应源码
 [AI 工具导航 aiv123.com](https://aiv123.com/) · [ofox.ai](https://ofox.io/x/aiv123) · [请我喝可乐 / 爱发电](https://ifdian.net/a/shellsec)
 
 可选独立清单：[VibeCodingToolsDown](VibeCodingToolsDown/README.md) · [GiteeExploreHot](GiteeExploreHot/README.md)。它们不属于主菜单「搜全部清单」的默认范围。
+
+## Windows 一键垃圾清理
+
+点击主窗口保存位置栏的「一键垃圾清理」立即在后台执行，无二次确认。再次点击可取消，已删除的文件无法恢复。仅手动执行，不注册计划任务。旧磁盘管理菜单和预览窗口已移除。
+
+- 仅检查已知位置。临时目录顶层的 TMP、TEMP、CACHE 文件及浏览器、缩略图、显卡、编辑器和部分 Qt 缓存通常保留 7 天。INetCache 和 WPS 临时文件保留 14 天，WPS 备份不动。
+- pip、npm、NuGet HTTP、Gradle 构建及 Go 缓存保留 30 天，后续构建可能需要重新下载。相关程序运行时跳过对应规则。管理员运行时还检查过期的系统临时文件、90 天前的 Prefetch、CBS 归档和错误报告。更新与传递优化只处理 30 天前的临时文件，不停服务、不主动提权。
+- 清理失败任务超过 7 天的合并副本，保留续传分片。清单更新暂存包保留 14 天，旧缓存、转储和轮转下载日志保留 30 天。保留已完成下载、配置、凭据、运行目录及回滚文件。不改休眠、还原点或防护记录。
+- 结果显示 C 盘清理前后的净可用空间变化，可能受同期写入影响。分类日志保留 90 天，位于 %LOCALAPPDATA%\GHReleaseFetch\disk_cleanup。不会将逻辑文件大小当作实际释放量。

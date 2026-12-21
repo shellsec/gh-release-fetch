@@ -42,11 +42,11 @@ For example, a solo developer can research competitors, build a prototype, and p
 
 ## Downloads
 
-Windows desktop release **20261114.3** · [Release notes](https://github.com/shellsec/gh-release-fetch/releases/tag/20261114.3)
+Windows desktop release **20261221.1** · [Release notes](https://github.com/shellsec/gh-release-fetch/releases/tag/20261221.1)
 
 | Host platform | Accelerated (gh-proxy.com) | GitHub direct |
 | --- | --- | --- |
-| Windows x64 | [EXE](https://gh-proxy.com/https://github.com/shellsec/gh-release-fetch/releases/download/20261114.3/GHReleaseFetch.exe) · [ZIP](https://gh-proxy.com/https://github.com/shellsec/gh-release-fetch/releases/download/20261114.3/gh-release-fetch-windows-20261114.3.zip) | [EXE](https://github.com/shellsec/gh-release-fetch/releases/download/20261114.3/GHReleaseFetch.exe) · [ZIP](https://github.com/shellsec/gh-release-fetch/releases/download/20261114.3/gh-release-fetch-windows-20261114.3.zip) · [SHA-256](https://github.com/shellsec/gh-release-fetch/releases/download/20261114.3/SHA256SUMS-20261114.3.txt) |
+| Windows x64 | [EXE](https://gh-proxy.com/https://github.com/shellsec/gh-release-fetch/releases/download/20261221.1/GHReleaseFetch.exe) · [ZIP](https://gh-proxy.com/https://github.com/shellsec/gh-release-fetch/releases/download/20261221.1/gh-release-fetch-windows-20261221.1.zip) | [EXE](https://github.com/shellsec/gh-release-fetch/releases/download/20261221.1/GHReleaseFetch.exe) · [ZIP](https://github.com/shellsec/gh-release-fetch/releases/download/20261221.1/gh-release-fetch-windows-20261221.1.zip) · [SHA-256](https://github.com/shellsec/gh-release-fetch/releases/download/20261221.1/SHA256SUMS-20261221.1.txt) |
 | macOS ARM64 / Apple Silicon | [tar.gz](https://gh-proxy.com/https://github.com/shellsec/gh-release-fetch/releases/download/20261028/gh-release-fetch-6bd1991-macos-arm64.tar.gz) | [tar.gz](https://github.com/shellsec/gh-release-fetch/releases/download/20261028/gh-release-fetch-6bd1991-macos-arm64.tar.gz) |
 | Linux x86_64 | [tar.gz](https://gh-proxy.com/https://github.com/shellsec/gh-release-fetch/releases/download/20261028/gh-release-fetch-6bd1991-linux-x86_64.tar.gz) | [tar.gz](https://github.com/shellsec/gh-release-fetch/releases/download/20261028/gh-release-fetch-6bd1991-linux-x86_64.tar.gz) |
 | Linux ARM64 | [tar.gz](https://gh-proxy.com/https://github.com/shellsec/gh-release-fetch/releases/download/20261028/gh-release-fetch-6bd1991-linux-arm64.tar.gz) | [tar.gz](https://github.com/shellsec/gh-release-fetch/releases/download/20261028/gh-release-fetch-6bd1991-linux-arm64.tar.gz) |
@@ -247,3 +247,12 @@ GH Release Fetch is licensed under the [GNU AGPLv3](LICENSE). The MCP handshake 
 [AI tools directory: aiv123.com](https://aiv123.com/) · [ofox.ai](https://ofox.io/x/aiv123) · [Buy me a Coke / Afdian](https://ifdian.net/a/shellsec)
 
 Optional independent catalogs: [VibeCodingToolsDown](VibeCodingToolsDown/README.md) · [GiteeExploreHot](GiteeExploreHot/README.md). These are outside the main menu's all-catalog search.
+
+## Windows one-click cleanup
+
+Click **Clean junk** beside the save location to start immediately without confirmation. Click again to cancel. Deleted files cannot be restored. Cleanup runs only on request. The old disk management menu and preview have been removed.
+
+- Known locations only. Top-level temporary files, browser caches, thumbnails, shaders and selected editor and Qt caches normally have a seven-day retention period. INetCache and WPS temporary files get 14 days. WPS backups are excluded.
+- pip, npm, NuGet HTTP, Gradle build and Go caches get 30 days. Builds may need to fetch data again. Matching running apps block their rules. Elevated sessions also check old system temporary files, 90-day Prefetch entries, CBS archives and error reports. Windows Update and Delivery Optimization rules target only temporary files over 30 days old. No elevation prompt or service shutdown.
+- Failed transfers can discard stale assembled copies after seven days while retaining resumable parts. Catalog staging archives get 14 days and old caches, dumps and rotated logs get 30 days. Completed downloads, settings, credentials, runtime and rollback files are protected. Hibernation, restore points and security history are untouched.
+- The result shows the measured net change in free space on C, including concurrent writes. Category logs are retained for 90 days under %LOCALAPPDATA%\GHReleaseFetch\disk_cleanup.
