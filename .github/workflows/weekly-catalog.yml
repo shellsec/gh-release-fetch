@@ -4,6 +4,10 @@ on:
     - cron: '0 1 * * 1'
   workflow_dispatch:
     inputs:
+      mobile_only:
+        description: Review only Android and iOS
+        type: boolean
+        default: false
       publish:
         description: Publish verified catalog changes
         type: boolean
@@ -31,6 +35,7 @@ jobs:
       - id: build
         name: Verify sources and build catalog
         env:
+          MOBILE_ONLY: ${{ inputs.mobile_only || false }}
           GH_TOKEN: ${{ github.token }}
         run: |
           mkdir base
