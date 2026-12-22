@@ -120,7 +120,9 @@ def mobile_entry(repo, platform, assets, readme):
     ext = ".apk" if platform=="android" else ".ipa"
     files = [a for a in assets if a.get("state")=="uploaded" and a.get("size",0)>0
              and a["name"].lower().endswith(ext) and not re.search(
-                 r"debug|example|sample|unsigned|nightly|test|benchmark|demo|androidtv|[-_.]tv[-_.]",a["name"],re.I)]
+                 r"debug|example|sample|nightly|test|benchmark|demo|androidtv|[-_.]tv[-_.]",a["name"],re.I)]
+    if platform=="android":
+        files=[a for a in files if not re.search("unsigned|nosign",a["name"],re.I)]
     store = (r"https://play\.google\.com/store/apps/details\?id=[\w.]+"
              if platform=="android" else r"https://apps\.apple\.com/(?:[a-z]{2}/)?app/(?:[^/\s)\"<>]+/)?id\d{6,}")
     urls = set(re.findall(store,readme))
@@ -148,7 +150,7 @@ def mobile_entry(repo, platform, assets, readme):
 
 
 def store_id(url):
-    for pattern in (r"apps\.apple\.com/.*?/id(\d+)",r"play\.google\.com/store/apps/details\?id=([\w.]+)"):
+    for pattern in (r"apps\.apple\.com/(?:[a-z]{2}/)?app/(?:[^/]+/)?id(\d+)",r"play\.google\.com/store/apps/details\?id=([\w.]+)"):
         match=re.search(pattern,url)
         if match:
             return "store:"+match[1]
@@ -194,7 +196,7 @@ def mobile_review(shards, candidates, ids, report, dirty):
             if repo.lower() in known[plat]:
                 continue
             evidence = r"\bandroid\b|安卓" if plat=="android" else r"\b(ios|iphone|ipad)\b|苹果手机"
-            entry=mobile_entry(repo,plat,assets,readme if re.search(evidence,info,re.I) else "")
+            entry=mobile_entry(repo,plat,assets,readme if re.search(evidence,info,re.I) or any(a["name"].lower().endswith(".ipa" if plat=="ios" else ".apk") for a in assets) else "")
             if not entry or store_id(entry["open_page_url"].lower()) in known[plat]:
                 continue
             entries[repo,plat]=entry
@@ -210,15 +212,23 @@ def mobile_review(shards, candidates, ids, report, dirty):
             fallback=True
         for repo,(desc,lang,topics) in group.items():
             result=choices.get(repo)
-            if fallback and result is None:
-                if re.search(r"\b(app|client|player|reader|browser|launcher|editor)\b|客户端|播放器|应用",desc,re.I):
-                    label = next((label for token,label in [("player","移动端媒体播放器"),("reader","移动端阅读工具"),("browser","移动端网页浏览器"),("launcher","移动端启动器"),("editor","移动端编辑工具")] if token in desc.lower()),None)
-                    if label:
-                        result=["工具",label,[]]
+            if fallback:
+                for pattern,category,title in [
+                    (r"cloud drive|cloud storage","备份","云盘与文件备份管理"),
+                    (r"server monitor","工具","服务器监控与管理工具"),
+                    (r"e-book|ebook reader","办公","多格式电子书阅读器"),
+                    (r"music player","多媒体","移动端音乐播放器"),
+                    (r"video player|media player","多媒体","移动端媒体播放器"),
+                    (r"\b(browser|web browser)\b","工具","移动端网页浏览器"),
+                    (r"\blauncher\b","工具","移动端应用启动器"),
+                ]:
+                    if re.search(pattern,desc,re.I):
+                        result=[category,title,[]]
+                        break
             if not isinstance(result,list) or len(result)!=3:
                 continue
             cat,intro,_=result
-            if cat not in CATEGORIES or cat=="Agent Skills" or not isinstance(intro,str) or not re.fullmatch(r"[\w ，、（）与+.-]{6,64}",intro) or not re.search("[一-龥]",intro) or RISK.search(intro):
+            if cat not in CATEGORIES+["备份"] or cat=="Agent Skills" or not isinstance(intro,str) or not re.fullmatch(r"[\w ，、（）与+.-]{6,64}",intro) or not re.search("[一-龥]",intro) or RISK.search(intro):
                 continue
             for plat in MOBILE:
                 entry=entries.get((repo,plat))

@@ -35,3 +35,15 @@ class MobileTests(unittest.TestCase):
             self.assertEqual(w.mobile_review(shards,["org/app","ORG/APP"],set(),[],set()),{"org/app"})
             self.assertFalse(w.mobile_review(shards,["org/app"],set(),[],set()))
             self.assertEqual([len(x) for x in shards.values()],[1,1,1])
+
+    def test_mobile_fallback(self):
+        import base64
+        shards={Path("apps-mobile")/k/"11-工具.json":[] for k in w.MOBILE}
+        url="https://apps.apple.com/app/id1586449703"
+        data={"":dict(full_name="org/app",description="server monitor",language="Rust",topics=[],fork=False,
+                       archived=False,disabled=False,stargazers_count=120,license=dict(spdx_id="MIT"),pushed_at="2099"),
+              "/releases/latest":{"assets":[asset("a-unsigned.ipa")]},"/readme":{"encoding":"base64","content":base64.b64encode(url.encode()).decode()}}
+        with patch.object(w,"get",side_effect=lambda repo,suffix="":data[suffix]),patch.object(w,"classify",side_effect=ValueError):
+            self.assertEqual(w.mobile_review(shards,["org/app"],set(),[],set()),{"org/app"})
+            self.assertEqual(shards[Path("apps-mobile/ios/11-工具.json")][0]["open_page_url"],url)
+            self.assertEqual(w.store_id(url),"store:1586449703")
