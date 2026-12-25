@@ -14,6 +14,7 @@ from tools import app_list, custom_catalog
 from tools import page_index_update
 from tools.download_engine import atomic_json
 from tools.gui_tasks import extract_links
+from tools.gui_copy import CopyMenu, project as copy_project, select_target
 from tools.gui_language import tr
 from tools.gui_link_converter import LinkConverter
 from tools.gui_qr_reader import QRReader
@@ -62,6 +63,8 @@ class Library:
             (tr("下载所选"), self.download_custom), (tr("导入"), self.import_custom), (tr("导出"), self.export_custom),
             (tr("撤销"), self.undo_custom), (tr("偏好"), self.preferences),
         ])
+        self.personal_copy = CopyMenu(self.personal_table, lambda i: self.copy_item(i, True))
+        self.custom_copy = CopyMenu(self.custom_table, lambda i: self.copy_item(i, False))
         self.personal_table.bind("<Button-3>", lambda event: self.list_menu(event, personal=True))
         self.custom_table.bind("<Double-1>", self.edit_clicked_custom)
         self.custom_table.bind("<Button-3>", self.list_menu)
@@ -106,18 +109,30 @@ class Library:
         iid = table.identify_row(event.y)
         if not iid:
             return
-        table.selection_set(iid)
-        table.focus(iid)
-        if personal:
-            _, item, platform = self.personal[iid]
-            directory = item.get("path", "").replace("\\", "/").split("/")[0]
-            row = self.match_row(platform, item["id"], directory)
-        else:
+        select_target(table, iid)
+        copier = self.personal_copy if personal else self.custom_copy
+        row = self.list_row(iid, personal)
+        actions = self.app.link_actions(row, copier) if row else copier.actions()
+        return self.app.popup(event, actions)
+
+    def list_row(self, iid, personal):
+        try:
+            if personal:
+                _, item, platform = self.personal[iid]
+                directory = item.get("path", "").replace(chr(92), "/").split("/")[0]
+                return self.match_row(platform, item["id"], directory)
             item = self.custom_rows[iid]
-            row = self.match_row(item["platform"], item["id"], "apps-custom")
-        actions = self.app.link_actions(row)
-        if actions:
-            return self.app.popup(event, actions)
+            return self.match_row(item["platform"], item["id"], "apps-custom")
+        except ValueError:
+            return None
+
+    def copy_item(self, iid, personal):
+        row = self.list_row(iid, personal)
+        if row:
+            return self.app.copy_row(row)
+        item = self.personal[iid][1] if personal else self.custom_rows[iid]
+        item = item.get("app", item)
+        return copy_project(identifier=item["id"], name=item.get("简介") or item["id"])
 
     def official_rows(self):
         return {(row["platform"], row["directory"], row["app"]["id"]): row

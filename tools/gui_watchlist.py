@@ -12,6 +12,7 @@ from urllib.parse import urlsplit
 
 from tools import repository_download as github
 from tools.download_engine import atomic_json
+from tools.gui_copy import CopyMenu, project as copy_project, select_target
 from tools.gui_language import tr
 
 
@@ -107,6 +108,7 @@ class Watchlist:
         scrollbar.pack(side="right", fill="y")
         self.table.bind("<<TreeviewSelect>>", lambda _: self.details())
         self.table.bind("<Double-1>", self.preview_clicked)
+        self.copy_menu = CopyMenu(self.table, lambda i: copy_project(self.items[i]["repo"]))
         self.repository_menu = tk.Menu(self.table, tearoff=False)
         self.table.bind("<Button-3>", self.project_menu)
         if self.table.tk.call("tk", "windowingsystem") == "aqua":
@@ -209,7 +211,7 @@ class Watchlist:
 
     def selection(self):
         values = self.table.selection()
-        return values[0] if values else ""
+        return self.table.focus() if self.table.focus() in values else (values[0] if values else "")
 
     def refresh(self, preferred=None):
         selected = preferred or self.selection()
@@ -285,13 +287,12 @@ class Watchlist:
         key = self.table.identify_row(event.y)
         if not key or key not in self.items:
             return
-        self.table.selection_set(key)
-        self.table.focus(key)
+        select_target(self.table, key)
         url = f"https://github.com/{self.items[key]['repo']}"
         menu = self.repository_menu
         menu.delete(0, "end")
         menu.add_command(label=tr("打开 GitHub 仓库"), command=lambda: webbrowser.open(url))
-        menu.add_command(label=tr("复制仓库链接"), command=lambda: self.copy_project_url(url))
+        self.copy_menu.populate(menu)
         try:
             menu.tk_popup(event.x_root, event.y_root)
         finally:

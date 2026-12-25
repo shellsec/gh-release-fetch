@@ -8,6 +8,7 @@ from urllib.parse import quote
 
 from tools import catalog_rankings
 from tools.app_download import is_app_downloadable
+from tools.gui_copy import CopyMenu, project as copy_project, select_target
 from tools.gui_language import tr
 
 
@@ -78,18 +79,15 @@ def show(app, profile, labels, initial):
         index = variant.current()
         return variants[index] if 0 <= index < len(variants) else None
 
+    copier = CopyMenu(table, lambda i: copy_project(table.set(i, "repo")))
+
     def selected_repo():
         selection = table.selection()
-        return selection[0] if selection else ""
+        return table.focus() if table.focus() in selection else (selection[0] if selection else "")
 
     def repo_action():
         if repo := selected_repo():
             webbrowser.open(f"https://github.com/{repo}")
-
-    def copy_link():
-        if repo := selected_repo():
-            window.clipboard_clear()
-            window.clipboard_append("https://github.com/" + repo)
 
     def translate():
         intro = originals.get(selected_repo())
@@ -100,10 +98,11 @@ def show(app, profile, labels, initial):
         repo = table.identify_row(event.y)
         if not repo:
             return
-        table.selection_set(repo)
+        select_target(table, repo)
         select()
         menu = tk.Menu(window, tearoff=False)
-        for label, action in (("打开 GitHub 仓库", repo_action), ("复制链接", copy_link), ("关注项目", follow),
+        copier.populate(menu)
+        for label, action in (("打开 GitHub 仓库", repo_action), ("关注项目", follow),
                               ("在线翻译介绍", translate)):
             if action != translate or originals.get(repo):
                 menu.add_command(label=tr(label), command=action)

@@ -44,6 +44,7 @@ if __name__ == "__main__":
     PROFILE.mkdir(parents=True, exist_ok=True)
 
 from tools.gui_tasks import catalog_assets, execute, extract_links, release_assets
+from tools.gui_copy import CopyMenu, project as copy_project, select_target
 from tools.gui_language import set_language, tr
 LABELS = {platform: label for label, _, platform, _ in CATALOGS}
 LABELS["linux_handheld"] = "Linux 掌机"
@@ -401,6 +402,7 @@ class App:
         self.table.bind("<Double-1>", self.toggle_clicked)
         self.table.bind("<space>", lambda _: self.toggle(self.table.selection()))
         self.table.bind("<Button-1>", self.checkbox_click)
+        self.catalog_copy = CopyMenu(self.table, lambda i: self.copy_row(self.entries[self.visible[i]]))
         self.table.bind("<Button-3>", self.catalog_menu)
         actions = ttk.Frame(browse)
         actions.pack(side="bottom", fill="x", pady=(8, 0))
@@ -715,16 +717,19 @@ class App:
         self.window.clipboard_clear()
         self.window.clipboard_append(url)
 
-    def link_actions(self, row):
+    def copy_row(self, row):
+        app = row["app"]
+        repo = self.library.watchlist.repo_for(app)
         page = store_url(row["chrome"]) if row["chrome"] else row["url"]
-        actions = []
-        if page and urlsplit(page).scheme in ("http", "https"):
-            actions.append((tr("复制链接"), lambda: self.copy_link(page)))
+        return copy_project(repo, row["chrome"] or repo or app["id"], app.get("简介") or app["id"],
+                            page if urlsplit(page).scheme in ("http", "https") else "")
+
+    def link_actions(self, row, copier):
+        actions = copier.actions()
         watchlist = self.library.watchlist
         if repo := watchlist.repo_for(row["app"]):
             tag = row["app"].get("pinned_release_tag") or row["app"].get("release_tag_hint") or ""
-            actions.extend(((tr("复制仓库地址"), lambda: self.copy_link(f"https://github.com/{repo}")),
-                            (tr("关注项目"), lambda: watchlist.add(repo, row["platform"], tag))))
+            actions.append((tr("关注项目"), lambda: watchlist.add(repo, row["platform"], tag)))
         return actions
 
     @staticmethod
@@ -742,7 +747,7 @@ class App:
         iid = self.table.identify_row(event.y)
         if not iid:
             return
-        self.table.selection_set(iid)
+        select_target(self.table, iid)
         row = self.entries[self.visible[iid]]
         actions = [(tr("立即打开官网 / 商店"), lambda: self.open_rows([row])),
                    (tr("批量下载"), self.enqueue_checked), (tr("获取仓库"), self.open_repository),
@@ -752,7 +757,7 @@ class App:
             actions.insert(0, (tr("立即下载"), lambda: self.enqueue_rows([row], priority=True)))
         if row["group"] != "chrome" and not row["chrome"] and is_app_downloadable(row["app"]):
             actions.insert(1, (tr("预览附件"), lambda: self.preview_catalog_asset(row)))
-        actions[1:1] = self.link_actions(row)
+        actions[1:1] = self.link_actions(row, self.catalog_copy)
         return self.popup(event, actions)
 
     def preview_selected_asset(self):
@@ -1906,6 +1911,9 @@ def run_window(window):
 
 if __name__ == "__main__":
     mode = sys.argv[1] if len(sys.argv) > 1 else ""
+    if mode == "--copy-self-test":
+        from tools.copy_smoke import run
+        sys.exit(run())
     if mode == "--cleanup-self-test" and os.name == "nt":
         from tools.cleanup_smoke import run
         sys.exit(run())
