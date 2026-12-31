@@ -18,20 +18,11 @@
     "kill_before_install": false,
     "run_installer": false,
     "分类": "远程与协作",
-    "installer_markers_match_all": true,
-    "installer_markers": [
-      "Barrier-",
-      "release.dmg"
-    ],
-    "href_exclude_substrings": [
-      "exe",
-      "deb",
-      "sha256"
-    ],
+    "use_download_filename": true,
+    "installer_filename_regex": "Barrier-[\\d.]+-release\\.dmg",
     "installer_extensions": [
       ".dmg"
-    ],
-    "use_download_filename": true
+    ]
   },
   {
     "id": "escrcpy",
@@ -619,14 +610,14 @@
     "prefer_api_assets": true,
     "use_download_filename": true,
     "run_installer": false,
-    "installer_extensions": [
-      ".pkg"
-    ],
-    "installer_filename_regex": "^crossdesk-macos-arm64-v\\d+(?:\\.\\d+)+-\\d{8}\\.pkg$",
+    "installer_filename_regex": "crossdesk-macos-arm64-v[\\d.]+(?:-\\d+)?-\\d{8}\\.pkg",
     "aliases": [
       "CrossDesk",
       "远程桌面",
       "远程控制"
+    ],
+    "installer_extensions": [
+      ".pkg"
     ]
   },
   {
@@ -690,5 +681,22 @@
       "触控台",
       "系统状态面板"
     ]
+  },
+  {
+    "id": "tailremote_arm64",
+    "简介": "TailRemote（Tailscale / LAN，arm64）",
+    "分类": "远程与协作",
+    "子分类": "远程桌面",
+    "repo_path": "LewisOrton/tailremote",
+    "open_page_url": "https://github.com/LewisOrton/tailremote",
+    "releases_url": "https://github.com/LewisOrton/tailremote/releases",
+    "prefer_api_assets": true,
+    "use_download_filename": true,
+    "installer_filename_regex": "TailRemote-[\\d.]+-arm64\\.dmg",
+    "installer_extensions": [
+      ".dmg"
+    ],
+    "enabled": false,
+    "run_installer": false
   }
 ]

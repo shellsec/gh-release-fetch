@@ -215,52 +215,40 @@
     "简介": "Sublime Merge Git 客户端",
     "分类": "编辑器",
     "enabled": false,
-    "releases_url": "https://bgithub.xyz/sublimehq/sublime_merge/releases",
+    "releases_url": "https://www.sublimemerge.com/download",
     "repo_path": "sublimehq/sublime_merge",
-    "installer_markers": [
-      "sublime_merge_build",
-      "_x64_setup.exe"
-    ],
     "href_exclude_substrings": [
       "osx",
       "deb",
       "arm"
     ],
     "windows_installer": true,
-    "download_names": [
-      "sublime_merge_build_{ver}_x64_setup.exe"
-    ],
-    "save_name": "sublime_merge_build_{ver}_x64_setup.exe",
     "process_name": "sublime_merge.exe",
     "kill_before_install": true,
-    "run_installer": true,
+    "run_installer": false,
     "version_tag_as_on_github": true,
-    "url_hint": "sublime_merge"
+    "url_hint": "sublime_merge",
+    "open_page_only": true,
+    "open_page_url": "https://www.sublimemerge.com/download"
   },
   {
     "id": "fork",
     "简介": "Fork Git 图形客户端（Windows）",
     "分类": "编辑器",
     "enabled": false,
-    "releases_url": "https://bgithub.xyz/fork-dev/fork/releases",
+    "releases_url": "https://git-fork.com/",
     "repo_path": "fork-dev/fork",
-    "installer_markers": [
-      "ForkSetup",
-      ".exe"
-    ],
     "href_exclude_substrings": [
       "mac",
       "arm"
     ],
     "windows_installer": true,
-    "download_names": [
-      "ForkSetup-{ver}.exe"
-    ],
-    "save_name": "ForkSetup-{ver}.exe",
     "process_name": "Fork.exe",
     "kill_before_install": true,
-    "run_installer": true,
-    "version_tag_as_on_github": true
+    "run_installer": false,
+    "version_tag_as_on_github": true,
+    "open_page_only": true,
+    "open_page_url": "https://git-fork.com/"
   },
   {
     "id": "winmerge",
@@ -479,14 +467,15 @@
     "releases_url": "https://bgithub.xyz/dail8859/NotepadNext/releases",
     "repo_path": "dail8859/NotepadNext",
     "windows_installer": true,
-    "installer_extensions": [
-      ".exe",
-      ".msi"
-    ],
     "process_name": "",
     "kill_before_install": false,
     "run_installer": false,
-    "url_hint": "notepad_next"
+    "url_hint": "notepad_next",
+    "installer_filename_regex": "NotepadNext-v[\\d.]+-win64\\.zip",
+    "use_download_filename": true,
+    "installer_extensions": [
+      ".zip"
+    ]
   },
   {
     "id": "akelpad",
@@ -514,7 +503,7 @@
     "enabled": false,
     "prefer_api_assets": true,
     "version_tag_as_on_github": true,
-    "releases_url": "https://bgithub.xyz/Alexey-T/CudaText/releases",
+    "releases_url": "https://cudatext.github.io/download.html",
     "repo_path": "Alexey-T/CudaText",
     "windows_installer": true,
     "installer_extensions": [
@@ -524,7 +513,9 @@
     "process_name": "",
     "kill_before_install": false,
     "run_installer": false,
-    "url_hint": "cudatext"
+    "url_hint": "cudatext",
+    "open_page_only": true,
+    "open_page_url": "https://cudatext.github.io/download.html"
   },
   {
     "id": "atom_editor",
@@ -588,25 +579,13 @@
     "id": "neovide",
     "简介": "Neovide（Neovim 图形前端）",
     "分类": "编辑器",
-    "installer_markers": [
-      "neovide.exe.zip"
-    ],
-    "href_exclude_substrings": [
-      "dmg",
-      "AppImage",
-      "msi",
-      "zsync",
-      "darwin"
-    ],
+    "releases_url": "https://bgithub.xyz/neovide/neovide/releases",
+    "repo_path": "neovide/neovide",
+    "installer_filename_regex": "neovide-windows-x86_64\\.zip",
+    "use_download_filename": true,
     "installer_extensions": [
       ".zip"
-    ],
-    "download_names": [
-      "neovide.exe.zip"
-    ],
-    "save_name": "neovide.exe.zip",
-    "releases_url": "https://bgithub.xyz/neovide/neovide/releases",
-    "repo_path": "neovide/neovide"
+    ]
   },
   {
     "id": "cursor",
@@ -782,30 +761,32 @@
     "简介": "ZCode（GLM 官方 AI 编程桌面端，manifest：cdn-zcode.z.ai）",
     "分类": "编辑器",
     "enabled": false,
-    "resolve_via": "github_pages_manifest",
-    "manifest_item_id": "zcode",
     "version_tag_as_on_github": true,
     "use_download_filename": true,
     "url_hint": "zcode",
     "windows_installer": true,
     "process_name": "",
     "kill_before_install": false,
-    "run_installer": true
+    "run_installer": true,
+    "fixed_download_url": "https://cdn-zcode.z.ai/zcode/electron/releases/4.2.0/windows-x64/ZCode-4.2.0-win-x64.exe",
+    "installer_extensions": [
+      ".exe"
+    ]
   },
   {
     "id": "windsurf",
     "简介": "Windsurf / Devin Desktop（manifest：windsurf-stable.codeium.com；安装包名 Devin*）",
     "分类": "编辑器",
     "enabled": false,
-    "resolve_via": "github_pages_manifest",
-    "manifest_item_id": "windsurf",
     "version_tag_as_on_github": true,
-    "use_download_filename": true,
     "windows_installer": true,
     "process_name": "",
     "kill_before_install": false,
-    "run_installer": true,
-    "url_hint": "windsurf"
+    "run_installer": false,
+    "url_hint": "windsurf",
+    "open_page_only": true,
+    "open_page_url": "https://devin.ai/download",
+    "releases_url": "https://devin.ai/download"
   },
   {
     "id": "notepad4",
@@ -872,7 +853,7 @@
   {
     "id": "weasel",
     "简介": "小狼毫 Weasel（Windows Rime 输入法）",
-    "分类": "编辑器",
+    "分类": "输入法",
     "enabled": false,
     "prefer_api_assets": true,
     "version_tag_as_on_github": true,
@@ -904,12 +885,17 @@
       ".exe"
     ],
     "releases_url": "https://bgithub.xyz/rime/weasel/releases",
-    "repo_path": "rime/weasel"
+    "repo_path": "rime/weasel",
+    "子分类": "开源输入法",
+    "aliases": [
+      "输入法",
+      "开源输入法"
+    ]
   },
   {
     "id": "wind_input",
     "简介": "WindInput / 清风输入法（轻量可定制中文输入法；Windows Setup）",
-    "分类": "编辑器",
+    "分类": "输入法",
     "enabled": false,
     "prefer_api_assets": true,
     "version_tag_as_on_github": true,
@@ -943,7 +929,13 @@
       ".zip"
     ],
     "releases_url": "https://bgithub.xyz/huanfeng/WindInput/releases",
-    "repo_path": "huanfeng/WindInput"
+    "repo_path": "huanfeng/WindInput",
+    "子分类": "开源输入法",
+    "aliases": [
+      "输入法",
+      "开源输入法"
+    ],
+    "installer_filename_regex": "^WindInput-Setup-[\\d.]+\\.exe$"
   },
   {
     "id": "terax_ai",
@@ -992,41 +984,6 @@
     "run_installer": false
   },
   {
-    "id": "t3code",
-    "简介": "T3 Code（Ping.gg 开源 AI 编辑器；Windows x64）",
-    "分类": "编辑器",
-    "enabled": false,
-    "prefer_api_assets": true,
-    "version_tag_as_on_github": true,
-    "windows_installer": true,
-    "process_name": "",
-    "kill_before_install": false,
-    "run_installer": true,
-    "use_download_filename": true,
-    "href_exclude_substrings": [
-      ".zip",
-      ".blockmap",
-      ".dmg",
-      "AppImage",
-      "arm64"
-    ],
-    "installer_markers_match_all": true,
-    "installer_markers": [
-      "T3-Code-",
-      "x64.exe"
-    ],
-    "installer_extensions": [
-      ".exe"
-    ],
-    "aliases": [
-      "t3code",
-      "t3 code",
-      "T3 Code"
-    ],
-    "releases_url": "https://bgithub.xyz/pingdotgg/t3code/releases",
-    "repo_path": "pingdotgg/t3code"
-  },
-  {
     "id": "microsoft_edit",
     "简介": "Microsoft Edit（微软终端编辑器；Windows x64 zip）",
     "分类": "编辑器",
@@ -1073,21 +1030,6 @@
     "kill_before_install": false,
     "run_installer": true,
     "use_download_filename": true,
-    "href_exclude_substrings": [
-      "updater",
-      "sha256",
-      ".sig",
-      ".dmg",
-      ".zip",
-      ".delta",
-      ".xml",
-      ".json"
-    ],
-    "installer_markers_match_all": true,
-    "installer_markers": [
-      "Lithe-",
-      "windows-x64.exe"
-    ],
     "installer_extensions": [
       ".exe"
     ],
@@ -1098,26 +1040,8 @@
       "Lithe IDEA"
     ],
     "releases_url": "https://bgithub.xyz/1lck/Lithe-IDEA/releases",
-    "repo_path": "1lck/Lithe-IDEA"
-  },
-  {
-    "id": "stably-orca",
-    "简介": "Orca（多 Agent 编程工作台）",
-    "分类": "编辑器",
-    "子分类": "AI 编程",
-    "repo_path": "stablyai/orca",
-    "aliases": [
-      "orca",
-      "AI 编程"
-    ],
-    "run_installer": false,
-    "releases_url": "https://github.com/stablyai/orca/releases",
-    "prefer_api_assets": true,
-    "use_download_filename": true,
-    "installer_extensions": [
-      ".exe"
-    ],
-    "installer_filename_regex": "^orca\\-windows\\-setup\\.exe$"
+    "repo_path": "1lck/Lithe-IDEA",
+    "installer_filename_regex": "lithe-[\\d.]+-windows-amd64-setup\\.exe"
   },
   {
     "id": "openidea-x64",
@@ -1154,5 +1078,28 @@
       "OpenIdea",
       "Rust IDE"
     ]
+  },
+  {
+    "id": "typora_plugin",
+    "简介": "Typora Plugin（Typora 插件合集，需先安装 Typora，解压后按仓库说明安装）",
+    "分类": "编辑器",
+    "子分类": "编辑器插件",
+    "aliases": [
+      "Typora 插件",
+      "Typora 增强",
+      "Markdown 插件",
+      "typora-plugin"
+    ],
+    "repo_path": "obgnail/typora_plugin",
+    "open_page_url": "https://github.com/obgnail/typora_plugin",
+    "releases_url": "https://github.com/obgnail/typora_plugin/releases",
+    "prefer_api_assets": true,
+    "use_download_filename": true,
+    "installer_filename_regex": "^typora-plugin@v\\d+(?:\\.\\d+)+\\.zip$",
+    "installer_extensions": [
+      ".zip"
+    ],
+    "enabled": false,
+    "run_installer": false
   }
 ]

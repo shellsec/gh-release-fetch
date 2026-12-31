@@ -79,29 +79,13 @@
     "kill_before_install": false,
     "windows_installer": false,
     "process_name": "",
+    "use_download_filename": true,
+    "releases_url": "https://bgithub.xyz/standardnotes/mobile/releases",
+    "repo_path": "standardnotes/mobile",
+    "installer_filename_regex": "app-prod-release\\.apk",
     "installer_extensions": [
       ".apk"
-    ],
-    "installer_markers_match_all": true,
-    "installer_markers": [
-      "StandardNotes",
-      "release.apk"
-    ],
-    "href_exclude_substrings": [
-      "debug",
-      "beta",
-      ".aab",
-      "debug",
-      "test",
-      "unsigned",
-      "sources",
-      ".json",
-      ".txt"
-    ],
-    "use_download_filename": true,
-    "save_name": "standard_notes.apk",
-    "releases_url": "https://bgithub.xyz/standardnotes/mobile/releases",
-    "repo_path": "standardnotes/mobile"
+    ]
   },
   {
     "id": "saber",

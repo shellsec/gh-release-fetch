@@ -112,27 +112,18 @@
     "enabled": false,
     "releases_url": "https://bgithub.xyz/microsoft/terminal/releases",
     "repo_path": "microsoft/terminal",
-    "installer_markers": [
-      "Microsoft.WindowsTerminal_",
-      "x64.msi"
-    ],
-    "href_exclude_substrings": [
-      "arm64",
-      "symbols"
-    ],
     "windows_installer": true,
-    "download_names": [
-      "Microsoft.WindowsTerminal_{ver}_x64.msi"
-    ],
-    "save_name": "Microsoft.WindowsTerminal_{ver}_x64.msi",
     "process_name": "WindowsTerminal.exe",
     "kill_before_install": true,
     "run_installer": true,
     "installer_extensions": [
-      ".msi"
+      ".zip"
     ],
     "version_tag_as_on_github": true,
-    "url_hint": "WindowsTerminal"
+    "url_hint": "WindowsTerminal",
+    "installer_filename_regex": "Microsoft\\.WindowsTerminal_.+_x64\\.zip",
+    "use_download_filename": true,
+    "prefer_api_assets": true
   },
   {
     "id": "electerm",
@@ -583,6 +574,20 @@
     "use_download_filename": true,
     "aliases": [
       "psmux"
+    ]
+  },
+  {
+    "id": "otty-sh",
+    "简介": "Otty（otty.sh 原生终端，官方安装入口）",
+    "分类": "终端",
+    "子分类": "终端工作区",
+    "enabled": false,
+    "run_installer": false,
+    "open_page_only": true,
+    "open_page_url": "https://otty.sh/windows",
+    "aliases": [
+      "Otty",
+      "otty.sh"
     ]
   }
 ]

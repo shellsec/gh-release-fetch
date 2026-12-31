@@ -255,14 +255,15 @@
     "releases_url": "https://bgithub.xyz/M2Team/NanaZip/releases",
     "repo_path": "M2Team/NanaZip",
     "windows_installer": true,
-    "installer_extensions": [
-      ".exe",
-      ".msi"
-    ],
     "process_name": "",
     "kill_before_install": false,
     "run_installer": false,
-    "url_hint": "nanazip"
+    "url_hint": "nanazip",
+    "installer_filename_regex": "NanaZip_[\\d.]+\\.msixbundle",
+    "use_download_filename": true,
+    "installer_extensions": [
+      ".msixbundle"
+    ]
   },
   {
     "id": "pineapple_picture",
@@ -274,14 +275,15 @@
     "releases_url": "https://bgithub.xyz/BLumia/pineapple-pictures/releases",
     "repo_path": "BLumia/pineapple-pictures",
     "windows_installer": true,
-    "installer_extensions": [
-      ".exe",
-      ".msi"
-    ],
     "process_name": "",
     "kill_before_install": false,
     "run_installer": false,
-    "url_hint": "pineapple_picture"
+    "url_hint": "pineapple_picture",
+    "installer_filename_regex": "pineapple-pictures-[\\d.]+-Windows-msvc2022-x86_64\\.zip",
+    "use_download_filename": true,
+    "installer_extensions": [
+      ".zip"
+    ]
   },
   {
     "id": "colorpicker",
@@ -312,14 +314,15 @@
     "releases_url": "https://bgithub.xyz/meowtec/Imagine/releases",
     "repo_path": "meowtec/Imagine",
     "windows_installer": true,
-    "installer_extensions": [
-      ".exe",
-      ".msi"
-    ],
     "process_name": "",
     "kill_before_install": false,
     "run_installer": false,
-    "url_hint": "imagine_compression"
+    "url_hint": "imagine_compression",
+    "installer_filename_regex": "imgo_[\\d.]+_x64-setup\\.exe",
+    "use_download_filename": true,
+    "installer_extensions": [
+      ".exe"
+    ]
   },
   {
     "id": "openhashtab",
@@ -369,14 +372,15 @@
     "releases_url": "https://bgithub.xyz/ModuleArt/quick-picture-viewer/releases",
     "repo_path": "ModuleArt/quick-picture-viewer",
     "windows_installer": true,
-    "installer_extensions": [
-      ".exe",
-      ".msi"
-    ],
     "process_name": "",
     "kill_before_install": false,
     "run_installer": false,
-    "url_hint": "quick_picture_viewer"
+    "url_hint": "quick_picture_viewer",
+    "installer_filename_regex": "QuickPictureViewer-Setup\\.exe",
+    "use_download_filename": true,
+    "installer_extensions": [
+      ".exe"
+    ]
   },
   {
     "id": "imewlconverter",
@@ -410,7 +414,7 @@
   {
     "id": "rime_ice",
     "简介": "rime-ice（雾凇拼音词库，Release 资源包）",
-    "分类": "工具",
+    "分类": "输入法",
     "enabled": false,
     "prefer_api_assets": true,
     "version_tag_as_on_github": true,
@@ -438,7 +442,13 @@
       ".7z"
     ],
     "releases_url": "https://bgithub.xyz/iDvel/rime-ice/releases",
-    "repo_path": "iDvel/rime-ice"
+    "repo_path": "iDvel/rime-ice",
+    "子分类": "Rime 方案与词库",
+    "aliases": [
+      "输入法",
+      "Rime 方案与词库"
+    ],
+    "installer_filename_regex": "^full\\.zip$"
   },
   {
     "id": "flash_erase",
@@ -568,22 +578,12 @@
     "kill_before_install": false,
     "run_installer": false,
     "use_download_filename": true,
-    "href_exclude_substrings": [
-      "source",
-      "src.",
-      "-src",
-      "symbols",
-      "debug",
-      "pdb",
-      "sha256",
-      ".sig",
-      ".json",
-      ".txt",
-      ".md",
-      "checksum"
-    ],
     "releases_url": "https://bgithub.xyz/Jeric-X/SyncClipboard/releases",
-    "repo_path": "Jeric-X/SyncClipboard"
+    "repo_path": "Jeric-X/SyncClipboard",
+    "installer_filename_regex": "SyncClipboard_win_x64_installer\\.exe",
+    "installer_extensions": [
+      ".exe"
+    ]
   },
   {
     "id": "crosspaste",
@@ -655,22 +655,12 @@
     "kill_before_install": false,
     "run_installer": false,
     "use_download_filename": true,
-    "href_exclude_substrings": [
-      "source",
-      "src.",
-      "-src",
-      "symbols",
-      "debug",
-      "pdb",
-      "sha256",
-      ".sig",
-      ".json",
-      ".txt",
-      ".md",
-      "checksum"
-    ],
     "releases_url": "https://bgithub.xyz/taojy123/KeymouseGo/releases",
-    "repo_path": "taojy123/KeymouseGo"
+    "repo_path": "taojy123/KeymouseGo",
+    "installer_filename_regex": "KeymouseGo_v[\\d_]+-win\\.exe",
+    "installer_extensions": [
+      ".exe"
+    ]
   },
   {
     "id": "mouse_plus",
@@ -1694,7 +1684,10 @@
     "简介": "水杉输入法（中文输入工具）",
     "分类": "输入法",
     "enabled": false,
-    "aliases": [],
+    "aliases": [
+      "输入法",
+      "开源输入法"
+    ],
     "run_installer": false,
     "windows_installer": false,
     "repo_path": "metasequoiaime/msime",
@@ -1705,7 +1698,9 @@
     "use_download_filename": true,
     "installer_extensions": [
       ".exe"
-    ]
+    ],
+    "子分类": "开源输入法",
+    "pinned_release_tag": "windows-v0.9.0"
   },
   {
     "id": "expanded-arke",
@@ -1748,10 +1743,9 @@
     "简介": "FFRM（文件解锁与删除工具）",
     "分类": "工具",
     "enabled": false,
-    "repo_path": "shellsec/ffrm",
-    "open_page_url": "https://github.com/shellsec/ffrm",
-    "open_page_only": true,
-    "releases_url": "https://github.com/shellsec/ffrm",
+    "repo_path": "gaoyia/ffrm",
+    "open_page_url": "https://github.com/gaoyia/ffrm",
+    "releases_url": "https://github.com/gaoyia/ffrm/releases",
     "run_installer": false,
     "aliases": [
       "FFRM",
@@ -1759,7 +1753,13 @@
       "强制删除",
       "文件占用",
       "解除占用"
-    ]
+    ],
+    "prefer_api_assets": true,
+    "installer_filename_regex": "ffrm\\-win\\-x64\\-setup\\.exe",
+    "installer_extensions": [
+      ".exe"
+    ],
+    "use_download_filename": true
   },
   {
     "id": "pake",

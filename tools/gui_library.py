@@ -14,9 +14,11 @@ from tools import app_list, custom_catalog
 from tools import page_index_update
 from tools.download_engine import atomic_json
 from tools.gui_tasks import extract_links
+from tools.gui_copy import CopyMenu, project as copy_project, select_target
 from tools.gui_language import tr
 from tools.gui_link_converter import LinkConverter
 from tools.gui_qr_reader import QRReader
+from tools.gui_watchlist import Watchlist
 from tools.repository_download import finish_action, parse_repository
 
 
@@ -39,6 +41,7 @@ class Library:
         history = ttk.Frame(tabs, padding=8)
         link_tools = ttk.Frame(tabs, padding=8)
         tabs.add(lists, text=tr("我的清单"))
+        self.watchlist = Watchlist(app, tabs, root, labels)
         tabs.add(history, text=tr("下载历史"))
         tabs.add(link_tools, text=tr("加速链接转换"))
         subtabs = ttk.Notebook(lists)
@@ -60,8 +63,12 @@ class Library:
             (tr("下载所选"), self.download_custom), (tr("导入"), self.import_custom), (tr("导出"), self.export_custom),
             (tr("撤销"), self.undo_custom), (tr("偏好"), self.preferences),
         ])
+        self.personal_copy = CopyMenu(self.personal_table, lambda i: self.copy_item(i, True))
+        self.custom_copy = CopyMenu(self.custom_table, lambda i: self.copy_item(i, False))
+        self.personal_table.bind("<Button-3>", lambda event: self.list_menu(event, personal=True))
         self.custom_table.bind("<Double-1>", self.edit_clicked_custom)
-        converter = LinkConverter(link_tools, app)
+        self.custom_table.bind("<Button-3>", self.list_menu)
+        converter = LinkConverter(link_tools, app, self.root)
         converter.pack(side="left", anchor="n")
 
         def convert_qr_link(url):
@@ -69,7 +76,8 @@ class Library:
             converter.input.set(url)
             converter.convert_now()
 
-        QRReader(link_tools, app, convert_qr_link).pack(side="left", fill="both", expand=True, padx=(12, 0))
+        QRReader(link_tools, app, convert_qr_link, self.root).pack(
+            side="left", fill="both", expand=True, padx=(12, 0))
         self.history_table = self.panel(history, [
             (tr("批量重新下载"), lambda: self.replay(False)),
             (tr("批量获取最新版"), lambda: self.replay(True)),
@@ -94,6 +102,37 @@ class Library:
             ttk.Button(bar, text=label, command=command).pack(side="left", padx=(0, 4))
         columns = (("platform", tr("平台 / 类型"), 116), ("detail", tr("保存路径") if history else tr("清单 / 分类"), 520))
         return self.app.tree(parent, columns, tr("名称"))
+
+    @guarded
+    def list_menu(self, event, personal=False):
+        table = event.widget
+        iid = table.identify_row(event.y)
+        if not iid:
+            return
+        select_target(table, iid)
+        copier = self.personal_copy if personal else self.custom_copy
+        row = self.list_row(iid, personal)
+        actions = self.app.link_actions(row, copier) if row else copier.actions()
+        return self.app.popup(event, actions)
+
+    def list_row(self, iid, personal):
+        try:
+            if personal:
+                _, item, platform = self.personal[iid]
+                directory = item.get("path", "").replace(chr(92), "/").split("/")[0]
+                return self.match_row(platform, item["id"], directory)
+            item = self.custom_rows[iid]
+            return self.match_row(item["platform"], item["id"], "apps-custom")
+        except ValueError:
+            return None
+
+    def copy_item(self, iid, personal):
+        row = self.list_row(iid, personal)
+        if row:
+            return self.app.copy_row(row)
+        item = self.personal[iid][1] if personal else self.custom_rows[iid]
+        item = item.get("app", item)
+        return copy_project(identifier=item["id"], name=item.get("简介") or item["id"])
 
     def official_rows(self):
         return {(row["platform"], row["directory"], row["app"]["id"]): row
@@ -557,6 +596,15 @@ class Library:
             label = tr("文件已不存在 · 获取最新版") if latest else tr("文件已不存在 · 重新下载")
             actions.append((label, lambda: self.replay(latest, task)))
         actions.append((tr("查看日志"), lambda: self.app.open_log(history_task=task)))
+        project = task
+        if task.get("kind") == "catalog":
+            project = next((row["app"] for row in self.app.entries.values()
+                            if row["platform"] == task.get("platform")
+                            and row["directory"] == task.get("directory")
+                            and row["app"]["id"] == task.get("source")), task)
+        if repo := self.watchlist.repo_for(project):
+            tag = project.get("pinned_release_tag") or project.get("release_tag_hint") or ""
+            actions.append((tr("关注项目"), lambda: self.watchlist.add(repo, task.get("platform"), tag)))
         return self.app.popup(event, actions)
 
     @guarded
@@ -658,6 +706,8 @@ class Library:
             scopes = frozenset({"gamer520"}) if games else None
             def work():
                 index = page_index_update.read(self.root, games)
+                if index is not None and not games:
+                    index = pages.repair_hybase_titles(index)
                 hits = pages.search(index if index is not None else pages.build_index(scopes), queries, scope_filter)
                 return hits[:100] or pages._gamer520_live_fallback(queries, scope_filter, scopes, 40)
             self.background(work, render)

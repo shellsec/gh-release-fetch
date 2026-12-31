@@ -20,6 +20,7 @@ import re
 import sys
 import webbrowser
 from pathlib import Path
+from urllib.parse import urlsplit
 
 if sys.platform == "win32":
     try:
@@ -155,6 +156,24 @@ def _load_tab_list(scope: str, path: Path) -> list[dict]:
     return rows
 
 
+def repair_hybase_titles(rows: list[dict]) -> list[dict]:
+    sources = ("hybase_newlist_list_mobile.txt", "hybase_newlist_list_system.txt", "hybase_newlist_list.txt")
+    titles = {}
+    for name in sources:
+        for row in _load_tab_list("hybase", LIST_DIR / name):
+            title = row["title"]
+            if title and "\ufffd" not in title:
+                titles.setdefault(urlsplit(row["url"]).path.rstrip("/"), title)
+    repaired = []
+    for row in rows:
+        url = urlsplit(row["url"])
+        if url.hostname in {"hybase.com", "www.hybase.com"} and (not row.get("title") or "\ufffd" in row["title"]):
+            title = titles.get(url.path.rstrip("/"), "")
+            row = dict(row, title=title)
+        repaired.append(row)
+    return repaired
+
+
 def build_index(scopes: frozenset[str] | None = None) -> list[dict]:
     by_url: dict[str, dict] = {}
     for snap in sorted(HISTORY.glob("titles_latest_*.json")):
@@ -198,7 +217,10 @@ def build_index(scopes: frozenset[str] | None = None) -> list[dict]:
                 if row["url"] not in by_url:
                     by_url[row["url"]] = row
 
-    return sorted(by_url.values(), key=lambda r: (r.get("title") or r["url"]).lower())
+    rows = list(by_url.values())
+    if not scopes or any(scope.startswith("hybase") for scope in scopes):
+        rows = repair_hybase_titles(rows)
+    return sorted(rows, key=lambda r: (r.get("title") or r["url"]).lower())
 
 
 def _norm(s: str) -> str:

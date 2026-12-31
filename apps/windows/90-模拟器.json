@@ -72,5 +72,512 @@
     "use_download_filename": true,
     "windows_installer": false,
     "run_installer": false
+  },
+  {
+    "id": "game-ares-emulator-ares",
+    "分类": "模拟器",
+    "子分类": "多合一模拟器",
+    "repo_path": "ares-emulator/ares",
+    "enabled": false,
+    "run_installer": false,
+    "aliases": [
+      "多合一模拟器",
+      "ares",
+      "ares-emulator/ares"
+    ],
+    "releases_url": "https://github.com/ares-emulator/ares/releases",
+    "prefer_api_assets": true,
+    "version_tag_as_on_github": true,
+    "use_download_filename": true,
+    "installer_filename_regex": "^ares\\-windows\\-x64\\.zip$",
+    "installer_extensions": [
+      ".zip"
+    ],
+    "windows_installer": false,
+    "简介": "ares（多系统高精度模拟器，x64 zip）"
+  },
+  {
+    "id": "game-tasemulators-fceux",
+    "分类": "模拟器",
+    "子分类": "主机模拟器",
+    "repo_path": "TASEmulators/fceux",
+    "enabled": false,
+    "run_installer": false,
+    "aliases": [
+      "主机模拟器",
+      "fceux",
+      "TASEmulators/fceux"
+    ],
+    "releases_url": "https://github.com/TASEmulators/fceux/releases",
+    "prefer_api_assets": true,
+    "version_tag_as_on_github": true,
+    "use_download_filename": true,
+    "installer_filename_regex": "^fceux\\-\\d+(?:\\.\\d+){1,3}\\-win64\\.zip$",
+    "installer_extensions": [
+      ".zip"
+    ],
+    "windows_installer": false,
+    "简介": "fceux（红白机模拟器，x64 zip）"
+  },
+  {
+    "id": "game-0ldsk00l-nestopia",
+    "分类": "模拟器",
+    "子分类": "主机模拟器",
+    "repo_path": "0ldsk00l/nestopia",
+    "enabled": false,
+    "run_installer": false,
+    "aliases": [
+      "主机模拟器",
+      "nestopia",
+      "0ldsk00l/nestopia"
+    ],
+    "releases_url": "https://github.com/0ldsk00l/nestopia/releases",
+    "prefer_api_assets": true,
+    "version_tag_as_on_github": true,
+    "use_download_filename": true,
+    "installer_filename_regex": "^nestopia\\-\\d+(?:\\.\\d+){1,3}\\-windows\\-x86_64\\.zip$",
+    "installer_extensions": [
+      ".zip"
+    ],
+    "windows_installer": false,
+    "简介": "nestopia（红白机模拟器，x64 zip）"
+  },
+  {
+    "id": "game-liji32-sameboy",
+    "分类": "模拟器",
+    "子分类": "掌机模拟器",
+    "repo_path": "LIJI32/SameBoy",
+    "enabled": false,
+    "run_installer": false,
+    "aliases": [
+      "掌机模拟器",
+      "SameBoy",
+      "LIJI32/SameBoy"
+    ],
+    "releases_url": "https://github.com/LIJI32/SameBoy/releases",
+    "prefer_api_assets": true,
+    "version_tag_as_on_github": true,
+    "use_download_filename": true,
+    "installer_filename_regex": "^sameboy_winsdl_v\\d+(?:\\.\\d+){1,3}\\.zip$",
+    "installer_extensions": [
+      ".zip"
+    ],
+    "windows_installer": false,
+    "简介": "SameBoy（GB和GBC模拟器，zip）"
+  },
+  {
+    "id": "game-skylersaleh-skyemu",
+    "分类": "模拟器",
+    "子分类": "掌机模拟器",
+    "repo_path": "skylersaleh/SkyEmu",
+    "enabled": false,
+    "run_installer": false,
+    "aliases": [
+      "掌机模拟器",
+      "SkyEmu",
+      "skylersaleh/SkyEmu"
+    ],
+    "releases_url": "https://github.com/skylersaleh/SkyEmu/releases",
+    "prefer_api_assets": true,
+    "version_tag_as_on_github": true,
+    "use_download_filename": true,
+    "installer_filename_regex": "^SkyEmu\\-v5\\-Windows\\.exe$",
+    "installer_extensions": [
+      ".exe"
+    ],
+    "windows_installer": false,
+    "简介": "SkyEmu（任天堂掌机模拟器，exe）"
+  },
+  {
+    "id": "game-drhelius-geargrafx",
+    "分类": "模拟器",
+    "子分类": "主机模拟器",
+    "repo_path": "drhelius/Geargrafx",
+    "enabled": false,
+    "run_installer": false,
+    "aliases": [
+      "主机模拟器",
+      "Geargrafx",
+      "drhelius/Geargrafx"
+    ],
+    "releases_url": "https://github.com/drhelius/Geargrafx/releases",
+    "prefer_api_assets": true,
+    "version_tag_as_on_github": true,
+    "use_download_filename": true,
+    "installer_filename_regex": "^Geargrafx\\-\\d+(?:\\.\\d+){1,3}\\-desktop\\-windows\\-x64\\.zip$",
+    "installer_extensions": [
+      ".zip"
+    ],
+    "windows_installer": false,
+    "简介": "Geargrafx（PC Engine模拟器，x64 zip）"
+  },
+  {
+    "id": "game-finalburnneo-fbneo",
+    "分类": "模拟器",
+    "子分类": "街机模拟器",
+    "repo_path": "finalburnneo/FBNeo",
+    "enabled": false,
+    "run_installer": false,
+    "aliases": [
+      "街机模拟器",
+      "FBNeo",
+      "finalburnneo/FBNeo"
+    ],
+    "releases_url": "https://github.com/finalburnneo/FBNeo/releases",
+    "prefer_api_assets": true,
+    "version_tag_as_on_github": true,
+    "use_download_filename": true,
+    "installer_filename_regex": "^windows\\-x86_64\\.zip$",
+    "installer_extensions": [
+      ".zip"
+    ],
+    "windows_installer": false,
+    "简介": "FBNeo（街机模拟器，x64 zip）"
+  },
+  {
+    "id": "game-tasemulators-bizhawk",
+    "分类": "模拟器",
+    "子分类": "多合一模拟器",
+    "repo_path": "TASEmulators/BizHawk",
+    "enabled": false,
+    "run_installer": false,
+    "aliases": [
+      "多合一模拟器",
+      "BizHawk",
+      "TASEmulators/BizHawk"
+    ],
+    "releases_url": "https://github.com/TASEmulators/BizHawk/releases",
+    "prefer_api_assets": true,
+    "version_tag_as_on_github": true,
+    "use_download_filename": true,
+    "installer_filename_regex": "^BizHawk\\-\\d+(?:\\.\\d+){1,3}\\-win\\-x64\\.zip$",
+    "installer_extensions": [
+      ".zip"
+    ],
+    "windows_installer": false,
+    "简介": "BizHawk（TAS与多系统模拟器，x64 zip）"
+  },
+  {
+    "id": "game-higan-emu-higan",
+    "分类": "模拟器",
+    "子分类": "多合一模拟器",
+    "repo_path": "higan-emu/higan",
+    "enabled": false,
+    "run_installer": false,
+    "aliases": [
+      "多合一模拟器",
+      "higan",
+      "higan-emu/higan"
+    ],
+    "releases_url": "https://github.com/higan-emu/higan/releases",
+    "prefer_api_assets": true,
+    "version_tag_as_on_github": true,
+    "use_download_filename": true,
+    "installer_filename_regex": "^higan\\-v110\\-windows\\-x86_64\\.zip$",
+    "installer_extensions": [
+      ".zip"
+    ],
+    "windows_installer": false,
+    "简介": "higan（多平台模拟器，x64 zip）"
+  },
+  {
+    "id": "game-tasemulators-desmume",
+    "分类": "模拟器",
+    "子分类": "社区增强版",
+    "repo_path": "TASEmulators/desmume",
+    "enabled": false,
+    "run_installer": false,
+    "aliases": [
+      "社区增强版",
+      "desmume",
+      "TASEmulators/desmume",
+      "模拟器增强版",
+      "模拟器改版",
+      "社区分支"
+    ],
+    "releases_url": "https://github.com/TASEmulators/desmume/releases",
+    "prefer_api_assets": true,
+    "version_tag_as_on_github": true,
+    "use_download_filename": true,
+    "installer_filename_regex": "^desmume\\-\\d+(?:\\.\\d+){1,3}\\-win64\\.zip$",
+    "installer_extensions": [
+      ".zip"
+    ],
+    "windows_installer": false,
+    "简介": "desmume（NDS模拟器，x64 zip）"
+  },
+  {
+    "id": "game-project-slippi-ishiiruka",
+    "分类": "模拟器",
+    "子分类": "社区增强版",
+    "repo_path": "project-slippi/Ishiiruka",
+    "enabled": false,
+    "run_installer": false,
+    "aliases": [
+      "社区增强版",
+      "Slippi Ishiiruka",
+      "project-slippi/Ishiiruka",
+      "模拟器增强版",
+      "模拟器改版",
+      "社区分支"
+    ],
+    "releases_url": "https://github.com/project-slippi/Ishiiruka/releases",
+    "prefer_api_assets": true,
+    "version_tag_as_on_github": true,
+    "use_download_filename": true,
+    "installer_filename_regex": "^FM\\-Slippi\\-\\d+(?:\\.\\d+){1,3}\\-Win\\.zip$",
+    "installer_extensions": [
+      ".zip"
+    ],
+    "windows_installer": false,
+    "简介": "Slippi Ishiiruka（Dolphin联网分支，zip）"
+  },
+  {
+    "id": "game-project-slippi-slippi-launcher",
+    "分类": "模拟器",
+    "子分类": "社区增强版",
+    "repo_path": "project-slippi/slippi-launcher",
+    "enabled": false,
+    "run_installer": false,
+    "aliases": [
+      "社区增强版",
+      "slippi-launcher",
+      "project-slippi/slippi-launcher",
+      "模拟器增强版",
+      "模拟器改版",
+      "社区分支"
+    ],
+    "releases_url": "https://github.com/project-slippi/slippi-launcher/releases",
+    "prefer_api_assets": true,
+    "version_tag_as_on_github": true,
+    "use_download_filename": true,
+    "installer_filename_regex": "^Slippi\\-Launcher\\-Setup\\-\\d+(?:\\.\\d+){1,3}\\.exe$",
+    "installer_extensions": [
+      ".exe"
+    ],
+    "windows_installer": false,
+    "简介": "slippi-launcher（Slippi联机与回放启动器，exe）"
+  },
+  {
+    "id": "game-jessetg-melonds-ds",
+    "分类": "模拟器",
+    "子分类": "社区增强版",
+    "repo_path": "JesseTG/melonds-ds",
+    "enabled": false,
+    "run_installer": false,
+    "aliases": [
+      "社区增强版",
+      "melonDS DS",
+      "JesseTG/melonds-ds",
+      "模拟器增强版",
+      "模拟器改版",
+      "社区分支",
+      "RetroArch"
+    ],
+    "releases_url": "https://github.com/JesseTG/melonds-ds/releases",
+    "prefer_api_assets": true,
+    "version_tag_as_on_github": true,
+    "use_download_filename": true,
+    "installer_filename_regex": "^melondsds_libretro\\-win32\\-x86_64\\-Release\\.zip$",
+    "installer_extensions": [
+      ".zip"
+    ],
+    "windows_installer": false,
+    "简介": "melonDS DS（RetroArch的melonDS增强核心，需兼容的libretro前端，x64 zip）"
+  },
+  {
+    "id": "game-purelogiccode-simplelauncher",
+    "分类": "模拟器",
+    "子分类": "前端与游戏管理",
+    "repo_path": "purelogiccode/SimpleLauncher",
+    "enabled": false,
+    "run_installer": false,
+    "aliases": [
+      "前端与游戏管理",
+      "SimpleLauncher",
+      "purelogiccode/SimpleLauncher"
+    ],
+    "releases_url": "https://github.com/purelogiccode/SimpleLauncher/releases",
+    "prefer_api_assets": true,
+    "version_tag_as_on_github": true,
+    "use_download_filename": true,
+    "installer_filename_regex": "^release_\\d+(?:\\.\\d+){1,3}_win\\-x64\\.zip$",
+    "installer_extensions": [
+      ".zip"
+    ],
+    "windows_installer": false,
+    "简介": "SimpleLauncher（模拟器启动器，x64 zip）"
+  },
+  {
+    "id": "game-jpd002-play",
+    "分类": "模拟器",
+    "子分类": "主机模拟器",
+    "repo_path": "jpd002/Play-",
+    "enabled": false,
+    "run_installer": false,
+    "aliases": [
+      "主机模拟器",
+      "Play!",
+      "jpd002/Play-"
+    ],
+    "open_page_only": true,
+    "open_page_url": "https://github.com/jpd002/Play-",
+    "简介": "Play!（PS2模拟器，项目页）"
+  },
+  {
+    "id": "game-cxbx-reloaded-cxbx-reloaded",
+    "分类": "模拟器",
+    "子分类": "主机模拟器",
+    "repo_path": "Cxbx-Reloaded/Cxbx-Reloaded",
+    "enabled": false,
+    "run_installer": false,
+    "aliases": [
+      "主机模拟器",
+      "Cxbx-Reloaded",
+      "Cxbx-Reloaded/Cxbx-Reloaded"
+    ],
+    "open_page_only": true,
+    "open_page_url": "https://github.com/Cxbx-Reloaded/Cxbx-Reloaded",
+    "简介": "Cxbx-Reloaded（Xbox模拟器，项目页）"
+  },
+  {
+    "id": "game-libretro-parallel-n64",
+    "分类": "模拟器",
+    "子分类": "社区增强版",
+    "repo_path": "libretro/parallel-n64",
+    "enabled": false,
+    "run_installer": false,
+    "aliases": [
+      "社区增强版",
+      "parallel-n64",
+      "libretro/parallel-n64",
+      "模拟器增强版",
+      "模拟器改版",
+      "社区分支",
+      "RetroArch"
+    ],
+    "open_page_only": true,
+    "open_page_url": "https://github.com/libretro/parallel-n64",
+    "简介": "parallel-n64（N64并行渲染核心，需兼容的libretro前端，项目页）"
+  },
+  {
+    "id": "game-libretro-swanstation",
+    "分类": "模拟器",
+    "子分类": "社区增强版",
+    "repo_path": "libretro/swanstation",
+    "enabled": false,
+    "run_installer": false,
+    "aliases": [
+      "社区增强版",
+      "swanstation",
+      "libretro/swanstation",
+      "模拟器增强版",
+      "模拟器改版",
+      "社区分支",
+      "RetroArch"
+    ],
+    "open_page_only": true,
+    "open_page_url": "https://github.com/libretro/swanstation",
+    "简介": "swanstation（PS模拟核心，需兼容的libretro前端，项目页）"
+  },
+  {
+    "id": "game-libretro-mame2003-plus-libretro",
+    "分类": "模拟器",
+    "子分类": "社区增强版",
+    "repo_path": "libretro/mame2003-plus-libretro",
+    "enabled": false,
+    "run_installer": false,
+    "aliases": [
+      "社区增强版",
+      "mame2003-plus-libretro",
+      "libretro/mame2003-plus-libretro",
+      "模拟器增强版",
+      "模拟器改版",
+      "社区分支",
+      "RetroArch"
+    ],
+    "open_page_only": true,
+    "open_page_url": "https://github.com/libretro/mame2003-plus-libretro",
+    "简介": "mame2003-plus-libretro（经典街机增强核心，需兼容的libretro前端，项目页）"
+  },
+  {
+    "id": "game-libretro-gambatte-libretro",
+    "分类": "模拟器",
+    "子分类": "社区增强版",
+    "repo_path": "libretro/gambatte-libretro",
+    "enabled": false,
+    "run_installer": false,
+    "aliases": [
+      "社区增强版",
+      "gambatte-libretro",
+      "libretro/gambatte-libretro",
+      "模拟器增强版",
+      "模拟器改版",
+      "社区分支",
+      "RetroArch"
+    ],
+    "open_page_only": true,
+    "open_page_url": "https://github.com/libretro/gambatte-libretro",
+    "简介": "gambatte-libretro（GB模拟核心，需兼容的libretro前端，项目页）"
+  },
+  {
+    "id": "game-libretro-picodrive",
+    "分类": "模拟器",
+    "子分类": "社区增强版",
+    "repo_path": "libretro/picodrive",
+    "enabled": false,
+    "run_installer": false,
+    "aliases": [
+      "社区增强版",
+      "picodrive",
+      "libretro/picodrive",
+      "模拟器增强版",
+      "模拟器改版",
+      "社区分支",
+      "RetroArch"
+    ],
+    "open_page_only": true,
+    "open_page_url": "https://github.com/libretro/picodrive",
+    "简介": "picodrive（世嘉模拟核心，需兼容的libretro前端，项目页）"
+  },
+  {
+    "id": "game-libretro-pcsx-rearmed",
+    "分类": "模拟器",
+    "子分类": "社区增强版",
+    "repo_path": "libretro/pcsx_rearmed",
+    "enabled": false,
+    "run_installer": false,
+    "aliases": [
+      "社区增强版",
+      "pcsx_rearmed",
+      "libretro/pcsx_rearmed",
+      "模拟器增强版",
+      "模拟器改版",
+      "社区分支",
+      "RetroArch"
+    ],
+    "open_page_only": true,
+    "open_page_url": "https://github.com/libretro/pcsx_rearmed",
+    "简介": "pcsx_rearmed（PS模拟核心，需兼容的libretro前端，项目页）"
+  },
+  {
+    "id": "game-libretro-parallel-dc",
+    "分类": "模拟器",
+    "子分类": "社区增强版",
+    "repo_path": "libretro/parallel-dc",
+    "enabled": false,
+    "run_installer": false,
+    "aliases": [
+      "社区增强版",
+      "parallel-dc",
+      "libretro/parallel-dc",
+      "模拟器增强版",
+      "模拟器改版",
+      "社区分支",
+      "RetroArch"
+    ],
+    "open_page_only": true,
+    "open_page_url": "https://github.com/libretro/parallel-dc",
+    "简介": "parallel-dc（Dreamcast与NAOMI模拟核心，需兼容的libretro前端，项目页）"
   }
 ]

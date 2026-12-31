@@ -69,24 +69,19 @@
     "enabled": false,
     "prefer_api_assets": true,
     "version_tag_as_on_github": true,
-    "releases_url": "https://bgithub.xyz/mikf/gallery-dl/releases",
+    "releases_url": "https://github.com/mikf/gallery-dl#installation",
     "repo_path": "mikf/gallery-dl",
     "installer_markers_match_all": true,
-    "installer_markers": [
-      "gallery-dl.exe"
-    ],
     "href_exclude_substrings": [
       "gallery-dl_x86",
       ".sig"
     ],
     "windows_installer": false,
-    "download_names": [
-      "gallery-dl.exe"
-    ],
-    "save_name": "gallery-dl.exe",
     "process_name": "",
     "kill_before_install": false,
-    "run_installer": false
+    "run_installer": false,
+    "open_page_only": true,
+    "open_page_url": "https://github.com/mikf/gallery-dl#installation"
   },
   {
     "id": "lux",
@@ -283,14 +278,15 @@
     "releases_url": "https://bgithub.xyz/Maxstupo/ydl-ui/releases",
     "repo_path": "Maxstupo/ydl-ui",
     "windows_installer": true,
-    "installer_extensions": [
-      ".exe",
-      ".msi"
-    ],
     "process_name": "",
     "kill_before_install": false,
     "run_installer": false,
-    "url_hint": "ydl_ui"
+    "url_hint": "ydl_ui",
+    "installer_filename_regex": "YDL-UI_v[\\d.]+_Portable\\.zip",
+    "use_download_filename": true,
+    "installer_extensions": [
+      ".zip"
+    ]
   },
   {
     "id": "liii_bittorrent_client",
@@ -359,14 +355,15 @@
     "releases_url": "https://bgithub.xyz/jely2002/youtube-dl-gui/releases",
     "repo_path": "jely2002/youtube-dl-gui",
     "windows_installer": true,
-    "installer_extensions": [
-      ".exe",
-      ".msi"
-    ],
     "process_name": "",
     "kill_before_install": false,
     "run_installer": false,
-    "url_hint": "youtube_downloader_gui"
+    "url_hint": "youtube_downloader_gui",
+    "installer_filename_regex": "Open\\.Video\\.Downloader_[\\d.]+_x64-setup\\.exe",
+    "use_download_filename": true,
+    "installer_extensions": [
+      ".exe"
+    ]
   },
   {
     "id": "persepolis_download_manager",
@@ -378,14 +375,15 @@
     "releases_url": "https://bgithub.xyz/persepolisdm/persepolis/releases",
     "repo_path": "persepolisdm/persepolis",
     "windows_installer": true,
-    "installer_extensions": [
-      ".exe",
-      ".msi"
-    ],
     "process_name": "",
     "kill_before_install": false,
     "run_installer": false,
-    "url_hint": "persepolis_download_manager"
+    "url_hint": "persepolis_download_manager",
+    "installer_filename_regex": "persepolis_[\\d.]+_windows_64bit\\.exe",
+    "use_download_filename": true,
+    "installer_extensions": [
+      ".exe"
+    ]
   },
   {
     "id": "ghost_downloader_3",
@@ -538,24 +536,15 @@
     "kill_before_install": false,
     "run_installer": true,
     "use_download_filename": true,
-    "href_exclude_substrings": [
-      "arm64",
-      ".dmg",
-      ".deb",
-      "AppImage",
-      ".rpm",
-      ".sig"
-    ],
-    "installer_markers_match_all": true,
-    "installer_markers": [
-      "MotrixNext_",
-      "x64-setup.exe"
-    ],
     "installer_extensions": [
       ".exe"
     ],
     "releases_url": "https://bgithub.xyz/AnInsomniacy/motrix-next/releases",
-    "repo_path": "AnInsomniacy/motrix-next"
+    "repo_path": "AnInsomniacy/motrix-next",
+    "installer_filename_regex": "Rayburst_[\\d.]+_x64-setup\\.exe",
+    "aliases": [
+      "Rayburst"
+    ]
   },
   {
     "id": "fluxdown",

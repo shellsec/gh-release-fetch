@@ -345,13 +345,9 @@
     "enabled": false,
     "prefer_api_assets": true,
     "version_tag_as_on_github": true,
-    "releases_url": "https://bgithub.xyz/spesmilo/electrum/releases",
+    "releases_url": "https://electrum.org/#download",
     "repo_path": "spesmilo/electrum",
     "installer_markers_match_all": true,
-    "installer_markers": [
-      "electrum-",
-      "AppImage"
-    ],
     "href_exclude_substrings": [
       ".asc",
       "windows",
@@ -362,13 +358,11 @@
     "installer_extensions": [
       ".AppImage"
     ],
-    "download_names": [
-      "electrum-{ver}-x86_64.AppImage"
-    ],
-    "save_name": "electrum-{ver}-x86_64.AppImage",
     "process_name": "",
     "kill_before_install": false,
-    "run_installer": false
+    "run_installer": false,
+    "open_page_only": true,
+    "open_page_url": "https://electrum.org/#download"
   },
   {
     "id": "bisq",

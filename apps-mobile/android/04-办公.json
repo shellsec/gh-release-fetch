@@ -241,5 +241,26 @@
       "YXCal",
       "桌面日历"
     ]
+  },
+  {
+    "id": "trending-android-anxcye-anx-reader",
+    "repo_path": "Anxcye/anx-reader",
+    "open_page_only": false,
+    "open_page_url": "https://github.com/Anxcye/anx-reader/releases",
+    "prefer_api_assets": true,
+    "use_download_filename": true,
+    "releases_url": "https://github.com/Anxcye/anx-reader/releases",
+    "installer_extensions": [
+      ".apk"
+    ],
+    "installer_filename_regex": "^Anx\\-Reader\\-android\\-\\d+(?:\\.\\d+){1,3}\\-universal\\.apk$",
+    "简介": "anx-reader（多格式电子书阅读器）",
+    "分类": "办公",
+    "aliases": [
+      "Anxcye/anx-reader",
+      "android"
+    ],
+    "enabled": false,
+    "run_installer": false
   }
 ]

@@ -96,6 +96,8 @@ def execute(task, root, report, cancelled, resolved=lambda _: None, save_target=
         return candidate
 
     if kind == "direct":
+        if task.get("digest"):
+            transfer["digest"] = task["digest"]
         url = task["source"]
         parsed = urlsplit(url)
         if parsed.scheme not in ("http", "https") or not parsed.hostname or parsed.username is not None:

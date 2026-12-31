@@ -222,14 +222,15 @@
     "releases_url": "https://bgithub.xyz/nocab-transfer/nocab-desktop/releases",
     "repo_path": "nocab-transfer/nocab-desktop",
     "windows_installer": true,
-    "installer_extensions": [
-      ".exe",
-      ".msi"
-    ],
     "process_name": "",
     "kill_before_install": false,
     "run_installer": false,
-    "url_hint": "nocab_desktop"
+    "url_hint": "nocab_desktop",
+    "installer_filename_regex": "nocab_desktop-win64-portable\\.zip",
+    "use_download_filename": true,
+    "installer_extensions": [
+      ".zip"
+    ]
   },
   {
     "id": "synctrayzor",

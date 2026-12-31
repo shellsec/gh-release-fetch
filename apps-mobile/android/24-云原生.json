@@ -13,25 +13,10 @@
     "installer_extensions": [
       ".apk"
     ],
-    "installer_markers_match_all": true,
-    "installer_markers": [
-      "gotify-",
-      ".apk"
-    ],
-    "href_exclude_substrings": [
-      "debug",
-      ".aab",
-      "debug",
-      "test",
-      "unsigned",
-      "sources",
-      ".json",
-      ".txt"
-    ],
     "use_download_filename": true,
-    "save_name": "gotify.apk",
     "releases_url": "https://bgithub.xyz/gotify/android/releases",
-    "repo_path": "gotify/android"
+    "repo_path": "gotify/android",
+    "installer_filename_regex": "Gotify\\.apk"
   },
   {
     "id": "netbird",

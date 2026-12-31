@@ -2,40 +2,165 @@
   {
     "id": "sogou_ios",
     "简介": "搜狗输入法（iOS · App Store；lookup 打开商店页，勿启用 auto_update）",
-    "分类": "输入",
+    "分类": "输入法",
     "aliases": [
       "sogou",
       "搜狗",
-      "搜狗输入法"
+      "搜狗输入法",
+      "输入法",
+      "主流输入法"
     ],
     "enabled": false,
     "open_page_only": true,
-    "open_page_url": "https://apps.apple.com/app/id917890493",
-    "releases_url": "https://apps.apple.com/app/id917890493",
-    "url_hint": "sogou 搜狗 搜狗输入法",
+    "open_page_url": "https://apps.apple.com/cn/app/id917670924",
+    "releases_url": "https://apps.apple.com/cn/app/id917670924",
+    "url_hint": "https://apps.apple.com/cn/app/id917670924 搜狗输入法（iOS · App Store；lookup 打开商店页，勿启用 auto_update）",
     "run_installer": false,
     "kill_before_install": false,
     "windows_installer": false,
-    "process_name": ""
+    "process_name": "",
+    "子分类": "主流输入法"
   },
   {
     "id": "baidu_ime_ios",
     "简介": "百度输入法（iOS · App Store；lookup 打开商店页，勿启用 auto_update）",
-    "分类": "输入",
+    "分类": "输入法",
     "aliases": [
       "baidu_ime",
       "百度输入法",
       "百度拼音",
-      "百度"
+      "百度",
+      "输入法",
+      "主流输入法"
     ],
     "enabled": false,
     "open_page_only": true,
-    "open_page_url": "https://apps.apple.com/app/id916139408",
-    "url_hint": "baidu_ime 百度输入法 百度拼音 百度",
+    "open_page_url": "https://apps.apple.com/cn/app/id916139408",
+    "url_hint": "https://apps.apple.com/cn/app/id916139408 百度输入法（iOS · App Store；lookup 打开商店页，勿启用 auto_update）",
     "windows_installer": false,
     "process_name": "",
     "kill_before_install": false,
     "run_installer": false,
-    "releases_url": "https://apps.apple.com/app/id916139408"
+    "releases_url": "https://apps.apple.com/cn/app/id916139408",
+    "子分类": "主流输入法"
+  },
+  {
+    "id": "doubao_ime_ios",
+    "简介": "豆包输入法（中文拼音与语音输入，App Store）",
+    "分类": "输入法",
+    "子分类": "主流输入法",
+    "aliases": [
+      "Doubao IME",
+      "豆包语音输入",
+      "输入法",
+      "拼音输入法",
+      "语音输入",
+      "主流输入法"
+    ],
+    "enabled": false,
+    "run_installer": false,
+    "open_page_only": true,
+    "open_page_url": "https://apps.apple.com/cn/app/id6752316550",
+    "releases_url": "https://apps.apple.com/cn/app/id6752316550"
+  },
+  {
+    "id": "wetype_ios",
+    "简介": "微信输入法（中文拼音与语音输入，App Store）",
+    "分类": "输入法",
+    "子分类": "主流输入法",
+    "aliases": [
+      "WeType",
+      "微信键盘",
+      "WeChat Keyboard",
+      "输入法",
+      "拼音输入法",
+      "语音输入",
+      "主流输入法"
+    ],
+    "enabled": false,
+    "run_installer": false,
+    "open_page_only": true,
+    "open_page_url": "https://apps.apple.com/cn/app/id1618175312",
+    "releases_url": "https://apps.apple.com/cn/app/id1618175312"
+  },
+  {
+    "id": "hamster",
+    "简介": "仓输入法 Hamster（iOS Rime，App Store）",
+    "enabled": false,
+    "run_installer": false,
+    "aliases": [
+      "输入法",
+      "开源输入法"
+    ],
+    "open_page_only": true,
+    "open_page_url": "https://apps.apple.com/cn/app/id6446617683",
+    "releases_url": "https://apps.apple.com/cn/app/id6446617683",
+    "分类": "输入法",
+    "子分类": "开源输入法"
+  },
+  {
+    "id": "ifly_ime",
+    "简介": "讯飞输入法（App Store）",
+    "enabled": false,
+    "run_installer": false,
+    "aliases": [
+      "iFlytek",
+      "输入法",
+      "主流输入法"
+    ],
+    "open_page_only": true,
+    "open_page_url": "https://apps.apple.com/cn/app/id1582446193",
+    "releases_url": "https://apps.apple.com/cn/app/id1582446193",
+    "分类": "输入法",
+    "子分类": "主流输入法"
+  },
+  {
+    "id": "swiftkey",
+    "简介": "微软 Microsoft SwiftKey（官方入口，商店地区限制）",
+    "enabled": false,
+    "run_installer": false,
+    "aliases": [
+      "输入法",
+      "主流输入法"
+    ],
+    "open_page_only": true,
+    "open_page_url": "https://www.microsoft.com/swiftkey",
+    "releases_url": "https://www.microsoft.com/swiftkey",
+    "分类": "输入法",
+    "子分类": "主流输入法"
+  },
+  {
+    "id": "typeless",
+    "简介": "Typeless（AI 语音听写与整理，官方下载页）",
+    "enabled": false,
+    "run_installer": false,
+    "aliases": [
+      "输入法",
+      "AI 语音输入",
+      "语音输入"
+    ],
+    "open_page_only": true,
+    "open_page_url": "https://www.typeless.com/downloads",
+    "releases_url": "https://www.typeless.com/downloads",
+    "分类": "输入法",
+    "子分类": "AI 语音输入"
+  },
+  {
+    "id": "shandianshuo",
+    "简介": "闪电说（AI 语音输入，内测申请，非正式版）",
+    "enabled": false,
+    "run_installer": false,
+    "aliases": [
+      "代体",
+      "shandianshuo",
+      "输入法",
+      "AI 语音输入",
+      "语音输入"
+    ],
+    "open_page_only": true,
+    "open_page_url": "https://shandianshuo.cn/",
+    "releases_url": "https://shandianshuo.cn/",
+    "分类": "输入法",
+    "子分类": "AI 语音输入"
   }
 ]

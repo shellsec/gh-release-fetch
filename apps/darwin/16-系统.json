@@ -234,23 +234,10 @@
     "kill_before_install": false,
     "run_installer": false,
     "url_hint": "wsl_manager",
+    "installer_filename_regex": "wsl2-distro-manager-v[\\d.]+-macos\\.dmg",
+    "use_download_filename": true,
     "installer_extensions": [
-      ".dmg",
-      ".pkg",
-      ".zip"
-    ],
-    "href_exclude_substrings": [
-      "windows",
-      "win64",
-      "win32",
-      "win-",
-      "linux",
-      ".AppImage",
-      ".deb",
-      ".rpm",
-      ".exe",
-      ".msi",
-      "arm64"
+      ".dmg"
     ]
   },
   {
@@ -660,23 +647,13 @@
     "process_name": "",
     "kill_before_install": false,
     "run_installer": false,
-    "installer_markers_match_all": true,
-    "installer_markers": [
-      "balenaEtcher-",
-      "-arm64.dmg"
-    ],
-    "href_exclude_substrings": [
-      "x64.dmg",
-      "Setup.exe",
-      "linux"
-    ],
     "installer_extensions": [
       ".dmg"
     ],
     "use_download_filename": true,
-    "save_name": "balenaEtcher-arm64.dmg",
     "releases_url": "https://bgithub.xyz/balena-io/etcher/releases",
-    "repo_path": "balena-io/etcher"
+    "repo_path": "balena-io/etcher",
+    "installer_filename_regex": "Etcher-[\\d.]+-arm64\\.dmg"
   },
   {
     "id": "balena_etcher_darwin_intel",
@@ -689,23 +666,13 @@
     "process_name": "",
     "kill_before_install": false,
     "run_installer": false,
-    "installer_markers_match_all": true,
-    "installer_markers": [
-      "balenaEtcher-",
-      "-x64.dmg"
-    ],
-    "href_exclude_substrings": [
-      "arm64",
-      "Setup.exe",
-      "linux"
-    ],
     "installer_extensions": [
       ".dmg"
     ],
     "use_download_filename": true,
-    "save_name": "balenaEtcher-x64.dmg",
     "releases_url": "https://bgithub.xyz/balena-io/etcher/releases",
-    "repo_path": "balena-io/etcher"
+    "repo_path": "balena-io/etcher",
+    "installer_filename_regex": "Etcher-[\\d.]+-x64\\.dmg"
   },
   {
     "id": "gdu",
@@ -1128,12 +1095,14 @@
   {
     "id": "sogou_pinyin",
     "简介": "搜狗输入法（官网分发，lookup 打开下载页）",
-    "分类": "系统",
+    "分类": "输入法",
     "aliases": [
       "sogou",
       "搜狗",
       "搜狗输入法",
-      "sogou pinyin"
+      "sogou pinyin",
+      "输入法",
+      "主流输入法"
     ],
     "enabled": false,
     "open_page_only": true,
@@ -1142,7 +1111,8 @@
     "windows_installer": false,
     "process_name": "",
     "kill_before_install": false,
-    "run_installer": false
+    "run_installer": false,
+    "子分类": "主流输入法"
   },
   {
     "id": "openlogi",
@@ -1556,12 +1526,14 @@
   {
     "id": "baidu_ime",
     "简介": "百度输入法（官网分发，lookup 打开下载页）",
-    "分类": "系统",
+    "分类": "输入法",
     "aliases": [
       "baidu_ime",
       "百度输入法",
       "百度拼音",
-      "百度"
+      "百度",
+      "输入法",
+      "主流输入法"
     ],
     "enabled": false,
     "open_page_only": true,
@@ -1570,7 +1542,8 @@
     "windows_installer": false,
     "process_name": "",
     "kill_before_install": false,
-    "run_installer": false
+    "run_installer": false,
+    "子分类": "主流输入法"
   },
   {
     "id": "mos",
@@ -2052,5 +2025,219 @@
       "缓存清理",
       "磁盘清理"
     ]
+  },
+  {
+    "id": "doubao_ime",
+    "简介": "豆包输入法（中文拼音与语音输入，官方下载页）",
+    "分类": "输入法",
+    "子分类": "主流输入法",
+    "aliases": [
+      "Doubao IME",
+      "豆包语音输入",
+      "输入法",
+      "拼音输入法",
+      "语音输入",
+      "主流输入法"
+    ],
+    "enabled": false,
+    "run_installer": false,
+    "open_page_only": true,
+    "open_page_url": "https://shurufa.doubao.com/",
+    "releases_url": "https://shurufa.doubao.com/"
+  },
+  {
+    "id": "wetype",
+    "简介": "微信输入法（中文拼音与语音输入，官方下载页）",
+    "分类": "输入法",
+    "子分类": "主流输入法",
+    "aliases": [
+      "WeType",
+      "微信键盘",
+      "WeChat Keyboard",
+      "输入法",
+      "拼音输入法",
+      "语音输入",
+      "主流输入法"
+    ],
+    "enabled": false,
+    "run_installer": false,
+    "open_page_only": true,
+    "open_page_url": "https://z.weixin.qq.com/",
+    "releases_url": "https://z.weixin.qq.com/"
+  },
+  {
+    "id": "squirrel",
+    "简介": "鼠须管 Squirrel（macOS Rime，PKG）",
+    "enabled": false,
+    "run_installer": false,
+    "aliases": [
+      "输入法",
+      "开源输入法"
+    ],
+    "repo_path": "rime/squirrel",
+    "releases_url": "https://github.com/rime/squirrel/releases",
+    "prefer_api_assets": true,
+    "use_download_filename": true,
+    "installer_filename_regex": "^Squirrel-[\\d.]+\\.pkg$",
+    "分类": "输入法",
+    "子分类": "开源输入法"
+  },
+  {
+    "id": "fcitx5",
+    "简介": "Fcitx5（macOS 安装指南，含 Intel 与 Apple Silicon）",
+    "enabled": false,
+    "run_installer": false,
+    "aliases": [
+      "输入法",
+      "开源输入法"
+    ],
+    "repo_path": "fcitx/fcitx5-macos",
+    "open_page_only": true,
+    "open_page_url": "https://github.com/fcitx/fcitx5-macos",
+    "releases_url": "https://github.com/fcitx/fcitx5-macos",
+    "分类": "输入法",
+    "子分类": "开源输入法"
+  },
+  {
+    "id": "typeless",
+    "简介": "Typeless（AI 语音听写与整理，官方下载页）",
+    "enabled": false,
+    "run_installer": false,
+    "aliases": [
+      "输入法",
+      "AI 语音输入",
+      "语音输入"
+    ],
+    "open_page_only": true,
+    "open_page_url": "https://www.typeless.com/downloads",
+    "releases_url": "https://www.typeless.com/downloads",
+    "分类": "输入法",
+    "子分类": "AI 语音输入"
+  },
+  {
+    "id": "shandianshuo",
+    "简介": "闪电说（AI 语音输入，官方下载）",
+    "enabled": false,
+    "run_installer": false,
+    "aliases": [
+      "代体",
+      "shandianshuo",
+      "输入法",
+      "AI 语音输入",
+      "语音输入"
+    ],
+    "open_page_only": true,
+    "open_page_url": "https://shandianshuo.cn/",
+    "releases_url": "https://shandianshuo.cn/",
+    "分类": "输入法",
+    "子分类": "AI 语音输入"
+  },
+  {
+    "id": "openwhispr",
+    "简介": "OpenWhispr（语音听写，Apple Silicon）",
+    "enabled": false,
+    "run_installer": false,
+    "aliases": [
+      "输入法",
+      "AI 语音输入",
+      "语音输入"
+    ],
+    "repo_path": "OpenWhispr/openwhispr",
+    "releases_url": "https://github.com/OpenWhispr/openwhispr/releases",
+    "prefer_api_assets": true,
+    "use_download_filename": true,
+    "installer_filename_regex": "^OpenWhispr-[\\d.]+-arm64\\.dmg$",
+    "分类": "输入法",
+    "子分类": "AI 语音输入"
+  },
+  {
+    "id": "rime_ice",
+    "简介": "雾凇拼音（Rime 完整方案，需安装 Rime）",
+    "enabled": false,
+    "run_installer": false,
+    "aliases": [
+      "输入法",
+      "Rime 方案与词库"
+    ],
+    "repo_path": "iDvel/rime-ice",
+    "releases_url": "https://github.com/iDvel/rime-ice/releases",
+    "prefer_api_assets": true,
+    "use_download_filename": true,
+    "installer_filename_regex": "^full\\.zip$",
+    "分类": "输入法",
+    "子分类": "Rime 方案与词库"
+  },
+  {
+    "id": "rime_wanxiang",
+    "简介": "万象拼音（Rime 基础版，语言模型按项目说明另配）",
+    "enabled": false,
+    "run_installer": false,
+    "aliases": [
+      "输入法",
+      "Rime 方案与词库"
+    ],
+    "repo_path": "amzxyz/rime-wanxiang",
+    "releases_url": "https://github.com/amzxyz/rime-wanxiang/releases",
+    "prefer_api_assets": true,
+    "use_download_filename": true,
+    "installer_filename_regex": "^rime-wanxiang-base\\.zip$",
+    "分类": "输入法",
+    "子分类": "Rime 方案与词库"
+  },
+  {
+    "id": "oh_my_rime",
+    "简介": "薄荷输入法配置（鼠须管皮肤与配置，需安装 Rime）",
+    "enabled": false,
+    "run_installer": false,
+    "aliases": [
+      "鼠须管主题",
+      "Squirrel",
+      "oh-my-rime",
+      "输入法",
+      "Rime 方案与词库"
+    ],
+    "repo_path": "Mintimate/oh-my-rime",
+    "open_page_only": true,
+    "open_page_url": "https://github.com/Mintimate/oh-my-rime",
+    "releases_url": "https://github.com/Mintimate/oh-my-rime",
+    "分类": "输入法",
+    "子分类": "Rime 方案与词库"
+  },
+  {
+    "id": "wind_input",
+    "简介": "清风输入法 WindInput（macOS PKG）",
+    "enabled": false,
+    "run_installer": false,
+    "aliases": [
+      "输入法",
+      "开源输入法"
+    ],
+    "repo_path": "huanfeng/WindInput",
+    "releases_url": "https://github.com/huanfeng/WindInput/releases",
+    "prefer_api_assets": true,
+    "use_download_filename": true,
+    "installer_filename_regex": "^WindInput-[\\d.]+-macOS\\.pkg$",
+    "分类": "输入法",
+    "子分类": "开源输入法"
+  },
+  {
+    "id": "oppo-pad-mini-macos",
+    "简介": "OPPO Pad Mini 原生 macOS 27.3（OPD2515 专用：启动镜像、双系统与触控套件）",
+    "分类": "系统",
+    "enabled": false,
+    "repo_path": "GuangYiDing/OPPO-Pad-Mini-macOS-Release",
+    "aliases": [
+      "OPPO Pad Mini macOS",
+      "OPPO Pad Mini",
+      "OPD2515",
+      "macOS 27.3",
+      "macOS 27.3 掌上生产力",
+      "OPPO Pad Mini 双系统"
+    ],
+    "open_page_only": true,
+    "open_page_url": "https://github.com/GuangYiDing/OPPO-Pad-Mini-macOS-Release",
+    "releases_url": "https://github.com/GuangYiDing/OPPO-Pad-Mini-macOS-Release/releases",
+    "run_installer": false,
+    "使用说明": "仅适配 OPPO Pad Mini（OPD2515，骁龙 8 Gen 5 / 8.8 英寸 2.5K 144Hz OLED）。提供引导镜像、触摸/解锁套件及 Android ↔ macOS 双系统指南；刷机有风险，请先阅读仓库安装与风险说明并备份数据。"
   }
 ]

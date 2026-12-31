@@ -148,13 +148,13 @@
     "releases_url": "https://github.com/Elaine-Lynn/GenTV/releases/latest",
     "prefer_api_assets": true,
     "version_tag_as_on_github": true,
-    "installer_extensions": [
-      ".apk"
-    ],
-    "installer_filename_regex": "^gentv\\-tv\\-\\d+(?:\\.\\d+)+\\.apk$",
+    "installer_filename_regex": "gentv-tv-v[\\d.]+-code\\d+\\.apk",
     "use_download_filename": true,
     "windows_installer": false,
-    "run_installer": false
+    "run_installer": false,
+    "installer_extensions": [
+      ".apk"
+    ]
   },
   {
     "id": "tigris",

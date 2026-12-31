@@ -473,5 +473,93 @@
     "installer_extensions": [
       ".AppImage"
     ]
+  },
+  {
+    "id": "pdfcraft",
+    "简介": "PdfCraft（开源 PDF 阅读与编辑器，Linux x86_64 AppImage）",
+    "分类": "办公",
+    "子分类": "PDF",
+    "aliases": [
+      "PDF 阅读器",
+      "PDF 编辑器",
+      "PDF 合并",
+      "PDF 拆分",
+      "Rust",
+      "pdfcraft-cli"
+    ],
+    "repo_path": "storytold/pdfcraft",
+    "open_page_url": "https://github.com/storytold/pdfcraft",
+    "releases_url": "https://github.com/storytold/pdfcraft/releases",
+    "prefer_api_assets": true,
+    "use_download_filename": true,
+    "installer_filename_regex": "pdfcraft-\\d+(?:\\.\\d+)+-linux-x86_64\\.AppImage",
+    "installer_extensions": [
+      ".AppImage"
+    ],
+    "enabled": false,
+    "run_installer": false
+  },
+  {
+    "id": "darkline_x64",
+    "简介": "Darkline（开源 PDF 阅读与编辑器，Linux x64 AppImage）",
+    "分类": "办公",
+    "子分类": "PDF",
+    "aliases": [
+      "PDF 阅读器",
+      "PDF 编辑器",
+      "OCR",
+      "PDF 标注",
+      "Rust",
+      "PDF 表单"
+    ],
+    "repo_path": "anomalyco/darkline",
+    "open_page_url": "https://github.com/anomalyco/darkline",
+    "releases_url": "https://github.com/anomalyco/darkline/releases",
+    "prefer_api_assets": true,
+    "use_download_filename": true,
+    "installer_filename_regex": "darkline-\\d+(?:\\.\\d+)+-linux-x64\\.AppImage",
+    "installer_extensions": [
+      ".AppImage"
+    ],
+    "enabled": false,
+    "run_installer": false
+  },
+  {
+    "id": "darkline_arm64",
+    "简介": "Darkline（开源 PDF 阅读与编辑器，Linux arm64 AppImage）",
+    "分类": "办公",
+    "子分类": "PDF",
+    "aliases": [
+      "PDF 阅读器",
+      "PDF 编辑器",
+      "OCR",
+      "PDF 标注",
+      "Rust",
+      "PDF 表单"
+    ],
+    "repo_path": "anomalyco/darkline",
+    "open_page_url": "https://github.com/anomalyco/darkline",
+    "releases_url": "https://github.com/anomalyco/darkline/releases",
+    "prefer_api_assets": true,
+    "use_download_filename": true,
+    "installer_filename_regex": "darkline-\\d+(?:\\.\\d+)+-linux-arm64\\.AppImage",
+    "installer_extensions": [
+      ".AppImage"
+    ],
+    "enabled": false,
+    "run_installer": false
+  },
+  {
+    "id": "trending-abhinavxd-libredesk",
+    "简介": "libredesk（可自托管的客服工单系统）",
+    "分类": "办公",
+    "repo_path": "abhinavxd/libredesk",
+    "aliases": [
+      "libredesk"
+    ],
+    "enabled": false,
+    "run_installer": false,
+    "open_page_only": true,
+    "open_page_url": "https://github.com/abhinavxd/libredesk"
   }
 ]

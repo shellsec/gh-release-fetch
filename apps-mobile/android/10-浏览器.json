@@ -82,31 +82,13 @@
     "kill_before_install": false,
     "windows_installer": false,
     "process_name": "",
+    "use_download_filename": true,
+    "releases_url": "https://bgithub.xyz/uazo/cromite/releases",
+    "repo_path": "uazo/cromite",
+    "installer_filename_regex": "arm64_ChromePublic\\.apk",
     "installer_extensions": [
       ".apk"
-    ],
-    "installer_markers_match_all": true,
-    "installer_markers": [
-      "Cromite",
-      "arm64",
-      ".apk"
-    ],
-    "href_exclude_substrings": [
-      "x86",
-      "armeabi",
-      "debug",
-      ".aab",
-      "debug",
-      "test",
-      "unsigned",
-      "sources",
-      ".json",
-      ".txt"
-    ],
-    "use_download_filename": true,
-    "save_name": "cromite.apk",
-    "releases_url": "https://bgithub.xyz/uazo/cromite/releases",
-    "repo_path": "uazo/cromite"
+    ]
   },
   {
     "id": "chrome_android",

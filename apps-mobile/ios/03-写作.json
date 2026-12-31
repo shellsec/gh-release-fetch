@@ -56,5 +56,22 @@
     "kill_before_install": false,
     "run_installer": false,
     "releases_url": "https://apps.apple.com/app/id353115739"
+  },
+  {
+    "id": "md_arveleawriter",
+    "分类": "写作",
+    "子分类": "Markdown",
+    "aliases": [
+      "Markdown",
+      "Markdown",
+      "ArveleaWriter"
+    ],
+    "repo_path": "arveleaofficial/ArveleaWriter",
+    "enabled": false,
+    "run_installer": false,
+    "open_page_only": true,
+    "open_page_url": "https://apps.apple.com/us/app/arveleawriter/id6621181209",
+    "releases_url": "https://apps.apple.com/us/app/arveleawriter/id6621181209",
+    "简介": "ArveleaWriter（Markdown 移动写作，App Store）"
   }
 ]

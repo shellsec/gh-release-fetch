@@ -213,7 +213,7 @@
     "enabled": false,
     "prefer_api_assets": true,
     "version_tag_as_on_github": true,
-    "releases_url": "https://bgithub.xyz/Alexey-T/CudaText/releases",
+    "releases_url": "https://cudatext.github.io/download.html",
     "repo_path": "Alexey-T/CudaText",
     "windows_installer": false,
     "process_name": "",
@@ -237,7 +237,9 @@
       ".exe",
       ".msi",
       "arm64"
-    ]
+    ],
+    "open_page_only": true,
+    "open_page_url": "https://cudatext.github.io/download.html"
   },
   {
     "id": "atom_editor",
@@ -553,30 +555,32 @@
     "简介": "ZCode（GLM 官方 AI 编程桌面端，manifest：cdn-zcode.z.ai）",
     "分类": "编辑器",
     "enabled": false,
-    "resolve_via": "github_pages_manifest",
-    "manifest_item_id": "zcode",
     "version_tag_as_on_github": true,
     "use_download_filename": true,
     "url_hint": "zcode",
     "windows_installer": false,
     "process_name": "",
     "kill_before_install": false,
-    "run_installer": false
+    "run_installer": false,
+    "fixed_download_url": "https://cdn-zcode.z.ai/zcode/electron/releases/4.2.0/macos-arm64/ZCode-4.2.0-mac-arm64.dmg",
+    "installer_extensions": [
+      ".dmg"
+    ]
   },
   {
     "id": "windsurf",
     "简介": "Windsurf / Devin Desktop（manifest：windsurf-stable.codeium.com；安装包名 Devin*）",
     "分类": "编辑器",
     "enabled": false,
-    "resolve_via": "github_pages_manifest",
-    "manifest_item_id": "windsurf",
     "version_tag_as_on_github": true,
-    "use_download_filename": true,
     "windows_installer": false,
     "process_name": "",
     "kill_before_install": false,
     "run_installer": false,
-    "url_hint": "windsurf"
+    "url_hint": "windsurf",
+    "open_page_only": true,
+    "open_page_url": "https://devin.ai/download",
+    "releases_url": "https://devin.ai/download"
   },
   {
     "id": "helix",
@@ -642,10 +646,6 @@
     "process_name": "",
     "kill_before_install": false,
     "run_installer": false,
-    "installer_markers": [
-      "sublime_merge_build",
-      "_mac.zip"
-    ],
     "href_exclude_substrings": [
       "win",
       "deb"
@@ -653,10 +653,10 @@
     "installer_extensions": [
       ".zip"
     ],
-    "use_download_filename": true,
-    "save_name": "sublime_merge_mac.zip",
-    "releases_url": "https://bgithub.xyz/sublimehq/sublime_merge/releases",
-    "repo_path": "sublimehq/sublime_merge"
+    "releases_url": "https://www.sublimemerge.com/download",
+    "repo_path": "sublimehq/sublime_merge",
+    "open_page_only": true,
+    "open_page_url": "https://www.sublimemerge.com/download"
   },
   {
     "id": "fork",
@@ -669,10 +669,6 @@
     "process_name": "",
     "kill_before_install": false,
     "run_installer": false,
-    "installer_markers": [
-      "Fork-",
-      ".dmg"
-    ],
     "href_exclude_substrings": [
       "win",
       "exe"
@@ -680,10 +676,10 @@
     "installer_extensions": [
       ".dmg"
     ],
-    "use_download_filename": true,
-    "save_name": "Fork.dmg",
-    "releases_url": "https://bgithub.xyz/fork-dev/fork/releases",
-    "repo_path": "fork-dev/fork"
+    "releases_url": "https://git-fork.com/",
+    "repo_path": "fork-dev/fork",
+    "open_page_only": true,
+    "open_page_url": "https://git-fork.com/"
   },
   {
     "id": "markdown_it",
@@ -762,41 +758,6 @@
     "process_name": "",
     "kill_before_install": false,
     "run_installer": false
-  },
-  {
-    "id": "t3code",
-    "简介": "T3 Code（macOS Apple Silicon dmg）",
-    "分类": "编辑器",
-    "enabled": false,
-    "prefer_api_assets": true,
-    "version_tag_as_on_github": true,
-    "windows_installer": false,
-    "process_name": "",
-    "kill_before_install": false,
-    "run_installer": false,
-    "use_download_filename": true,
-    "href_exclude_substrings": [
-      ".zip",
-      ".blockmap",
-      ".exe",
-      "AppImage",
-      "x64"
-    ],
-    "installer_markers_match_all": true,
-    "installer_markers": [
-      "T3-Code-",
-      "arm64.dmg"
-    ],
-    "installer_extensions": [
-      ".dmg"
-    ],
-    "aliases": [
-      "t3code",
-      "t3 code",
-      "T3 Code"
-    ],
-    "releases_url": "https://bgithub.xyz/pingdotgg/t3code/releases",
-    "repo_path": "pingdotgg/t3code"
   },
   {
     "id": "microsoft_edit",
@@ -961,25 +922,6 @@
     ],
     "releases_url": "https://bgithub.xyz/1lck/Lithe-IDEA/releases",
     "repo_path": "1lck/Lithe-IDEA"
-  },
-  {
-    "id": "stably-orca",
-    "简介": "Orca（多 Agent 编程工作台）",
-    "分类": "编辑器",
-    "子分类": "AI 编程",
-    "repo_path": "stablyai/orca",
-    "aliases": [
-      "orca",
-      "AI 编程"
-    ],
-    "run_installer": false,
-    "releases_url": "https://github.com/stablyai/orca/releases",
-    "prefer_api_assets": true,
-    "use_download_filename": true,
-    "installer_extensions": [
-      ".dmg"
-    ],
-    "installer_filename_regex": "^orca\\-macos\\-arm64\\.dmg$"
   },
   {
     "id": "openidea-intel",

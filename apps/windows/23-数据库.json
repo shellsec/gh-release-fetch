@@ -59,40 +59,23 @@
     "releases_url": "https://bgithub.xyz/duckdb/duckdb/releases",
     "repo_path": "duckdb/duckdb",
     "prefer_api_assets": true,
-    "installer_markers_match_all": true,
-    "installer_markers": [
-      "duckdb_cli-windows-amd64",
-      ".zip"
-    ],
-    "href_exclude_substrings": [
-      "arm64",
-      "libduckdb",
-      "static-libs",
-      "mingw"
-    ],
     "installer_extensions": [
       ".zip"
     ],
-    "download_names": [
-      "duckdb_cli-windows-amd64.zip"
-    ],
-    "save_name": "duckdb_cli-windows-amd64-{ver}.zip",
     "process_name": "",
     "kill_before_install": false,
-    "run_installer": false
+    "run_installer": false,
+    "installer_filename_regex": "duckdb-cli-windows-amd64\\.zip",
+    "use_download_filename": true
   },
   {
     "id": "cockroach",
     "简介": "CockroachDB（企业版注意许可）",
     "分类": "数据库",
     "enabled": false,
-    "releases_url": "https://bgithub.xyz/cockroachdb/cockroach/releases",
+    "releases_url": "https://www.cockroachlabs.com/docs/releases/",
     "repo_path": "cockroachdb/cockroach",
     "version_tag_as_on_github": true,
-    "installer_markers": [
-      "cockroach-v",
-      "windows-6.2-amd64.zip"
-    ],
     "href_exclude_substrings": [
       "linux",
       "darwin",
@@ -102,13 +85,11 @@
     "installer_extensions": [
       ".zip"
     ],
-    "download_names": [
-      "cockroach-v{ver}.windows-6.2-amd64.zip"
-    ],
-    "save_name": "cockroach-v{ver}.windows-6.2-amd64.zip",
     "process_name": "",
     "kill_before_install": false,
-    "run_installer": false
+    "run_installer": false,
+    "open_page_only": true,
+    "open_page_url": "https://www.cockroachlabs.com/docs/releases/"
   },
   {
     "id": "pocketbase",
@@ -400,22 +381,12 @@
     "kill_before_install": false,
     "run_installer": false,
     "use_download_filename": true,
-    "href_exclude_substrings": [
-      "source",
-      "src.",
-      "-src",
-      "symbols",
-      "debug",
-      "pdb",
-      "sha256",
-      ".sig",
-      ".json",
-      ".txt",
-      ".md",
-      "checksum"
-    ],
     "releases_url": "https://bgithub.xyz/tiny-craft/tiny-rdm/releases",
-    "repo_path": "tiny-craft/tiny-rdm"
+    "repo_path": "tiny-craft/tiny-rdm",
+    "installer_filename_regex": "TinyRDM_Setup_[\\d.]+_windows_x64\\.exe",
+    "installer_extensions": [
+      ".exe"
+    ]
   },
   {
     "id": "redis_desktop_manager_win",

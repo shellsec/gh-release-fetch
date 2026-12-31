@@ -37,6 +37,7 @@ _MEM_CACHE: dict[str, tuple[float, object]] = {}
 
 _MIRRORS = (
     "https://gh-proxy.com/",
+    "https://cdn.gh-proxy.com/",
     "https://ghp.ci/",
     "https://mirror.ghproxy.com/",
 )
@@ -290,7 +291,7 @@ def _is_rate_limited(response: requests.Response) -> bool:
 
 
 def github_api_get(url: str, verify: bool, stage: str):
-    """与下载 GitHub Release 相同的顺序：gh-proxy.com、ghp.ci、mirror.ghproxy.com，最后直连。"""
+    """与下载 GitHub Release 相同的顺序：gh-proxy.com、cdn.gh-proxy.com、ghp.ci、mirror.ghproxy.com，最后直连。"""
     headers = _api_headers()
     candidates = [mirror + url for mirror in _MIRRORS] + [url]
     errors: list[str] = []

@@ -56,5 +56,22 @@
     "open_page_url": "https://github.com/SocalConsoleModding/Switch-Toolbox/releases",
     "run_installer": false,
     "使用说明": "在官方发布页下载 SCCM_Switch_Toolbox.exe，在 Windows 电脑上运行。"
+  },
+  {
+    "id": "nxboot",
+    "简介": "在 iOS 或 macOS 上向 Switch 注入早期启动载荷",
+    "分类": "配套资料与电脑工具",
+    "enabled": false,
+    "aliases": [
+      "NXBoot",
+      "Tegra 注入",
+      "iOS 注入",
+      "macOS 注入",
+      "payload injector"
+    ],
+    "open_page_only": true,
+    "open_page_url": "https://github.com/mologie/nxboot/releases",
+    "run_installer": false,
+    "使用说明": "在 iOS（需越狱或 TrollStore）或 macOS 上运行，通过 OTG/USB 向 Tegra X1 Switch 注入 Hekate 等载荷；应用不附带启动代码，需自备兼容载荷。"
   }
 ]

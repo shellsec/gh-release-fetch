@@ -160,14 +160,15 @@
     "releases_url": "https://bgithub.xyz/troyeguo/koodo-reader/releases",
     "repo_path": "troyeguo/koodo-reader",
     "windows_installer": true,
-    "installer_extensions": [
-      ".exe",
-      ".msi"
-    ],
     "process_name": "",
     "kill_before_install": false,
     "run_installer": false,
-    "url_hint": "koodo_reader"
+    "url_hint": "koodo_reader",
+    "installer_filename_regex": "Koodo-Reader-[\\d.]+-x64\\.exe",
+    "use_download_filename": true,
+    "installer_extensions": [
+      ".exe"
+    ]
   },
   {
     "id": "thorium_reader",
@@ -247,7 +248,6 @@
     "process_name": "",
     "kill_before_install": false,
     "run_installer": false,
-    "use_download_filename": true,
     "href_exclude_substrings": [
       "source",
       "src.",
@@ -262,8 +262,10 @@
       ".md",
       "checksum"
     ],
-    "releases_url": "https://bgithub.xyz/doocs/md/releases",
-    "repo_path": "doocs/md"
+    "releases_url": "https://github.com/doocs/md",
+    "repo_path": "doocs/md",
+    "open_page_only": true,
+    "open_page_url": "https://github.com/doocs/md"
   },
   {
     "id": "quarto_cli",
@@ -423,21 +425,6 @@
     "kill_before_install": false,
     "run_installer": true,
     "use_download_filename": true,
-    "href_exclude_substrings": [
-      "exe-only",
-      "Qt6.8",
-      ".7z",
-      ".pdb",
-      "macOS"
-    ],
-    "installer_markers_match_all": true,
-    "installer_markers": [
-      "GoldenDict-ng-",
-      "Qt6.10.3-Windows-installer.exe"
-    ],
-    "installer_extensions": [
-      ".exe"
-    ],
     "aliases": [
       "goldendict",
       "goldendict-ng",
@@ -446,7 +433,11 @@
       "字典"
     ],
     "releases_url": "https://bgithub.xyz/xiaoyifang/goldendict-ng/releases",
-    "repo_path": "xiaoyifang/goldendict-ng"
+    "repo_path": "xiaoyifang/goldendict-ng",
+    "installer_filename_regex": "GoldenDict-ng-[\\d.]+-Qt[\\d.]+-Windows-installer\\.exe",
+    "installer_extensions": [
+      ".exe"
+    ]
   },
   {
     "id": "horsemd",
@@ -617,5 +608,400 @@
       "打字练习"
     ],
     "repo_path": "zyronon/TypeWords"
+  },
+  {
+    "id": "md_markvim",
+    "分类": "写作",
+    "子分类": "在线编辑器",
+    "aliases": [
+      "Markdown",
+      "在线编辑器",
+      "MarkVim"
+    ],
+    "repo_path": "SantiagoBobrik/markvim",
+    "enabled": false,
+    "run_installer": false,
+    "open_page_only": true,
+    "open_page_url": "https://markvim.xyz",
+    "releases_url": "https://markvim.xyz",
+    "简介": "MarkVim（Markdown Vim键位与实时预览，网页版）"
+  },
+  {
+    "id": "md_markon",
+    "分类": "写作",
+    "子分类": "在线编辑器",
+    "aliases": [
+      "Markdown",
+      "在线编辑器",
+      "Markon"
+    ],
+    "repo_path": "metaory/markon",
+    "enabled": false,
+    "run_installer": false,
+    "open_page_only": true,
+    "open_page_url": "https://metaory.github.io/markon/",
+    "releases_url": "https://metaory.github.io/markon/",
+    "简介": "Markon（Markdown 极简实时编辑，网页版）"
+  },
+  {
+    "id": "md_mark",
+    "分类": "写作",
+    "子分类": "在线编辑器",
+    "aliases": [
+      "Markdown",
+      "在线编辑器",
+      "Mark"
+    ],
+    "repo_path": "barelyhuman/mark",
+    "enabled": false,
+    "run_installer": false,
+    "open_page_only": true,
+    "open_page_url": "https://mark.barelyhuman.dev",
+    "releases_url": "https://mark.barelyhuman.dev",
+    "简介": "Mark（Markdown 轻量网页写作，网页版）"
+  },
+  {
+    "id": "md_stackedit",
+    "分类": "写作",
+    "子分类": "在线编辑器",
+    "aliases": [
+      "Markdown",
+      "在线编辑器",
+      "StackEdit"
+    ],
+    "repo_path": "benweet/stackedit",
+    "enabled": false,
+    "run_installer": false,
+    "open_page_only": true,
+    "open_page_url": "https://stackedit.io/",
+    "releases_url": "https://stackedit.io/",
+    "简介": "StackEdit（Markdown 在线编辑与同步，网页版）"
+  },
+  {
+    "id": "md_markups",
+    "分类": "写作",
+    "子分类": "在线编辑器",
+    "aliases": [
+      "Markdown",
+      "在线编辑器",
+      "Markups"
+    ],
+    "repo_path": "Nir-Bhay/markups",
+    "enabled": false,
+    "run_installer": false,
+    "open_page_only": true,
+    "open_page_url": "https://markups.dev",
+    "releases_url": "https://markups.dev",
+    "简介": "Markups（Markdown 实时预览与主题，网页版）"
+  },
+  {
+    "id": "md_dillinger",
+    "分类": "写作",
+    "子分类": "在线编辑器",
+    "aliases": [
+      "Markdown",
+      "在线编辑器",
+      "Dillinger"
+    ],
+    "repo_path": "joemccann/dillinger",
+    "enabled": false,
+    "run_installer": false,
+    "open_page_only": true,
+    "open_page_url": "https://dillinger.io",
+    "releases_url": "https://dillinger.io",
+    "简介": "Dillinger（Markdown 在线编辑与导出，网页版）"
+  },
+  {
+    "id": "md_letsmarkdown",
+    "分类": "写作",
+    "子分类": "在线编辑器",
+    "aliases": [
+      "Markdown",
+      "在线编辑器",
+      "LetsMarkdown"
+    ],
+    "repo_path": "Cveinnt/LetsMarkdown.com",
+    "enabled": false,
+    "run_installer": false,
+    "open_page_only": true,
+    "open_page_url": "https://letsmarkdown.com",
+    "releases_url": "https://letsmarkdown.com",
+    "简介": "LetsMarkdown（Markdown 在线协作，网页版）"
+  },
+  {
+    "id": "md_type",
+    "分类": "写作",
+    "子分类": "在线编辑器",
+    "aliases": [
+      "Markdown",
+      "在线编辑器",
+      "Type"
+    ],
+    "repo_path": "qurle/type",
+    "enabled": false,
+    "run_installer": false,
+    "open_page_only": true,
+    "open_page_url": "https://type.qurle.net",
+    "releases_url": "https://type.qurle.net",
+    "简介": "Type（Markdown 在线写作，网页版）"
+  },
+  {
+    "id": "md_awesome_markdown_editors",
+    "分类": "写作",
+    "子分类": "Markdown",
+    "aliases": [
+      "Markdown",
+      "Markdown",
+      "Awesome Markdown Editors"
+    ],
+    "repo_path": "mundimark/awesome-markdown-editors",
+    "enabled": false,
+    "run_installer": false,
+    "open_page_only": true,
+    "open_page_url": "https://github.com/mundimark/awesome-markdown-editors",
+    "releases_url": "https://github.com/mundimark/awesome-markdown-editors",
+    "简介": "Awesome Markdown Editors（Markdown 编辑器与预览器导航，项目页）"
+  },
+  {
+    "id": "md_ante_meridiem",
+    "分类": "写作",
+    "子分类": "Markdown",
+    "aliases": [
+      "Markdown",
+      "Markdown",
+      "Ante Meridiem"
+    ],
+    "repo_path": "mark-when/antemeridiem",
+    "enabled": false,
+    "run_installer": false,
+    "open_page_url": "https://github.com/mark-when/antemeridiem",
+    "releases_url": "https://github.com/mark-when/antemeridiem/releases",
+    "prefer_api_assets": true,
+    "use_download_filename": true,
+    "installer_filename_regex": "^AnteMeridiem\\-\\d+(?:\\.\\d+){1,3}\\-win32\\-x64\\-Setup\\.exe$",
+    "installer_extensions": [
+      ".exe"
+    ],
+    "简介": "Ante Meridiem（Markdown Markwhen文本时间线，x64 exe）"
+  },
+  {
+    "id": "md_ferrite",
+    "分类": "写作",
+    "子分类": "Markdown",
+    "aliases": [
+      "Markdown",
+      "Markdown",
+      "Ferrite"
+    ],
+    "repo_path": "OlaProeis/Ferrite",
+    "enabled": false,
+    "run_installer": false,
+    "open_page_url": "https://github.com/OlaProeis/Ferrite",
+    "releases_url": "https://github.com/OlaProeis/Ferrite/releases",
+    "prefer_api_assets": true,
+    "use_download_filename": true,
+    "installer_filename_regex": "^ferrite\\-windows\\-x64\\-setup\\.exe$",
+    "installer_extensions": [
+      ".exe"
+    ],
+    "简介": "Ferrite（Markdown Rust轻量编辑器，x64 exe）"
+  },
+  {
+    "id": "md_inkwell",
+    "分类": "写作",
+    "子分类": "Markdown",
+    "aliases": [
+      "Markdown",
+      "Markdown",
+      "Inkwell"
+    ],
+    "repo_path": "4worlds4w-svg/inkwell",
+    "enabled": false,
+    "run_installer": false,
+    "open_page_url": "https://github.com/4worlds4w-svg/inkwell",
+    "releases_url": "https://github.com/4worlds4w-svg/inkwell/releases",
+    "prefer_api_assets": true,
+    "use_download_filename": true,
+    "installer_filename_regex": "^inkwell\\-windows\\-x64\\-v\\d+(?:\\.\\d+){1,3}\\.zip$",
+    "installer_extensions": [
+      ".zip"
+    ],
+    "简介": "Inkwell（Markdown 离线编辑器，x64 zip）"
+  },
+  {
+    "id": "md_kindling",
+    "分类": "写作",
+    "子分类": "Markdown",
+    "aliases": [
+      "Markdown",
+      "Markdown",
+      "Kindling"
+    ],
+    "repo_path": "smith-and-web/kindling",
+    "enabled": false,
+    "run_installer": false,
+    "open_page_url": "https://github.com/smith-and-web/kindling",
+    "releases_url": "https://github.com/smith-and-web/kindling/releases",
+    "prefer_api_assets": true,
+    "use_download_filename": true,
+    "installer_filename_regex": "^Kindling_\\d+(?:\\.\\d+){1,3}_x64\\-setup\\.exe$",
+    "installer_extensions": [
+      ".exe"
+    ],
+    "简介": "Kindling（Markdown 小说大纲与写作，x64 exe）"
+  },
+  {
+    "id": "md_iwe",
+    "分类": "写作",
+    "子分类": "Markdown",
+    "aliases": [
+      "Markdown",
+      "Markdown",
+      "IWE"
+    ],
+    "repo_path": "iwe-org/iwe",
+    "enabled": false,
+    "run_installer": false,
+    "open_page_url": "https://github.com/iwe-org/iwe",
+    "releases_url": "https://github.com/iwe-org/iwe/releases",
+    "prefer_api_assets": true,
+    "use_download_filename": true,
+    "installer_filename_regex": "^iwe\\-v\\d+(?:\\.\\d+){1,3}\\-x86_64\\-pc\\-windows\\-msvc\\.zip$",
+    "installer_extensions": [
+      ".zip"
+    ],
+    "简介": "IWE（Markdown 知识库与命令行工具，x64 zip）"
+  },
+  {
+    "id": "md_scribedog",
+    "分类": "写作",
+    "子分类": "Markdown",
+    "aliases": [
+      "Markdown",
+      "Markdown",
+      "ScribeDog"
+    ],
+    "repo_path": "snooky234/scribedog",
+    "enabled": false,
+    "run_installer": false,
+    "open_page_url": "https://github.com/snooky234/scribedog",
+    "releases_url": "https://github.com/snooky234/scribedog/releases",
+    "prefer_api_assets": true,
+    "use_download_filename": true,
+    "installer_filename_regex": "^ScribeDog_\\d+(?:\\.\\d+){1,3}_portable\\.zip$",
+    "installer_extensions": [
+      ".zip"
+    ],
+    "简介": "ScribeDog（Markdown 所见即所得与AI写作，x64 zip）"
+  },
+  {
+    "id": "md_markdown_tools",
+    "分类": "写作",
+    "子分类": "Markdown",
+    "aliases": [
+      "Markdown",
+      "Markdown",
+      "Markdown Tools"
+    ],
+    "repo_path": "igormironchik/markdown-tools",
+    "enabled": false,
+    "run_installer": false,
+    "open_page_url": "https://github.com/igormironchik/markdown-tools",
+    "releases_url": "https://github.com/igormironchik/markdown-tools/releases",
+    "prefer_api_assets": true,
+    "use_download_filename": true,
+    "installer_filename_regex": "^Markdown_Windows_x64\\.Installer\\.\\d+(?:\\.\\d+){1,3}\\.exe$",
+    "installer_extensions": [
+      ".exe"
+    ],
+    "简介": "Markdown Tools（Markdown 文档编辑与预览，x64 exe）"
+  },
+  {
+    "id": "md_scratch",
+    "分类": "写作",
+    "子分类": "Markdown",
+    "aliases": [
+      "Markdown",
+      "Markdown",
+      "Scratch"
+    ],
+    "repo_path": "erictli/scratch",
+    "enabled": false,
+    "run_installer": false,
+    "open_page_url": "https://github.com/erictli/scratch",
+    "releases_url": "https://github.com/erictli/scratch/releases",
+    "prefer_api_assets": true,
+    "use_download_filename": true,
+    "installer_filename_regex": "^Scratch_\\d+(?:\\.\\d+){1,3}_x64\\-setup\\.exe$",
+    "installer_extensions": [
+      ".exe"
+    ],
+    "简介": "Scratch（Markdown 本地笔记与AI辅助，x64 exe）"
+  },
+  {
+    "id": "md_markdownshellextensions",
+    "分类": "写作",
+    "子分类": "Markdown",
+    "aliases": [
+      "Markdown",
+      "Markdown",
+      "MarkdownShellExtensions"
+    ],
+    "repo_path": "EtheaDev/MarkdownShellExtensions",
+    "enabled": false,
+    "run_installer": false,
+    "open_page_url": "https://github.com/EtheaDev/MarkdownShellExtensions",
+    "releases_url": "https://github.com/EtheaDev/MarkdownShellExtensions/releases",
+    "prefer_api_assets": true,
+    "use_download_filename": true,
+    "installer_filename_regex": "^MDShellExtensionsSetup\\.exe$",
+    "installer_extensions": [
+      ".exe"
+    ],
+    "简介": "MarkdownShellExtensions（Markdown 资源管理器预览扩展，exe）"
+  },
+  {
+    "id": "md_markdownhelpviewer",
+    "分类": "写作",
+    "子分类": "Markdown",
+    "aliases": [
+      "Markdown",
+      "Markdown",
+      "MarkdownHelpViewer"
+    ],
+    "repo_path": "EtheaDev/MarkdownHelpViewer",
+    "enabled": false,
+    "run_installer": false,
+    "open_page_url": "https://github.com/EtheaDev/MarkdownHelpViewer",
+    "releases_url": "https://github.com/EtheaDev/MarkdownHelpViewer/releases",
+    "prefer_api_assets": true,
+    "use_download_filename": true,
+    "installer_filename_regex": "^MarkDownHelpViewerSetup\\.exe$",
+    "installer_extensions": [
+      ".exe"
+    ],
+    "简介": "MarkdownHelpViewer（Markdown 帮助文档查看器，exe）"
+  },
+  {
+    "id": "md_mdlook",
+    "分类": "写作",
+    "子分类": "Markdown",
+    "aliases": [
+      "Markdown",
+      "Markdown",
+      "MDLook"
+    ],
+    "repo_path": "drhenriquetea/MDLook",
+    "enabled": false,
+    "run_installer": false,
+    "open_page_url": "https://github.com/drhenriquetea/MDLook",
+    "releases_url": "https://github.com/drhenriquetea/MDLook/releases",
+    "prefer_api_assets": true,
+    "use_download_filename": true,
+    "installer_filename_regex": "^MDLook\\-v\\d+(?:\\.\\d+){1,3}\\-portable\\.zip$",
+    "installer_extensions": [
+      ".zip"
+    ],
+    "简介": "MDLook（Markdown 文档预览，zip）"
   }
 ]

@@ -153,15 +153,11 @@
     "enabled": false,
     "prefer_api_assets": true,
     "version_tag_as_on_github": true,
-    "releases_url": "https://bgithub.xyz/zerotier/ZeroTierOne/releases",
+    "releases_url": "https://www.zerotier.com/download/",
     "repo_path": "zerotier/ZeroTierOne",
     "process_name": "",
     "kill_before_install": false,
     "installer_markers_match_all": true,
-    "installer_markers": [
-      "ZeroTier One",
-      ".pkg"
-    ],
     "href_exclude_substrings": [
       "windows",
       "linux",
@@ -171,9 +167,9 @@
     "installer_extensions": [
       ".pkg"
     ],
-    "use_download_filename": true,
-    "save_name": "ZeroTier.pkg",
-    "run_installer": false
+    "run_installer": false,
+    "open_page_only": true,
+    "open_page_url": "https://www.zerotier.com/download/"
   },
   {
     "id": "internettest",
@@ -252,10 +248,6 @@
     "process_name": "",
     "kill_before_install": false,
     "run_installer": false,
-    "installer_markers": [
-      "Nextcloud-",
-      "macos.pkg"
-    ],
     "href_exclude_substrings": [
       "win",
       "linux",
@@ -264,10 +256,10 @@
     "installer_extensions": [
       ".pkg"
     ],
-    "use_download_filename": true,
-    "save_name": "Nextcloud.pkg",
-    "releases_url": "https://bgithub.xyz/nextcloud/desktop/releases",
-    "repo_path": "nextcloud/desktop"
+    "releases_url": "https://nextcloud.com/install/#install-clients",
+    "repo_path": "nextcloud/desktop",
+    "open_page_only": true,
+    "open_page_url": "https://nextcloud.com/install/#install-clients"
   },
   {
     "id": "netbird",
@@ -686,7 +678,6 @@
     "process_name": "",
     "kill_before_install": false,
     "run_installer": false,
-    "use_download_filename": true,
     "href_exclude_substrings": [
       "source",
       "src.",
@@ -708,10 +699,6 @@
       "ios"
     ],
     "installer_markers_match_all": true,
-    "installer_markers": [
-      "NetNewsWire",
-      ".zip"
-    ],
     "installer_extensions": [
       ".zip"
     ],
@@ -719,8 +706,10 @@
       "netnewswire",
       "NetNewsWire"
     ],
-    "releases_url": "https://bgithub.xyz/Ranchero-Software/NetNewsWire/releases",
-    "repo_path": "Ranchero-Software/NetNewsWire"
+    "releases_url": "https://netnewswire.com/",
+    "repo_path": "Ranchero-Software/NetNewsWire",
+    "open_page_only": true,
+    "open_page_url": "https://netnewswire.com/"
   },
   {
     "id": "browserosaurus",
@@ -920,5 +909,175 @@
       "端口映射",
       "隧道"
     ]
+  },
+  {
+    "id": "dev_sidecar",
+    "简介": "开发者边车：加速 GitHub、git clone、Release 下载等开发网络请求（Apple Silicon） · 网页访问、Git clone 与 Release 下载",
+    "分类": "网络",
+    "enabled": false,
+    "prefer_api_assets": true,
+    "version_tag_as_on_github": true,
+    "releases_url": "https://bgithub.xyz/docmirror/dev-sidecar/releases",
+    "repo_path": "docmirror/dev-sidecar",
+    "url_hint": "dev-sidecar",
+    "installer_markers_match_all": true,
+    "installer_markers": [
+      "DevSidecar-",
+      "macos-arm64.dmg"
+    ],
+    "href_exclude_substrings": [
+      "macos-x86_64",
+      "windows",
+      "linux",
+      ".exe",
+      ".deb",
+      ".rpm",
+      ".AppImage",
+      ".tar.gz"
+    ],
+    "windows_installer": false,
+    "installer_extensions": [
+      ".dmg"
+    ],
+    "download_names": [
+      "DevSidecar-{ver}-macos-arm64.dmg"
+    ],
+    "save_name": "DevSidecar-{ver}-macos-arm64.dmg",
+    "process_name": "",
+    "kill_before_install": false,
+    "run_installer": false,
+    "子分类": "GitHub 加速",
+    "aliases": [
+      "GitHub 加速",
+      "网页访问",
+      "Git clone",
+      "Release 下载"
+    ]
+  },
+  {
+    "id": "dev_sidecar_intel",
+    "简介": "开发者边车：加速 GitHub、git clone、Release 下载等开发网络请求（Intel Mac） · 网页访问、Git clone 与 Release 下载",
+    "分类": "网络",
+    "enabled": false,
+    "prefer_api_assets": true,
+    "version_tag_as_on_github": true,
+    "releases_url": "https://bgithub.xyz/docmirror/dev-sidecar/releases",
+    "repo_path": "docmirror/dev-sidecar",
+    "url_hint": "dev-sidecar",
+    "installer_markers_match_all": true,
+    "installer_markers": [
+      "DevSidecar-",
+      "macos-x86_64.dmg"
+    ],
+    "href_exclude_substrings": [
+      "macos-arm64",
+      "windows",
+      "linux",
+      ".exe",
+      ".deb",
+      ".rpm",
+      ".AppImage",
+      ".tar.gz"
+    ],
+    "windows_installer": false,
+    "installer_extensions": [
+      ".dmg"
+    ],
+    "download_names": [
+      "DevSidecar-{ver}-macos-x86_64.dmg"
+    ],
+    "save_name": "DevSidecar-{ver}-macos-x86_64.dmg",
+    "process_name": "",
+    "kill_before_install": false,
+    "run_installer": false,
+    "子分类": "GitHub 加速",
+    "aliases": [
+      "GitHub 加速",
+      "网页访问",
+      "Git clone",
+      "Release 下载"
+    ]
+  },
+  {
+    "id": "github520",
+    "repo_path": "521xueweihan/GitHub520",
+    "enabled": false,
+    "open_page_only": true,
+    "open_page_url": "https://github.com/521xueweihan/GitHub520",
+    "run_installer": false,
+    "简介": "GitHub520（网页访问、图片加载；Hosts 规则）",
+    "分类": "网络",
+    "子分类": "GitHub 加速",
+    "aliases": [
+      "GitHub 加速",
+      "网页访问",
+      "Hosts"
+    ]
+  },
+  {
+    "id": "github-hosts-isevenluo",
+    "repo_path": "isevenluo/github-hosts",
+    "enabled": false,
+    "open_page_only": true,
+    "open_page_url": "https://github.com/isevenluo/github-hosts",
+    "run_installer": false,
+    "简介": "github-hosts（网页访问、图片加载；定时更新 Hosts）",
+    "分类": "网络",
+    "子分类": "GitHub 加速",
+    "aliases": [
+      "GitHub 加速",
+      "网页访问",
+      "Hosts"
+    ]
+  },
+  {
+    "id": "ghproxy-wjqserver",
+    "repo_path": "WJQSERVER-STUDIO/ghproxy",
+    "enabled": false,
+    "open_page_only": true,
+    "open_page_url": "https://github.com/WJQSERVER-STUDIO/ghproxy",
+    "run_installer": false,
+    "简介": "ghproxy（自建代理；Git clone、Raw 与 Release 下载）",
+    "分类": "网络",
+    "子分类": "GitHub 加速",
+    "aliases": [
+      "GitHub 加速",
+      "Git clone",
+      "Release 下载",
+      "Raw"
+    ]
+  },
+  {
+    "id": "gh-proxy-hunshcn",
+    "repo_path": "hunshcn/gh-proxy",
+    "enabled": false,
+    "open_page_only": true,
+    "open_page_url": "https://github.com/hunshcn/gh-proxy",
+    "run_installer": false,
+    "简介": "gh-proxy（自建文件代理；Release、源码压缩包与项目文件下载）",
+    "分类": "网络",
+    "子分类": "GitHub 加速",
+    "aliases": [
+      "GitHub 加速",
+      "Release 下载",
+      "源码下载"
+    ]
+  },
+  {
+    "id": "homedroid_universal",
+    "简介": "HomeDroid（桌面端，universal）",
+    "分类": "网络",
+    "子分类": "家庭服务器",
+    "repo_path": "sudiptacmd/homedroid",
+    "open_page_url": "https://github.com/sudiptacmd/homedroid",
+    "releases_url": "https://github.com/sudiptacmd/homedroid/releases",
+    "prefer_api_assets": true,
+    "use_download_filename": true,
+    "installer_filename_regex": "homedroid-desktop-v[\\d.]+-macos-universal\\.tar\\.gz",
+    "installer_extensions": [
+      ".tar.gz"
+    ],
+    "enabled": false,
+    "run_installer": false
   }
 ]

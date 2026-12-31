@@ -320,7 +320,7 @@
     "enabled": false,
     "prefer_api_assets": true,
     "version_tag_as_on_github": true,
-    "releases_url": "https://bgithub.xyz/mixxxdj/mixxx/releases",
+    "releases_url": "https://mixxx.org/download/",
     "repo_path": "mixxxdj/mixxx",
     "windows_installer": false,
     "process_name": "",
@@ -344,7 +344,9 @@
       ".pkg",
       ".exe",
       ".msi"
-    ]
+    ],
+    "open_page_only": true,
+    "open_page_url": "https://mixxx.org/download/"
   },
   {
     "id": "notenoughav1encodes",
@@ -523,10 +525,6 @@
     "kill_before_install": false,
     "run_installer": false,
     "installer_markers_match_all": true,
-    "installer_markers": [
-      "vlc-",
-      "linux64.tar.xz"
-    ],
     "href_exclude_substrings": [
       "win",
       "darwin",
@@ -536,12 +534,8 @@
     "installer_extensions": [
       ".xz"
     ],
-    "download_names": [
-      "vlc-{ver}-linux64.tar.xz"
-    ],
-    "save_name": "vlc-{ver}-linux64.tar.xz",
     "url_hint": "vlc",
-    "releases_url": "https://bgithub.xyz/videolan/vlc/releases",
+    "releases_url": "https://www.videolan.org/vlc/",
     "repo_path": "videolan/vlc",
     "aliases": [
       "IPTV",
@@ -550,7 +544,9 @@
       "直播播放器"
     ],
     "子分类": "IPTV 播放工具",
-    "使用说明": "播放 IPTV 时需自行导入直播源或播放列表。"
+    "使用说明": "播放 IPTV 时需自行导入直播源或播放列表。",
+    "open_page_only": true,
+    "open_page_url": "https://www.videolan.org/vlc/"
   },
   {
     "id": "lmms",
@@ -590,10 +586,6 @@
     "process_name": "",
     "kill_before_install": false,
     "run_installer": false,
-    "installer_markers": [
-      "MediaInfo_GUI_",
-      "Ubuntu_amd64.deb"
-    ],
     "href_exclude_substrings": [
       "Windows",
       "Mac"
@@ -601,10 +593,10 @@
     "installer_extensions": [
       ".deb"
     ],
-    "use_download_filename": true,
-    "save_name": "MediaInfo_GUI.deb",
-    "releases_url": "https://bgithub.xyz/MediaArea/MediaInfo/releases",
-    "repo_path": "MediaArea/MediaInfo"
+    "releases_url": "https://mediaarea.net/MediaInfo/Download",
+    "repo_path": "MediaArea/MediaInfo",
+    "open_page_only": true,
+    "open_page_url": "https://mediaarea.net/MediaInfo/Download"
   },
   {
     "id": "avidemux",

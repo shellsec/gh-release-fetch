@@ -113,28 +113,13 @@
     "kill_before_install": false,
     "windows_installer": false,
     "process_name": "",
+    "use_download_filename": true,
+    "releases_url": "https://bgithub.xyz/markusfisch/BinaryEye/releases",
+    "repo_path": "markusfisch/BinaryEye",
+    "installer_filename_regex": "app-release\\.apk",
     "installer_extensions": [
       ".apk"
-    ],
-    "installer_markers_match_all": true,
-    "installer_markers": [
-      "BinaryEye-",
-      "release.apk"
-    ],
-    "href_exclude_substrings": [
-      "debug",
-      ".aab",
-      "debug",
-      "test",
-      "unsigned",
-      "sources",
-      ".json",
-      ".txt"
-    ],
-    "use_download_filename": true,
-    "save_name": "binary_eye.apk",
-    "releases_url": "https://bgithub.xyz/markusfisch/BinaryEye/releases",
-    "repo_path": "markusfisch/BinaryEye"
+    ]
   },
   {
     "id": "fossify_calculator",
@@ -388,12 +373,13 @@
     ],
     "enabled": false,
     "open_page_only": true,
-    "open_page_url": "https://play.google.com/store/apps/details?id=com.xunmeng.pinduoduo",
+    "open_page_url": "https://www.pinduoduo.com/",
     "url_hint": "pinduoduo 拼多多 pdd",
     "run_installer": false,
     "kill_before_install": false,
     "windows_installer": false,
-    "process_name": ""
+    "process_name": "",
+    "releases_url": "https://www.pinduoduo.com/"
   },
   {
     "id": "meituan",
@@ -546,5 +532,47 @@
     "installer_extensions": [
       ".apk"
     ]
+  },
+  {
+    "id": "trending-android-zalithlauncher-zalithlauncher2",
+    "repo_path": "ZalithLauncher/ZalithLauncher2",
+    "open_page_only": false,
+    "open_page_url": "https://github.com/ZalithLauncher/ZalithLauncher2/releases",
+    "prefer_api_assets": true,
+    "use_download_filename": true,
+    "releases_url": "https://github.com/ZalithLauncher/ZalithLauncher2/releases",
+    "installer_extensions": [
+      ".apk"
+    ],
+    "installer_filename_regex": "^ZalithLauncher\\-\\d+(?:\\.\\d+){1,3}\\-arm64\\-v8a\\.apk$",
+    "简介": "ZalithLauncher2（移动端应用启动器）",
+    "分类": "工具",
+    "aliases": [
+      "ZalithLauncher/ZalithLauncher2",
+      "android"
+    ],
+    "enabled": false,
+    "run_installer": false
+  },
+  {
+    "id": "trending-android-lollipopkit-serverbox",
+    "repo_path": "lollipopkit/ServerBox",
+    "open_page_only": false,
+    "open_page_url": "https://github.com/lollipopkit/ServerBox/releases",
+    "prefer_api_assets": true,
+    "use_download_filename": true,
+    "releases_url": "https://github.com/lollipopkit/ServerBox/releases",
+    "installer_extensions": [
+      ".apk"
+    ],
+    "installer_filename_regex": "^ServerBox_v\\d+(?:\\.\\d+){1,3}_arm64\\.apk$",
+    "简介": "ServerBox（服务器监控与管理工具）",
+    "分类": "工具",
+    "aliases": [
+      "lollipopkit/ServerBox",
+      "android"
+    ],
+    "enabled": false,
+    "run_installer": false
   }
 ]

@@ -10,29 +10,13 @@
     "kill_before_install": false,
     "windows_installer": false,
     "process_name": "",
+    "use_download_filename": true,
+    "releases_url": "https://bgithub.xyz/syncthing/syncthing-android/releases",
+    "repo_path": "syncthing/syncthing-android",
+    "installer_filename_regex": "app-release\\.apk",
     "installer_extensions": [
       ".apk"
-    ],
-    "installer_markers_match_all": true,
-    "installer_markers": [
-      "syncthing-android-",
-      "universal",
-      ".apk"
-    ],
-    "href_exclude_substrings": [
-      "debug",
-      ".aab",
-      "debug",
-      "test",
-      "unsigned",
-      "sources",
-      ".json",
-      ".txt"
-    ],
-    "use_download_filename": true,
-    "save_name": "syncthing_android.apk",
-    "releases_url": "https://bgithub.xyz/syncthing/syncthing-android/releases",
-    "repo_path": "syncthing/syncthing-android"
+    ]
   },
   {
     "id": "tailscale_android",

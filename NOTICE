@@ -1,6 +1,6 @@
 Third-party notices
 
-Disk cleanup code adapted from WindowsBatchScriptManager (cache_cleanup.py).
+Disk cleanup code adapted from WindowsBatchScriptManager (cache_cleanup.py, disk_space.py: delete_verified).
 WindowsBatchScriptManager
 Copyright 2026 Windows Batch Script Manager Contributors
 

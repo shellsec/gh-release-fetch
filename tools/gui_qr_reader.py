@@ -39,9 +39,12 @@ def web_link(value):
 
 
 class QRReader(ttk.LabelFrame):
-    def __init__(self, parent, app, convert):
+    def __init__(self, parent, app, convert, profile):
         super().__init__(parent, text=tr("识别二维码"), padding=8)
         self.app = app
+        from tools.gui_link_history import LinkHistory
+
+        self.history = LinkHistory(profile, "qr.json", "识别历史", decoded_text=True)
         self.convert = convert
         self.values = []
         self.busy = False
@@ -50,6 +53,8 @@ class QRReader(ttk.LabelFrame):
         actions.pack(fill="x")
         ttk.Button(actions, text=tr("粘贴截图"), command=self.paste).pack(side="left")
         ttk.Button(actions, text=tr("选择图片"), command=self.choose_file).pack(side="left", padx=(6, 0))
+        ttk.Button(actions, text=tr("识别历史"),
+                   command=lambda: self.history.show(self, self.refill_history)).pack(side="left", padx=(6, 0))
         ttk.Label(self, textvariable=self.status, wraplength=285).pack(anchor="w", pady=(6, 4))
         self.results = tk.Listbox(self, height=4, width=1, exportselection=False)
         self.results.pack(fill="x")
@@ -114,6 +119,7 @@ class QRReader(ttk.LabelFrame):
             self.status.set(tr("无法读取图片：{error}").format(error=value))
             return
         self.set_results(value)
+        outcomes = [self.history.record(link) for link in value]
         if not value:
             self.status.set(tr("没有识别到二维码。"))
         elif len(value) == 1:
@@ -125,6 +131,23 @@ class QRReader(ttk.LabelFrame):
                 self.status.set(tr("已识别二维码。"))
         else:
             self.status.set(tr("识别到 {count} 个结果，请选择一条。").format(count=len(value)))
+        if not outcomes:
+            return
+        if not self.history.enabled:
+            history_status = tr("历史记录已关闭。")
+        elif "failed" in outcomes:
+            history_status = tr("部分或全部历史记录写入失败。")
+        else:
+            history_status = tr("已保存到识别历史。")
+        self.status.set(f"{self.status.get()} {history_status}")
+
+    def refill_history(self, row):
+        if self.busy:
+            return False
+        self.set_results([row["url"]])
+        self.results.selection_set(0)
+        self.show_selected()
+        self.status.set(tr("已回填历史记录。"))
 
     def set_results(self, values):
         self.values = values

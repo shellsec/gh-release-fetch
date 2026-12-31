@@ -1,0 +1,72 @@
+[
+  {
+    "id": "game-news-nintendo",
+    "简介": "Nintendo 官方站",
+    "分类": "游戏资讯",
+    "子分类": "游戏官网",
+    "enabled": false,
+    "open_page_only": true,
+    "open_page_url": "https://www.nintendo.com/us/",
+    "run_installer": false
+  },
+  {
+    "id": "game-news-playstation",
+    "简介": "PlayStation 官方站",
+    "分类": "游戏资讯",
+    "子分类": "游戏官网",
+    "enabled": false,
+    "open_page_only": true,
+    "open_page_url": "https://www.playstation.com/",
+    "run_installer": false
+  },
+  {
+    "id": "game-news-xbox",
+    "简介": "Xbox 官方站",
+    "分类": "游戏资讯",
+    "子分类": "游戏官网",
+    "enabled": false,
+    "open_page_only": true,
+    "open_page_url": "https://www.xbox.com/",
+    "run_installer": false
+  },
+  {
+    "id": "game-news-steam",
+    "简介": "Steam 商店",
+    "分类": "游戏资讯",
+    "子分类": "发行平台",
+    "enabled": false,
+    "open_page_only": true,
+    "open_page_url": "https://store.steampowered.com/",
+    "run_installer": false
+  },
+  {
+    "id": "game-news-gog",
+    "简介": "GOG 商店",
+    "分类": "游戏资讯",
+    "子分类": "发行平台",
+    "enabled": false,
+    "open_page_only": true,
+    "open_page_url": "https://www.gog.com/",
+    "run_installer": false
+  },
+  {
+    "id": "game-news-itch",
+    "简介": "itch.io 独立游戏平台",
+    "分类": "游戏资讯",
+    "子分类": "发行平台",
+    "enabled": false,
+    "open_page_only": true,
+    "open_page_url": "https://itch.io/",
+    "run_installer": false
+  },
+  {
+    "id": "game-news-gamersky",
+    "简介": "游民星空",
+    "分类": "游戏资讯",
+    "子分类": "资讯与攻略",
+    "enabled": false,
+    "open_page_only": true,
+    "open_page_url": "https://www.gamersky.com/",
+    "run_installer": false
+  }
+]

@@ -309,5 +309,22 @@
     "download_names": [
       "app-fdroid-release.apk"
     ]
+  },
+  {
+    "id": "homedroid_universal",
+    "简介": "HomeDroid（免 Root 的 Android 家庭服务器，universal）",
+    "分类": "网络",
+    "子分类": "家庭服务器",
+    "repo_path": "sudiptacmd/homedroid",
+    "open_page_url": "https://github.com/sudiptacmd/homedroid",
+    "releases_url": "https://github.com/sudiptacmd/homedroid/releases",
+    "prefer_api_assets": true,
+    "use_download_filename": true,
+    "installer_filename_regex": "homedroid-[\\d.]+-universal\\.apk",
+    "installer_extensions": [
+      ".apk"
+    ],
+    "enabled": false,
+    "run_installer": false
   }
 ]

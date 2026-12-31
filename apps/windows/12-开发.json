@@ -187,12 +187,8 @@
     "简介": "GitLab CLI（zip）",
     "分类": "开发",
     "enabled": false,
-    "releases_url": "https://bgithub.xyz/gitlab-org/cli/releases",
+    "releases_url": "https://docs.gitlab.com/cli/",
     "repo_path": "gitlab-org/cli",
-    "installer_markers": [
-      "glab_",
-      "windows_amd64.zip"
-    ],
     "href_exclude_substrings": [
       "arm",
       "386",
@@ -202,13 +198,11 @@
     "installer_extensions": [
       ".zip"
     ],
-    "download_names": [
-      "glab_{ver}_windows_amd64.zip"
-    ],
-    "save_name": "glab_{ver}_windows_amd64.zip",
     "process_name": "",
     "kill_before_install": false,
-    "run_installer": false
+    "run_installer": false,
+    "open_page_only": true,
+    "open_page_url": "https://docs.gitlab.com/cli/"
   },
   {
     "id": "git_windows",
@@ -263,7 +257,13 @@
     "save_name": "deno-x86_64-pc-windows-msvc.zip",
     "process_name": "",
     "kill_before_install": false,
-    "run_installer": false
+    "run_installer": false,
+    "open_page_url": "https://docs.deno.com/runtime/reference/cli/compile/",
+    "aliases": [
+      "deno compile",
+      "单文件打包",
+      "npm 包打成单 EXE"
+    ]
   },
   {
     "id": "bun",
@@ -291,7 +291,14 @@
     "save_name": "bun-windows-x64.zip",
     "process_name": "",
     "kill_before_install": false,
-    "run_installer": false
+    "run_installer": false,
+    "open_page_url": "https://bun.com/docs/compiler",
+    "aliases": [
+      "bun --compile",
+      "bun build --compile",
+      "单文件打包",
+      "npm 包打成单 EXE"
+    ]
   },
   {
     "id": "chezmoi",
@@ -359,22 +366,17 @@
     "enabled": false,
     "releases_url": "https://bgithub.xyz/ninja-build/ninja/releases",
     "repo_path": "ninja-build/ninja",
-    "installer_markers": [
-      "ninja-win.zip"
-    ],
-    "href_exclude_substrings": [
-      "mac",
-      "linux"
-    ],
     "windows_installer": true,
-    "download_names": [
-      "ninja-win.zip"
-    ],
-    "save_name": "ninja-win.zip",
     "process_name": "",
     "kill_before_install": false,
     "run_installer": false,
-    "version_tag_as_on_github": true
+    "version_tag_as_on_github": true,
+    "installer_filename_regex": "ninja-win\\.zip",
+    "prefer_api_assets": true,
+    "use_download_filename": true,
+    "installer_extensions": [
+      ".zip"
+    ]
   },
   {
     "id": "just",
@@ -717,13 +719,9 @@
     "简介": "Semgrep 静态分析",
     "分类": "开发",
     "enabled": false,
-    "releases_url": "https://bgithub.xyz/returntocorp/semgrep/releases",
+    "releases_url": "https://semgrep.dev/docs/getting-started/quickstart",
     "repo_path": "returntocorp/semgrep",
     "version_tag_as_on_github": true,
-    "installer_markers": [
-      "semgrep-v",
-      "windows.zip"
-    ],
     "href_exclude_substrings": [
       "osx",
       "linux",
@@ -733,13 +731,11 @@
     "installer_extensions": [
       ".zip"
     ],
-    "download_names": [
-      "semgrep-v{ver}-windows.zip"
-    ],
-    "save_name": "semgrep-v{ver}-windows.zip",
     "process_name": "",
     "kill_before_install": false,
-    "run_installer": false
+    "run_installer": false,
+    "open_page_only": true,
+    "open_page_url": "https://semgrep.dev/docs/getting-started/quickstart"
   },
   {
     "id": "bruno",
@@ -800,13 +796,9 @@
     "简介": "Node.js 运行时（MSI 安装包）",
     "分类": "开发",
     "enabled": false,
-    "releases_url": "https://bgithub.xyz/nodejs/node/releases",
+    "releases_url": "https://nodejs.org/en/download",
     "repo_path": "nodejs/node",
     "version_tag_as_on_github": true,
-    "installer_markers": [
-      "node-v",
-      "-x64.msi"
-    ],
     "href_exclude_substrings": [
       "arm64",
       "x86",
@@ -819,17 +811,18 @@
     "installer_extensions": [
       ".msi"
     ],
-    "download_names": [
-      "node-v{ver}-x64.msi"
-    ],
-    "download_url_templates": [
-      "https://nodejs.org/dist/{ver}/node-{ver}-x64.msi"
-    ],
-    "save_name": "node-v{ver}-x64.msi",
     "process_name": "",
     "kill_before_install": false,
-    "run_installer": true,
-    "url_hint": "node"
+    "run_installer": false,
+    "url_hint": "node",
+    "open_page_only": true,
+    "open_page_url": "https://nodejs.org/api/single-executable-applications.html",
+    "aliases": [
+      "Node SEA",
+      "single executable applications",
+      "单文件打包",
+      "npm 包打成单 EXE"
+    ]
   },
   {
     "id": "nvm_windows",
@@ -839,32 +832,17 @@
     "releases_url": "https://bgithub.xyz/coreybutler/nvm-windows/releases",
     "repo_path": "coreybutler/nvm-windows",
     "version_tag_as_on_github": true,
-    "installer_markers": [
-      "nvm-",
-      "amd64-setup.exe"
-    ],
-    "href_exclude_substrings": [
-      "arm64",
-      "noinstall",
-      ".zip",
-      ".7z",
-      "sync.exe"
-    ],
     "windows_installer": true,
-    "download_names": [
-      "nvm-{ver}-amd64-setup.exe"
-    ],
-    "save_name": "nvm-{ver}-amd64-setup.exe",
     "process_name": "",
     "kill_before_install": false,
     "run_installer": true,
     "url_hint": "nvm-setup",
-    "installer_markers_match_all": true,
+    "use_download_filename": true,
+    "prefer_api_assets": true,
+    "installer_filename_regex": "nvm-[\\d.]+-x64-setup\\.exe",
     "installer_extensions": [
       ".exe"
-    ],
-    "use_download_filename": true,
-    "prefer_api_assets": true
+    ]
   },
   {
     "id": "fnm",
@@ -1468,13 +1446,9 @@
     "enabled": false,
     "prefer_api_assets": true,
     "version_tag_as_on_github": true,
-    "releases_url": "https://bgithub.xyz/forgejo/forgejo/releases",
+    "releases_url": "https://forgejo.org/download/",
     "repo_path": "forgejo/forgejo",
     "installer_markers_match_all": true,
-    "installer_markers": [
-      "forgejo-",
-      "windows-4.0-amd64.zip"
-    ],
     "href_exclude_substrings": [
       "linux",
       "darwin",
@@ -1487,13 +1461,11 @@
     "installer_extensions": [
       ".zip"
     ],
-    "download_names": [
-      "forgejo-{ver}-windows-4.0-amd64.zip"
-    ],
-    "save_name": "forgejo-{ver}-windows-4.0-amd64.zip",
     "process_name": "",
     "kill_before_install": false,
-    "run_installer": false
+    "run_installer": false,
+    "open_page_only": true,
+    "open_page_url": "https://forgejo.org/download/"
   },
   {
     "id": "playwright_cli",
@@ -1502,12 +1474,8 @@
     "enabled": false,
     "prefer_api_assets": true,
     "version_tag_as_on_github": true,
-    "releases_url": "https://bgithub.xyz/microsoft/playwright/releases",
+    "releases_url": "https://playwright.dev/docs/intro",
     "repo_path": "microsoft/playwright",
-    "installer_markers": [
-      "playwright-",
-      "win64.zip"
-    ],
     "href_exclude_substrings": [
       "linux",
       "mac",
@@ -1517,13 +1485,11 @@
     "installer_extensions": [
       ".zip"
     ],
-    "download_names": [
-      "playwright-{ver}-win64.zip"
-    ],
-    "save_name": "playwright-{ver}-win64.zip",
     "process_name": "",
     "kill_before_install": false,
-    "run_installer": false
+    "run_installer": false,
+    "open_page_only": true,
+    "open_page_url": "https://playwright.dev/docs/intro"
   },
   {
     "id": "act",
@@ -1568,14 +1534,15 @@
     "releases_url": "https://bgithub.xyz/jindrapetrik/jpexs-decompiler/releases",
     "repo_path": "jindrapetrik/jpexs-decompiler",
     "windows_installer": true,
-    "installer_extensions": [
-      ".exe",
-      ".msi"
-    ],
     "process_name": "",
     "kill_before_install": false,
     "run_installer": false,
-    "url_hint": "jpexs_flash_decompiler"
+    "url_hint": "jpexs_flash_decompiler",
+    "installer_filename_regex": "ffdec_[\\d.]+\\.msi",
+    "use_download_filename": true,
+    "installer_extensions": [
+      ".msi"
+    ]
   },
   {
     "id": "ultimate_packer_for_executables",
@@ -2842,5 +2809,92 @@
       "cli-anything",
       "CLI 生成"
     ]
+  },
+  {
+    "id": "yao_pkg",
+    "简介": "@yao-pkg/pkg（将 Node.js 应用打包成单文件，支持 SEA）",
+    "repo_path": "yao-pkg/pkg",
+    "aliases": [
+      "pkg",
+      "pkg --sea",
+      "npm 单文件打包"
+    ],
+    "open_page_url": "https://yao-pkg.github.io/pkg/guide/getting-started",
+    "open_page_only": true,
+    "releases_url": "https://yao-pkg.github.io/pkg/guide/getting-started",
+    "分类": "开发",
+    "子分类": "打包与分发",
+    "enabled": false,
+    "run_installer": false
+  },
+  {
+    "id": "thinpack_x86_64_pc_windows_msvc",
+    "简介": "Thinpack.js（单文件打包，x86_64-pc-windows-msvc）",
+    "repo_path": "thinpack-js/thinpack.js",
+    "aliases": [
+      "Thinpack",
+      "QuickJS",
+      "npm 单文件打包"
+    ],
+    "open_page_url": "https://github.com/thinpack-js/thinpack.js",
+    "releases_url": "https://github.com/thinpack-js/thinpack.js/releases",
+    "prefer_api_assets": true,
+    "installer_filename_regex": "thinpack-[\\d.]+-x86_64-pc-windows-msvc\\.tar\\.gz",
+    "installer_extensions": [
+      ".tar.gz"
+    ],
+    "use_download_filename": true,
+    "version_tag_as_on_github": true,
+    "分类": "开发",
+    "子分类": "打包与分发",
+    "enabled": false,
+    "run_installer": false
+  },
+  {
+    "id": "trending-thesysdev-openui",
+    "简介": "openui（生成式用户界面的开放标准）",
+    "分类": "开发",
+    "repo_path": "thesysdev/openui",
+    "aliases": [
+      "openui"
+    ],
+    "enabled": false,
+    "run_installer": false,
+    "open_page_only": true,
+    "open_page_url": "https://github.com/thesysdev/openui"
+  },
+  {
+    "id": "md_markdown_text_editor",
+    "分类": "开发",
+    "子分类": "编辑器组件",
+    "aliases": [
+      "Markdown",
+      "编辑器组件",
+      "Markdown Text Editor"
+    ],
+    "repo_path": "nezanuha/markdown-text-editor",
+    "enabled": false,
+    "run_installer": false,
+    "open_page_only": true,
+    "open_page_url": "https://github.com/nezanuha/markdown-text-editor",
+    "releases_url": "https://github.com/nezanuha/markdown-text-editor",
+    "简介": "Markdown Text Editor（Markdown Web编辑器组件，项目页）"
+  },
+  {
+    "id": "md_umo_editor",
+    "分类": "开发",
+    "子分类": "编辑器组件",
+    "aliases": [
+      "Markdown",
+      "编辑器组件",
+      "Umo Editor"
+    ],
+    "repo_path": "umodoc/editor",
+    "enabled": false,
+    "run_installer": false,
+    "open_page_only": true,
+    "open_page_url": "https://github.com/umodoc/editor",
+    "releases_url": "https://github.com/umodoc/editor",
+    "简介": "Umo Editor（Markdown 富文本与Markdown编辑器组件，项目页）"
   }
 ]

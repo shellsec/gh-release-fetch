@@ -20,8 +20,11 @@
   {
     "id": "krita",
     "enabled": false,
-    "releases_url": "https://bgithub.xyz/krita/krita/releases",
-    "repo_path": "krita/krita"
+    "releases_url": "https://krita.org/en/download/",
+    "repo_path": "krita/krita",
+    "open_page_only": true,
+    "open_page_url": "https://krita.org/en/download/",
+    "run_installer": false
   },
   {
     "id": "blender",
@@ -346,5 +349,35 @@
     "use_download_filename": true,
     "windows_installer": false,
     "run_installer": false
+  },
+  {
+    "id": "excalidraw",
+    "简介": "Excalidraw（在线白板，适合分镜、草图和流程图）",
+    "分类": "多媒体与设计",
+    "子分类": "设计与绘图",
+    "repo_path": "excalidraw/excalidraw",
+    "enabled": false,
+    "open_page_only": true,
+    "open_page_url": "https://excalidraw.com/",
+    "run_installer": false,
+    "aliases": [
+      "分镜",
+      "在线白板"
+    ]
+  },
+  {
+    "id": "mg-styles-15",
+    "简介": "MG Styles 15（15 套程序化动效成片、提示词和源码）",
+    "分类": "多媒体与设计",
+    "子分类": "视频与自媒体",
+    "repo_path": "Vincentwei1021/mg-styles-15",
+    "enabled": false,
+    "open_page_only": true,
+    "open_page_url": "https://github.com/Vincentwei1021/mg-styles-15",
+    "run_installer": false,
+    "aliases": [
+      "MG 动画",
+      "动效模板"
+    ]
   }
 ]

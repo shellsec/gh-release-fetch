@@ -32,7 +32,7 @@ _VERSION = r"v?[0-9]+(?:[._-][0-9]+)+(?:[-+._]?(?:alpha|beta|rc|pre|dev|preview)
 
 def parse_source(text: str) -> dict:
     text = text.strip().replace("\\:", ":").rstrip("\\")
-    for prefix in ("https://gh-proxy.com/", "https://ghp.ci/", "https://mirror.ghproxy.com/"):
+    for prefix in ("https://gh-proxy.com/", "https://cdn.gh-proxy.com/", "https://ghp.ci/", "https://mirror.ghproxy.com/"):
         if text.startswith(prefix):
             text = text[len(prefix):]
             if text.startswith("github.com/"):

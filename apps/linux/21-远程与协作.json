@@ -731,14 +731,14 @@
     "prefer_api_assets": true,
     "use_download_filename": true,
     "run_installer": false,
-    "installer_extensions": [
-      ".deb"
-    ],
-    "installer_filename_regex": "^crossdesk-linux-amd64-v\\d+(?:\\.\\d+)+-\\d{8}\\.deb$",
+    "installer_filename_regex": "crossdesk-linux-amd64-v[\\d.]+(?:-\\d+)?-\\d{8}\\.deb",
     "aliases": [
       "CrossDesk",
       "远程桌面",
       "远程控制"
+    ],
+    "installer_extensions": [
+      ".deb"
     ]
   },
   {
@@ -776,5 +776,22 @@
       "触控台",
       "系统状态面板"
     ]
+  },
+  {
+    "id": "tailremote_x64",
+    "简介": "TailRemote（Omarchy / Arch + Hyprland，x64）",
+    "分类": "远程与协作",
+    "子分类": "远程桌面",
+    "repo_path": "LewisOrton/tailremote",
+    "open_page_url": "https://github.com/LewisOrton/tailremote",
+    "releases_url": "https://github.com/LewisOrton/tailremote/releases",
+    "prefer_api_assets": true,
+    "use_download_filename": true,
+    "installer_filename_regex": "tailremote-[\\d.]+-\\d+-x86_64\\.pkg\\.tar\\.zst",
+    "installer_extensions": [
+      ".pkg.tar.zst"
+    ],
+    "enabled": false,
+    "run_installer": false
   }
 ]

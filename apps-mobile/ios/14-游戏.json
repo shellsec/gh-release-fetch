@@ -51,5 +51,105 @@
     "open_page_only": true,
     "open_page_url": "https://github.com/jhaizhou-ops/S2Arm",
     "releases_url": "https://github.com/jhaizhou-ops/S2Arm"
+  },
+  {
+    "id": "game-diasurgical-devilutionx",
+    "分类": "游戏",
+    "子分类": "重制与增强版",
+    "repo_path": "diasurgical/DevilutionX",
+    "enabled": false,
+    "run_installer": false,
+    "aliases": [
+      "重制与增强版",
+      "DevilutionX",
+      "diasurgical/DevilutionX",
+      "游戏改版",
+      "增强版",
+      "移植版",
+      "游戏重制",
+      "经典游戏"
+    ],
+    "open_page_only": true,
+    "open_page_url": "https://github.com/diasurgical/DevilutionX/releases/tag/1.5.5",
+    "简介": "DevilutionX（暗黑破坏神增强引擎，需自备游戏数据，IPA 发布页）"
+  },
+  {
+    "id": "game-vcmi-vcmi",
+    "分类": "游戏",
+    "子分类": "重制与增强版",
+    "repo_path": "vcmi/vcmi",
+    "enabled": false,
+    "run_installer": false,
+    "aliases": [
+      "重制与增强版",
+      "vcmi",
+      "vcmi/vcmi",
+      "游戏改版",
+      "增强版",
+      "移植版",
+      "游戏重制",
+      "经典游戏"
+    ],
+    "open_page_only": true,
+    "open_page_url": "https://github.com/vcmi/vcmi/releases/tag/1.8.0",
+    "简介": "vcmi（英雄无敌3引擎与模组支持，需自备游戏数据，IPA 发布页）"
+  },
+  {
+    "id": "game-alexbatalov-fallout1-ce",
+    "分类": "游戏",
+    "子分类": "重制与增强版",
+    "repo_path": "alexbatalov/fallout1-ce",
+    "enabled": false,
+    "run_installer": false,
+    "aliases": [
+      "重制与增强版",
+      "fallout1-ce",
+      "alexbatalov/fallout1-ce",
+      "游戏改版",
+      "增强版",
+      "移植版",
+      "游戏重制",
+      "经典游戏"
+    ],
+    "open_page_only": true,
+    "open_page_url": "https://github.com/alexbatalov/fallout1-ce/releases/tag/v1.1.0",
+    "简介": "fallout1-ce（辐射1社区版，需自备游戏数据，IPA 发布页）"
+  },
+  {
+    "id": "game-alexbatalov-fallout2-ce",
+    "分类": "游戏",
+    "子分类": "重制与增强版",
+    "repo_path": "alexbatalov/fallout2-ce",
+    "enabled": false,
+    "run_installer": false,
+    "aliases": [
+      "重制与增强版",
+      "fallout2-ce",
+      "alexbatalov/fallout2-ce",
+      "游戏改版",
+      "增强版",
+      "移植版",
+      "游戏重制",
+      "经典游戏"
+    ],
+    "open_page_only": true,
+    "open_page_url": "https://github.com/alexbatalov/fallout2-ce/releases/tag/v1.3.0",
+    "简介": "fallout2-ce（辐射2社区版，需自备游戏数据，IPA 发布页）"
+  },
+  {
+    "id": "game-ppy-osu",
+    "分类": "游戏",
+    "子分类": "开源游戏",
+    "repo_path": "ppy/osu",
+    "enabled": false,
+    "run_installer": false,
+    "aliases": [
+      "开源游戏",
+      "osu",
+      "ppy/osu"
+    ],
+    "open_page_only": true,
+    "open_page_url": "https://github.com/ppy/osu/releases/tag/2026.1223.1-lazer",
+    "简介": "osu（osu节奏游戏，IPA 发布页）"
   }
 ]

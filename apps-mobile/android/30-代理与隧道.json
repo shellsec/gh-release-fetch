@@ -89,29 +89,10 @@
     "installer_extensions": [
       ".apk"
     ],
-    "installer_markers_match_all": true,
-    "installer_markers": [
-      "FlClash-",
-      "android",
-      "arm64-v8a",
-      ".apk"
-    ],
-    "href_exclude_substrings": [
-      "armeabi",
-      "x86",
-      "debug",
-      ".aab",
-      "debug",
-      "test",
-      "unsigned",
-      "sources",
-      ".json",
-      ".txt"
-    ],
     "use_download_filename": true,
-    "save_name": "flclash.apk",
-    "releases_url": "https://bgithub.xyz/chen08209/FlClash/releases",
-    "repo_path": "chen08209/FlClash"
+    "releases_url": "https://github.com/concord-net/FlClash/releases",
+    "repo_path": "concord-net/FlClash",
+    "installer_filename_regex": "FlClash-\\d+(?:\\.\\d+)+-android\\-arm64\\.apk"
   },
   {
     "id": "clash_meta_android",

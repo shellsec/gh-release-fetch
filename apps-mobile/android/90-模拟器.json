@@ -50,5 +50,74 @@
       ".apk"
     ],
     "installer_filename_regex": "^flycast\\-\\d+(?:\\.\\d+)+\\.apk$"
+  },
+  {
+    "id": "game-skylersaleh-skyemu",
+    "分类": "模拟器",
+    "子分类": "掌机模拟器",
+    "repo_path": "skylersaleh/SkyEmu",
+    "enabled": false,
+    "run_installer": false,
+    "aliases": [
+      "掌机模拟器",
+      "SkyEmu",
+      "skylersaleh/SkyEmu"
+    ],
+    "releases_url": "https://github.com/skylersaleh/SkyEmu/releases",
+    "prefer_api_assets": true,
+    "version_tag_as_on_github": true,
+    "use_download_filename": true,
+    "installer_filename_regex": "^SkyEmu\\-v5\\-Android\\.apk$",
+    "installer_extensions": [
+      ".apk"
+    ],
+    "windows_installer": false,
+    "简介": "SkyEmu（任天堂掌机模拟器，apk）"
+  },
+  {
+    "id": "game-rafaelvcaetano-melonds-android",
+    "分类": "模拟器",
+    "子分类": "掌机模拟器",
+    "repo_path": "rafaelvcaetano/melonDS-android",
+    "enabled": false,
+    "run_installer": false,
+    "aliases": [
+      "掌机模拟器",
+      "melonDS-android",
+      "rafaelvcaetano/melonDS-android"
+    ],
+    "releases_url": "https://github.com/rafaelvcaetano/melonDS-android/releases",
+    "prefer_api_assets": true,
+    "version_tag_as_on_github": true,
+    "use_download_filename": true,
+    "installer_filename_regex": "^app\\-gitHub\\-prod\\-release\\.apk$",
+    "installer_extensions": [
+      ".apk"
+    ],
+    "windows_installer": false,
+    "简介": "melonDS-android（NDS安卓移植，apk）"
+  },
+  {
+    "id": "game-tapiocafox-daijishou",
+    "分类": "模拟器",
+    "子分类": "前端与游戏管理",
+    "repo_path": "TapiocaFox/Daijishou",
+    "enabled": false,
+    "run_installer": false,
+    "aliases": [
+      "前端与游戏管理",
+      "Daijishou",
+      "TapiocaFox/Daijishou"
+    ],
+    "releases_url": "https://github.com/TapiocaFox/Daijishou/releases",
+    "prefer_api_assets": true,
+    "version_tag_as_on_github": true,
+    "use_download_filename": true,
+    "installer_filename_regex": "^\\d+\\.apk$",
+    "installer_extensions": [
+      ".apk"
+    ],
+    "windows_installer": false,
+    "简介": "Daijishou（安卓模拟器前端，apk）"
   }
 ]

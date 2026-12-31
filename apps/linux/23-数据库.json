@@ -168,10 +168,6 @@
     "kill_before_install": false,
     "run_installer": false,
     "installer_markers_match_all": true,
-    "installer_markers": [
-      "cockroach-v",
-      ".linux-amd64"
-    ],
     "href_exclude_substrings": [
       "windows",
       "darwin",
@@ -182,10 +178,10 @@
       ".tar.gz",
       ".zip"
     ],
-    "use_download_filename": true,
-    "save_name": "cockroach-linux-amd64.tgz",
-    "releases_url": "https://bgithub.xyz/cockroachdb/cockroach/releases",
-    "repo_path": "cockroachdb/cockroach"
+    "releases_url": "https://www.cockroachlabs.com/docs/releases/",
+    "repo_path": "cockroachdb/cockroach",
+    "open_page_only": true,
+    "open_page_url": "https://www.cockroachlabs.com/docs/releases/"
   },
   {
     "id": "dolt",
@@ -258,25 +254,13 @@
     "process_name": "",
     "kill_before_install": false,
     "run_installer": false,
-    "installer_markers_match_all": true,
-    "installer_markers": [
-      "usql-",
-      "linux-amd64.zip"
-    ],
-    "href_exclude_substrings": [
-      "windows",
-      "darwin",
-      "arm"
-    ],
     "installer_extensions": [
-      ".zip"
+      ".tar.bz2"
     ],
-    "download_names": [
-      "usql-{ver}-linux-amd64.zip"
-    ],
-    "save_name": "usql-{ver}-linux-amd64.zip",
     "releases_url": "https://bgithub.xyz/xo/usql/releases",
-    "repo_path": "xo/usql"
+    "repo_path": "xo/usql",
+    "installer_filename_regex": "usql-.+-linux-amd64\\.tar\\.bz2",
+    "use_download_filename": true
   },
   {
     "id": "dbx",

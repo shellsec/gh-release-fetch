@@ -458,28 +458,12 @@
     "kill_before_install": false,
     "run_installer": false,
     "use_download_filename": true,
-    "href_exclude_substrings": [
-      "armeabi-v7a",
-      "x86",
-      "universal",
-      ".aab",
-      "debug",
-      "test",
-      "unsigned",
-      "sources"
-    ],
-    "installer_markers_match_all": true,
-    "installer_markers": [
-      "lx-music-mobile",
-      "arm64",
-      ".apk"
-    ],
+    "releases_url": "https://bgithub.xyz/shellsec/lx-music-eink/releases",
+    "repo_path": "shellsec/lx-music-eink",
+    "installer_filename_regex": "bolemusic-v[\\d.]+-eink\\.\\d+-arm64-v8a\\.apk",
     "installer_extensions": [
       ".apk"
-    ],
-    "save_name": "lx_music_eink.apk",
-    "releases_url": "https://bgithub.xyz/shellsec/lx-music-eink/releases",
-    "repo_path": "shellsec/lx-music-eink"
+    ]
   },
   {
     "id": "listen1_mobile",
@@ -668,5 +652,19 @@
     "installer_extensions": [
       ".apk"
     ]
+  },
+  {
+    "open_page_only": true,
+    "open_page_url": "https://github.com/realidkroo/Mochy-Music/releases",
+    "id": "trending-android-realidkroo-mochy-music",
+    "简介": "Mochy-Music（移动端音乐播放器）",
+    "分类": "多媒体",
+    "repo_path": "realidkroo/Mochy-Music",
+    "aliases": [
+      "realidkroo/Mochy-Music",
+      "android"
+    ],
+    "enabled": false,
+    "run_installer": false
   }
 ]

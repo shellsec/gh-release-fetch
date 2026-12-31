@@ -30,7 +30,7 @@
     "enabled": false,
     "prefer_api_assets": true,
     "version_tag_as_on_github": true,
-    "releases_url": "https://bgithub.xyz/mozilla/kitsune/releases",
+    "releases_url": "https://www.thunderbird.net/download/",
     "repo_path": "mozilla/kitsune",
     "windows_installer": false,
     "process_name": "",
@@ -54,7 +54,9 @@
       ".pkg",
       ".exe",
       ".msi"
-    ]
+    ],
+    "open_page_only": true,
+    "open_page_url": "https://www.thunderbird.net/download/"
   },
   {
     "id": "thunderbird",
@@ -67,10 +69,6 @@
     "process_name": "",
     "kill_before_install": false,
     "run_installer": false,
-    "installer_markers": [
-      "thunderbird-",
-      ".tar.xz"
-    ],
     "href_exclude_substrings": [
       "win",
       "mac"
@@ -78,10 +76,10 @@
     "installer_extensions": [
       ".tar.xz"
     ],
-    "use_download_filename": true,
-    "save_name": "thunderbird-linux.tar.xz",
-    "releases_url": "https://bgithub.xyz/thunderbird/thunderbird/releases",
-    "repo_path": "thunderbird/thunderbird"
+    "releases_url": "https://www.thunderbird.net/download/",
+    "repo_path": "thunderbird/thunderbird",
+    "open_page_only": true,
+    "open_page_url": "https://www.thunderbird.net/download/"
   },
   {
     "id": "session_desktop",

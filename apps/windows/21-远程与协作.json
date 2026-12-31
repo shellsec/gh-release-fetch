@@ -827,14 +827,14 @@
     "prefer_api_assets": true,
     "use_download_filename": true,
     "run_installer": false,
-    "installer_extensions": [
-      ".exe"
-    ],
-    "installer_filename_regex": "^crossdesk-win-x64-v\\d+(?:\\.\\d+)+-\\d{8}\\.exe$",
+    "installer_filename_regex": "crossdesk-win-x64-v[\\d.]+(?:-\\d+)?-\\d{8}\\.exe",
     "aliases": [
       "CrossDesk",
       "远程桌面",
       "远程控制"
+    ],
+    "installer_extensions": [
+      ".exe"
     ]
   },
   {
@@ -984,5 +984,39 @@
     "installer_extensions": [
       ".zip"
     ]
+  },
+  {
+    "id": "tailremote_x64",
+    "简介": "TailRemote（Tailscale / LAN，x64）",
+    "分类": "远程与协作",
+    "子分类": "远程桌面",
+    "repo_path": "LewisOrton/tailremote",
+    "open_page_url": "https://github.com/LewisOrton/tailremote",
+    "releases_url": "https://github.com/LewisOrton/tailremote/releases",
+    "prefer_api_assets": true,
+    "use_download_filename": true,
+    "installer_filename_regex": "TailRemote-[\\d.]+-windows-x64-setup\\.exe",
+    "installer_extensions": [
+      ".exe"
+    ],
+    "enabled": false,
+    "run_installer": false
+  },
+  {
+    "id": "tailremote_x64_portable",
+    "简介": "TailRemote（Portable，x64_portable）",
+    "分类": "远程与协作",
+    "子分类": "远程桌面",
+    "repo_path": "LewisOrton/tailremote",
+    "open_page_url": "https://github.com/LewisOrton/tailremote",
+    "releases_url": "https://github.com/LewisOrton/tailremote/releases",
+    "prefer_api_assets": true,
+    "use_download_filename": true,
+    "installer_filename_regex": "TailRemote-[\\d.]+-windows-x64\\.zip",
+    "installer_extensions": [
+      ".zip"
+    ],
+    "enabled": false,
+    "run_installer": false
   }
 ]

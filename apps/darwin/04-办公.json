@@ -169,12 +169,13 @@
     ],
     "enabled": false,
     "open_page_only": true,
-    "open_page_url": "https://www.microsoft.com/zh-cn/microsoft-365/download",
+    "open_page_url": "https://www.microsoft.com/zh-cn/microsoft-365",
     "url_hint": "office microsoft 365 office 365 微软办公 Word Excel PPT",
     "windows_installer": false,
     "process_name": "",
     "kill_before_install": false,
-    "run_installer": false
+    "run_installer": false,
+    "releases_url": "https://www.microsoft.com/zh-cn/microsoft-365"
   },
   {
     "id": "xmind",
@@ -565,5 +566,55 @@
     "installer_extensions": [
       ".dmg"
     ]
+  },
+  {
+    "id": "pdfcraft",
+    "简介": "PdfCraft（开源 PDF 阅读与编辑器，macOS 通用版 DMG）",
+    "分类": "办公",
+    "子分类": "PDF",
+    "aliases": [
+      "PDF 阅读器",
+      "PDF 编辑器",
+      "PDF 合并",
+      "PDF 拆分",
+      "Rust",
+      "pdfcraft-cli"
+    ],
+    "repo_path": "storytold/pdfcraft",
+    "open_page_url": "https://github.com/storytold/pdfcraft",
+    "releases_url": "https://github.com/storytold/pdfcraft/releases",
+    "prefer_api_assets": true,
+    "use_download_filename": true,
+    "installer_filename_regex": "pdfcraft-\\d+(?:\\.\\d+)+-macos-universal\\.dmg",
+    "installer_extensions": [
+      ".dmg"
+    ],
+    "enabled": false,
+    "run_installer": false
+  },
+  {
+    "id": "darkline_universal",
+    "简介": "Darkline（开源 PDF 阅读与编辑器，macOS 通用版 DMG）",
+    "分类": "办公",
+    "子分类": "PDF",
+    "aliases": [
+      "PDF 阅读器",
+      "PDF 编辑器",
+      "OCR",
+      "PDF 标注",
+      "Rust",
+      "PDF 表单"
+    ],
+    "repo_path": "anomalyco/darkline",
+    "open_page_url": "https://github.com/anomalyco/darkline",
+    "releases_url": "https://github.com/anomalyco/darkline/releases",
+    "prefer_api_assets": true,
+    "use_download_filename": true,
+    "installer_filename_regex": "Darkline-\\d+(?:\\.\\d+)+-macos-universal\\.dmg",
+    "installer_extensions": [
+      ".dmg"
+    ],
+    "enabled": false,
+    "run_installer": false
   }
 ]

@@ -25,6 +25,7 @@ from tools.app_download import is_app_downloadable, resolve_open_page_url
 from tools.app_list import CATALOGS
 from tools.chrome_store import extension_id, store_url
 from tools import catalog_update, page_index_update, program_update
+from tools import gui_rankings
 from tools.download_engine import DownloadPaused, ROUTES, atomic_json, failure_details, normalize_route
 from tools.ghrf_runtime import repo_root
 from tools.repository_download import parse_repository
@@ -43,6 +44,7 @@ if __name__ == "__main__":
     PROFILE.mkdir(parents=True, exist_ok=True)
 
 from tools.gui_tasks import catalog_assets, execute, extract_links, release_assets
+from tools.gui_copy import CopyMenu, project as copy_project, select_target
 from tools.gui_language import set_language, tr
 LABELS = {platform: label for label, _, platform, _ in CATALOGS}
 LABELS["linux_handheld"] = "Linux 掌机"
@@ -318,8 +320,10 @@ class App:
             font.nametofont(name).configure(family="Microsoft YaHei UI", size=10)
         root = ttk.Frame(self.window, padding=12)
         root.pack(fill="both", expand=True)
+        root.columnconfigure(0, weight=1)
+        root.rowconfigure(1, weight=1)
         settings = ttk.Frame(root)
-        settings.pack(fill="x", pady=(0, 9))
+        settings.grid(row=0, column=0, sticky="ew", pady=(0, 9))
         ttk.Label(settings, text=tr("保存位置")).pack(side="left")
         ttk.Entry(settings, textvariable=self.output).pack(side="left", fill="x", expand=True, padx=6)
         ttk.Button(settings, text=tr("选择目录"), command=self.choose_output).pack(side="left")
@@ -327,9 +331,9 @@ class App:
         ttk.Label(settings, text=tr("连接数")).pack(side="left", padx=(14, 4))
         ttk.Combobox(settings, textvariable=self.threads, values=("1", "2", "4", "8"), state="readonly", width=4).pack(side="left")
         tabs = ttk.Notebook(root)
-        ttk.Label(root, textvariable=self.program_update_status).pack(side="bottom", anchor="w")
+        ttk.Label(root, textvariable=self.program_update_status).grid(row=5, column=0, sticky="w")
         self.tabs = tabs
-        tabs.pack(fill="both", expand=True)
+        tabs.grid(row=1, column=0, sticky="nsew")
         browse = ttk.Frame(tabs, padding=10)
         external = ttk.Frame(tabs, padding=12)
         tabs.add(browse, text=tr("平台目录"))
@@ -339,25 +343,27 @@ class App:
 
         self.library = Library(self, tabs, PROFILE, BASE, CUSTOM, {key: tr(label) for key, label in LABELS.items()})
         menu = tk.Menu(self.window)
-        search_menu = tk.Menu(menu, tearoff=False)
-        search_menu.add_command(label=tr("软件资讯搜索"), command=lambda: self.library.search_pages(False))
-        search_menu.add_command(label=tr("游戏搜索"), command=lambda: self.library.search_pages(True))
-        menu.add_cascade(label=tr("资讯与游戏"), menu=search_menu)
+        menu.add_command(label=tr("软件资讯搜索"), command=lambda: self.library.search_pages(False))
         self.disk_cleanup = None
         tools_menu = tk.Menu(menu, tearoff=False)
         tools_menu.add_command(label=tr("本地 MCP"), command=self.mcp.settings)
         if os.name == "nt":
             from tools.gui_disk_cleanup import DiskCleanup
 
-            self.disk_cleanup = DiskCleanup(self, tools_menu, PROFILE)
+            self.disk_cleanup = DiskCleanup(self, settings, PROFILE)
         menu.add_cascade(label=tr("工具"), menu=tools_menu)
         language_menu = tk.Menu(menu, tearoff=False)
         language_menu.add_command(label="简体中文", command=lambda: self.change_language("zh-CN"))
         language_menu.add_command(label="English", command=lambda: self.change_language("en"))
         menu.add_cascade(label=tr("语言"), menu=language_menu)
-        menu.add_command(label="GitHub", command=lambda: webbrowser.open(
+        github_menu = tk.Menu(menu, tearoff=False)
+        github_menu.add_command(label=tr("打开 GitHub 仓库"), command=lambda: webbrowser.open(
             "https://github.com/shellsec/gh-release-fetch"
         ))
+        github_menu.add_command(label=tr("GitHub Trending · 本周热门"), command=lambda: webbrowser.open(
+            "https://github.com/trending?since=weekly"
+        ))
+        menu.add_cascade(label="GitHub", menu=github_menu)
         menu.add_command(label=tr("推荐收录"), command=lambda: webbrowser.open(
             "https://github.com/shellsec/gh-release-fetch/issues/new/choose"
         ))
@@ -370,12 +376,12 @@ class App:
         query.pack(side="left", fill="x", expand=True, padx=6)
         ttk.Button(filters, text=tr("清除搜索"), command=lambda: self.query.set("")).pack(side="left")
         ttk.Button(filters, text=tr("在线更新清单"), command=self.check_catalog).pack(side="left", padx=(5, 0))
+        ttk.Button(filters, text=tr("热门榜单"), command=self.show_rankings).pack(side="left", padx=(5, 0))
         ttk.Button(filters, text=tr("工具盒"), command=self.open_toolboxes).pack(side="left", padx=(5, 0))
         ttk.Checkbutton(filters, text=tr("可下载"), variable=self.downloadable_only, command=self.render).pack(side="left", padx=5)
         ttk.Checkbutton(filters, text=tr("已勾选"), variable=self.checked_only, command=self.render).pack(side="left")
         ttk.Label(browse, textvariable=self.catalog_status).pack(anchor="w")
         split = ttk.Panedwindow(browse, orient="horizontal")
-        split.pack(fill="both", expand=True)
         left = ttk.Frame(split, width=210)
         right = ttk.Frame(split)
         split.add(left, weight=0)
@@ -396,13 +402,13 @@ class App:
         self.table.bind("<Double-1>", self.toggle_clicked)
         self.table.bind("<space>", lambda _: self.toggle(self.table.selection()))
         self.table.bind("<Button-1>", self.checkbox_click)
+        self.catalog_copy = CopyMenu(self.table, lambda i: self.copy_row(self.entries[self.visible[i]]))
         self.table.bind("<Button-3>", self.catalog_menu)
         actions = ttk.Frame(browse)
-        actions.pack(fill="x", pady=(8, 0))
+        actions.pack(side="bottom", fill="x", pady=(8, 0))
         self.skill_instruction_button = ttk.Button(actions, text=tr("复制安装指令"),
                                                    command=self.copy_skill_instructions)
         self.skill_instruction_button.pack(side="right", padx=(4, 0))
-        ttk.Label(actions, textvariable=self.status).pack(side="left")
         for label, callback in ((tr("批量下载"), self.enqueue_checked), (tr("预览附件"), self.preview_selected_asset),
                                 (tr("导入清单"), self.import_saved_list),
                                 (tr("获取仓库"), self.open_repository),
@@ -410,6 +416,8 @@ class App:
                                 (tr("清空勾选"), self.clear_checks), (tr("勾选当前结果"), self.check_visible)):
             style_name = "Accent.TButton" if label == tr("批量下载") else "TButton"
             ttk.Button(actions, text=label, command=callback, style=style_name).pack(side="right", padx=(4, 0))
+        ttk.Label(actions, textvariable=self.status).pack(side="left")
+        split.pack(fill="both", expand=True)
         self.query.trace_add("write", self.filter_changed)
         self.external_panel(external)
         queue_frame = ttk.LabelFrame(root, text=tr("下载队列"), padding=8)
@@ -420,16 +428,16 @@ class App:
             ttk.Checkbutton(queue_heading, textvariable=self.shutdown_label,
                             variable=self.shutdown_enabled, command=self.toggle_shutdown).pack(side="left", padx=8)
             queue_frame.configure(labelwidget=queue_heading)
-        queue_frame.pack(fill="x", pady=(10, 0))
+        queue_frame.grid(row=2, column=0, sticky="ew", pady=(10, 0))
         self.queue_table = self.tree(queue_frame, (("state", tr("状态"), 88), ("message", tr("进度 / 详情"), 550)), tr("任务"), height=6)
         self.queue_table.column("#0", width=325)
         self.queue_table.bind("<<TreeviewSelect>>", self.show_queue_detail)
         self.queue_table.bind("<Double-1>", self.open_clicked_result)
         self.queue_table.bind("<Button-3>", self.queue_menu)
         actions = ttk.Frame(root)
-        actions.pack(fill="x", pady=(6, 0))
+        actions.grid(row=4, column=0, sticky="ew", pady=(4, 0))
         self.detail = tk.StringVar()
-        ttk.Label(actions, textvariable=self.detail, wraplength=585).pack(side="left", fill="x", expand=True)
+        ttk.Label(root, textvariable=self.detail, width=1).grid(row=3, column=0, sticky="ew", pady=(4, 0))
         for label, callback in ((tr("下载日志"), self.open_log), (tr("打开目录"), self.open_folder),
                                 (tr("清理下载目录"), self.clean_downloads), (tr("全部清空"), self.clear_queue),
                                 (tr("移除任务"), self.remove_tasks),
@@ -450,12 +458,20 @@ class App:
         labels.update(self.independent)
         labels["custom"] = custom_label
         opened = {key for key in labels if tree.exists(key) and tree.item(key, "open")}
+        game_branch_open = tree.exists("independent-游戏资讯:news") and tree.item("independent-游戏资讯:news", "open")
         tree.delete(*tree.get_children())
         tree.insert("", "end", iid="all", text=tr("所有平台"), image=self.icons["all"])
         target = group if group in labels or group == "all" else "all"
         for key, label in labels.items():
             icon = self.icons.get(key, self.icons[CATEGORY_ICONS.get(label, "ai" if label == "Agent Skills" else "tools")])
-            tree.insert("", "end", iid=key, text=tr(label), image=icon, open=key in opened)
+            game_news = label == "游戏资讯" and key in self.independent
+            tree.insert("", "end", iid=key, text=tr("游戏" if game_news else label), image=icon, open=key in opened)
+            parent = key
+            if game_news:
+                parent = f"{key}:news"
+                tree.insert(key, "end", iid=parent, text=tr(label), image=icon, open=game_branch_open)
+                if selected == parent:
+                    target = parent
             field = "subcategory" if key in self.independent else "category"
             categories = sorted({row[field] for row in self.entries.values()
                                  if row["group"] == key and row[field]})
@@ -463,7 +479,7 @@ class App:
                 iid = f"{key}:{index}"
                 self.category_names[iid] = name
                 icon = self.icons[CATEGORY_ICONS.get(name, "tools")]
-                tree.insert(key, "end", iid=iid, text=tr(name), image=icon)
+                tree.insert(parent, "end", iid=iid, text=tr(name), image=icon)
                 if key == group and name == category:
                     target = iid
         tree.selection_set(target)
@@ -517,6 +533,11 @@ class App:
         ttk.Button(actions, text=tr("打开 Chrome 商店"), command=self.external_open).pack(side="left", padx=6)
         self.external_status = tk.StringVar()
         ttk.Label(frame, textvariable=self.external_status, wraplength=820).pack(anchor="w")
+
+    def show_rankings(self):
+        selected = self.categories.selection()
+        group = selected[0].partition(":")[0] if selected else "all"
+        gui_rankings.show(self, PROFILE, {key: tr(label) for key, label in LABELS.items()}, group)
 
     def filter_changed(self, *_):
         pending = getattr(self, "filter_timer", None)
@@ -582,7 +603,7 @@ class App:
             rows.append((score, key, row))
         for _, key, row in sorted(rows, key=lambda item: (-item[0], item[1][-1].casefold())):
             app = row["app"]
-            mode = tr("原版 CRX") if row["chrome"] else tr("Chrome 源码") if row["group"] == "chrome" else tr("下载附件") if is_app_downloadable(app) else tr("官方页面")
+            mode = tr("原版 CRX") if row["chrome"] else tr("Chrome 源码") if row["group"] == "chrome" else tr("下载附件") if is_app_downloadable(app) else tr("打开网页" if row["category"] == "游戏资讯" else "官方页面")
             iid = self.table.insert("", "end", text=self.row_title(key, row),
                                     values=(tr(LABELS[row["platform"]]), tr(
                                         row["subcategory"] if row["group"] in self.independent else row["category"]
@@ -607,7 +628,11 @@ class App:
     def toggle_clicked(self, event):
         iid = self.table.identify_row(event.y)
         if iid and event.x >= 31:
-            self.toggle((iid,))
+            row = self.entries[self.visible[iid]]
+            if row["category"] == "游戏资讯" and row["app"].get("open_page_only"):
+                self.open_rows([row])
+            else:
+                self.toggle((iid,))
         return "break"
 
     def toggle(self, iids):
@@ -688,6 +713,25 @@ class App:
             if urlsplit(page).scheme in ("http", "https"):
                 webbrowser.open(page)
 
+    def copy_link(self, url):
+        self.window.clipboard_clear()
+        self.window.clipboard_append(url)
+
+    def copy_row(self, row):
+        app = row["app"]
+        repo = self.library.watchlist.repo_for(app)
+        page = store_url(row["chrome"]) if row["chrome"] else row["url"]
+        return copy_project(repo, row["chrome"] or repo or app["id"], app.get("简介") or app["id"],
+                            page if urlsplit(page).scheme in ("http", "https") else "")
+
+    def link_actions(self, row, copier):
+        actions = copier.actions()
+        watchlist = self.library.watchlist
+        if repo := watchlist.repo_for(row["app"]):
+            tag = row["app"].get("pinned_release_tag") or row["app"].get("release_tag_hint") or ""
+            actions.append((tr("关注项目"), lambda: watchlist.add(repo, row["platform"], tag)))
+        return actions
+
     @staticmethod
     def popup(event, actions):
         menu = tk.Menu(event.widget, tearoff=False)
@@ -703,7 +747,7 @@ class App:
         iid = self.table.identify_row(event.y)
         if not iid:
             return
-        self.table.selection_set(iid)
+        select_target(self.table, iid)
         row = self.entries[self.visible[iid]]
         actions = [(tr("立即打开官网 / 商店"), lambda: self.open_rows([row])),
                    (tr("批量下载"), self.enqueue_checked), (tr("获取仓库"), self.open_repository),
@@ -713,6 +757,7 @@ class App:
             actions.insert(0, (tr("立即下载"), lambda: self.enqueue_rows([row], priority=True)))
         if row["group"] != "chrome" and not row["chrome"] and is_app_downloadable(row["app"]):
             actions.insert(1, (tr("预览附件"), lambda: self.preview_catalog_asset(row)))
+        actions[1:1] = self.link_actions(row, self.catalog_copy)
         return self.popup(event, actions)
 
     def preview_selected_asset(self):
@@ -791,7 +836,14 @@ class App:
                     confirm()
                 return "break"
 
-            ttk.Button(dialog, text=tr("加入下载队列"), command=confirm).pack(pady=9)
+            def copy_selected():
+                if selected := listing.selection():
+                    self.copy_link(assets[int(selected[0])]["browser_download_url"])
+
+            buttons = ttk.Frame(dialog)
+            buttons.pack(pady=9)
+            ttk.Button(buttons, text=tr("复制附件链接"), command=copy_selected).pack(side="left", padx=4)
+            ttk.Button(buttons, text=tr("加入下载队列"), command=confirm).pack(side="left", padx=4)
             listing.bind("<Return>", lambda _: confirm())
             listing.bind("<Double-Button-1>", download_clicked_asset)
 
@@ -1760,7 +1812,7 @@ class App:
         if self.closing and self.active is None and not cleaning:
             self.window.destroy()
             return
-        if not self.closing and self.active is None and not cleaning:
+        if not self.closing and self.active is None:
             self.active = next((task for task in self.tasks if task["state"] == "waiting"), None)
             if self.active:
                 self.active.pop("transfer_error", None)
@@ -1780,6 +1832,8 @@ class App:
         if self.closing:
             return
         self.closing = True
+        if self.disk_cleanup and self.disk_cleanup.busy:
+            self.disk_cleanup.stop.set()
         self.mcp.stop()
         self.cancel_shutdown()
         self.pause_tasks_on_close()
@@ -1857,6 +1911,15 @@ def run_window(window):
 
 if __name__ == "__main__":
     mode = sys.argv[1] if len(sys.argv) > 1 else ""
+    if mode == "--model-link-self-test":
+        from tools.model_link_smoke import run
+        sys.exit(run())
+    if mode == "--copy-self-test":
+        from tools.copy_smoke import run
+        sys.exit(run())
+    if mode == "--cleanup-self-test" and os.name == "nt":
+        from tools.cleanup_smoke import run
+        sys.exit(run())
     if mode in ("--gui-updater", "--gui-lookup", "--mcp-stdio"):
         import io
 

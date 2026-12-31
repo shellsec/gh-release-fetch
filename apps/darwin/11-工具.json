@@ -177,23 +177,10 @@
     "kill_before_install": false,
     "run_installer": false,
     "url_hint": "pineapple_picture",
+    "installer_filename_regex": "pineapple-pictures-[\\d.]+-macOS-arm64\\.zip",
+    "use_download_filename": true,
     "installer_extensions": [
-      ".dmg",
-      ".pkg",
       ".zip"
-    ],
-    "href_exclude_substrings": [
-      "windows",
-      "win64",
-      "win32",
-      "win-",
-      "linux",
-      ".AppImage",
-      ".deb",
-      ".rpm",
-      ".exe",
-      ".msi",
-      "arm64"
     ]
   },
   {
@@ -1640,10 +1627,9 @@
     "简介": "FFRM（文件解锁与删除工具）",
     "分类": "工具",
     "enabled": false,
-    "repo_path": "shellsec/ffrm",
-    "open_page_url": "https://github.com/shellsec/ffrm",
-    "open_page_only": true,
-    "releases_url": "https://github.com/shellsec/ffrm",
+    "repo_path": "gaoyia/ffrm",
+    "open_page_url": "https://github.com/gaoyia/ffrm",
+    "releases_url": "https://github.com/gaoyia/ffrm/releases",
     "run_installer": false,
     "aliases": [
       "FFRM",
@@ -1651,7 +1637,13 @@
       "强制删除",
       "文件占用",
       "解除占用"
-    ]
+    ],
+    "prefer_api_assets": true,
+    "installer_filename_regex": "ffrm\\-darwin\\-arm64\\.dmg",
+    "installer_extensions": [
+      ".dmg"
+    ],
+    "use_download_filename": true
   },
   {
     "id": "pake",

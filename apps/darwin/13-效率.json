@@ -91,25 +91,11 @@
     "kill_before_install": false,
     "run_installer": false,
     "分类": "效率",
-    "installer_markers_match_all": true,
-    "installer_markers": [
-      "CopyQ-",
-      "macos-12-m1.dmg"
-    ],
-    "href_exclude_substrings": [
-      "setup.exe",
-      "linux",
-      "macos-13",
-      "checksum"
-    ],
     "installer_extensions": [
       ".dmg"
     ],
-    "download_names": [
-      "CopyQ-{ver}-macos-12-m1.dmg"
-    ],
-    "save_name": "CopyQ-{ver}-macos-12-m1.dmg",
-    "use_download_filename": true
+    "use_download_filename": true,
+    "installer_filename_regex": "CopyQ-[\\d.]+-macos-\\d+-m1\\.dmg"
   },
   {
     "id": "powertoys_2",
@@ -430,39 +416,19 @@
     "enabled": false,
     "prefer_api_assets": true,
     "version_tag_as_on_github": true,
-    "releases_url": "https://bgithub.xyz/UniClipboard/UniClipboard/releases",
+    "releases_url": "https://github.com/UniClipboard/UniClipboard/releases/tag/desktop%2Fv2.3.0-build.10",
     "repo_path": "UniClipboard/UniClipboard",
-    "installer_markers_match_all": true,
-    "installer_markers": [
-      "UniClipboard_",
-      "aarch64.dmg"
-    ],
-    "href_exclude_substrings": [
-      ".exe",
-      ".msi",
-      ".deb",
-      ".rpm",
-      "AppImage",
-      "x64.dmg",
-      "portable",
-      ".sig",
-      "SHA256",
-      "cli-",
-      "tar.gz",
-      "windows",
-      "linux"
-    ],
     "windows_installer": false,
     "installer_extensions": [
       ".dmg"
     ],
-    "download_names": [
-      "UniClipboard_{ver}_aarch64.dmg"
-    ],
-    "save_name": "UniClipboard_{ver}_aarch64.dmg",
     "process_name": "",
     "kill_before_install": false,
-    "run_installer": false
+    "run_installer": false,
+    "installer_filename_regex": "uniclipboard-.+-darwin-arm64\\.dmg",
+    "use_download_filename": true,
+    "pinned_release_tag": "desktop/v2.3.0-build.10",
+    "open_page_url": "https://github.com/UniClipboard/UniClipboard/releases/tag/desktop%2Fv2.3.0-build.10"
   },
   {
     "id": "uniclipboard_x64_dmg",
@@ -471,73 +437,44 @@
     "enabled": false,
     "prefer_api_assets": true,
     "version_tag_as_on_github": true,
-    "releases_url": "https://bgithub.xyz/UniClipboard/UniClipboard/releases",
+    "releases_url": "https://github.com/UniClipboard/UniClipboard/releases/tag/desktop%2Fv2.3.0-build.10",
     "repo_path": "UniClipboard/UniClipboard",
-    "installer_markers_match_all": true,
-    "installer_markers": [
-      "UniClipboard_",
-      "x64.dmg"
-    ],
-    "href_exclude_substrings": [
-      ".exe",
-      ".msi",
-      ".deb",
-      ".rpm",
-      "AppImage",
-      "aarch64",
-      "portable",
-      ".sig",
-      "SHA256",
-      "cli-",
-      "tar.gz",
-      "windows",
-      "linux"
-    ],
     "windows_installer": false,
     "installer_extensions": [
       ".dmg"
     ],
-    "download_names": [
-      "UniClipboard_{ver}_x64.dmg"
-    ],
-    "save_name": "UniClipboard_{ver}_x64.dmg",
     "process_name": "",
     "kill_before_install": false,
-    "run_installer": false
+    "run_installer": false,
+    "installer_filename_regex": "uniclipboard-.+-darwin-amd64\\.dmg",
+    "use_download_filename": true,
+    "pinned_release_tag": "desktop/v2.3.0-build.10",
+    "open_page_url": "https://github.com/UniClipboard/UniClipboard/releases/tag/desktop%2Fv2.3.0-build.10"
   },
   {
     "id": "pixpin",
     "简介": "PixPin（macOS universal dmg，官方 CDN；下载页 https://pixpin.cn/download/）",
     "分类": "效率",
     "enabled": false,
-    "releases_url": "https://pixpin.cn/download/",
+    "releases_url": "https://pixpin.cn/",
     "repo_path": "pixpin-cn/desktop",
     "prefer_api_assets": false,
     "version_tag_as_on_github": true,
     "installer_markers_match_all": true,
-    "installer_markers": [
-      "PixPin_cn_zh-cn_",
-      "_uni.dmg"
-    ],
     "href_exclude_substrings": [
       ".exe",
       "portable"
-    ],
-    "download_url_templates": [
-      "https://down.pixpin.cn/PixPin_cn_zh-cn_{ver_plain}_uni.dmg"
     ],
     "windows_installer": false,
     "installer_extensions": [
       ".dmg"
     ],
-    "download_names": [
-      "PixPin_cn_zh-cn_{ver}_uni.dmg"
-    ],
-    "save_name": "PixPin_cn_zh-cn_{ver}_uni.dmg",
     "process_name": "",
     "kill_before_install": false,
     "run_installer": false,
-    "url_hint": "PixPin"
+    "url_hint": "PixPin",
+    "open_page_only": true,
+    "open_page_url": "https://pixpin.cn/"
   },
   {
     "id": "flameshot",
@@ -574,7 +511,7 @@
     "id": "snipaste",
     "简介": "Snipaste（macOS dmg，官方 archives CDN）",
     "分类": "效率",
-    "releases_url": "https://zh.snipaste.com/download.html",
+    "releases_url": "https://www.snipaste.com/",
     "repo_path": "snipaste-cn/desktop",
     "enabled": false,
     "prefer_api_assets": false,
@@ -584,10 +521,6 @@
     "kill_before_install": false,
     "run_installer": false,
     "installer_markers_match_all": true,
-    "installer_markers": [
-      "Snipaste-",
-      ".dmg"
-    ],
     "href_exclude_substrings": [
       "-x86.zip",
       "arm64",
@@ -601,17 +534,12 @@
       "Snipaste-2.8",
       "Snipaste-2.7"
     ],
-    "download_url_templates": [
-      "https://download.snipaste.com/archives/Snipaste-{ver_plain}.dmg"
-    ],
     "installer_extensions": [
       ".dmg"
     ],
-    "download_names": [
-      "Snipaste-{ver}.dmg"
-    ],
-    "save_name": "Snipaste-{ver}.dmg",
-    "url_hint": "Snipaste"
+    "url_hint": "Snipaste",
+    "open_page_only": true,
+    "open_page_url": "https://www.snipaste.com/"
   },
   {
     "id": "flameshot_darwin_intel",
@@ -986,7 +914,6 @@
     "process_name": "",
     "kill_before_install": false,
     "run_installer": false,
-    "use_download_filename": true,
     "href_exclude_substrings": [
       "source",
       "src.",
@@ -1001,8 +928,10 @@
       ".md",
       "checksum"
     ],
-    "releases_url": "https://bgithub.xyz/anufrievroman/calcure/releases",
-    "repo_path": "anufrievroman/calcure"
+    "releases_url": "https://github.com/anufrievroman/calcure#installation",
+    "repo_path": "anufrievroman/calcure",
+    "open_page_only": true,
+    "open_page_url": "https://github.com/anufrievroman/calcure#installation"
   },
   {
     "id": "calendar_diary",
@@ -1819,7 +1748,7 @@
   {
     "id": "handy",
     "简介": "Handy（开源语音输入；macOS Apple Silicon dmg）",
-    "分类": "效率",
+    "分类": "输入法",
     "enabled": false,
     "prefer_api_assets": true,
     "version_tag_as_on_github": true,
@@ -1861,10 +1790,14 @@
     ],
     "aliases": [
       "handy",
-      "Handy"
+      "Handy",
+      "输入法",
+      "AI 语音输入",
+      "语音输入"
     ],
     "releases_url": "https://bgithub.xyz/cjpais/Handy/releases",
-    "repo_path": "cjpais/Handy"
+    "repo_path": "cjpais/Handy",
+    "子分类": "AI 语音输入"
   },
   {
     "id": "pot",
@@ -2329,7 +2262,7 @@
   {
     "id": "blurt",
     "简介": "Blurt / 口喷鸡（语音输入、屏幕 OCR、翻译和录屏，macOS 13+）",
-    "分类": "效率",
+    "分类": "输入法",
     "repo_path": "AGIHunt/blurt",
     "enabled": false,
     "run_installer": false,
@@ -2339,16 +2272,16 @@
     "installer_extensions": [
       ".dmg"
     ],
-    "installer_markers": [
-      "Blurt-1.2.0.dmg"
-    ],
     "installer_markers_match_all": true,
     "releases_url": "https://github.com/AGIHunt/blurt/releases",
     "aliases": [
       "Blurt",
       "口喷鸡",
-      "语音输入"
+      "语音输入",
+      "输入法",
+      "AI 语音输入"
     ],
-    "pinned_release_tag": "v1.2.0"
+    "子分类": "AI 语音输入",
+    "installer_filename_regex": "^Blurt-[\\d.]+\\.dmg$"
   }
 ]

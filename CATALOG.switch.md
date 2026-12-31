@@ -4,7 +4,7 @@
 
 与电脑端 `apps/`、移动端 `apps-mobile/` 分开维护。仅下载，不安装、不解压、不刷写。
 
-共 **124 条**：**109 条可下载**、**15 条页面入口**。其中 5 条为固定 tag 的预发布版本。
+共 **132 条**：**115 条可下载**、**17 条页面入口**。其中 5 条为固定 tag 的预发布版本。
 
 目录收集自公开网络。条目提供用途和发布入口；作者信息以工具内显示及发布页为准。
 
@@ -32,22 +32,23 @@ Windows 可直接打开根目录 lookup_app.exe，选择 Switch；相关 EXE 已
 
 | 分类 | 条目数 |
 |---|---|
-| 系统基础 | 10 |
-| 日常工具 | 29 |
+| 系统基础 | 11 |
+| 日常工具 | 30 |
 | 在线视频 | 12 |
 | 本地与家庭影音 | 4 |
-| 游戏与串流 | 5 |
+| 模拟器 | 6 |
+| 游戏与串流 | 3 |
 | 音乐 | 3 |
 | 社交与阅读 | 5 |
 | AI与自动化 | 4 |
 | 云游戏与远程 | 5 |
 | 文件与存档 | 11 |
-| 游戏移植 | 13 |
+| 游戏移植 | 14 |
 | 主题与显示 | 4 |
 | 悬浮插件 | 6 |
 | 引导与维护载荷 | 6 |
 | 芯片固件 | 3 |
-| 配套资料与电脑工具 | 4 |
+| 配套资料与电脑工具 | 5 |
 
 ## 清单与下载规则
 
@@ -67,6 +68,7 @@ Windows 可直接打开根目录 lookup_app.exe，选择 Switch；相关 EXE 已
 | `sys-patch` — [在系统运行时应用 sys-patch 支持的补丁](https://github.com/impeeza/sys-patch/releases) | .zip | 系统模块套件；按压缩包实际目录部署。与 IPS 签名补丁是不同方案，兼容性查看对应发布说明。 |
 | `sigpatch-scripts` — [在电脑上生成签名补丁](https://github.com/borntohonk/Switch-Ghidra-Guides/blob/master/scripts/make_patches.py) | 页面入口 | 电脑端 Python 制作脚本入口，需自行准备运行环境；此条只打开脚本，不自动执行。 |
 | `sigpatch-downloads` — [查找与系统版本匹配的签名补丁](https://gbatemp.net/threads/sigpatches-for-atmosphere-hekate-fss0-fusee-package3.571543/) | 页面入口 | 论坛附件手动下载；按帖内说明核对系统与 Atmosphere 版本。 |
+| `4ifir` — [4IFIR（Nintendo Switch 自制固件性能调校与超频使用指南）](https://github.com/rashevskyv/4IFIR) | 页面入口 | 查看项目说明。 |
 
 ### 日常工具
 
@@ -101,6 +103,7 @@ Windows 可直接打开根目录 lookup_app.exe，选择 Switch；相关 EXE 已
 | `saltynx` — [SaltyNX（FPSLocker 等工具使用的 Switch 系统模块）](https://github.com/masagrator/SaltyNX/releases/latest) | .zip | 作者要求固件 10.0.0 起及官方 Atmosphère 环境；选标准 ZIP，联机游戏使用前查阅作者限制。 |
 | `simplemodmanager` — [在 Switch 上启用、停用和整理游戏模组](https://github.com/nadrino/SimpleModManager/releases) | .nro | 下载图形版 NRO。模组目录和兼容性见项目说明。 |
 | `homebrew-details` — [查看、整理和启动 SD 卡上的自制应用](https://github.com/Chrscool8/Homebrew-Details/releases) | 页面入口 | 从发布页选择 Switch 版，按页面说明放置附件。 |
+| `arcropolis` — [ARCropolis（任天堂明星大乱斗模组管理器）](https://github.com/Raytwo/ARCropolis/releases/latest) | .zip | 查看项目说明。 |
 
 ### 在线视频
 
@@ -128,15 +131,24 @@ Windows 可直接打开根目录 lookup_app.exe，选择 Switch；相关 EXE 已
 | `nx-cast` — [接收手机投屏或播放 IPTV 播放列表](https://github.com/Ode1l/NX-Cast/releases) | .zip | 下载 NX-Cast-sdmc.zip，保留目录结构。投屏时把手机和 Switch 连到同一局域网。 |
 | `switchwave` — [在 Switch 上硬解播放本地视频或网络共享里的影音](https://github.com/averne/SwitchWave/releases) | 页面入口 | 下载完整压缩包后，按项目说明将内容合并到 SD 卡。 |
 
-### 游戏与串流
+### 模拟器
 
 | ID / 项目 | 下载内容 | 使用说明 |
 |---|---|---|
 | `retroarch` — [在 Switch 上管理和启动不同平台的模拟器核心](https://www.retroarch.com/?page=platforms) | 页面入口 | 该 GitHub 最新 Release 只有源码包；Switch 构建从官方平台下载页获取。 |
+| `tico` — [tico（Switch 模拟器前端，集中管理游戏库与模拟器模块）](https://github.com/ticohq/tico/releases/latest) | .nro | 需要 Atmosphère 和 Homebrew Menu。下载 tico.nro 后放到 SD 卡的 /switch/tico/。0.8.0 起模拟器模块需在 tico Store 另行安装。升级前按作者说明备份存档。 |
+| `vita3k-nx` — [Vita3K-nx（Switch 上的 PS Vita 模拟器）](https://github.com/NaGaa95/Vita3K-nx/releases/latest) | .nro | 查看项目说明。 |
+| `dsmile-nx` — [D.Smile NX（Switch 上的 V.Smile 模拟器）](https://github.com/1timewire1/D.Smile_nx/releases/latest) | .nro | 查看项目说明。 |
+| `flycast` — [flycast（Dreamcast / NAOMI）](https://github.com/flyinghead/flycast/releases/latest) | .nro | 查看项目说明。 |
+| `mgba` — [mgba（GB / GBC / GBA）](https://github.com/mgba-emu/mgba/releases/latest) | .7z | 查看项目说明。 |
+
+### 游戏与串流
+
+| ID / 项目 | 下载内容 | 使用说明 |
+|---|---|---|
 | `moonlight-switch` — [把电脑游戏的画面和声音串流到 Switch](https://github.com/XITRIX/Moonlight-Switch/releases) | .nro | 下载 Switch 版文件。放置位置和依赖见项目说明。 |
 | `corkdeck` — [尝试在 Switch 上运行部分 Windows 游戏](https://github.com/plv890/CorkDeck/releases) | .zip | 实验性 Windows 游戏运行环境；所需游戏数据需自行准备，兼容性以项目说明为准。 |
 | `switch_frame_tap` — [Switch Frame Tap（通过 USB 或网络传送 Switch 画面与声音）](https://github.com/TomasUribe/switch-frame-tap/releases/latest) | .zip | 需 Atmosphère 与对应接收端；此处为 Switch 端包。 |
-| `tico` — [tico（Switch 模拟器前端，集中管理游戏库与模拟器模块）](https://github.com/ticohq/tico/releases/latest) | .nro | 需要 Atmosphère 和 Homebrew Menu。下载 tico.nro 后放到 SD 卡的 /switch/tico/。0.8.0 起模拟器模块需在 tico Store 另行安装。升级前按作者说明备份存档。 |
 
 ### 音乐
 
@@ -208,6 +220,7 @@ Windows 可直接打开根目录 lookup_app.exe，选择 Switch；相关 EXE 已
 | `openmohaa_nx` — [OpenMoHAA NX（荣誉勋章：联合袭击引擎移植）](https://github.com/NaGaa95/openmohaa_nx/releases/latest) | .nro | 需支持自制应用的 Switch，自备原版游戏数据。 |
 | `mega_man_w_switch` — [Mega Man W（Switch 同人平台动作游戏）](https://github.com/Vroccolli/mega-man-w-switch-homebrew/releases/latest) | .zip | 需支持自制应用的 Switch，按发行说明复制到 SD 卡。 |
 | `horizon_nx` — [Horizon NX（用 Rust 实现的 Switch 版 Minecraft）](https://github.com/JohnUzoka/horizon-nx/releases/latest) | .zip | 需支持自制应用的 Switch。 |
+| `julius` — [Julius（Switch，需凯撒大帝 III 原版数据）](https://github.com/bvschaik/julius/releases/latest) | .zip | 查看项目说明。 |
 
 ### 主题与显示
 
@@ -256,6 +269,7 @@ Windows 可直接打开根目录 lookup_app.exe，选择 Switch；相关 EXE 已
 | `sigpatch-database` — [查找供 Ghidra 分析使用的签名补丁资料](https://github.com/borntohonk/Switch-Ghidra-Guides/tree/master/patch_database) | 页面入口 | 仓库中的补丁数据库目录，手动查阅与选择。 |
 | `ns-usbloader` — [从电脑通过 USB 或网络向 Switch 发送文件](https://github.com/developersu/ns-usbloader/releases) | 页面入口 | 电脑端配套 Awoo 等主机应用；在发布页选择本机系统及 Java 版本对应文件，不复制到 Switch 作为 NRO。 |
 | `sccm-switch-toolbox` — [在 Windows 上备份、恢复和迁移 Switch SD 卡及 emuMMC](https://github.com/SocalConsoleModding/Switch-Toolbox/releases) | 页面入口 | 在官方发布页下载 SCCM_Switch_Toolbox.exe，在 Windows 电脑上运行。 |
+| `nxboot` — [在 iOS 或 macOS 上向 Switch 注入早期启动载荷](https://github.com/mologie/nxboot/releases) | 页面入口 | 在 iOS（需越狱或 TrollStore）或 macOS 上运行，通过 OTG/USB 向 Tegra X1 Switch 注入 Hekate 等载荷；应用不附带启动代码，需自备兼容载荷。 |
 
 ## 后续维护
 

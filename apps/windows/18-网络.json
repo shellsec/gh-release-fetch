@@ -87,29 +87,23 @@
     "简介": "Nextcloud 桌面同步客户端",
     "分类": "网络",
     "enabled": false,
-    "releases_url": "https://bgithub.xyz/nextcloud/desktop/releases",
+    "releases_url": "https://nextcloud.com/install/#install-clients",
     "repo_path": "nextcloud/desktop",
-    "installer_markers": [
-      "Nextcloud-",
-      "x64.msi"
-    ],
     "href_exclude_substrings": [
       "arm64",
       "macos",
       "Linux"
     ],
     "windows_installer": true,
-    "download_names": [
-      "Nextcloud-{ver}-x64.msi"
-    ],
-    "save_name": "Nextcloud-{ver}-x64.msi",
     "process_name": "nextcloud.exe",
     "kill_before_install": true,
-    "run_installer": true,
+    "run_installer": false,
     "installer_extensions": [
       ".msi"
     ],
-    "version_tag_as_on_github": true
+    "version_tag_as_on_github": true,
+    "open_page_only": true,
+    "open_page_url": "https://nextcloud.com/install/#install-clients"
   },
   {
     "id": "bandwhich",
@@ -174,53 +168,41 @@
     "简介": "网络协议分析（Wireshark）",
     "分类": "网络",
     "enabled": false,
-    "releases_url": "https://bgithub.xyz/wireshark/wireshark/releases",
+    "releases_url": "https://www.wireshark.org/download.html",
     "repo_path": "wireshark/wireshark",
-    "installer_markers": [
-      "Wireshark-",
-      "x64.exe"
-    ],
     "href_exclude_substrings": [
       "arm64",
       "osx",
       "Portable"
     ],
     "windows_installer": true,
-    "download_names": [
-      "Wireshark-{ver}-x64.exe"
-    ],
-    "save_name": "Wireshark-{ver}-x64.exe",
     "process_name": "Wireshark.exe",
     "kill_before_install": true,
-    "run_installer": true,
-    "version_tag_as_on_github": true
+    "run_installer": false,
+    "version_tag_as_on_github": true,
+    "open_page_only": true,
+    "open_page_url": "https://www.wireshark.org/download.html"
   },
   {
     "id": "nmap",
     "简介": "Nmap 网络扫描（Zenmap 安装包名因版本而异）",
     "分类": "网络",
     "enabled": false,
-    "releases_url": "https://bgithub.xyz/nmap/nmap/releases",
+    "releases_url": "https://nmap.org/download.html",
     "repo_path": "nmap/nmap",
-    "installer_markers": [
-      "nmap-",
-      "setup.exe"
-    ],
     "href_exclude_substrings": [
       "rpm",
       "osx",
       "linux"
     ],
     "windows_installer": true,
-    "download_names": [
-      "nmap-{ver}-setup.exe"
-    ],
-    "save_name": "nmap-{ver}-setup.exe",
     "process_name": "zenmap.exe",
     "kill_before_install": true,
-    "run_installer": true,
+    "run_installer": false,
     "version_tag_as_on_github": true,
-    "url_hint": "nmap"
+    "url_hint": "nmap",
+    "open_page_only": true,
+    "open_page_url": "https://nmap.org/download.html"
   },
   {
     "id": "openvpn",
@@ -278,26 +260,20 @@
     "简介": "Tailscale 组网客户端（以发布页为准）",
     "分类": "网络",
     "enabled": false,
-    "releases_url": "https://bgithub.xyz/tailscale/tailscale/releases",
+    "releases_url": "https://tailscale.com/download",
     "repo_path": "tailscale/tailscale",
-    "installer_markers": [
-      "tailscale-setup-",
-      ".exe"
-    ],
     "href_exclude_substrings": [
       "mac",
       "linux",
       "msi"
     ],
     "windows_installer": true,
-    "download_names": [
-      "tailscale-setup-{ver}.exe"
-    ],
-    "save_name": "tailscale-setup-{ver}.exe",
     "process_name": "tailscale-ipn.exe",
     "kill_before_install": true,
-    "run_installer": true,
-    "version_tag_as_on_github": true
+    "run_installer": false,
+    "version_tag_as_on_github": true,
+    "open_page_only": true,
+    "open_page_url": "https://tailscale.com/download"
   },
   {
     "id": "cloudflared",
@@ -306,26 +282,17 @@
     "enabled": false,
     "releases_url": "https://bgithub.xyz/cloudflare/cloudflared/releases",
     "repo_path": "cloudflare/cloudflared",
-    "installer_markers": [
-      "cloudflared-windows-amd64.exe"
-    ],
-    "href_exclude_substrings": [
-      "386",
-      "arm64",
-      "deb"
-    ],
     "windows_installer": true,
-    "download_names": [
-      "cloudflared-windows-amd64.msi"
-    ],
-    "save_name": "cloudflared-windows-amd64.msi",
     "process_name": "cloudflared.exe",
     "kill_before_install": true,
     "run_installer": true,
+    "version_tag_as_on_github": true,
+    "installer_filename_regex": "cloudflared-windows-amd64\\.msi",
+    "prefer_api_assets": true,
+    "use_download_filename": true,
     "installer_extensions": [
       ".msi"
-    ],
-    "version_tag_as_on_github": true
+    ]
   },
   {
     "id": "syncthingtray",
@@ -334,23 +301,17 @@
     "enabled": false,
     "releases_url": "https://bgithub.xyz/Martchus/syncthingtray/releases",
     "repo_path": "Martchus/syncthingtray",
-    "installer_markers": [
-      "syncthingtray-",
-      "win64.exe"
-    ],
-    "href_exclude_substrings": [
-      "linux",
-      "osx"
-    ],
     "windows_installer": true,
-    "download_names": [
-      "syncthingtray-{ver}-x86_64-w64-mingw.exe"
-    ],
-    "save_name": "syncthingtray-{ver}-x86_64-w64-mingw.exe",
     "process_name": "syncthingtray.exe",
     "kill_before_install": true,
     "run_installer": true,
-    "version_tag_as_on_github": true
+    "version_tag_as_on_github": true,
+    "installer_filename_regex": "syncthingtray-[\\d.]+-x86_64-w64-mingw32\\.exe\\.zip",
+    "prefer_api_assets": true,
+    "use_download_filename": true,
+    "installer_extensions": [
+      ".zip"
+    ]
   },
   {
     "id": "thorium",
@@ -539,15 +500,11 @@
     "enabled": false,
     "prefer_api_assets": true,
     "version_tag_as_on_github": true,
-    "releases_url": "https://bgithub.xyz/zerotier/ZeroTierOne/releases",
+    "releases_url": "https://www.zerotier.com/download/",
     "repo_path": "zerotier/ZeroTierOne",
     "process_name": "",
     "kill_before_install": false,
     "installer_markers_match_all": true,
-    "installer_markers": [
-      "ZeroTier One",
-      "x64.msi"
-    ],
     "href_exclude_substrings": [
       "arm64",
       "x86",
@@ -558,11 +515,9 @@
     "installer_extensions": [
       ".msi"
     ],
-    "download_names": [
-      "ZeroTier One {ver} x64.msi"
-    ],
-    "save_name": "ZeroTier One {ver} x64.msi",
-    "run_installer": true
+    "run_installer": false,
+    "open_page_only": true,
+    "open_page_url": "https://www.zerotier.com/download/"
   },
   {
     "id": "internettest",
@@ -593,14 +548,15 @@
     "releases_url": "https://bgithub.xyz/Archeb/opentrace/releases",
     "repo_path": "Archeb/opentrace",
     "windows_installer": true,
-    "installer_extensions": [
-      ".exe",
-      ".msi"
-    ],
     "process_name": "",
     "kill_before_install": false,
     "run_installer": false,
-    "url_hint": "opentrace"
+    "url_hint": "opentrace",
+    "installer_filename_regex": "win-x64\\.zip",
+    "use_download_filename": true,
+    "installer_extensions": [
+      ".zip"
+    ]
   },
   {
     "id": "simple_web_server",
@@ -643,22 +599,12 @@
     "kill_before_install": false,
     "run_installer": false,
     "use_download_filename": true,
-    "href_exclude_substrings": [
-      "source",
-      "src.",
-      "-src",
-      "symbols",
-      "debug",
-      "pdb",
-      "sha256",
-      ".sig",
-      ".json",
-      ".txt",
-      ".md",
-      "checksum"
-    ],
     "releases_url": "https://bgithub.xyz/BornToBeRoot/NETworkManager/releases",
-    "repo_path": "BornToBeRoot/NETworkManager"
+    "repo_path": "BornToBeRoot/NETworkManager",
+    "installer_filename_regex": "NETworkManager_[\\d.]+_Setup_win-x64\\.msi",
+    "installer_extensions": [
+      ".msi"
+    ]
   },
   {
     "id": "cyberduck",
@@ -1257,5 +1203,133 @@
       "端口映射",
       "隧道"
     ]
+  },
+  {
+    "id": "dev_sidecar",
+    "简介": "开发者边车：加速 GitHub、git clone、Release 下载等开发网络请求 · 网页访问、Git clone 与 Release 下载",
+    "分类": "网络",
+    "enabled": false,
+    "prefer_api_assets": true,
+    "version_tag_as_on_github": true,
+    "releases_url": "https://bgithub.xyz/docmirror/dev-sidecar/releases",
+    "repo_path": "docmirror/dev-sidecar",
+    "url_hint": "dev-sidecar",
+    "installer_markers_match_all": true,
+    "installer_markers": [
+      "DevSidecar-",
+      "windows-x86_64"
+    ],
+    "href_exclude_substrings": [
+      "arm64",
+      "ia32",
+      "universal",
+      "macos",
+      "linux",
+      ".dmg",
+      ".deb",
+      ".rpm",
+      ".AppImage",
+      ".tar.gz"
+    ],
+    "windows_installer": true,
+    "installer_extensions": [
+      ".exe"
+    ],
+    "download_names": [
+      "DevSidecar-{ver}-windows-x86_64.exe"
+    ],
+    "save_name": "DevSidecar-{ver}-windows-x86_64.exe",
+    "process_name": "",
+    "kill_before_install": false,
+    "run_installer": true,
+    "子分类": "GitHub 加速",
+    "aliases": [
+      "GitHub 加速",
+      "网页访问",
+      "Git clone",
+      "Release 下载"
+    ]
+  },
+  {
+    "id": "github520",
+    "repo_path": "521xueweihan/GitHub520",
+    "enabled": false,
+    "open_page_only": true,
+    "open_page_url": "https://github.com/521xueweihan/GitHub520",
+    "run_installer": false,
+    "简介": "GitHub520（网页访问、图片加载；Hosts 规则）",
+    "分类": "网络",
+    "子分类": "GitHub 加速",
+    "aliases": [
+      "GitHub 加速",
+      "网页访问",
+      "Hosts"
+    ]
+  },
+  {
+    "id": "github-hosts-isevenluo",
+    "repo_path": "isevenluo/github-hosts",
+    "enabled": false,
+    "open_page_only": true,
+    "open_page_url": "https://github.com/isevenluo/github-hosts",
+    "run_installer": false,
+    "简介": "github-hosts（网页访问、图片加载；定时更新 Hosts）",
+    "分类": "网络",
+    "子分类": "GitHub 加速",
+    "aliases": [
+      "GitHub 加速",
+      "网页访问",
+      "Hosts"
+    ]
+  },
+  {
+    "id": "ghproxy-wjqserver",
+    "repo_path": "WJQSERVER-STUDIO/ghproxy",
+    "enabled": false,
+    "open_page_only": true,
+    "open_page_url": "https://github.com/WJQSERVER-STUDIO/ghproxy",
+    "run_installer": false,
+    "简介": "ghproxy（自建代理；Git clone、Raw 与 Release 下载）",
+    "分类": "网络",
+    "子分类": "GitHub 加速",
+    "aliases": [
+      "GitHub 加速",
+      "Git clone",
+      "Release 下载",
+      "Raw"
+    ]
+  },
+  {
+    "id": "gh-proxy-hunshcn",
+    "repo_path": "hunshcn/gh-proxy",
+    "enabled": false,
+    "open_page_only": true,
+    "open_page_url": "https://github.com/hunshcn/gh-proxy",
+    "run_installer": false,
+    "简介": "gh-proxy（自建文件代理；Release、源码压缩包与项目文件下载）",
+    "分类": "网络",
+    "子分类": "GitHub 加速",
+    "aliases": [
+      "GitHub 加速",
+      "Release 下载",
+      "源码下载"
+    ]
+  },
+  {
+    "id": "homedroid_x64",
+    "简介": "HomeDroid（桌面端，x64）",
+    "分类": "网络",
+    "子分类": "家庭服务器",
+    "repo_path": "sudiptacmd/homedroid",
+    "open_page_url": "https://github.com/sudiptacmd/homedroid",
+    "releases_url": "https://github.com/sudiptacmd/homedroid/releases",
+    "prefer_api_assets": true,
+    "use_download_filename": true,
+    "installer_filename_regex": "homedroid-desktop-v[\\d.]+-windows-x86_64\\.zip",
+    "installer_extensions": [
+      ".zip"
+    ],
+    "enabled": false,
+    "run_installer": false
   }
 ]

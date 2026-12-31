@@ -45,28 +45,13 @@
     "kill_before_install": false,
     "windows_installer": false,
     "process_name": "",
+    "use_download_filename": true,
+    "releases_url": "https://bgithub.xyz/BlueWallet/BlueWallet/releases",
+    "repo_path": "BlueWallet/BlueWallet",
+    "installer_filename_regex": "BlueWallet-[\\d.]+-\\d+\\.apk",
     "installer_extensions": [
       ".apk"
-    ],
-    "installer_markers_match_all": true,
-    "installer_markers": [
-      "BlueWallet-",
-      "release.apk"
-    ],
-    "href_exclude_substrings": [
-      "debug",
-      ".aab",
-      "debug",
-      "test",
-      "unsigned",
-      "sources",
-      ".json",
-      ".txt"
-    ],
-    "use_download_filename": true,
-    "save_name": "bluewallet.apk",
-    "releases_url": "https://bgithub.xyz/BlueWallet/BlueWallet/releases",
-    "repo_path": "BlueWallet/BlueWallet"
+    ]
   },
   {
     "id": "monerujo",

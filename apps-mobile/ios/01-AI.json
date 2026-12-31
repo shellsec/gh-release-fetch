@@ -293,5 +293,76 @@
     ],
     "open_page_only": true,
     "open_page_url": "https://apps.apple.com/app/id6788926383"
+  },
+  {
+    "id": "jev_chat_ios",
+    "简介": "Jev 键盘（聊天内容分析与回复建议 · iOS 源码，需用 Xcode 构建）",
+    "分类": "AI",
+    "aliases": [
+      "Jev",
+      "JEV Chat Jarvis",
+      "聊天辅助决策",
+      "AI 回复"
+    ],
+    "enabled": false,
+    "repo_path": "jev-chat/jev-chat-jarvis-ios",
+    "releases_url": "https://github.com/jev-chat/jev-chat-jarvis-ios/releases",
+    "run_installer": false,
+    "open_page_only": true,
+    "open_page_url": "https://github.com/jev-chat/jev-chat-jarvis-ios"
+  },
+  {
+    "id": "vuilabs_luna_translator_ios",
+    "简介": "Luna Translator（实时语音翻译与字幕 · iOS 美国区 App Store）",
+    "分类": "AI",
+    "aliases": [
+      "Luna 同传",
+      "实时语音翻译",
+      "同声传译",
+      "VUI Labs"
+    ],
+    "enabled": false,
+    "open_page_url": "https://apps.apple.com/us/app/luna-translator/id6806330215",
+    "releases_url": "https://apps.apple.com/us/app/luna-translator/id6806330215",
+    "run_installer": false,
+    "open_page_only": true
+  },
+  {
+    "id": "poki",
+    "分类": "AI",
+    "子分类": "智能体",
+    "aliases": [
+      "PokiSetup",
+      "iPhone 自动化",
+      "手机助手",
+      "侧载",
+      "手机 Agent"
+    ],
+    "repo_path": "JosssphZhou/poki",
+    "enabled": false,
+    "run_installer": false,
+    "简介": "Poki（iPhone 屏幕识别与自动操作，需签名侧载）",
+    "open_page_only": true,
+    "open_page_url": "https://github.com/JosssphZhou/poki/releases"
+  },
+  {
+    "id": "alma",
+    "简介": "Alma（Herdr 图形客户端，管理 Claude Code、Codex 等 Agent 会话，iPhone 测试版 TestFlight）",
+    "分类": "AI",
+    "子分类": "Agent 工作区",
+    "aliases": [
+      "yetone/alma",
+      "Herdr GUI",
+      "Agent 工作区",
+      "多 Agent",
+      "Claude Code",
+      "Codex"
+    ],
+    "enabled": false,
+    "run_installer": false,
+    "repo_path": "yetone/alma",
+    "open_page_url": "https://testflight.apple.com/join/rSzrhtBH",
+    "open_page_only": true,
+    "releases_url": "https://testflight.apple.com/join/rSzrhtBH"
   }
 ]

@@ -151,27 +151,21 @@
     "简介": "Everything 极速文件名搜索",
     "分类": "系统",
     "enabled": false,
-    "releases_url": "https://bgithub.xyz/voidtools/Everything/releases",
+    "releases_url": "https://www.voidtools.com/downloads/#cli",
     "repo_path": "voidtools/Everything",
-    "installer_markers": [
-      "Everything-",
-      "x64-Setup.exe"
-    ],
     "href_exclude_substrings": [
       "x86-",
       "arm",
       "sdk"
     ],
     "windows_installer": true,
-    "download_names": [
-      "Everything-{ver}.x64-Setup.exe"
-    ],
-    "save_name": "Everything-{ver}.x64-Setup.exe",
     "process_name": "Everything.exe",
     "kill_before_install": true,
-    "run_installer": true,
+    "run_installer": false,
     "version_tag_as_on_github": true,
-    "url_hint": "Everything"
+    "url_hint": "Everything",
+    "open_page_only": true,
+    "open_page_url": "https://www.voidtools.com/downloads/#cli"
   },
   {
     "id": "duf",
@@ -237,25 +231,19 @@
     "简介": "QEMU 模拟器（Windows 安装包名随发布变化）",
     "分类": "系统",
     "enabled": false,
-    "releases_url": "https://bgithub.xyz/qemu/qemu/releases",
+    "releases_url": "https://www.qemu.org/download/",
     "repo_path": "qemu/qemu",
-    "installer_markers": [
-      "qemu-w64-setup",
-      ".exe"
-    ],
     "href_exclude_substrings": [
       "mac",
       "sig"
     ],
     "windows_installer": true,
-    "download_names": [
-      "qemu-w64-setup-{ver}.exe"
-    ],
-    "save_name": "qemu-w64-setup-{ver}.exe",
     "process_name": "qemu-system-x86_64.exe",
     "kill_before_install": true,
-    "run_installer": true,
-    "version_tag_as_on_github": true
+    "run_installer": false,
+    "version_tag_as_on_github": true,
+    "open_page_only": true,
+    "open_page_url": "https://www.qemu.org/download/"
   },
   {
     "id": "nssm",
@@ -487,13 +475,14 @@
     "repo_path": "a1ive/nwinfo",
     "windows_installer": true,
     "installer_extensions": [
-      ".exe",
-      ".msi"
+      ".zip"
     ],
     "process_name": "",
     "kill_before_install": false,
     "run_installer": false,
-    "url_hint": "nwinfo"
+    "url_hint": "nwinfo",
+    "installer_filename_regex": "NWinfo\\.zip",
+    "use_download_filename": true
   },
   {
     "id": "lightbulb",
@@ -575,14 +564,15 @@
     "releases_url": "https://bgithub.xyz/bostrot/wsl2-distro-manager/releases",
     "repo_path": "bostrot/wsl2-distro-manager",
     "windows_installer": true,
-    "installer_extensions": [
-      ".exe",
-      ".msi"
-    ],
     "process_name": "",
     "kill_before_install": false,
     "run_installer": false,
-    "url_hint": "wsl_manager"
+    "url_hint": "wsl_manager",
+    "installer_filename_regex": "wsl2-distro-manager-v[\\d.]+-setup\\.exe",
+    "use_download_filename": true,
+    "installer_extensions": [
+      ".exe"
+    ]
   },
   {
     "id": "winslop",
@@ -651,14 +641,15 @@
     "releases_url": "https://bgithub.xyz/rocksdanister/lively/releases",
     "repo_path": "rocksdanister/lively",
     "windows_installer": true,
-    "installer_extensions": [
-      ".exe",
-      ".msi"
-    ],
     "process_name": "",
     "kill_before_install": false,
     "run_installer": false,
-    "url_hint": "lively_wallpaper"
+    "url_hint": "lively_wallpaper",
+    "installer_filename_regex": "lively_setup_x86_full_v\\d+\\.exe",
+    "use_download_filename": true,
+    "installer_extensions": [
+      ".exe"
+    ]
   },
   {
     "id": "windynamicdesktop",
@@ -689,14 +680,15 @@
     "releases_url": "https://bgithub.xyz/zodiacon/TotalRegistry/releases",
     "repo_path": "zodiacon/TotalRegistry",
     "windows_installer": true,
-    "installer_extensions": [
-      ".exe",
-      ".msi"
-    ],
     "process_name": "",
     "kill_before_install": false,
     "run_installer": false,
-    "url_hint": "total_registry"
+    "url_hint": "total_registry",
+    "installer_filename_regex": "TotalReg\\.exe",
+    "use_download_filename": true,
+    "installer_extensions": [
+      ".exe"
+    ]
   },
   {
     "id": "optimizer",
@@ -727,14 +719,15 @@
     "releases_url": "https://bgithub.xyz/Sophia-Community/SophiApp/releases",
     "repo_path": "Sophia-Community/SophiApp",
     "windows_installer": true,
-    "installer_extensions": [
-      ".exe",
-      ".msi"
-    ],
     "process_name": "",
     "kill_before_install": false,
     "run_installer": false,
-    "url_hint": "sophiapp"
+    "url_hint": "sophiapp",
+    "installer_filename_regex": "SophiApp\\.zip",
+    "use_download_filename": true,
+    "installer_extensions": [
+      ".zip"
+    ]
   },
   {
     "id": "context_menu_manager",
@@ -1174,23 +1167,13 @@
     "process_name": "",
     "kill_before_install": false,
     "run_installer": true,
-    "installer_markers_match_all": true,
-    "installer_markers": [
-      "balenaEtcher-",
-      ".Setup.exe"
-    ],
-    "href_exclude_substrings": [
-      "darwin",
-      "linux",
-      "arm64.dmg"
-    ],
     "installer_extensions": [
       ".exe"
     ],
     "use_download_filename": true,
-    "save_name": "balenaEtcher-Setup.exe",
     "releases_url": "https://bgithub.xyz/balena-io/etcher/releases",
-    "repo_path": "balena-io/etcher"
+    "repo_path": "balena-io/etcher",
+    "installer_filename_regex": "Etcher-[\\d.]+\\.Setup\\.exe"
   },
   {
     "id": "win_memory_cleaner",
@@ -1405,22 +1388,12 @@
     "kill_before_install": false,
     "run_installer": false,
     "use_download_filename": true,
-    "href_exclude_substrings": [
-      "source",
-      "src.",
-      "-src",
-      "symbols",
-      "debug",
-      "pdb",
-      "sha256",
-      ".sig",
-      ".json",
-      ".txt",
-      ".md",
-      "checksum"
-    ],
     "releases_url": "https://bgithub.xyz/choyy/VirtualDesktopSwitcher/releases",
-    "repo_path": "choyy/VirtualDesktopSwitcher"
+    "repo_path": "choyy/VirtualDesktopSwitcher",
+    "installer_filename_regex": "VirtualDesktopSwitcher\\.exe",
+    "installer_extensions": [
+      ".exe"
+    ]
   },
   {
     "id": "md3_windows",
@@ -1463,22 +1436,12 @@
     "kill_before_install": false,
     "run_installer": false,
     "use_download_filename": true,
-    "href_exclude_substrings": [
-      "source",
-      "src.",
-      "-src",
-      "symbols",
-      "debug",
-      "pdb",
-      "sha256",
-      ".sig",
-      ".json",
-      ".txt",
-      ".md",
-      "checksum"
-    ],
     "releases_url": "https://bgithub.xyz/NixaVulpi/MonitorBrightnessAdjuster/releases",
-    "repo_path": "NixaVulpi/MonitorBrightnessAdjuster"
+    "repo_path": "NixaVulpi/MonitorBrightnessAdjuster",
+    "installer_filename_regex": "MonitorBrightnessAdjuster\\.zip",
+    "installer_extensions": [
+      ".zip"
+    ]
   },
   {
     "id": "zen_browser_legacy",
@@ -1799,12 +1762,14 @@
   {
     "id": "sogou_pinyin",
     "简介": "搜狗输入法（官网分发，lookup 打开下载页）",
-    "分类": "系统",
+    "分类": "输入法",
     "aliases": [
       "sogou",
       "搜狗",
       "搜狗输入法",
-      "sogou pinyin"
+      "sogou pinyin",
+      "输入法",
+      "主流输入法"
     ],
     "enabled": false,
     "open_page_only": true,
@@ -1813,7 +1778,8 @@
     "windows_installer": false,
     "process_name": "",
     "kill_before_install": false,
-    "run_installer": false
+    "run_installer": false,
+    "子分类": "主流输入法"
   },
   {
     "id": "openlogi",
@@ -1930,12 +1896,14 @@
   {
     "id": "baidu_ime",
     "简介": "百度输入法（官网分发，lookup 打开下载页）",
-    "分类": "系统",
+    "分类": "输入法",
     "aliases": [
       "baidu_ime",
       "百度输入法",
       "百度拼音",
-      "百度"
+      "百度",
+      "输入法",
+      "主流输入法"
     ],
     "enabled": false,
     "open_page_only": true,
@@ -1944,7 +1912,8 @@
     "windows_installer": false,
     "process_name": "",
     "kill_before_install": false,
-    "run_installer": false
+    "run_installer": false,
+    "子分类": "主流输入法"
   },
   {
     "id": "huawei_pc_manager",
@@ -2283,5 +2252,223 @@
       "缓存清理",
       "磁盘清理"
     ]
+  },
+  {
+    "id": "geek-uninstaller",
+    "简介": "Geek Uninstaller（便携软件卸载与残留清理，个人免费版）",
+    "分类": "系统",
+    "子分类": "卸载与清理",
+    "aliases": [
+      "GeekUninstaller",
+      "软件卸载",
+      "卸载残留"
+    ],
+    "enabled": false,
+    "open_page_only": true,
+    "open_page_url": "https://geekuninstaller.com/download",
+    "run_installer": false
+  },
+  {
+    "id": "mzcleaner",
+    "简介": "磨针 C 盘清理（缓存清理与磁盘空间分析）",
+    "分类": "系统",
+    "子分类": "系统清理",
+    "aliases": [
+      "磨针",
+      "MZCleaner",
+      "重复文件",
+      "C盘清理",
+      "磁盘清理"
+    ],
+    "repo_path": "mzcleaner/mzcleaner",
+    "open_page_url": "https://github.com/mzcleaner/mzcleaner",
+    "releases_url": "https://github.com/mzcleaner/mzcleaner/releases",
+    "prefer_api_assets": true,
+    "use_download_filename": true,
+    "installer_filename_regex": "C\\.v[\\d.]+\\.exe",
+    "installer_extensions": [
+      ".exe"
+    ],
+    "enabled": false,
+    "run_installer": false
+  },
+  {
+    "id": "windowscleaner",
+    "简介": "Windows Cleaner（C 盘清理，x64 便携版）",
+    "分类": "系统",
+    "子分类": "系统清理",
+    "aliases": [
+      "WindowsCleaner",
+      "软件搬家",
+      "C盘清理",
+      "磁盘清理"
+    ],
+    "repo_path": "darkmatter2048/WindowsCleaner",
+    "open_page_url": "https://github.com/darkmatter2048/WindowsCleaner",
+    "releases_url": "https://github.com/darkmatter2048/WindowsCleaner/releases",
+    "prefer_api_assets": true,
+    "use_download_filename": true,
+    "installer_filename_regex": "WindowsCleaner-v[\\d.]+-x64-portable\\.exe",
+    "installer_extensions": [
+      ".exe"
+    ],
+    "enabled": false,
+    "run_installer": false
+  },
+  {
+    "id": "c_cleaner_plus",
+    "简介": "C Cleaner Plus（垃圾文件与系统残留清理，x64 ZIP）",
+    "分类": "系统",
+    "子分类": "系统清理",
+    "aliases": [
+      "dongjinxiang/c_cleaner_plus",
+      "规则商店",
+      "重复文件",
+      "C盘清理",
+      "磁盘清理"
+    ],
+    "repo_path": "Kiowx/c_cleaner_plus",
+    "open_page_url": "https://github.com/Kiowx/c_cleaner_plus",
+    "releases_url": "https://github.com/Kiowx/c_cleaner_plus/releases",
+    "prefer_api_assets": true,
+    "use_download_filename": true,
+    "installer_filename_regex": "c_cleaner_plus-v[\\d.]+-windows-x64\\.zip",
+    "installer_extensions": [
+      ".zip"
+    ],
+    "enabled": false,
+    "run_installer": false
+  },
+  {
+    "id": "zerohook",
+    "简介": "ZeroHook（Windows 游戏性能优化与系统诊断）",
+    "分类": "系统",
+    "子分类": "系统优化",
+    "aliases": [
+      "Zero Hook",
+      "游戏优化",
+      "帧率优化",
+      "游戏性能优化",
+      "系统诊断"
+    ],
+    "repo_path": "GS-ZeroHook/ZeroHook",
+    "open_page_url": "https://github.com/GS-ZeroHook/ZeroHook",
+    "releases_url": "https://github.com/GS-ZeroHook/ZeroHook/releases",
+    "prefer_api_assets": true,
+    "use_download_filename": true,
+    "installer_filename_regex": "^ZeroHook\\.exe$",
+    "installer_extensions": [
+      ".exe"
+    ],
+    "enabled": false,
+    "run_installer": false
+  },
+  {
+    "id": "doubao_ime",
+    "简介": "豆包输入法（中文拼音与语音输入，官方下载页）",
+    "分类": "输入法",
+    "子分类": "主流输入法",
+    "aliases": [
+      "Doubao IME",
+      "豆包语音输入",
+      "输入法",
+      "拼音输入法",
+      "语音输入",
+      "主流输入法"
+    ],
+    "enabled": false,
+    "run_installer": false,
+    "open_page_only": true,
+    "open_page_url": "https://shurufa.doubao.com/",
+    "releases_url": "https://shurufa.doubao.com/"
+  },
+  {
+    "id": "wetype",
+    "简介": "微信输入法（中文拼音与语音输入，官方下载页）",
+    "分类": "输入法",
+    "子分类": "主流输入法",
+    "aliases": [
+      "WeType",
+      "微信键盘",
+      "WeChat Keyboard",
+      "输入法",
+      "拼音输入法",
+      "语音输入",
+      "主流输入法"
+    ],
+    "enabled": false,
+    "run_installer": false,
+    "open_page_only": true,
+    "open_page_url": "https://z.weixin.qq.com/",
+    "releases_url": "https://z.weixin.qq.com/"
+  },
+  {
+    "id": "typeless",
+    "简介": "Typeless（AI 语音听写与整理，官方下载页）",
+    "enabled": false,
+    "run_installer": false,
+    "aliases": [
+      "输入法",
+      "AI 语音输入",
+      "语音输入"
+    ],
+    "open_page_only": true,
+    "open_page_url": "https://www.typeless.com/downloads",
+    "releases_url": "https://www.typeless.com/downloads",
+    "分类": "输入法",
+    "子分类": "AI 语音输入"
+  },
+  {
+    "id": "shandianshuo",
+    "简介": "闪电说（AI 语音输入，官方下载）",
+    "enabled": false,
+    "run_installer": false,
+    "aliases": [
+      "代体",
+      "shandianshuo",
+      "输入法",
+      "AI 语音输入",
+      "语音输入"
+    ],
+    "open_page_only": true,
+    "open_page_url": "https://shandianshuo.cn/",
+    "releases_url": "https://shandianshuo.cn/",
+    "分类": "输入法",
+    "子分类": "AI 语音输入"
+  },
+  {
+    "id": "openwhispr",
+    "简介": "OpenWhispr（语音听写，Windows）",
+    "enabled": false,
+    "run_installer": false,
+    "aliases": [
+      "输入法",
+      "AI 语音输入",
+      "语音输入"
+    ],
+    "repo_path": "OpenWhispr/openwhispr",
+    "releases_url": "https://github.com/OpenWhispr/openwhispr/releases",
+    "prefer_api_assets": true,
+    "use_download_filename": true,
+    "installer_filename_regex": "^OpenWhispr-Setup-[\\d.]+\\.exe$",
+    "分类": "输入法",
+    "子分类": "AI 语音输入"
+  },
+  {
+    "id": "rime_wanxiang",
+    "简介": "万象拼音（Rime 基础版，语言模型按项目说明另配）",
+    "enabled": false,
+    "run_installer": false,
+    "aliases": [
+      "输入法",
+      "Rime 方案与词库"
+    ],
+    "repo_path": "amzxyz/rime-wanxiang",
+    "releases_url": "https://github.com/amzxyz/rime-wanxiang/releases",
+    "prefer_api_assets": true,
+    "use_download_filename": true,
+    "installer_filename_regex": "^rime-wanxiang-base\\.zip$",
+    "分类": "输入法",
+    "子分类": "Rime 方案与词库"
   }
 ]

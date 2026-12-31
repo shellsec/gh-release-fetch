@@ -33,7 +33,14 @@
     "id": "nodejs",
     "enabled": false,
     "releases_url": "https://bgithub.xyz/nodejs/node/releases",
-    "repo_path": "nodejs/node"
+    "repo_path": "nodejs/node",
+    "open_page_url": "https://nodejs.org/api/single-executable-applications.html",
+    "aliases": [
+      "Node SEA",
+      "single executable applications",
+      "单文件打包",
+      "npm 包打成单 EXE"
+    ]
   },
   {
     "id": "go",
@@ -71,13 +78,26 @@
     "id": "deno",
     "enabled": false,
     "releases_url": "https://bgithub.xyz/denoland/deno/releases",
-    "repo_path": "denoland/deno"
+    "repo_path": "denoland/deno",
+    "open_page_url": "https://docs.deno.com/runtime/reference/cli/compile/",
+    "aliases": [
+      "deno compile",
+      "单文件打包",
+      "npm 包打成单 EXE"
+    ]
   },
   {
     "id": "bun",
     "enabled": false,
     "releases_url": "https://bgithub.xyz/oven-sh/bun/releases",
-    "repo_path": "oven-sh/bun"
+    "repo_path": "oven-sh/bun",
+    "open_page_url": "https://bun.com/docs/compiler",
+    "aliases": [
+      "bun --compile",
+      "bun build --compile",
+      "单文件打包",
+      "npm 包打成单 EXE"
+    ]
   },
   {
     "id": "chezmoi",
@@ -178,17 +198,13 @@
   {
     "id": "forgejo",
     "enabled": false,
-    "releases_url": "https://bgithub.xyz/forgejo/forgejo/releases",
+    "releases_url": "https://forgejo.org/download/",
     "repo_path": "forgejo/forgejo",
     "prefer_api_assets": true,
     "version_tag_as_on_github": true,
     "简介": "Forgejo（Linux amd64）",
     "分类": "开发",
     "installer_markers_match_all": true,
-    "installer_markers": [
-      "forgejo-",
-      "linux-4.0-amd64.zip"
-    ],
     "href_exclude_substrings": [
       "windows",
       "darwin",
@@ -198,13 +214,11 @@
     "installer_extensions": [
       ".zip"
     ],
-    "download_names": [
-      "forgejo-{ver}-linux-4.0-amd64.zip"
-    ],
-    "save_name": "forgejo-{ver}-linux-4.0-amd64.zip",
     "process_name": "",
     "kill_before_install": false,
-    "run_installer": false
+    "run_installer": false,
+    "open_page_only": true,
+    "open_page_url": "https://forgejo.org/download/"
   },
   {
     "id": "act",
@@ -241,7 +255,7 @@
     "id": "playwright_cli",
     "简介": "Playwright CLI（linux zip）",
     "分类": "开发",
-    "releases_url": "https://bgithub.xyz/microsoft/playwright/releases",
+    "releases_url": "https://playwright.dev/docs/intro",
     "repo_path": "microsoft/playwright",
     "enabled": false,
     "prefer_api_assets": true,
@@ -250,10 +264,6 @@
     "process_name": "",
     "kill_before_install": false,
     "run_installer": false,
-    "installer_markers": [
-      "playwright-",
-      "linux-x64.zip"
-    ],
     "href_exclude_substrings": [
       "win64",
       "mac"
@@ -261,10 +271,8 @@
     "installer_extensions": [
       ".zip"
     ],
-    "download_names": [
-      "playwright-{ver}-linux-x64.zip"
-    ],
-    "save_name": "playwright-{ver}-linux-x64.zip"
+    "open_page_only": true,
+    "open_page_url": "https://playwright.dev/docs/intro"
   },
   {
     "id": "cmake",
@@ -406,23 +414,10 @@
     "kill_before_install": false,
     "run_installer": false,
     "url_hint": "pe_bear",
+    "installer_filename_regex": "PE-bear_[\\d.]+_qt6_x86_64_linux\\.AppImage",
+    "use_download_filename": true,
     "installer_extensions": [
-      ".AppImage",
-      ".tar.gz",
-      ".deb",
-      ".rpm",
-      ".zip"
-    ],
-    "href_exclude_substrings": [
-      "windows",
-      "win64",
-      "win32",
-      "darwin",
-      "macos",
-      ".dmg",
-      ".pkg",
-      ".exe",
-      ".msi"
+      ".appimage"
     ]
   },
   {
@@ -604,10 +599,6 @@
     "kill_before_install": false,
     "run_installer": false,
     "installer_markers_match_all": true,
-    "installer_markers": [
-      "glab_",
-      "linux_amd64"
-    ],
     "href_exclude_substrings": [
       "windows",
       "darwin",
@@ -617,12 +608,10 @@
     "installer_extensions": [
       ".zip"
     ],
-    "download_names": [
-      "glab_{ver}_linux_amd64.zip"
-    ],
-    "save_name": "glab_{ver}_linux_amd64.zip",
-    "releases_url": "https://bgithub.xyz/gitlab-org/cli/releases",
-    "repo_path": "gitlab-org/cli"
+    "releases_url": "https://docs.gitlab.com/cli/",
+    "repo_path": "gitlab-org/cli",
+    "open_page_only": true,
+    "open_page_url": "https://docs.gitlab.com/cli/"
   },
   {
     "id": "gitea",
@@ -1891,5 +1880,161 @@
       "代码审阅",
       "Open Code Review"
     ]
+  },
+  {
+    "id": "yao_pkg",
+    "简介": "@yao-pkg/pkg（将 Node.js 应用打包成单文件，支持 SEA）",
+    "repo_path": "yao-pkg/pkg",
+    "aliases": [
+      "pkg",
+      "pkg --sea",
+      "npm 单文件打包"
+    ],
+    "open_page_url": "https://yao-pkg.github.io/pkg/guide/getting-started",
+    "open_page_only": true,
+    "releases_url": "https://yao-pkg.github.io/pkg/guide/getting-started",
+    "分类": "开发",
+    "子分类": "打包与分发",
+    "enabled": false,
+    "run_installer": false
+  },
+  {
+    "id": "thinpack_x86_64_unknown_linux_musl",
+    "简介": "Thinpack.js（单文件打包，x86_64-unknown-linux-musl）",
+    "repo_path": "thinpack-js/thinpack.js",
+    "aliases": [
+      "Thinpack",
+      "QuickJS",
+      "npm 单文件打包"
+    ],
+    "open_page_url": "https://github.com/thinpack-js/thinpack.js",
+    "releases_url": "https://github.com/thinpack-js/thinpack.js/releases",
+    "prefer_api_assets": true,
+    "installer_filename_regex": "thinpack-[\\d.]+-x86_64-unknown-linux-musl\\.tar\\.gz",
+    "installer_extensions": [
+      ".tar.gz"
+    ],
+    "use_download_filename": true,
+    "version_tag_as_on_github": true,
+    "分类": "开发",
+    "子分类": "打包与分发",
+    "enabled": false,
+    "run_installer": false
+  },
+  {
+    "id": "thinpack_aarch64_unknown_linux_musl",
+    "简介": "Thinpack.js（单文件打包，aarch64-unknown-linux-musl）",
+    "repo_path": "thinpack-js/thinpack.js",
+    "aliases": [
+      "Thinpack",
+      "QuickJS",
+      "npm 单文件打包"
+    ],
+    "open_page_url": "https://github.com/thinpack-js/thinpack.js",
+    "releases_url": "https://github.com/thinpack-js/thinpack.js/releases",
+    "prefer_api_assets": true,
+    "installer_filename_regex": "thinpack-[\\d.]+-aarch64-unknown-linux-musl\\.tar\\.gz",
+    "installer_extensions": [
+      ".tar.gz"
+    ],
+    "use_download_filename": true,
+    "version_tag_as_on_github": true,
+    "分类": "开发",
+    "子分类": "打包与分发",
+    "enabled": false,
+    "run_installer": false
+  },
+  {
+    "id": "thinpack_x86_64_unknown_linux_gnu",
+    "简介": "Thinpack.js（单文件打包，x86_64-unknown-linux-gnu）",
+    "repo_path": "thinpack-js/thinpack.js",
+    "aliases": [
+      "Thinpack",
+      "QuickJS",
+      "npm 单文件打包"
+    ],
+    "open_page_url": "https://github.com/thinpack-js/thinpack.js",
+    "releases_url": "https://github.com/thinpack-js/thinpack.js/releases",
+    "prefer_api_assets": true,
+    "installer_filename_regex": "thinpack-[\\d.]+-x86_64-unknown-linux-gnu\\.tar\\.gz",
+    "installer_extensions": [
+      ".tar.gz"
+    ],
+    "use_download_filename": true,
+    "version_tag_as_on_github": true,
+    "分类": "开发",
+    "子分类": "打包与分发",
+    "enabled": false,
+    "run_installer": false
+  },
+  {
+    "id": "thinpack_aarch64_unknown_linux_gnu",
+    "简介": "Thinpack.js（单文件打包，aarch64-unknown-linux-gnu）",
+    "repo_path": "thinpack-js/thinpack.js",
+    "aliases": [
+      "Thinpack",
+      "QuickJS",
+      "npm 单文件打包"
+    ],
+    "open_page_url": "https://github.com/thinpack-js/thinpack.js",
+    "releases_url": "https://github.com/thinpack-js/thinpack.js/releases",
+    "prefer_api_assets": true,
+    "installer_filename_regex": "thinpack-[\\d.]+-aarch64-unknown-linux-gnu\\.tar\\.gz",
+    "installer_extensions": [
+      ".tar.gz"
+    ],
+    "use_download_filename": true,
+    "version_tag_as_on_github": true,
+    "分类": "开发",
+    "子分类": "打包与分发",
+    "enabled": false,
+    "run_installer": false
+  },
+  {
+    "id": "trending-thesysdev-openui",
+    "简介": "openui（生成式用户界面的开放标准）",
+    "分类": "开发",
+    "repo_path": "thesysdev/openui",
+    "aliases": [
+      "openui"
+    ],
+    "enabled": false,
+    "run_installer": false,
+    "open_page_only": true,
+    "open_page_url": "https://github.com/thesysdev/openui"
+  },
+  {
+    "id": "md_markdown_text_editor",
+    "分类": "开发",
+    "子分类": "编辑器组件",
+    "aliases": [
+      "Markdown",
+      "编辑器组件",
+      "Markdown Text Editor"
+    ],
+    "repo_path": "nezanuha/markdown-text-editor",
+    "enabled": false,
+    "run_installer": false,
+    "open_page_only": true,
+    "open_page_url": "https://github.com/nezanuha/markdown-text-editor",
+    "releases_url": "https://github.com/nezanuha/markdown-text-editor",
+    "简介": "Markdown Text Editor（Markdown Web编辑器组件，项目页）"
+  },
+  {
+    "id": "md_umo_editor",
+    "分类": "开发",
+    "子分类": "编辑器组件",
+    "aliases": [
+      "Markdown",
+      "编辑器组件",
+      "Umo Editor"
+    ],
+    "repo_path": "umodoc/editor",
+    "enabled": false,
+    "run_installer": false,
+    "open_page_only": true,
+    "open_page_url": "https://github.com/umodoc/editor",
+    "releases_url": "https://github.com/umodoc/editor",
+    "简介": "Umo Editor（Markdown 富文本与Markdown编辑器组件，项目页）"
   }
 ]

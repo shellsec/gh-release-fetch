@@ -16,6 +16,7 @@ import requests
 # Candidate services, not a promise of availability. Direct is always included.
 ROUTES = (
     ("direct", ""), ("gh-proxy.com", "https://gh-proxy.com/"),
+    ("cdn.gh-proxy.com", "https://cdn.gh-proxy.com/"),
     ("ghfast.top", "https://ghfast.top/"),
     ("cors.isteed.cc", "https://cors.isteed.cc/"),
     ("gh.monlor.com", "https://gh.monlor.com/"),

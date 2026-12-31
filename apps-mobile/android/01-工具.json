@@ -50,28 +50,10 @@
     "installer_extensions": [
       ".apk"
     ],
-    "installer_markers_match_all": true,
-    "installer_markers": [
-      "Obtainium",
-      "universal",
-      ".apk"
-    ],
-    "href_exclude_substrings": [
-      "arm64-v8a",
-      "armeabi",
-      "x86_64",
-      ".aab",
-      "debug",
-      "test",
-      "unsigned",
-      "sources",
-      ".json",
-      ".txt"
-    ],
     "use_download_filename": true,
-    "save_name": "obtainium.apk",
     "releases_url": "https://bgithub.xyz/ImranR98/Obtainium/releases",
-    "repo_path": "ImranR98/Obtainium"
+    "repo_path": "ImranR98/Obtainium",
+    "installer_filename_regex": "app-release\\.apk"
   },
   {
     "id": "material_files",

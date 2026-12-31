@@ -52,23 +52,10 @@
     "kill_before_install": false,
     "run_installer": false,
     "url_hint": "koodo_reader",
+    "installer_filename_regex": "Koodo-Reader-[\\d.]+-arm64\\.dmg",
+    "use_download_filename": true,
     "installer_extensions": [
-      ".dmg",
-      ".pkg",
-      ".zip"
-    ],
-    "href_exclude_substrings": [
-      "windows",
-      "win64",
-      "win32",
-      "win-",
-      "linux",
-      ".AppImage",
-      ".deb",
-      ".rpm",
-      ".exe",
-      ".msi",
-      "arm64"
+      ".dmg"
     ]
   },
   {
@@ -252,7 +239,6 @@
     "process_name": "",
     "kill_before_install": false,
     "run_installer": false,
-    "use_download_filename": true,
     "href_exclude_substrings": [
       "source",
       "src.",
@@ -267,8 +253,10 @@
       ".md",
       "checksum"
     ],
-    "releases_url": "https://bgithub.xyz/doocs/md/releases",
-    "repo_path": "doocs/md"
+    "releases_url": "https://github.com/doocs/md",
+    "repo_path": "doocs/md",
+    "open_page_only": true,
+    "open_page_url": "https://github.com/doocs/md"
   },
   {
     "id": "ghostwriter",
@@ -644,5 +632,395 @@
       "打字练习"
     ],
     "repo_path": "zyronon/TypeWords"
+  },
+  {
+    "id": "md_markvim",
+    "分类": "写作",
+    "子分类": "在线编辑器",
+    "aliases": [
+      "Markdown",
+      "在线编辑器",
+      "MarkVim"
+    ],
+    "repo_path": "SantiagoBobrik/markvim",
+    "enabled": false,
+    "run_installer": false,
+    "open_page_only": true,
+    "open_page_url": "https://markvim.xyz",
+    "releases_url": "https://markvim.xyz",
+    "简介": "MarkVim（Markdown Vim键位与实时预览，网页版）"
+  },
+  {
+    "id": "md_markon",
+    "分类": "写作",
+    "子分类": "在线编辑器",
+    "aliases": [
+      "Markdown",
+      "在线编辑器",
+      "Markon"
+    ],
+    "repo_path": "metaory/markon",
+    "enabled": false,
+    "run_installer": false,
+    "open_page_only": true,
+    "open_page_url": "https://metaory.github.io/markon/",
+    "releases_url": "https://metaory.github.io/markon/",
+    "简介": "Markon（Markdown 极简实时编辑，网页版）"
+  },
+  {
+    "id": "md_mark",
+    "分类": "写作",
+    "子分类": "在线编辑器",
+    "aliases": [
+      "Markdown",
+      "在线编辑器",
+      "Mark"
+    ],
+    "repo_path": "barelyhuman/mark",
+    "enabled": false,
+    "run_installer": false,
+    "open_page_only": true,
+    "open_page_url": "https://mark.barelyhuman.dev",
+    "releases_url": "https://mark.barelyhuman.dev",
+    "简介": "Mark（Markdown 轻量网页写作，网页版）"
+  },
+  {
+    "id": "md_stackedit",
+    "分类": "写作",
+    "子分类": "在线编辑器",
+    "aliases": [
+      "Markdown",
+      "在线编辑器",
+      "StackEdit"
+    ],
+    "repo_path": "benweet/stackedit",
+    "enabled": false,
+    "run_installer": false,
+    "open_page_only": true,
+    "open_page_url": "https://stackedit.io/",
+    "releases_url": "https://stackedit.io/",
+    "简介": "StackEdit（Markdown 在线编辑与同步，网页版）"
+  },
+  {
+    "id": "md_markups",
+    "分类": "写作",
+    "子分类": "在线编辑器",
+    "aliases": [
+      "Markdown",
+      "在线编辑器",
+      "Markups"
+    ],
+    "repo_path": "Nir-Bhay/markups",
+    "enabled": false,
+    "run_installer": false,
+    "open_page_only": true,
+    "open_page_url": "https://markups.dev",
+    "releases_url": "https://markups.dev",
+    "简介": "Markups（Markdown 实时预览与主题，网页版）"
+  },
+  {
+    "id": "md_dillinger",
+    "分类": "写作",
+    "子分类": "在线编辑器",
+    "aliases": [
+      "Markdown",
+      "在线编辑器",
+      "Dillinger"
+    ],
+    "repo_path": "joemccann/dillinger",
+    "enabled": false,
+    "run_installer": false,
+    "open_page_only": true,
+    "open_page_url": "https://dillinger.io",
+    "releases_url": "https://dillinger.io",
+    "简介": "Dillinger（Markdown 在线编辑与导出，网页版）"
+  },
+  {
+    "id": "md_letsmarkdown",
+    "分类": "写作",
+    "子分类": "在线编辑器",
+    "aliases": [
+      "Markdown",
+      "在线编辑器",
+      "LetsMarkdown"
+    ],
+    "repo_path": "Cveinnt/LetsMarkdown.com",
+    "enabled": false,
+    "run_installer": false,
+    "open_page_only": true,
+    "open_page_url": "https://letsmarkdown.com",
+    "releases_url": "https://letsmarkdown.com",
+    "简介": "LetsMarkdown（Markdown 在线协作，网页版）"
+  },
+  {
+    "id": "md_type",
+    "分类": "写作",
+    "子分类": "在线编辑器",
+    "aliases": [
+      "Markdown",
+      "在线编辑器",
+      "Type"
+    ],
+    "repo_path": "qurle/type",
+    "enabled": false,
+    "run_installer": false,
+    "open_page_only": true,
+    "open_page_url": "https://type.qurle.net",
+    "releases_url": "https://type.qurle.net",
+    "简介": "Type（Markdown 在线写作，网页版）"
+  },
+  {
+    "id": "md_awesome_markdown_editors",
+    "分类": "写作",
+    "子分类": "Markdown",
+    "aliases": [
+      "Markdown",
+      "Markdown",
+      "Awesome Markdown Editors"
+    ],
+    "repo_path": "mundimark/awesome-markdown-editors",
+    "enabled": false,
+    "run_installer": false,
+    "open_page_only": true,
+    "open_page_url": "https://github.com/mundimark/awesome-markdown-editors",
+    "releases_url": "https://github.com/mundimark/awesome-markdown-editors",
+    "简介": "Awesome Markdown Editors（Markdown 编辑器与预览器导航，项目页）"
+  },
+  {
+    "id": "md_markdownobserver",
+    "分类": "写作",
+    "子分类": "Markdown",
+    "aliases": [
+      "Markdown",
+      "Markdown",
+      "MarkdownObserver"
+    ],
+    "repo_path": "larspohlmann/markdownobserver",
+    "enabled": false,
+    "run_installer": false,
+    "open_page_only": true,
+    "open_page_url": "https://github.com/larspohlmann/markdownobserver",
+    "releases_url": "https://github.com/larspohlmann/markdownobserver",
+    "简介": "MarkdownObserver（Markdown 文档预览，项目页）"
+  },
+  {
+    "id": "md_ante_meridiem",
+    "分类": "写作",
+    "子分类": "Markdown",
+    "aliases": [
+      "Markdown",
+      "Markdown",
+      "Ante Meridiem"
+    ],
+    "repo_path": "mark-when/antemeridiem",
+    "enabled": false,
+    "run_installer": false,
+    "open_page_url": "https://github.com/mark-when/antemeridiem",
+    "releases_url": "https://github.com/mark-when/antemeridiem/releases",
+    "prefer_api_assets": true,
+    "use_download_filename": true,
+    "installer_filename_regex": "^Ante\\.Meridiem\\-darwin\\-arm64\\-\\d+(?:\\.\\d+){1,3}\\.zip$",
+    "installer_extensions": [
+      ".zip"
+    ],
+    "简介": "Ante Meridiem（Markdown Markwhen文本时间线，Apple Silicon zip）"
+  },
+  {
+    "id": "md_ferrite",
+    "分类": "写作",
+    "子分类": "Markdown",
+    "aliases": [
+      "Markdown",
+      "Markdown",
+      "Ferrite"
+    ],
+    "repo_path": "OlaProeis/Ferrite",
+    "enabled": false,
+    "run_installer": false,
+    "open_page_url": "https://github.com/OlaProeis/Ferrite",
+    "releases_url": "https://github.com/OlaProeis/Ferrite/releases",
+    "prefer_api_assets": true,
+    "use_download_filename": true,
+    "installer_filename_regex": "^ferrite\\-macos\\-arm64\\.dmg$",
+    "installer_extensions": [
+      ".dmg"
+    ],
+    "简介": "Ferrite（Markdown Rust轻量编辑器，Apple Silicon dmg）"
+  },
+  {
+    "id": "md_geekdown",
+    "分类": "写作",
+    "子分类": "Markdown",
+    "aliases": [
+      "Markdown",
+      "Markdown",
+      "GeekDown"
+    ],
+    "repo_path": "fearlessgeekmedia/GeekDown",
+    "enabled": false,
+    "run_installer": false,
+    "open_page_url": "https://github.com/fearlessgeekmedia/GeekDown",
+    "releases_url": "https://github.com/fearlessgeekmedia/GeekDown/releases",
+    "prefer_api_assets": true,
+    "use_download_filename": true,
+    "installer_filename_regex": "^GeekDown_\\d+(?:\\.\\d+){1,3}\\-r2_macos\\-x64\\.dmg$",
+    "installer_extensions": [
+      ".dmg"
+    ],
+    "简介": "GeekDown（Markdown 文档编辑，Intel dmg）"
+  },
+  {
+    "id": "md_inkwell",
+    "分类": "写作",
+    "子分类": "Markdown",
+    "aliases": [
+      "Markdown",
+      "Markdown",
+      "Inkwell"
+    ],
+    "repo_path": "4worlds4w-svg/inkwell",
+    "enabled": false,
+    "run_installer": false,
+    "open_page_url": "https://github.com/4worlds4w-svg/inkwell",
+    "releases_url": "https://github.com/4worlds4w-svg/inkwell/releases",
+    "prefer_api_assets": true,
+    "use_download_filename": true,
+    "installer_filename_regex": "^Inkwell_\\d+(?:\\.\\d+){1,3}_aarch64\\.dmg$",
+    "installer_extensions": [
+      ".dmg"
+    ],
+    "简介": "Inkwell（Markdown 离线编辑器，Apple Silicon dmg）"
+  },
+  {
+    "id": "md_kindling",
+    "分类": "写作",
+    "子分类": "Markdown",
+    "aliases": [
+      "Markdown",
+      "Markdown",
+      "Kindling"
+    ],
+    "repo_path": "smith-and-web/kindling",
+    "enabled": false,
+    "run_installer": false,
+    "open_page_url": "https://github.com/smith-and-web/kindling",
+    "releases_url": "https://github.com/smith-and-web/kindling/releases",
+    "prefer_api_assets": true,
+    "use_download_filename": true,
+    "installer_filename_regex": "^Kindling_\\d+(?:\\.\\d+){1,3}_universal\\.dmg$",
+    "installer_extensions": [
+      ".dmg"
+    ],
+    "简介": "Kindling（Markdown 小说大纲与写作，通用 dmg）"
+  },
+  {
+    "id": "md_iwe",
+    "分类": "写作",
+    "子分类": "Markdown",
+    "aliases": [
+      "Markdown",
+      "Markdown",
+      "IWE"
+    ],
+    "repo_path": "iwe-org/iwe",
+    "enabled": false,
+    "run_installer": false,
+    "open_page_url": "https://github.com/iwe-org/iwe",
+    "releases_url": "https://github.com/iwe-org/iwe/releases",
+    "prefer_api_assets": true,
+    "use_download_filename": true,
+    "installer_filename_regex": "^iwe\\-v\\d+(?:\\.\\d+){1,3}\\-universal\\-apple\\-darwin\\.tar\\.gz$",
+    "installer_extensions": [
+      ".tar.gz"
+    ],
+    "简介": "IWE（Markdown 知识库与命令行工具，通用 tar.gz）"
+  },
+  {
+    "id": "md_stik",
+    "分类": "写作",
+    "子分类": "Markdown",
+    "aliases": [
+      "Markdown",
+      "Markdown",
+      "Stik"
+    ],
+    "repo_path": "0xMassi/stik_app",
+    "enabled": false,
+    "run_installer": false,
+    "open_page_url": "https://github.com/0xMassi/stik_app",
+    "releases_url": "https://github.com/0xMassi/stik_app/releases",
+    "prefer_api_assets": true,
+    "use_download_filename": true,
+    "installer_filename_regex": "^Stik_\\d+(?:\\.\\d+){1,3}_aarch64\\.dmg$",
+    "installer_extensions": [
+      ".dmg"
+    ],
+    "简介": "Stik（Markdown 快捷便签，Apple Silicon dmg）"
+  },
+  {
+    "id": "md_scratch",
+    "分类": "写作",
+    "子分类": "Markdown",
+    "aliases": [
+      "Markdown",
+      "Markdown",
+      "Scratch"
+    ],
+    "repo_path": "erictli/scratch",
+    "enabled": false,
+    "run_installer": false,
+    "open_page_url": "https://github.com/erictli/scratch",
+    "releases_url": "https://github.com/erictli/scratch/releases",
+    "prefer_api_assets": true,
+    "use_download_filename": true,
+    "installer_filename_regex": "^Scratch_\\d+(?:\\.\\d+){1,3}_universal\\.dmg$",
+    "installer_extensions": [
+      ".dmg"
+    ],
+    "简介": "Scratch（Markdown 本地笔记与AI辅助，通用 dmg）"
+  },
+  {
+    "id": "md_macmdviewer",
+    "分类": "写作",
+    "子分类": "Markdown",
+    "aliases": [
+      "Markdown",
+      "Markdown",
+      "MacMDViewer"
+    ],
+    "repo_path": "macmdviewer/MacMDViewer",
+    "enabled": false,
+    "run_installer": false,
+    "open_page_url": "https://github.com/macmdviewer/MacMDViewer",
+    "releases_url": "https://github.com/macmdviewer/MacMDViewer/releases",
+    "prefer_api_assets": true,
+    "use_download_filename": true,
+    "installer_filename_regex": "^MacMDViewer\\.dmg$",
+    "installer_extensions": [
+      ".dmg"
+    ],
+    "简介": "MacMDViewer（Markdown 文档阅读，dmg）"
+  },
+  {
+    "id": "md_sidemark",
+    "分类": "写作",
+    "子分类": "Markdown",
+    "aliases": [
+      "Markdown",
+      "Markdown",
+      "SideMark"
+    ],
+    "repo_path": "avanrossum/sidemark",
+    "enabled": false,
+    "run_installer": false,
+    "open_page_url": "https://github.com/avanrossum/sidemark",
+    "releases_url": "https://github.com/avanrossum/sidemark/releases",
+    "prefer_api_assets": true,
+    "use_download_filename": true,
+    "installer_filename_regex": "^sidemark\\-\\d+(?:\\.\\d+){1,3}\\-arm64\\.dmg$",
+    "installer_extensions": [
+      ".dmg"
+    ],
+    "简介": "SideMark（Markdown 侧栏预览，Apple Silicon dmg）"
   }
 ]

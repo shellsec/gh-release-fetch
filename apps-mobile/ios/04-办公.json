@@ -125,5 +125,19 @@
       "YXCal",
       "桌面日历"
     ]
+  },
+  {
+    "open_page_only": true,
+    "open_page_url": "https://apps.apple.com/app/anx-reader/id6743196413",
+    "id": "trending-ios-anxcye-anx-reader",
+    "简介": "anx-reader（多格式电子书阅读器）",
+    "分类": "办公",
+    "repo_path": "Anxcye/anx-reader",
+    "aliases": [
+      "Anxcye/anx-reader",
+      "ios"
+    ],
+    "enabled": false,
+    "run_installer": false
   }
 ]

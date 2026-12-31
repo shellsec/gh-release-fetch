@@ -84,25 +84,19 @@
     "简介": "Sumatra PDF 轻量阅读器",
     "分类": "办公",
     "enabled": false,
-    "releases_url": "https://bgithub.xyz/sumatrapdfreader/sumatrapdf/releases",
+    "releases_url": "https://www.sumatrapdfreader.org/download-free-pdf-viewer",
     "repo_path": "sumatrapdfreader/sumatrapdf",
-    "installer_markers": [
-      "SumatraPDF-",
-      "64-install.exe"
-    ],
     "href_exclude_substrings": [
       "32-install",
       "arm"
     ],
     "windows_installer": true,
-    "download_names": [
-      "SumatraPDF-{ver}-64-install.exe"
-    ],
-    "save_name": "SumatraPDF-{ver}-64-install.exe",
     "process_name": "SumatraPDF.exe",
     "kill_before_install": true,
-    "run_installer": true,
-    "version_tag_as_on_github": true
+    "run_installer": false,
+    "version_tag_as_on_github": true,
+    "open_page_only": true,
+    "open_page_url": "https://www.sumatrapdfreader.org/download-free-pdf-viewer"
   },
   {
     "id": "calibre",
@@ -165,26 +159,20 @@
     "简介": "NAPS2 扫描与 PDF 工具",
     "分类": "办公",
     "enabled": false,
-    "releases_url": "https://bgithub.xyz/naps2/naps2/releases",
+    "releases_url": "https://www.naps2.com/download",
     "repo_path": "naps2/naps2",
-    "installer_markers": [
-      "naps2-",
-      "setup.x64.exe"
-    ],
     "href_exclude_substrings": [
       "arm64",
       "osx",
       "linux"
     ],
     "windows_installer": true,
-    "download_names": [
-      "naps2-{ver}-setup.x64.exe"
-    ],
-    "save_name": "naps2-{ver}-setup.x64.exe",
     "process_name": "NAPS2.exe",
     "kill_before_install": true,
-    "run_installer": true,
-    "version_tag_as_on_github": true
+    "run_installer": false,
+    "version_tag_as_on_github": true,
+    "open_page_only": true,
+    "open_page_url": "https://www.naps2.com/download"
   },
   {
     "id": "pdfarranger",
@@ -328,12 +316,13 @@
     ],
     "enabled": false,
     "open_page_only": true,
-    "open_page_url": "https://www.microsoft.com/zh-cn/microsoft-365/download",
+    "open_page_url": "https://www.microsoft.com/zh-cn/microsoft-365",
     "url_hint": "office microsoft 365 office 365 微软办公 Word Excel PPT",
     "windows_installer": false,
     "process_name": "",
     "kill_before_install": false,
-    "run_installer": false
+    "run_installer": false,
+    "releases_url": "https://www.microsoft.com/zh-cn/microsoft-365"
   },
   {
     "id": "xmind",
@@ -625,5 +614,130 @@
     "installer_extensions": [
       ".exe"
     ]
+  },
+  {
+    "id": "pdfcraft",
+    "简介": "PdfCraft（开源 PDF 阅读与编辑器，Windows x64 MSI）",
+    "分类": "办公",
+    "子分类": "PDF",
+    "aliases": [
+      "PDF 阅读器",
+      "PDF 编辑器",
+      "PDF 合并",
+      "PDF 拆分",
+      "Rust",
+      "pdfcraft-cli"
+    ],
+    "repo_path": "storytold/pdfcraft",
+    "open_page_url": "https://github.com/storytold/pdfcraft",
+    "releases_url": "https://github.com/storytold/pdfcraft/releases",
+    "prefer_api_assets": true,
+    "use_download_filename": true,
+    "installer_filename_regex": "pdfcraft-\\d+(?:\\.\\d+)+-windows-x64\\.msi",
+    "installer_extensions": [
+      ".msi"
+    ],
+    "enabled": false,
+    "run_installer": false
+  },
+  {
+    "id": "darkline_x64_setup",
+    "简介": "Darkline（开源 PDF 阅读与编辑器，Windows x64 安装版）",
+    "分类": "办公",
+    "子分类": "PDF",
+    "aliases": [
+      "PDF 阅读器",
+      "PDF 编辑器",
+      "OCR",
+      "PDF 标注",
+      "Rust",
+      "PDF 表单"
+    ],
+    "repo_path": "anomalyco/darkline",
+    "open_page_url": "https://github.com/anomalyco/darkline",
+    "releases_url": "https://github.com/anomalyco/darkline/releases",
+    "prefer_api_assets": true,
+    "use_download_filename": true,
+    "installer_filename_regex": "darkline-setup-\\d+(?:\\.\\d+)+-windows-x64\\.exe",
+    "installer_extensions": [
+      ".exe"
+    ],
+    "enabled": false,
+    "run_installer": false
+  },
+  {
+    "id": "darkline_x64_portable",
+    "简介": "Darkline（开源 PDF 阅读与编辑器，Windows x64 便携版）",
+    "分类": "办公",
+    "子分类": "PDF",
+    "aliases": [
+      "PDF 阅读器",
+      "PDF 编辑器",
+      "OCR",
+      "PDF 标注",
+      "Rust",
+      "PDF 表单"
+    ],
+    "repo_path": "anomalyco/darkline",
+    "open_page_url": "https://github.com/anomalyco/darkline",
+    "releases_url": "https://github.com/anomalyco/darkline/releases",
+    "prefer_api_assets": true,
+    "use_download_filename": true,
+    "installer_filename_regex": "darkline-\\d+(?:\\.\\d+)+-windows-x64-portable\\.exe",
+    "installer_extensions": [
+      ".exe"
+    ],
+    "enabled": false,
+    "run_installer": false
+  },
+  {
+    "id": "darkline_arm64_setup",
+    "简介": "Darkline（开源 PDF 阅读与编辑器，Windows arm64 安装版）",
+    "分类": "办公",
+    "子分类": "PDF",
+    "aliases": [
+      "PDF 阅读器",
+      "PDF 编辑器",
+      "OCR",
+      "PDF 标注",
+      "Rust",
+      "PDF 表单"
+    ],
+    "repo_path": "anomalyco/darkline",
+    "open_page_url": "https://github.com/anomalyco/darkline",
+    "releases_url": "https://github.com/anomalyco/darkline/releases",
+    "prefer_api_assets": true,
+    "use_download_filename": true,
+    "installer_filename_regex": "darkline-setup-\\d+(?:\\.\\d+)+-windows-arm64\\.exe",
+    "installer_extensions": [
+      ".exe"
+    ],
+    "enabled": false,
+    "run_installer": false
+  },
+  {
+    "id": "darkline_arm64_portable",
+    "简介": "Darkline（开源 PDF 阅读与编辑器，Windows arm64 便携版）",
+    "分类": "办公",
+    "子分类": "PDF",
+    "aliases": [
+      "PDF 阅读器",
+      "PDF 编辑器",
+      "OCR",
+      "PDF 标注",
+      "Rust",
+      "PDF 表单"
+    ],
+    "repo_path": "anomalyco/darkline",
+    "open_page_url": "https://github.com/anomalyco/darkline",
+    "releases_url": "https://github.com/anomalyco/darkline/releases",
+    "prefer_api_assets": true,
+    "use_download_filename": true,
+    "installer_filename_regex": "darkline-\\d+(?:\\.\\d+)+-windows-arm64-portable\\.exe",
+    "installer_extensions": [
+      ".exe"
+    ],
+    "enabled": false,
+    "run_installer": false
   }
 ]

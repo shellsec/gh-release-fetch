@@ -86,27 +86,21 @@
     "简介": "矢量图形编辑（SVG）",
     "分类": "多媒体与设计",
     "enabled": false,
-    "releases_url": "https://bgithub.xyz/inkscape/inkscape/releases",
+    "releases_url": "https://inkscape.org/release/",
     "repo_path": "inkscape/inkscape",
-    "installer_markers": [
-      "inkscape-",
-      "x64.exe"
-    ],
     "href_exclude_substrings": [
       "arm64",
       "macos",
       "msi"
     ],
     "windows_installer": true,
-    "download_names": [
-      "inkscape-{ver}_2023_x64.exe"
-    ],
-    "save_name": "inkscape-{ver}_2023_x64.exe",
     "process_name": "",
     "kill_before_install": false,
-    "run_installer": true,
+    "run_installer": false,
     "version_tag_as_on_github": true,
-    "url_hint": "inkscape"
+    "url_hint": "inkscape",
+    "open_page_only": true,
+    "open_page_url": "https://inkscape.org/release/"
   },
   {
     "id": "krita",
@@ -192,27 +186,21 @@
     "简介": "GIMP 图像处理",
     "分类": "多媒体与设计",
     "enabled": false,
-    "releases_url": "https://bgithub.xyz/GNOME/gimp/releases",
+    "releases_url": "https://www.gimp.org/downloads/",
     "repo_path": "GNOME/gimp",
-    "installer_markers": [
-      "gimp-",
-      "setup.exe"
-    ],
     "href_exclude_substrings": [
       "macos",
       "linux",
       "flatpak"
     ],
     "windows_installer": true,
-    "download_names": [
-      "gimp-{ver}-setup.exe"
-    ],
-    "save_name": "gimp-{ver}-setup.exe",
     "process_name": "gimp-2.10.exe",
     "kill_before_install": true,
-    "run_installer": true,
+    "run_installer": false,
     "version_tag_as_on_github": true,
-    "url_hint": "gimp"
+    "url_hint": "gimp",
+    "open_page_only": true,
+    "open_page_url": "https://www.gimp.org/downloads/"
   },
   {
     "id": "ente_photos",
@@ -369,14 +357,15 @@
     "releases_url": "https://bgithub.xyz/AaronFeng753/Waifu2x-Extension-GUI/releases",
     "repo_path": "AaronFeng753/Waifu2x-Extension-GUI",
     "windows_installer": true,
-    "installer_extensions": [
-      ".exe",
-      ".msi"
-    ],
     "process_name": "",
     "kill_before_install": false,
     "run_installer": false,
-    "url_hint": "waifu2x_extension_gui"
+    "url_hint": "waifu2x_extension_gui",
+    "installer_filename_regex": "Waifu2x-Extension-GUI-v[\\d.]+-Win64\\.7z",
+    "use_download_filename": true,
+    "installer_extensions": [
+      ".7z"
+    ]
   },
   {
     "id": "superpng",
@@ -465,6 +454,36 @@
     "use_download_filename": true,
     "installer_extensions": [
       ".exe"
+    ]
+  },
+  {
+    "id": "excalidraw",
+    "简介": "Excalidraw（在线白板，适合分镜、草图和流程图）",
+    "分类": "多媒体与设计",
+    "子分类": "设计与绘图",
+    "repo_path": "excalidraw/excalidraw",
+    "enabled": false,
+    "open_page_only": true,
+    "open_page_url": "https://excalidraw.com/",
+    "run_installer": false,
+    "aliases": [
+      "分镜",
+      "在线白板"
+    ]
+  },
+  {
+    "id": "mg-styles-15",
+    "简介": "MG Styles 15（15 套程序化动效成片、提示词和源码）",
+    "分类": "多媒体与设计",
+    "子分类": "视频与自媒体",
+    "repo_path": "Vincentwei1021/mg-styles-15",
+    "enabled": false,
+    "open_page_only": true,
+    "open_page_url": "https://github.com/Vincentwei1021/mg-styles-15",
+    "run_installer": false,
+    "aliases": [
+      "MG 动画",
+      "动效模板"
     ]
   }
 ]

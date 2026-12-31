@@ -394,5 +394,42 @@
     "open_page_url": "https://gbatemp.net/threads/sigpatches-for-atmosphere-hekate-fss0-fusee-package3.571543/",
     "run_installer": false,
     "使用说明": "论坛附件手动下载；按帖内说明核对系统与 Atmosphere 版本。"
+  },
+  {
+    "id": "4ifir",
+    "简介": "4IFIR（Nintendo Switch 自制固件性能调校与超频使用指南）",
+    "分类": "系统基础",
+    "aliases": [
+      "4IFIR",
+      "Switch 超频",
+      "性能调校"
+    ],
+    "enabled": false,
+    "repo_path": "rashevskyv/4IFIR",
+    "open_page_only": true,
+    "open_page_url": "https://github.com/rashevskyv/4IFIR",
+    "releases_url": "https://github.com/rashevskyv/4IFIR",
+    "run_installer": false
+  },
+  {
+    "id": "xenosphere",
+    "repo_path": "aks796/xenosphere",
+    "分类": "系统基础",
+    "enabled": false,
+    "run_installer": false,
+    "windows_installer": false,
+    "aliases": [
+      "PS Vita",
+      "PSV",
+      "PlayStation Vita",
+      "原生运行",
+      "Vista",
+      "Xenosphere",
+      "Atmosphere"
+    ],
+    "简介": "Xenosphere（Vista 配套内核，按 Atmosphère 版本在官方页面选择）",
+    "open_page_url": "https://aks796.github.io/xenosphere/",
+    "open_page_only": true,
+    "releases_url": "https://github.com/aks796/xenosphere/releases"
   }
 ]

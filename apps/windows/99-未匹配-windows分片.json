@@ -139,7 +139,7 @@
     "enabled": false,
     "prefer_api_assets": true,
     "version_tag_as_on_github": true,
-    "releases_url": "https://bgithub.xyz/memtest86plus/memtest86plus/releases",
+    "releases_url": "https://memtest.org/",
     "repo_path": "memtest86plus/memtest86plus",
     "windows_installer": true,
     "installer_extensions": [
@@ -149,7 +149,9 @@
     "process_name": "",
     "kill_before_install": false,
     "run_installer": false,
-    "url_hint": "memtest86"
+    "url_hint": "memtest86",
+    "open_page_only": true,
+    "open_page_url": "https://memtest.org/"
   },
   {
     "id": "easywatermark",
@@ -215,7 +217,7 @@
     "enabled": false,
     "prefer_api_assets": true,
     "version_tag_as_on_github": true,
-    "releases_url": "https://bgithub.xyz/invoke-ai/InvokeAI/releases",
+    "releases_url": "https://github.com/invoke-ai/InvokeAI#installation",
     "repo_path": "invoke-ai/InvokeAI",
     "windows_installer": true,
     "installer_extensions": [
@@ -225,7 +227,9 @@
     "process_name": "",
     "kill_before_install": false,
     "run_installer": false,
-    "url_hint": "invokeai"
+    "url_hint": "invokeai",
+    "open_page_only": true,
+    "open_page_url": "https://github.com/invoke-ai/InvokeAI#installation"
   },
   {
     "id": "ibm_plex_sans",
@@ -766,7 +770,7 @@
     "enabled": false,
     "prefer_api_assets": true,
     "version_tag_as_on_github": true,
-    "releases_url": "https://bgithub.xyz/MewPurPur/GodSVG/releases",
+    "releases_url": "https://godsvg.com/",
     "repo_path": "MewPurPur/GodSVG",
     "windows_installer": true,
     "installer_extensions": [
@@ -776,7 +780,9 @@
     "process_name": "",
     "kill_before_install": false,
     "run_installer": false,
-    "url_hint": "godsvg"
+    "url_hint": "godsvg",
+    "open_page_only": true,
+    "open_page_url": "https://godsvg.com/"
   },
   {
     "id": "ubuntu_pro_for_wsl",
