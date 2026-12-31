@@ -1,5 +1,11 @@
 # 更新日志
 
+## 20261231.3 — 目录新增 DSH Go 与 ARTEX 资源
+
+- AI 目录新增 DSH Go：Windows、macOS、Linux 提供页面入口，Android 下载 ARM64 APK，iOS 为未签名 IPA 说明页。
+- 安全资源新增 BRTEX、RuoJi6/ARTEX，并更新 BaaRai/ARTEX 简介；三者可在 Windows、macOS、Linux 目录检索。
+- 同步远程周榜 Trending 采集与移动端目录审核改动，并补充目录生成脚本和测试。
+
 ## 20261231.2 — Windows 模型链接加速转换
 
 - 加速链接转换支持 Hugging Face 公开模型文件的 blob 和 resolve 链接，可在 hf-mirror.com 与官方直连之间切换，支持复制、二维码和加入下载队列。

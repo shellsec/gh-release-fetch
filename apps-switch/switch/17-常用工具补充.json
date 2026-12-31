@@ -1,40 +1,5 @@
 [
   {
-    "id": "simplemodmanager",
-    "简介": "在 Switch 上启用、停用和整理游戏模组",
-    "分类": "日常工具",
-    "enabled": false,
-    "aliases": [
-      "SimpleModManager",
-      "模组管理",
-      "MOD 管理"
-    ],
-    "repo_path": "nadrino/SimpleModManager",
-    "releases_url": "https://github.com/nadrino/SimpleModManager/releases",
-    "run_installer": false,
-    "prefer_api_assets": true,
-    "version_tag_as_on_github": true,
-    "installer_extensions": [
-      ".nro"
-    ],
-    "download_names": [
-      "SimpleModManager.nro"
-    ],
-    "href_exclude_substrings": [
-      "SimpleModManagerConsole"
-    ],
-    "use_download_filename": true,
-    "save_subdir": "simplemodmanager",
-    "save_name": "SimpleModManager.nro",
-    "使用说明": "下载图形版 NRO。模组目录和兼容性见项目说明。",
-    "_核查": {
-      "日期": "2026-11-06",
-      "来源": "https://github.com/nadrino/SimpleModManager/releases/expanded_assets/2.1.4",
-      "状态": "release",
-      "发布标签": "2.1.4"
-    }
-  },
-  {
     "id": "homebrew-details",
     "简介": "查看、整理和启动 SD 卡上的自制应用",
     "分类": "日常工具",
