@@ -12357,7 +12357,11 @@
       "开放权重",
       "AI 模型",
       "模型与资源",
-      "通用大模型"
+      "通用大模型",
+      "Qwen3-VL",
+      "Qwen-Image",
+      "Qwen3.8",
+      "Qwen3.6"
     ]
   },
   {
@@ -12377,7 +12381,11 @@
       "开放权重",
       "AI 模型",
       "模型与资源",
-      "通用大模型"
+      "通用大模型",
+      "Qwen3-VL",
+      "Qwen-Image",
+      "Qwen3.8",
+      "Qwen3.6"
     ]
   },
   {
@@ -12837,7 +12845,9 @@
       "智谱GLM",
       "AI 模型",
       "模型与资源",
-      "通用大模型"
+      "通用大模型",
+      "GLM-4.7-Flash",
+      "GLM-5.3"
     ]
   },
   {
@@ -12897,7 +12907,8 @@
       "ERNIE文心",
       "AI 模型",
       "模型与资源",
-      "通用大模型"
+      "通用大模型",
+      "ERNIE-Image"
     ]
   },
   {
@@ -12957,7 +12968,9 @@
       "Llama",
       "AI 模型",
       "模型与资源",
-      "通用大模型"
+      "通用大模型",
+      "Llama-3.1",
+      "Llama3"
     ]
   },
   {
@@ -12977,7 +12990,9 @@
       "Google",
       "AI 模型",
       "模型与资源",
-      "通用大模型"
+      "通用大模型",
+      "Gemma",
+      "Gemma-4"
     ]
   },
   {
@@ -13037,7 +13052,11 @@
       "FLUX",
       "AI 模型",
       "模型与资源",
-      "图像生成模型"
+      "图像生成模型",
+      "FLUX.1",
+      "FLUX.2",
+      "Klein",
+      "Schnell"
     ]
   },
   {
@@ -13057,7 +13076,12 @@
       "万相",
       "AI 模型",
       "模型与资源",
-      "视频与数字人模型"
+      "视频与数字人模型",
+      "Wan2.1",
+      "Wan2.2",
+      "TI2V",
+      "S2V",
+      "口型驱动"
     ]
   },
   {
@@ -13097,7 +13121,9 @@
       "腾讯混元",
       "AI 模型",
       "模型与资源",
-      "通用大模型"
+      "通用大模型",
+      "HunyuanVideo",
+      "混元视频"
     ]
   },
   {
@@ -13281,7 +13307,11 @@
       "GGUF量化",
       "AI 模型",
       "模型与资源",
-      "量化与低显存模型"
+      "量化与低显存模型",
+      "IQ2_M",
+      "IQ4_XS",
+      "Q3_K_M",
+      "Q5_K_M"
     ]
   },
   {
@@ -13656,7 +13686,9 @@
       "模型与资源",
       "模型入口",
       "模型下载",
-      "图像生成模型"
+      "图像生成模型",
+      "Qwen-Image-2.1",
+      "修图"
     ]
   },
   {
@@ -13698,7 +13730,9 @@
       "模型与资源",
       "模型入口",
       "模型下载",
-      "视频与数字人模型"
+      "视频与数字人模型",
+      "LTX-Video",
+      "LTX-2.3"
     ]
   },
   {
@@ -13793,7 +13827,8 @@
       "模型与资源",
       "模型入口",
       "模型下载",
-      "视频与数字人模型"
+      "视频与数字人模型",
+      "AnimateDiff-Lightning"
     ]
   },
   {
@@ -14335,7 +14370,9 @@
       "模型与资源",
       "模型入口",
       "模型下载",
-      "社区微调与特殊版本"
+      "社区微调与特殊版本",
+      "Hermes",
+      "Hermes-3"
     ]
   },
   {
@@ -14902,7 +14939,12 @@
       "模型与资源",
       "模型入口",
       "模型下载",
-      "视频与数字人模型"
+      "视频与数字人模型",
+      "Wan2.1",
+      "Wan2.2",
+      "TI2V",
+      "S2V",
+      "口型驱动"
     ]
   },
   {
@@ -14944,7 +14986,9 @@
       "模型与资源",
       "模型入口",
       "模型下载",
-      "通用大模型"
+      "通用大模型",
+      "HunyuanVideo",
+      "混元视频"
     ]
   },
   {
@@ -14986,7 +15030,8 @@
       "模型与资源",
       "模型入口",
       "模型下载",
-      "通用大模型"
+      "通用大模型",
+      "ERNIE-Image"
     ]
   },
   {
@@ -15050,7 +15095,9 @@
       "模型与资源",
       "模型入口",
       "模型下载",
-      "视频与数字人模型"
+      "视频与数字人模型",
+      "LTX-Video",
+      "LTX-2.3"
     ]
   },
   {
@@ -15139,5 +15186,834 @@
     "open_page_url": "https://github.com/brandofsacrifice/graphless",
     "enabled": false,
     "run_installer": false
+  },
+  {
+    "id": "hf-search-gemma",
+    "简介": "Gemma · 谷歌模型（Hugging Face 搜索，最近更新）",
+    "分类": "AI 模型",
+    "子分类": "通用大模型",
+    "enabled": false,
+    "run_installer": false,
+    "open_page_only": true,
+    "open_page_url": "https://huggingface.co/models?search=Gemma&sort=modified",
+    "aliases": [
+      "Hugging Face",
+      "HF",
+      "Gemma",
+      "谷歌模型",
+      "Gemma4",
+      "Gemma-4",
+      "模型下载",
+      "AI 模型",
+      "模型入口",
+      "通用大模型"
+    ]
+  },
+  {
+    "id": "hf-search-hermes",
+    "简介": "Hermes · 工具调用（Hugging Face 搜索，最近更新）",
+    "分类": "AI 模型",
+    "子分类": "通用大模型",
+    "enabled": false,
+    "run_installer": false,
+    "open_page_only": true,
+    "open_page_url": "https://huggingface.co/models?search=Hermes&sort=modified",
+    "aliases": [
+      "Hugging Face",
+      "HF",
+      "Hermes",
+      "工具调用",
+      "Hermes3",
+      "NousResearch",
+      "模型下载",
+      "AI 模型",
+      "模型入口",
+      "通用大模型"
+    ]
+  },
+  {
+    "id": "hf-search-qwen3-vl",
+    "简介": "Qwen3-VL · 千问视觉（Hugging Face 搜索，最近更新）",
+    "分类": "AI 模型",
+    "子分类": "视觉与OCR模型",
+    "enabled": false,
+    "run_installer": false,
+    "open_page_only": true,
+    "open_page_url": "https://huggingface.co/models?search=Qwen3-VL&sort=modified",
+    "aliases": [
+      "Hugging Face",
+      "HF",
+      "Qwen3-VL",
+      "千问视觉",
+      "Qwen-VL",
+      "图像理解",
+      "模型下载",
+      "AI 模型",
+      "模型入口",
+      "视觉与OCR模型"
+    ]
+  },
+  {
+    "id": "hf-search-glm-4-7-flash",
+    "简介": "GLM-4.7-Flash · 智谱轻量模型（Hugging Face 搜索，最近更新）",
+    "分类": "AI 模型",
+    "子分类": "通用大模型",
+    "enabled": false,
+    "run_installer": false,
+    "open_page_only": true,
+    "open_page_url": "https://huggingface.co/models?search=GLM-4.7-Flash&sort=modified",
+    "aliases": [
+      "Hugging Face",
+      "HF",
+      "GLM-4.7-Flash",
+      "智谱轻量模型",
+      "GLM-Flash",
+      "GLM闪光",
+      "模型下载",
+      "AI 模型",
+      "模型入口",
+      "通用大模型"
+    ]
+  },
+  {
+    "id": "hf-search-heretic",
+    "简介": "Heretic · 社区修改版（Hugging Face 搜索，最近更新）",
+    "分类": "AI 模型",
+    "子分类": "社区微调与特殊版本",
+    "enabled": false,
+    "run_installer": false,
+    "open_page_only": true,
+    "open_page_url": "https://huggingface.co/models?search=Heretic&sort=modified",
+    "aliases": [
+      "Hugging Face",
+      "HF",
+      "Heretic",
+      "社区修改版",
+      "Heretic版",
+      "模型下载",
+      "AI 模型",
+      "模型入口",
+      "社区微调与特殊版本"
+    ]
+  },
+  {
+    "id": "hf-search-noct-q",
+    "简介": "Noct-Q · 社区图像微调（Hugging Face 搜索，最近更新）",
+    "分类": "AI 模型",
+    "子分类": "社区微调与特殊版本",
+    "enabled": false,
+    "run_installer": false,
+    "open_page_only": true,
+    "open_page_url": "https://huggingface.co/models?search=Noct-Q&sort=modified",
+    "aliases": [
+      "Hugging Face",
+      "HF",
+      "Noct-Q",
+      "社区图像微调",
+      "NoctQ",
+      "Qwen-Image",
+      "模型下载",
+      "AI 模型",
+      "模型入口",
+      "社区微调与特殊版本"
+    ]
+  },
+  {
+    "id": "hf-search-juggernaut-xl",
+    "简介": "Juggernaut-XL · 写实生图（Hugging Face 搜索，最近更新）",
+    "分类": "AI 模型",
+    "子分类": "图像生成模型",
+    "enabled": false,
+    "run_installer": false,
+    "open_page_only": true,
+    "open_page_url": "https://huggingface.co/models?search=Juggernaut-XL&sort=modified",
+    "aliases": [
+      "Hugging Face",
+      "HF",
+      "Juggernaut-XL",
+      "写实生图",
+      "巨兽XL",
+      "JuggernautXL",
+      "模型下载",
+      "AI 模型",
+      "模型入口",
+      "图像生成模型"
+    ]
+  },
+  {
+    "id": "hf-search-dreamshaper",
+    "简介": "DreamShaper · 风格化生图（Hugging Face 搜索，最近更新）",
+    "分类": "AI 模型",
+    "子分类": "图像生成模型",
+    "enabled": false,
+    "run_installer": false,
+    "open_page_only": true,
+    "open_page_url": "https://huggingface.co/models?search=DreamShaper&sort=modified",
+    "aliases": [
+      "Hugging Face",
+      "HF",
+      "DreamShaper",
+      "风格化生图",
+      "DreamShaperXL",
+      "Turbo",
+      "模型下载",
+      "AI 模型",
+      "模型入口",
+      "图像生成模型"
+    ]
+  },
+  {
+    "id": "hf-search-z-image",
+    "简介": "Z-Image · 文生图（Hugging Face 搜索，最近更新）",
+    "分类": "AI 模型",
+    "子分类": "图像生成模型",
+    "enabled": false,
+    "run_installer": false,
+    "open_page_only": true,
+    "open_page_url": "https://huggingface.co/models?search=Z-Image&sort=modified",
+    "aliases": [
+      "Hugging Face",
+      "HF",
+      "Z-Image",
+      "文生图",
+      "Z-Image-Turbo",
+      "模型下载",
+      "AI 模型",
+      "模型入口",
+      "图像生成模型"
+    ]
+  },
+  {
+    "id": "hf-search-ernie-image",
+    "简介": "ERNIE-Image · 文心生图（Hugging Face 搜索，最近更新）",
+    "分类": "AI 模型",
+    "子分类": "图像生成模型",
+    "enabled": false,
+    "run_installer": false,
+    "open_page_only": true,
+    "open_page_url": "https://huggingface.co/models?search=ERNIE-Image&sort=modified",
+    "aliases": [
+      "Hugging Face",
+      "HF",
+      "ERNIE-Image",
+      "文心生图",
+      "ERNIE-Image-Turbo",
+      "模型下载",
+      "AI 模型",
+      "模型入口",
+      "图像生成模型"
+    ]
+  },
+  {
+    "id": "hf-search-animatediff",
+    "简介": "AnimateDiff · 动画生成（Hugging Face 搜索，最近更新）",
+    "分类": "AI 模型",
+    "子分类": "视频与数字人模型",
+    "enabled": false,
+    "run_installer": false,
+    "open_page_only": true,
+    "open_page_url": "https://huggingface.co/models?search=AnimateDiff&sort=modified",
+    "aliases": [
+      "Hugging Face",
+      "HF",
+      "AnimateDiff",
+      "动画生成",
+      "AnimateDiff-Lightning",
+      "模型下载",
+      "AI 模型",
+      "模型入口",
+      "视频与数字人模型"
+    ]
+  },
+  {
+    "id": "hf-search-framepack",
+    "简介": "FramePack · 图生视频（Hugging Face 搜索，最近更新）",
+    "分类": "AI 模型",
+    "子分类": "视频与数字人模型",
+    "enabled": false,
+    "run_installer": false,
+    "open_page_only": true,
+    "open_page_url": "https://huggingface.co/models?search=FramePack&sort=modified",
+    "aliases": [
+      "Hugging Face",
+      "HF",
+      "FramePack",
+      "图生视频",
+      "FramePack-F1",
+      "模型下载",
+      "AI 模型",
+      "模型入口",
+      "视频与数字人模型"
+    ]
+  },
+  {
+    "id": "hf-search-wan2-2-ti2v",
+    "简介": "Wan2.2-TI2V · 万相图文生视频（Hugging Face 搜索，最近更新）",
+    "分类": "AI 模型",
+    "子分类": "视频与数字人模型",
+    "enabled": false,
+    "run_installer": false,
+    "open_page_only": true,
+    "open_page_url": "https://huggingface.co/models?search=Wan2.2-TI2V&sort=modified",
+    "aliases": [
+      "Hugging Face",
+      "HF",
+      "Wan2.2-TI2V",
+      "万相图文生视频",
+      "TI2V",
+      "Wan2.2-TI2V-5B",
+      "模型下载",
+      "AI 模型",
+      "模型入口",
+      "视频与数字人模型"
+    ]
+  },
+  {
+    "id": "hf-search-hunyuanvideo",
+    "简介": "HunyuanVideo · 混元视频（Hugging Face 搜索，最近更新）",
+    "分类": "AI 模型",
+    "子分类": "视频与数字人模型",
+    "enabled": false,
+    "run_installer": false,
+    "open_page_only": true,
+    "open_page_url": "https://huggingface.co/models?search=HunyuanVideo&sort=modified",
+    "aliases": [
+      "Hugging Face",
+      "HF",
+      "HunyuanVideo",
+      "混元视频",
+      "HunyuanVideo-1.5",
+      "模型下载",
+      "AI 模型",
+      "模型入口",
+      "视频与数字人模型"
+    ]
+  },
+  {
+    "id": "hf-search-wan2-2-s2v",
+    "简介": "Wan2.2-S2V · 万相语音驱动数字人（Hugging Face 搜索，最近更新）",
+    "分类": "AI 模型",
+    "子分类": "视频与数字人模型",
+    "enabled": false,
+    "run_installer": false,
+    "open_page_only": true,
+    "open_page_url": "https://huggingface.co/models?search=Wan2.2-S2V&sort=modified",
+    "aliases": [
+      "Hugging Face",
+      "HF",
+      "Wan2.2-S2V",
+      "万相语音驱动数字人",
+      "S2V",
+      "口型驱动",
+      "模型下载",
+      "AI 模型",
+      "模型入口",
+      "视频与数字人模型"
+    ]
+  },
+  {
+    "id": "hf-search-ace-step",
+    "简介": "ACE-Step · 音乐生成（Hugging Face 搜索，最近更新）",
+    "分类": "AI 模型",
+    "子分类": "语音与音频模型",
+    "enabled": false,
+    "run_installer": false,
+    "open_page_only": true,
+    "open_page_url": "https://huggingface.co/models?search=ACE-Step&sort=modified",
+    "aliases": [
+      "Hugging Face",
+      "HF",
+      "ACE-Step",
+      "音乐生成",
+      "ACE-Step-1.5",
+      "ACE-Step-Turbo",
+      "模型下载",
+      "AI 模型",
+      "模型入口",
+      "语音与音频模型"
+    ]
+  },
+  {
+    "id": "hf-search-iq2_m",
+    "简介": "IQ2_M · 两位量化（Hugging Face 搜索，最近更新）",
+    "分类": "AI 模型",
+    "子分类": "量化与低显存模型",
+    "enabled": false,
+    "run_installer": false,
+    "open_page_only": true,
+    "open_page_url": "https://huggingface.co/models?search=IQ2_M&sort=modified",
+    "aliases": [
+      "Hugging Face",
+      "HF",
+      "IQ2_M",
+      "两位量化",
+      "GGUF",
+      "IQ2-M",
+      "模型下载",
+      "AI 模型",
+      "模型入口",
+      "量化与低显存模型"
+    ]
+  },
+  {
+    "id": "hf-search-iq4_xs",
+    "简介": "IQ4_XS · 四位量化（Hugging Face 搜索，最近更新）",
+    "分类": "AI 模型",
+    "子分类": "量化与低显存模型",
+    "enabled": false,
+    "run_installer": false,
+    "open_page_only": true,
+    "open_page_url": "https://huggingface.co/models?search=IQ4_XS&sort=modified",
+    "aliases": [
+      "Hugging Face",
+      "HF",
+      "IQ4_XS",
+      "四位量化",
+      "GGUF",
+      "IQ4-XS",
+      "模型下载",
+      "AI 模型",
+      "模型入口",
+      "量化与低显存模型"
+    ]
+  },
+  {
+    "id": "hf-search-q3_k_m",
+    "简介": "Q3_K_M · 三位量化（Hugging Face 搜索，最近更新）",
+    "分类": "AI 模型",
+    "子分类": "量化与低显存模型",
+    "enabled": false,
+    "run_installer": false,
+    "open_page_only": true,
+    "open_page_url": "https://huggingface.co/models?search=Q3_K_M&sort=modified",
+    "aliases": [
+      "Hugging Face",
+      "HF",
+      "Q3_K_M",
+      "三位量化",
+      "GGUF",
+      "Q3-K-M",
+      "模型下载",
+      "AI 模型",
+      "模型入口",
+      "量化与低显存模型"
+    ]
+  },
+  {
+    "id": "hf-search-q5_k_m",
+    "简介": "Q5_K_M · 五位量化（Hugging Face 搜索，最近更新）",
+    "分类": "AI 模型",
+    "子分类": "量化与低显存模型",
+    "enabled": false,
+    "run_installer": false,
+    "open_page_only": true,
+    "open_page_url": "https://huggingface.co/models?search=Q5_K_M&sort=modified",
+    "aliases": [
+      "Hugging Face",
+      "HF",
+      "Q5_K_M",
+      "五位量化",
+      "GGUF",
+      "Q5-K-M",
+      "模型下载",
+      "AI 模型",
+      "模型入口",
+      "量化与低显存模型"
+    ]
+  },
+  {
+    "id": "ms-search-qwen3-vl",
+    "简介": "Qwen3-VL · 千问视觉（魔搭 搜索，最近更新）",
+    "分类": "AI 模型",
+    "子分类": "视觉与OCR模型",
+    "enabled": false,
+    "run_installer": false,
+    "open_page_only": true,
+    "open_page_url": "https://modelscope.cn/models?name=Qwen3-VL&page=1&sort=latest&tabKey=task",
+    "aliases": [
+      "魔搭",
+      "ModelScope",
+      "Qwen3-VL",
+      "千问视觉",
+      "Qwen-VL",
+      "图像理解",
+      "模型下载",
+      "AI 模型",
+      "模型入口",
+      "视觉与OCR模型"
+    ]
+  },
+  {
+    "id": "ms-search-glm-4-7-flash",
+    "简介": "GLM-4.7-Flash · 智谱轻量模型（魔搭 搜索，最近更新）",
+    "分类": "AI 模型",
+    "子分类": "通用大模型",
+    "enabled": false,
+    "run_installer": false,
+    "open_page_only": true,
+    "open_page_url": "https://modelscope.cn/models?name=GLM-4.7-Flash&page=1&sort=latest&tabKey=task",
+    "aliases": [
+      "魔搭",
+      "ModelScope",
+      "GLM-4.7-Flash",
+      "智谱轻量模型",
+      "GLM-Flash",
+      "GLM闪光",
+      "模型下载",
+      "AI 模型",
+      "模型入口",
+      "通用大模型"
+    ]
+  },
+  {
+    "id": "ms-search-qwen-image",
+    "简介": "Qwen-Image · 千问图像（魔搭 搜索，最近更新）",
+    "分类": "AI 模型",
+    "子分类": "图像生成模型",
+    "enabled": false,
+    "run_installer": false,
+    "open_page_only": true,
+    "open_page_url": "https://modelscope.cn/models?name=Qwen-Image&page=1&sort=latest&tabKey=task",
+    "aliases": [
+      "魔搭",
+      "ModelScope",
+      "Qwen-Image",
+      "千问图像",
+      "Qwen-Image-2.1",
+      "修图",
+      "模型下载",
+      "AI 模型",
+      "模型入口",
+      "图像生成模型"
+    ]
+  },
+  {
+    "id": "ms-search-z-image",
+    "简介": "Z-Image · 文生图（魔搭 搜索，最近更新）",
+    "分类": "AI 模型",
+    "子分类": "图像生成模型",
+    "enabled": false,
+    "run_installer": false,
+    "open_page_only": true,
+    "open_page_url": "https://modelscope.cn/models?name=Z-Image&page=1&sort=latest&tabKey=task",
+    "aliases": [
+      "魔搭",
+      "ModelScope",
+      "Z-Image",
+      "文生图",
+      "Z-Image-Turbo",
+      "模型下载",
+      "AI 模型",
+      "模型入口",
+      "图像生成模型"
+    ]
+  },
+  {
+    "id": "ms-search-ernie-image",
+    "简介": "ERNIE-Image · 文心生图（魔搭 搜索，最近更新）",
+    "分类": "AI 模型",
+    "子分类": "图像生成模型",
+    "enabled": false,
+    "run_installer": false,
+    "open_page_only": true,
+    "open_page_url": "https://modelscope.cn/models?name=ERNIE-Image&page=1&sort=latest&tabKey=task",
+    "aliases": [
+      "魔搭",
+      "ModelScope",
+      "ERNIE-Image",
+      "文心生图",
+      "ERNIE-Image-Turbo",
+      "模型下载",
+      "AI 模型",
+      "模型入口",
+      "图像生成模型"
+    ]
+  },
+  {
+    "id": "ms-search-wan2-2-ti2v",
+    "简介": "Wan2.2-TI2V · 万相图文生视频（魔搭 搜索，最近更新）",
+    "分类": "AI 模型",
+    "子分类": "视频与数字人模型",
+    "enabled": false,
+    "run_installer": false,
+    "open_page_only": true,
+    "open_page_url": "https://modelscope.cn/models?name=Wan2.2-TI2V&page=1&sort=latest&tabKey=task",
+    "aliases": [
+      "魔搭",
+      "ModelScope",
+      "Wan2.2-TI2V",
+      "万相图文生视频",
+      "TI2V",
+      "Wan2.2-TI2V-5B",
+      "模型下载",
+      "AI 模型",
+      "模型入口",
+      "视频与数字人模型"
+    ]
+  },
+  {
+    "id": "ms-search-hunyuanvideo",
+    "简介": "HunyuanVideo · 混元视频（魔搭 搜索，最近更新）",
+    "分类": "AI 模型",
+    "子分类": "视频与数字人模型",
+    "enabled": false,
+    "run_installer": false,
+    "open_page_only": true,
+    "open_page_url": "https://modelscope.cn/models?name=HunyuanVideo&page=1&sort=latest&tabKey=task",
+    "aliases": [
+      "魔搭",
+      "ModelScope",
+      "HunyuanVideo",
+      "混元视频",
+      "HunyuanVideo-1.5",
+      "模型下载",
+      "AI 模型",
+      "模型入口",
+      "视频与数字人模型"
+    ]
+  },
+  {
+    "id": "ms-search-wan2-2-s2v",
+    "简介": "Wan2.2-S2V · 万相语音驱动数字人（魔搭 搜索，最近更新）",
+    "分类": "AI 模型",
+    "子分类": "视频与数字人模型",
+    "enabled": false,
+    "run_installer": false,
+    "open_page_only": true,
+    "open_page_url": "https://modelscope.cn/models?name=Wan2.2-S2V&page=1&sort=latest&tabKey=task",
+    "aliases": [
+      "魔搭",
+      "ModelScope",
+      "Wan2.2-S2V",
+      "万相语音驱动数字人",
+      "S2V",
+      "口型驱动",
+      "模型下载",
+      "AI 模型",
+      "模型入口",
+      "视频与数字人模型"
+    ]
+  },
+  {
+    "id": "ms-search-ace-step",
+    "简介": "ACE-Step · 音乐生成（魔搭 搜索，最近更新）",
+    "分类": "AI 模型",
+    "子分类": "语音与音频模型",
+    "enabled": false,
+    "run_installer": false,
+    "open_page_only": true,
+    "open_page_url": "https://modelscope.cn/models?name=ACE-Step&page=1&sort=latest&tabKey=task",
+    "aliases": [
+      "魔搭",
+      "ModelScope",
+      "ACE-Step",
+      "音乐生成",
+      "ACE-Step-1.5",
+      "ACE-Step-Turbo",
+      "模型下载",
+      "AI 模型",
+      "模型入口",
+      "语音与音频模型"
+    ]
+  },
+  {
+    "id": "vram-8gb",
+    "简介": "8GB 显存 · 本地模型选型（CanIRun.ai）",
+    "分类": "AI 模型",
+    "子分类": "硬件适配与选型",
+    "enabled": false,
+    "run_installer": false,
+    "open_page_only": true,
+    "open_page_url": "https://canirun.ai/vram/8gb",
+    "aliases": [
+      "CanIRun.ai",
+      "8GB",
+      "8G显存",
+      "8 GB",
+      "VRAM",
+      "显卡",
+      "显存适配",
+      "AI 模型",
+      "模型入口",
+      "硬件适配与选型"
+    ]
+  },
+  {
+    "id": "vram-12gb",
+    "简介": "12GB 显存 · 本地模型选型（CanIRun.ai）",
+    "分类": "AI 模型",
+    "子分类": "硬件适配与选型",
+    "enabled": false,
+    "run_installer": false,
+    "open_page_only": true,
+    "open_page_url": "https://canirun.ai/vram/12gb",
+    "aliases": [
+      "CanIRun.ai",
+      "12GB",
+      "12G显存",
+      "12 GB",
+      "VRAM",
+      "显卡",
+      "显存适配",
+      "AI 模型",
+      "模型入口",
+      "硬件适配与选型"
+    ]
+  },
+  {
+    "id": "vram-16gb",
+    "简介": "16GB 显存 · 本地模型选型（CanIRun.ai）",
+    "分类": "AI 模型",
+    "子分类": "硬件适配与选型",
+    "enabled": false,
+    "run_installer": false,
+    "open_page_only": true,
+    "open_page_url": "https://canirun.ai/vram/16gb",
+    "aliases": [
+      "CanIRun.ai",
+      "16GB",
+      "16G显存",
+      "16 GB",
+      "VRAM",
+      "显卡",
+      "显存适配",
+      "AI 模型",
+      "模型入口",
+      "硬件适配与选型"
+    ]
+  },
+  {
+    "id": "vram-24gb",
+    "简介": "24GB 显存 · 本地模型选型（CanIRun.ai）",
+    "分类": "AI 模型",
+    "子分类": "硬件适配与选型",
+    "enabled": false,
+    "run_installer": false,
+    "open_page_only": true,
+    "open_page_url": "https://canirun.ai/vram/24gb",
+    "aliases": [
+      "CanIRun.ai",
+      "24GB",
+      "24G显存",
+      "24 GB",
+      "VRAM",
+      "显卡",
+      "显存适配",
+      "AI 模型",
+      "模型入口",
+      "硬件适配与选型"
+    ]
+  },
+  {
+    "id": "vram-32gb",
+    "简介": "32GB 显存 · 本地模型选型（CanIRun.ai）",
+    "分类": "AI 模型",
+    "子分类": "硬件适配与选型",
+    "enabled": false,
+    "run_installer": false,
+    "open_page_only": true,
+    "open_page_url": "https://canirun.ai/vram/32gb",
+    "aliases": [
+      "CanIRun.ai",
+      "32GB",
+      "32G显存",
+      "32 GB",
+      "VRAM",
+      "显卡",
+      "显存适配",
+      "AI 模型",
+      "模型入口",
+      "硬件适配与选型"
+    ]
+  },
+  {
+    "id": "gpu-fit",
+    "简介": "GPU Fit · 自定义显存估算（可输入 4GB、6GB 等容量）",
+    "分类": "AI 模型",
+    "子分类": "硬件适配与选型",
+    "enabled": false,
+    "run_installer": false,
+    "open_page_only": true,
+    "open_page_url": "https://gpufit.dev/",
+    "aliases": [
+      "GPU Fit",
+      "4GB",
+      "6GB",
+      "4G显存",
+      "6G显存",
+      "低显存",
+      "显存计算器",
+      "VRAM",
+      "上下文",
+      "AI 模型",
+      "模型入口",
+      "硬件适配与选型"
+    ]
+  },
+  {
+    "id": "canrunllm",
+    "简介": "CanRun · CPU 推理与显存分配估算（选择 CPU only 可测纯内存方案）",
+    "分类": "AI 模型",
+    "子分类": "硬件适配与选型",
+    "enabled": false,
+    "run_installer": false,
+    "open_page_only": true,
+    "open_page_url": "https://canrunllm.com/calculator",
+    "aliases": [
+      "CPU",
+      "纯CPU",
+      "CPU 本地推理",
+      "无显卡",
+      "内存估算",
+      "显存计算器",
+      "CPU only",
+      "AI 模型",
+      "模型入口",
+      "硬件适配与选型"
+    ]
+  },
+  {
+    "id": "canirunllm",
+    "简介": "CanIRunLLM · Apple Silicon 统一内存与显卡容量估算",
+    "分类": "AI 模型",
+    "子分类": "硬件适配与选型",
+    "enabled": false,
+    "run_installer": false,
+    "open_page_only": true,
+    "open_page_url": "https://canirunllm.dev/",
+    "aliases": [
+      "Mac",
+      "Apple Silicon",
+      "苹果芯片",
+      "统一内存",
+      "MLX",
+      "显存计算器",
+      "AI 模型",
+      "模型入口",
+      "硬件适配与选型"
+    ]
+  },
+  {
+    "id": "torck-llm-finder",
+    "简介": "Torck LLM Finder · 按显卡、Mac 机型和上下文筛选模型",
+    "分类": "AI 模型",
+    "子分类": "硬件适配与选型",
+    "enabled": false,
+    "run_installer": false,
+    "open_page_only": true,
+    "open_page_url": "https://www.torck.io/en/llm-finder/",
+    "aliases": [
+      "Mac",
+      "Apple Silicon",
+      "GPU",
+      "6GB",
+      "RTX",
+      "多卡",
+      "硬件适配",
+      "显存计算器",
+      "AI 模型",
+      "模型入口",
+      "硬件适配与选型"
+    ]
   }
 ]
