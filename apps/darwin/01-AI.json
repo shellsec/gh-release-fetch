@@ -4308,7 +4308,7 @@
   {
     "id": "huggingface",
     "简介": "Hugging Face（模型目录，按任务、许可和框架浏览）",
-    "分类": "AI",
+    "分类": "AI 模型",
     "aliases": [
       "huggingface",
       "Hugging Face",
@@ -4318,7 +4318,9 @@
       "模型与资源",
       "模型入口",
       "模型下载",
-      "开放权重"
+      "开放权重",
+      "AI 模型",
+      "模型平台与搜索"
     ],
     "enabled": false,
     "open_page_only": true,
@@ -4328,7 +4330,7 @@
     "process_name": "",
     "kill_before_install": false,
     "run_installer": false,
-    "子分类": "模型与资源"
+    "子分类": "模型平台与搜索"
   },
   {
     "id": "groq",
@@ -10327,8 +10329,8 @@
   {
     "id": "modelscope-hub",
     "简介": "魔搭 ModelScope（模型广场，按任务和框架浏览）",
-    "分类": "AI",
-    "子分类": "模型与资源",
+    "分类": "AI 模型",
+    "子分类": "模型平台与搜索",
     "enabled": false,
     "run_installer": false,
     "open_page_only": true,
@@ -10338,14 +10340,17 @@
       "模型入口",
       "模型下载",
       "模型库",
-      "开放权重"
+      "开放权重",
+      "AI 模型",
+      "模型与资源",
+      "模型平台与搜索"
     ]
   },
   {
     "id": "ollama-library",
     "简介": "Ollama 模型库（按模型家族选择本地运行版本）",
-    "分类": "AI",
-    "子分类": "模型与资源",
+    "分类": "AI 模型",
+    "子分类": "模型平台与搜索",
     "enabled": false,
     "run_installer": false,
     "open_page_only": true,
@@ -10355,14 +10360,17 @@
       "模型入口",
       "模型下载",
       "模型库",
-      "开放权重"
+      "开放权重",
+      "AI 模型",
+      "模型与资源",
+      "模型平台与搜索"
     ]
   },
   {
     "id": "qwen-models-hub",
     "简介": "千问 Qwen 官方模型库（仅官方发布，按最近更新）",
-    "分类": "AI",
-    "子分类": "模型与资源",
+    "分类": "AI 模型",
+    "子分类": "通用大模型",
     "enabled": false,
     "run_installer": false,
     "open_page_only": true,
@@ -10372,14 +10380,17 @@
       "模型入口",
       "模型下载",
       "模型库",
-      "开放权重"
+      "开放权重",
+      "AI 模型",
+      "模型与资源",
+      "通用大模型"
     ]
   },
   {
     "id": "qwen-modelscope-hub",
     "简介": "千问 Qwen 魔搭专区（千问系列国内模型入口）",
-    "分类": "AI",
-    "子分类": "模型与资源",
+    "分类": "AI 模型",
+    "子分类": "通用大模型",
     "enabled": false,
     "run_installer": false,
     "open_page_only": true,
@@ -10389,7 +10400,10 @@
       "模型入口",
       "模型下载",
       "模型库",
-      "开放权重"
+      "开放权重",
+      "AI 模型",
+      "模型与资源",
+      "通用大模型"
     ]
   },
   {
@@ -10550,8 +10564,8 @@
   {
     "id": "hf-author-deepseek-ai",
     "简介": "DeepSeek（组织模型目录，按最近更新）",
-    "分类": "AI",
-    "子分类": "模型与资源",
+    "分类": "AI 模型",
+    "子分类": "通用大模型",
     "enabled": false,
     "run_installer": false,
     "open_page_only": true,
@@ -10561,14 +10575,17 @@
       "模型下载",
       "Hugging Face",
       "deepseek-ai",
-      "DeepSeek"
+      "DeepSeek",
+      "AI 模型",
+      "模型与资源",
+      "通用大模型"
     ]
   },
   {
     "id": "hf-author-zai-org",
     "简介": "智谱GLM（组织模型目录，按最近更新）",
-    "分类": "AI",
-    "子分类": "模型与资源",
+    "分类": "AI 模型",
+    "子分类": "通用大模型",
     "enabled": false,
     "run_installer": false,
     "open_page_only": true,
@@ -10578,14 +10595,17 @@
       "模型下载",
       "Hugging Face",
       "zai-org",
-      "智谱GLM"
+      "智谱GLM",
+      "AI 模型",
+      "模型与资源",
+      "通用大模型"
     ]
   },
   {
     "id": "hf-author-minimaxai",
     "简介": "MiniMax（组织模型目录，按最近更新）",
-    "分类": "AI",
-    "子分类": "模型与资源",
+    "分类": "AI 模型",
+    "子分类": "通用大模型",
     "enabled": false,
     "run_installer": false,
     "open_page_only": true,
@@ -10595,14 +10615,17 @@
       "模型下载",
       "Hugging Face",
       "MiniMaxAI",
-      "MiniMax"
+      "MiniMax",
+      "AI 模型",
+      "模型与资源",
+      "通用大模型"
     ]
   },
   {
     "id": "hf-author-moonshotai",
     "简介": "Kimi（组织模型目录，按最近更新）",
-    "分类": "AI",
-    "子分类": "模型与资源",
+    "分类": "AI 模型",
+    "子分类": "通用大模型",
     "enabled": false,
     "run_installer": false,
     "open_page_only": true,
@@ -10612,14 +10635,17 @@
       "模型下载",
       "Hugging Face",
       "moonshotai",
-      "Kimi"
+      "Kimi",
+      "AI 模型",
+      "模型与资源",
+      "通用大模型"
     ]
   },
   {
     "id": "hf-author-baidu",
     "简介": "ERNIE文心（组织模型目录，按最近更新）",
-    "分类": "AI",
-    "子分类": "模型与资源",
+    "分类": "AI 模型",
+    "子分类": "通用大模型",
     "enabled": false,
     "run_installer": false,
     "open_page_only": true,
@@ -10629,14 +10655,17 @@
       "模型下载",
       "Hugging Face",
       "baidu",
-      "ERNIE文心"
+      "ERNIE文心",
+      "AI 模型",
+      "模型与资源",
+      "通用大模型"
     ]
   },
   {
     "id": "hf-author-stepfun-ai",
     "简介": "阶跃星辰（组织模型目录，按最近更新）",
-    "分类": "AI",
-    "子分类": "模型与资源",
+    "分类": "AI 模型",
+    "子分类": "通用大模型",
     "enabled": false,
     "run_installer": false,
     "open_page_only": true,
@@ -10646,14 +10675,17 @@
       "模型下载",
       "Hugging Face",
       "stepfun-ai",
-      "阶跃星辰"
+      "阶跃星辰",
+      "AI 模型",
+      "模型与资源",
+      "通用大模型"
     ]
   },
   {
     "id": "hf-author-mistralai",
     "简介": "Mistral（组织模型目录，按最近更新）",
-    "分类": "AI",
-    "子分类": "模型与资源",
+    "分类": "AI 模型",
+    "子分类": "通用大模型",
     "enabled": false,
     "run_installer": false,
     "open_page_only": true,
@@ -10663,14 +10695,17 @@
       "模型下载",
       "Hugging Face",
       "mistralai",
-      "Mistral"
+      "Mistral",
+      "AI 模型",
+      "模型与资源",
+      "通用大模型"
     ]
   },
   {
     "id": "hf-author-meta-llama",
     "简介": "Llama（组织模型目录，按最近更新）",
-    "分类": "AI",
-    "子分类": "模型与资源",
+    "分类": "AI 模型",
+    "子分类": "通用大模型",
     "enabled": false,
     "run_installer": false,
     "open_page_only": true,
@@ -10680,14 +10715,17 @@
       "模型下载",
       "Hugging Face",
       "meta-llama",
-      "Llama"
+      "Llama",
+      "AI 模型",
+      "模型与资源",
+      "通用大模型"
     ]
   },
   {
     "id": "hf-author-google",
     "简介": "Google（组织模型目录，按最近更新）",
-    "分类": "AI",
-    "子分类": "模型与资源",
+    "分类": "AI 模型",
+    "子分类": "通用大模型",
     "enabled": false,
     "run_installer": false,
     "open_page_only": true,
@@ -10697,14 +10735,17 @@
       "模型下载",
       "Hugging Face",
       "google",
-      "Google"
+      "Google",
+      "AI 模型",
+      "模型与资源",
+      "通用大模型"
     ]
   },
   {
     "id": "hf-author-microsoft",
     "简介": "Microsoft（组织模型目录，按最近更新）",
-    "分类": "AI",
-    "子分类": "模型与资源",
+    "分类": "AI 模型",
+    "子分类": "通用大模型",
     "enabled": false,
     "run_installer": false,
     "open_page_only": true,
@@ -10714,14 +10755,17 @@
       "模型下载",
       "Hugging Face",
       "microsoft",
-      "Microsoft"
+      "Microsoft",
+      "AI 模型",
+      "模型与资源",
+      "通用大模型"
     ]
   },
   {
     "id": "hf-author-openai",
     "简介": "OpenAI（组织模型目录，按最近更新）",
-    "分类": "AI",
-    "子分类": "模型与资源",
+    "分类": "AI 模型",
+    "子分类": "通用大模型",
     "enabled": false,
     "run_installer": false,
     "open_page_only": true,
@@ -10731,14 +10775,17 @@
       "模型下载",
       "Hugging Face",
       "openai",
-      "OpenAI"
+      "OpenAI",
+      "AI 模型",
+      "模型与资源",
+      "通用大模型"
     ]
   },
   {
     "id": "hf-author-black-forest-labs",
     "简介": "FLUX（组织模型目录，按最近更新）",
-    "分类": "AI",
-    "子分类": "模型与资源",
+    "分类": "AI 模型",
+    "子分类": "图像生成模型",
     "enabled": false,
     "run_installer": false,
     "open_page_only": true,
@@ -10748,14 +10795,17 @@
       "模型下载",
       "Hugging Face",
       "black-forest-labs",
-      "FLUX"
+      "FLUX",
+      "AI 模型",
+      "模型与资源",
+      "图像生成模型"
     ]
   },
   {
     "id": "hf-author-wan-ai",
     "简介": "万相（组织模型目录，按最近更新）",
-    "分类": "AI",
-    "子分类": "模型与资源",
+    "分类": "AI 模型",
+    "子分类": "视频与数字人模型",
     "enabled": false,
     "run_installer": false,
     "open_page_only": true,
@@ -10765,14 +10815,17 @@
       "模型下载",
       "Hugging Face",
       "Wan-AI",
-      "万相"
+      "万相",
+      "AI 模型",
+      "模型与资源",
+      "视频与数字人模型"
     ]
   },
   {
     "id": "hf-author-stabilityai",
     "简介": "Stable-Diffusion（组织模型目录，按最近更新）",
-    "分类": "AI",
-    "子分类": "模型与资源",
+    "分类": "AI 模型",
+    "子分类": "图像生成模型",
     "enabled": false,
     "run_installer": false,
     "open_page_only": true,
@@ -10782,14 +10835,17 @@
       "模型下载",
       "Hugging Face",
       "stabilityai",
-      "Stable-Diffusion"
+      "Stable-Diffusion",
+      "AI 模型",
+      "模型与资源",
+      "图像生成模型"
     ]
   },
   {
     "id": "hf-author-tencent-hunyuan",
     "简介": "腾讯混元（组织模型目录，按最近更新）",
-    "分类": "AI",
-    "子分类": "模型与资源",
+    "分类": "AI 模型",
+    "子分类": "通用大模型",
     "enabled": false,
     "run_installer": false,
     "open_page_only": true,
@@ -10799,14 +10855,17 @@
       "模型下载",
       "Hugging Face",
       "Tencent-Hunyuan",
-      "腾讯混元"
+      "腾讯混元",
+      "AI 模型",
+      "模型与资源",
+      "通用大模型"
     ]
   },
   {
     "id": "hf-author-mlx-community",
     "简介": "MLX社区（组织模型目录，按最近更新）",
-    "分类": "AI",
-    "子分类": "模型与资源",
+    "分类": "AI 模型",
+    "子分类": "量化与低显存模型",
     "enabled": false,
     "run_installer": false,
     "open_page_only": true,
@@ -10816,14 +10875,17 @@
       "模型下载",
       "Hugging Face",
       "mlx-community",
-      "MLX社区"
+      "MLX社区",
+      "AI 模型",
+      "模型与资源",
+      "量化与低显存模型"
     ]
   },
   {
     "id": "hf-author-unsloth",
     "简介": "Unsloth社区（组织模型目录，按最近更新）",
-    "分类": "AI",
-    "子分类": "模型与资源",
+    "分类": "AI 模型",
+    "子分类": "量化与低显存模型",
     "enabled": false,
     "run_installer": false,
     "open_page_only": true,
@@ -10833,14 +10895,17 @@
       "模型下载",
       "Hugging Face",
       "unsloth",
-      "Unsloth社区"
+      "Unsloth社区",
+      "AI 模型",
+      "模型与资源",
+      "量化与低显存模型"
     ]
   },
   {
     "id": "hf-search-qwen",
-    "简介": "Qwen社区模型（全站搜索，按最近更新）",
-    "分类": "AI",
-    "子分类": "模型与资源",
+    "简介": "Qwen（Hugging Face 全站搜索，含社区版本，最近更新）",
+    "分类": "AI 模型",
+    "子分类": "社区微调与特殊版本",
     "enabled": false,
     "run_installer": false,
     "open_page_only": true,
@@ -10850,14 +10915,17 @@
       "模型下载",
       "Hugging Face",
       "Qwen",
-      "Qwen社区模型"
+      "Qwen社区模型",
+      "AI 模型",
+      "模型与资源",
+      "社区微调与特殊版本"
     ]
   },
   {
     "id": "hf-search-uncensored",
     "简介": "Uncensored（社区搜索，标签由作者自述，按最近更新）",
-    "分类": "AI",
-    "子分类": "模型与资源",
+    "分类": "AI 模型",
+    "子分类": "社区微调与特殊版本",
     "enabled": false,
     "run_installer": false,
     "open_page_only": true,
@@ -10873,14 +10941,17 @@
       "不限制",
       "无限制",
       "社区修改版",
-      "去拒答"
+      "去拒答",
+      "AI 模型",
+      "模型与资源",
+      "社区微调与特殊版本"
     ]
   },
   {
     "id": "hf-search-abliterated",
     "简介": "Abliterated（社区搜索，标签由作者自述，按最近更新）",
-    "分类": "AI",
-    "子分类": "模型与资源",
+    "分类": "AI 模型",
+    "子分类": "社区微调与特殊版本",
     "enabled": false,
     "run_installer": false,
     "open_page_only": true,
@@ -10896,14 +10967,17 @@
       "不限制",
       "无限制",
       "社区修改版",
-      "去拒答"
+      "去拒答",
+      "AI 模型",
+      "模型与资源",
+      "社区微调与特殊版本"
     ]
   },
   {
     "id": "hf-search-unfiltered",
     "简介": "Unfiltered（社区搜索，标签由作者自述，按最近更新）",
-    "分类": "AI",
-    "子分类": "模型与资源",
+    "分类": "AI 模型",
+    "子分类": "社区微调与特殊版本",
     "enabled": false,
     "run_installer": false,
     "open_page_only": true,
@@ -10919,14 +10993,17 @@
       "不限制",
       "无限制",
       "社区修改版",
-      "去拒答"
+      "去拒答",
+      "AI 模型",
+      "模型与资源",
+      "社区微调与特殊版本"
     ]
   },
   {
     "id": "hf-search-no-refusal",
     "简介": "No-Refusal（社区搜索，标签由作者自述，按最近更新）",
-    "分类": "AI",
-    "子分类": "模型与资源",
+    "分类": "AI 模型",
+    "子分类": "社区微调与特殊版本",
     "enabled": false,
     "run_installer": false,
     "open_page_only": true,
@@ -10942,14 +11019,17 @@
       "不限制",
       "无限制",
       "社区修改版",
-      "去拒答"
+      "去拒答",
+      "AI 模型",
+      "模型与资源",
+      "社区微调与特殊版本"
     ]
   },
   {
     "id": "hf-search-gguf",
     "简介": "GGUF量化（全站搜索，按最近更新）",
-    "分类": "AI",
-    "子分类": "模型与资源",
+    "分类": "AI 模型",
+    "子分类": "量化与低显存模型",
     "enabled": false,
     "run_installer": false,
     "open_page_only": true,
@@ -10959,14 +11039,17 @@
       "模型下载",
       "Hugging Face",
       "GGUF",
-      "GGUF量化"
+      "GGUF量化",
+      "AI 模型",
+      "模型与资源",
+      "量化与低显存模型"
     ]
   },
   {
     "id": "hf-search-qwen3-tts",
     "简介": "千问语音合成（全站搜索，按最近更新）",
-    "分类": "AI",
-    "子分类": "模型与资源",
+    "分类": "AI 模型",
+    "子分类": "语音与音频模型",
     "enabled": false,
     "run_installer": false,
     "open_page_only": true,
@@ -10976,14 +11059,17 @@
       "模型下载",
       "Hugging Face",
       "Qwen3-TTS",
-      "千问语音合成"
+      "千问语音合成",
+      "AI 模型",
+      "模型与资源",
+      "语音与音频模型"
     ]
   },
   {
     "id": "hf-search-qwen3-asr",
     "简介": "千问语音识别（全站搜索，按最近更新）",
-    "分类": "AI",
-    "子分类": "模型与资源",
+    "分类": "AI 模型",
+    "子分类": "语音与音频模型",
     "enabled": false,
     "run_installer": false,
     "open_page_only": true,
@@ -10993,7 +11079,10 @@
       "模型下载",
       "Hugging Face",
       "Qwen3-ASR",
-      "千问语音识别"
+      "千问语音识别",
+      "AI 模型",
+      "模型与资源",
+      "语音与音频模型"
     ]
   },
   {
@@ -11014,5 +11103,1760 @@
     "open_page_url": "https://github.com/ccch1mneyyy/dsh-go",
     "run_installer": false,
     "_目录来源": "GitHub AI 精选"
+  },
+  {
+    "id": "hf-author-01-ai",
+    "简介": "01-ai · Yi（Hugging Face 组织目录，最近更新）",
+    "分类": "AI 模型",
+    "子分类": "通用大模型",
+    "enabled": false,
+    "run_installer": false,
+    "open_page_only": true,
+    "open_page_url": "https://huggingface.co/models?author=01-ai&sort=modified",
+    "aliases": [
+      "Hugging Face",
+      "HF",
+      "01-ai",
+      "Yi",
+      "AI 模型",
+      "模型与资源",
+      "模型入口",
+      "模型下载",
+      "通用大模型"
+    ]
+  },
+  {
+    "id": "hf-author-coherelabs",
+    "简介": "CohereLabs · Command（Hugging Face 组织目录，最近更新）",
+    "分类": "AI 模型",
+    "子分类": "通用大模型",
+    "enabled": false,
+    "run_installer": false,
+    "open_page_only": true,
+    "open_page_url": "https://huggingface.co/models?author=CohereLabs&sort=modified",
+    "aliases": [
+      "Hugging Face",
+      "HF",
+      "CohereLabs",
+      "Command",
+      "AI 模型",
+      "模型与资源",
+      "模型入口",
+      "模型下载",
+      "通用大模型"
+    ]
+  },
+  {
+    "id": "hf-author-nvidia",
+    "简介": "nvidia（Hugging Face 组织目录，最近更新）",
+    "分类": "AI 模型",
+    "子分类": "通用大模型",
+    "enabled": false,
+    "run_installer": false,
+    "open_page_only": true,
+    "open_page_url": "https://huggingface.co/models?author=nvidia&sort=modified",
+    "aliases": [
+      "Hugging Face",
+      "HF",
+      "nvidia",
+      "NVIDIA",
+      "AI 模型",
+      "模型与资源",
+      "模型入口",
+      "模型下载",
+      "通用大模型"
+    ]
+  },
+  {
+    "id": "hf-author-allenai",
+    "简介": "allenai · OLMo（Hugging Face 组织目录，最近更新）",
+    "分类": "AI 模型",
+    "子分类": "通用大模型",
+    "enabled": false,
+    "run_installer": false,
+    "open_page_only": true,
+    "open_page_url": "https://huggingface.co/models?author=allenai&sort=modified",
+    "aliases": [
+      "Hugging Face",
+      "HF",
+      "allenai",
+      "OLMo",
+      "AI 模型",
+      "模型与资源",
+      "模型入口",
+      "模型下载",
+      "通用大模型"
+    ]
+  },
+  {
+    "id": "hf-author-ibm-granite",
+    "简介": "ibm-granite · Granite（Hugging Face 组织目录，最近更新）",
+    "分类": "AI 模型",
+    "子分类": "通用大模型",
+    "enabled": false,
+    "run_installer": false,
+    "open_page_only": true,
+    "open_page_url": "https://huggingface.co/models?author=ibm-granite&sort=modified",
+    "aliases": [
+      "Hugging Face",
+      "HF",
+      "ibm-granite",
+      "Granite",
+      "AI 模型",
+      "模型与资源",
+      "模型入口",
+      "模型下载",
+      "通用大模型"
+    ]
+  },
+  {
+    "id": "hf-author-liquidai",
+    "简介": "LiquidAI · LFM（Hugging Face 组织目录，最近更新）",
+    "分类": "AI 模型",
+    "子分类": "通用大模型",
+    "enabled": false,
+    "run_installer": false,
+    "open_page_only": true,
+    "open_page_url": "https://huggingface.co/models?author=LiquidAI&sort=modified",
+    "aliases": [
+      "Hugging Face",
+      "HF",
+      "LiquidAI",
+      "LFM",
+      "AI 模型",
+      "模型与资源",
+      "模型入口",
+      "模型下载",
+      "通用大模型"
+    ]
+  },
+  {
+    "id": "hf-author-inclusionai",
+    "简介": "inclusionAI · 蚂蚁百灵（Hugging Face 组织目录，最近更新）",
+    "分类": "AI 模型",
+    "子分类": "通用大模型",
+    "enabled": false,
+    "run_installer": false,
+    "open_page_only": true,
+    "open_page_url": "https://huggingface.co/models?author=inclusionAI&sort=modified",
+    "aliases": [
+      "Hugging Face",
+      "HF",
+      "inclusionAI",
+      "蚂蚁百灵",
+      "AI 模型",
+      "模型与资源",
+      "模型入口",
+      "模型下载",
+      "通用大模型"
+    ]
+  },
+  {
+    "id": "hf-author-bigcode",
+    "简介": "bigcode · StarCoder（Hugging Face 组织目录，最近更新）",
+    "分类": "AI 模型",
+    "子分类": "编程与推理模型",
+    "enabled": false,
+    "run_installer": false,
+    "open_page_only": true,
+    "open_page_url": "https://huggingface.co/models?author=bigcode&sort=modified",
+    "aliases": [
+      "Hugging Face",
+      "HF",
+      "bigcode",
+      "StarCoder",
+      "AI 模型",
+      "模型与资源",
+      "模型入口",
+      "模型下载",
+      "编程与推理模型"
+    ]
+  },
+  {
+    "id": "hf-search-deepseek-r1",
+    "简介": "DeepSeek-R1 · DeepSeek推理（Hugging Face 全站搜索，最近更新）",
+    "分类": "AI 模型",
+    "子分类": "编程与推理模型",
+    "enabled": false,
+    "run_installer": false,
+    "open_page_only": true,
+    "open_page_url": "https://huggingface.co/models?search=DeepSeek-R1&sort=modified",
+    "aliases": [
+      "Hugging Face",
+      "HF",
+      "DeepSeek-R1",
+      "DeepSeek推理",
+      "AI 模型",
+      "模型与资源",
+      "模型入口",
+      "模型下载",
+      "编程与推理模型"
+    ]
+  },
+  {
+    "id": "hf-author-opencoder-llm",
+    "简介": "OpenCoder-LLM · OpenCoder（Hugging Face 组织目录，最近更新）",
+    "分类": "AI 模型",
+    "子分类": "编程与推理模型",
+    "enabled": false,
+    "run_installer": false,
+    "open_page_only": true,
+    "open_page_url": "https://huggingface.co/models?author=OpenCoder-LLM&sort=modified",
+    "aliases": [
+      "Hugging Face",
+      "HF",
+      "OpenCoder-LLM",
+      "OpenCoder",
+      "AI 模型",
+      "模型与资源",
+      "模型入口",
+      "模型下载",
+      "编程与推理模型"
+    ]
+  },
+  {
+    "id": "hf-search-deepseek-coder",
+    "简介": "deepseek-coder · DeepSeek编程（Hugging Face 全站搜索，最近更新）",
+    "分类": "AI 模型",
+    "子分类": "编程与推理模型",
+    "enabled": false,
+    "run_installer": false,
+    "open_page_only": true,
+    "open_page_url": "https://huggingface.co/models?search=deepseek-coder&sort=modified",
+    "aliases": [
+      "Hugging Face",
+      "HF",
+      "deepseek-coder",
+      "DeepSeek编程",
+      "代码生成",
+      "编程助手",
+      "AI 模型",
+      "模型与资源",
+      "模型入口",
+      "模型下载",
+      "编程与推理模型"
+    ]
+  },
+  {
+    "id": "hf-author-openhands",
+    "简介": "OpenHands（Hugging Face 组织目录，最近更新）",
+    "分类": "AI 模型",
+    "子分类": "编程与推理模型",
+    "enabled": false,
+    "run_installer": false,
+    "open_page_only": true,
+    "open_page_url": "https://huggingface.co/models?author=OpenHands&sort=modified",
+    "aliases": [
+      "Hugging Face",
+      "HF",
+      "OpenHands",
+      "AI 模型",
+      "模型与资源",
+      "模型入口",
+      "模型下载",
+      "编程与推理模型"
+    ]
+  },
+  {
+    "id": "hf-author-hidream-ai",
+    "简介": "HiDream-ai · HiDream（Hugging Face 组织目录，最近更新）",
+    "分类": "AI 模型",
+    "子分类": "图像生成模型",
+    "enabled": false,
+    "run_installer": false,
+    "open_page_only": true,
+    "open_page_url": "https://huggingface.co/models?author=HiDream-ai&sort=modified",
+    "aliases": [
+      "Hugging Face",
+      "HF",
+      "HiDream-ai",
+      "HiDream",
+      "AI 模型",
+      "模型与资源",
+      "模型入口",
+      "模型下载",
+      "图像生成模型"
+    ]
+  },
+  {
+    "id": "hf-author-alpha-vllm",
+    "简介": "Alpha-VLLM · 图像生成（Hugging Face 组织目录，最近更新）",
+    "分类": "AI 模型",
+    "子分类": "图像生成模型",
+    "enabled": false,
+    "run_installer": false,
+    "open_page_only": true,
+    "open_page_url": "https://huggingface.co/models?author=Alpha-VLLM&sort=modified",
+    "aliases": [
+      "Hugging Face",
+      "HF",
+      "Alpha-VLLM",
+      "图像生成",
+      "AI 模型",
+      "模型与资源",
+      "模型入口",
+      "模型下载",
+      "图像生成模型"
+    ]
+  },
+  {
+    "id": "hf-search-qwen-image",
+    "简介": "Qwen-Image · 千问图像（Hugging Face 全站搜索，最近更新）",
+    "分类": "AI 模型",
+    "子分类": "图像生成模型",
+    "enabled": false,
+    "run_installer": false,
+    "open_page_only": true,
+    "open_page_url": "https://huggingface.co/models?search=Qwen-Image&sort=modified",
+    "aliases": [
+      "Hugging Face",
+      "HF",
+      "Qwen-Image",
+      "千问图像",
+      "AI 模型",
+      "模型与资源",
+      "模型入口",
+      "模型下载",
+      "图像生成模型"
+    ]
+  },
+  {
+    "id": "hf-search-controlnet",
+    "简介": "ControlNet（Hugging Face 全站搜索，最近更新）",
+    "分类": "AI 模型",
+    "子分类": "图像生成模型",
+    "enabled": false,
+    "run_installer": false,
+    "open_page_only": true,
+    "open_page_url": "https://huggingface.co/models?search=ControlNet&sort=modified",
+    "aliases": [
+      "Hugging Face",
+      "HF",
+      "ControlNet",
+      "AI 模型",
+      "模型与资源",
+      "模型入口",
+      "模型下载",
+      "图像生成模型"
+    ]
+  },
+  {
+    "id": "hf-author-lightricks",
+    "简介": "Lightricks · LTX（Hugging Face 组织目录，最近更新）",
+    "分类": "AI 模型",
+    "子分类": "视频与数字人模型",
+    "enabled": false,
+    "run_installer": false,
+    "open_page_only": true,
+    "open_page_url": "https://huggingface.co/models?author=Lightricks&sort=modified",
+    "aliases": [
+      "Hugging Face",
+      "HF",
+      "Lightricks",
+      "LTX",
+      "视频生成",
+      "AI 模型",
+      "模型与资源",
+      "模型入口",
+      "模型下载",
+      "视频与数字人模型"
+    ]
+  },
+  {
+    "id": "hf-author-tmelyralab",
+    "简介": "TMElyralab · MuseTalk（Hugging Face 组织目录，最近更新）",
+    "分类": "AI 模型",
+    "子分类": "视频与数字人模型",
+    "enabled": false,
+    "run_installer": false,
+    "open_page_only": true,
+    "open_page_url": "https://huggingface.co/models?author=TMElyralab&sort=modified",
+    "aliases": [
+      "Hugging Face",
+      "HF",
+      "TMElyralab",
+      "MuseTalk",
+      "口型驱动",
+      "唇形同步",
+      "对口型",
+      "AI 模型",
+      "模型与资源",
+      "模型入口",
+      "模型下载",
+      "视频与数字人模型"
+    ]
+  },
+  {
+    "id": "hf-author-meigen-ai",
+    "简介": "MeiGen-AI · InfiniteTalk（Hugging Face 组织目录，最近更新）",
+    "分类": "AI 模型",
+    "子分类": "视频与数字人模型",
+    "enabled": false,
+    "run_installer": false,
+    "open_page_only": true,
+    "open_page_url": "https://huggingface.co/models?author=MeiGen-AI&sort=modified",
+    "aliases": [
+      "Hugging Face",
+      "HF",
+      "MeiGen-AI",
+      "InfiniteTalk",
+      "数字人直播",
+      "数字人口播",
+      "对口型",
+      "AI 模型",
+      "模型与资源",
+      "模型入口",
+      "模型下载",
+      "视频与数字人模型"
+    ]
+  },
+  {
+    "id": "hf-author-klingteam",
+    "简介": "KlingTeam · LivePortrait（Hugging Face 组织目录，最近更新）",
+    "分类": "AI 模型",
+    "子分类": "视频与数字人模型",
+    "enabled": false,
+    "run_installer": false,
+    "open_page_only": true,
+    "open_page_url": "https://huggingface.co/models?author=KlingTeam&sort=modified",
+    "aliases": [
+      "Hugging Face",
+      "HF",
+      "KlingTeam",
+      "LivePortrait",
+      "表情驱动",
+      "人像动画",
+      "AI 模型",
+      "模型与资源",
+      "模型入口",
+      "模型下载",
+      "视频与数字人模型"
+    ]
+  },
+  {
+    "id": "hf-author-bytedance",
+    "简介": "ByteDance · LatentSync（Hugging Face 组织目录，最近更新）",
+    "分类": "AI 模型",
+    "子分类": "视频与数字人模型",
+    "enabled": false,
+    "run_installer": false,
+    "open_page_only": true,
+    "open_page_url": "https://huggingface.co/models?author=ByteDance&sort=modified",
+    "aliases": [
+      "Hugging Face",
+      "HF",
+      "ByteDance",
+      "LatentSync",
+      "口型驱动",
+      "唇形同步",
+      "对口型",
+      "AI 模型",
+      "模型与资源",
+      "模型入口",
+      "模型下载",
+      "视频与数字人模型"
+    ]
+  },
+  {
+    "id": "hf-author-tencent",
+    "简介": "tencent · 腾讯数字人（Hugging Face 组织目录，最近更新）",
+    "分类": "AI 模型",
+    "子分类": "视频与数字人模型",
+    "enabled": false,
+    "run_installer": false,
+    "open_page_only": true,
+    "open_page_url": "https://huggingface.co/models?author=tencent&sort=modified",
+    "aliases": [
+      "Hugging Face",
+      "HF",
+      "tencent",
+      "腾讯数字人",
+      "AI 模型",
+      "模型与资源",
+      "模型入口",
+      "模型下载",
+      "视频与数字人模型"
+    ]
+  },
+  {
+    "id": "hf-search-echomimic",
+    "简介": "EchoMimic · 人像动画（Hugging Face 全站搜索，最近更新）",
+    "分类": "AI 模型",
+    "子分类": "视频与数字人模型",
+    "enabled": false,
+    "run_installer": false,
+    "open_page_only": true,
+    "open_page_url": "https://huggingface.co/models?search=EchoMimic&sort=modified",
+    "aliases": [
+      "Hugging Face",
+      "HF",
+      "EchoMimic",
+      "人像动画",
+      "AI 模型",
+      "模型与资源",
+      "模型入口",
+      "模型下载",
+      "视频与数字人模型"
+    ]
+  },
+  {
+    "id": "hf-author-funaudiollm",
+    "简介": "FunAudioLLM · SenseVoice（Hugging Face 组织目录，最近更新）",
+    "分类": "AI 模型",
+    "子分类": "语音与音频模型",
+    "enabled": false,
+    "run_installer": false,
+    "open_page_only": true,
+    "open_page_url": "https://huggingface.co/models?author=FunAudioLLM&sort=modified",
+    "aliases": [
+      "Hugging Face",
+      "HF",
+      "FunAudioLLM",
+      "SenseVoice",
+      "语音识别",
+      "转写",
+      "字幕",
+      "AI 模型",
+      "模型与资源",
+      "模型入口",
+      "模型下载",
+      "语音与音频模型"
+    ]
+  },
+  {
+    "id": "hf-author-fishaudio",
+    "简介": "fishaudio · FishSpeech（Hugging Face 组织目录，最近更新）",
+    "分类": "AI 模型",
+    "子分类": "语音与音频模型",
+    "enabled": false,
+    "run_installer": false,
+    "open_page_only": true,
+    "open_page_url": "https://huggingface.co/models?author=fishaudio&sort=modified",
+    "aliases": [
+      "Hugging Face",
+      "HF",
+      "fishaudio",
+      "FishSpeech",
+      "配音",
+      "声音克隆",
+      "AI 模型",
+      "模型与资源",
+      "模型入口",
+      "模型下载",
+      "语音与音频模型"
+    ]
+  },
+  {
+    "id": "hf-author-hexgrad",
+    "简介": "hexgrad · Kokoro（Hugging Face 组织目录，最近更新）",
+    "分类": "AI 模型",
+    "子分类": "语音与音频模型",
+    "enabled": false,
+    "run_installer": false,
+    "open_page_only": true,
+    "open_page_url": "https://huggingface.co/models?author=hexgrad&sort=modified",
+    "aliases": [
+      "Hugging Face",
+      "HF",
+      "hexgrad",
+      "Kokoro",
+      "配音",
+      "语音合成",
+      "AI 模型",
+      "模型与资源",
+      "模型入口",
+      "模型下载",
+      "语音与音频模型"
+    ]
+  },
+  {
+    "id": "hf-author-resembleai",
+    "简介": "ResembleAI · Chatterbox（Hugging Face 组织目录，最近更新）",
+    "分类": "AI 模型",
+    "子分类": "语音与音频模型",
+    "enabled": false,
+    "run_installer": false,
+    "open_page_only": true,
+    "open_page_url": "https://huggingface.co/models?author=ResembleAI&sort=modified",
+    "aliases": [
+      "Hugging Face",
+      "HF",
+      "ResembleAI",
+      "Chatterbox",
+      "配音",
+      "语音合成",
+      "AI 模型",
+      "模型与资源",
+      "模型入口",
+      "模型下载",
+      "语音与音频模型"
+    ]
+  },
+  {
+    "id": "hf-author-systran",
+    "简介": "Systran · FasterWhisper（Hugging Face 组织目录，最近更新）",
+    "分类": "AI 模型",
+    "子分类": "语音与音频模型",
+    "enabled": false,
+    "run_installer": false,
+    "open_page_only": true,
+    "open_page_url": "https://huggingface.co/models?author=Systran&sort=modified",
+    "aliases": [
+      "Hugging Face",
+      "HF",
+      "Systran",
+      "FasterWhisper",
+      "语音识别",
+      "转写",
+      "字幕",
+      "AI 模型",
+      "模型与资源",
+      "模型入口",
+      "模型下载",
+      "语音与音频模型"
+    ]
+  },
+  {
+    "id": "hf-author-coqui",
+    "简介": "coqui · XTTS（Hugging Face 组织目录，最近更新）",
+    "分类": "AI 模型",
+    "子分类": "语音与音频模型",
+    "enabled": false,
+    "run_installer": false,
+    "open_page_only": true,
+    "open_page_url": "https://huggingface.co/models?author=coqui&sort=modified",
+    "aliases": [
+      "Hugging Face",
+      "HF",
+      "coqui",
+      "XTTS",
+      "AI 模型",
+      "模型与资源",
+      "模型入口",
+      "模型下载",
+      "语音与音频模型"
+    ]
+  },
+  {
+    "id": "hf-author-myshell-ai",
+    "简介": "myshell-ai · OpenVoice（Hugging Face 组织目录，最近更新）",
+    "分类": "AI 模型",
+    "子分类": "语音与音频模型",
+    "enabled": false,
+    "run_installer": false,
+    "open_page_only": true,
+    "open_page_url": "https://huggingface.co/models?author=myshell-ai&sort=modified",
+    "aliases": [
+      "Hugging Face",
+      "HF",
+      "myshell-ai",
+      "OpenVoice",
+      "AI 模型",
+      "模型与资源",
+      "模型入口",
+      "模型下载",
+      "语音与音频模型"
+    ]
+  },
+  {
+    "id": "hf-search-cosyvoice",
+    "简介": "CosyVoice · 语音合成（Hugging Face 全站搜索，最近更新）",
+    "分类": "AI 模型",
+    "子分类": "语音与音频模型",
+    "enabled": false,
+    "run_installer": false,
+    "open_page_only": true,
+    "open_page_url": "https://huggingface.co/models?search=CosyVoice&sort=modified",
+    "aliases": [
+      "Hugging Face",
+      "HF",
+      "CosyVoice",
+      "语音合成",
+      "配音",
+      "声音克隆",
+      "AI 模型",
+      "模型与资源",
+      "模型入口",
+      "模型下载",
+      "语音与音频模型"
+    ]
+  },
+  {
+    "id": "hf-search-gpt-sovits",
+    "简介": "GPT-SoVITS · 语音合成（Hugging Face 全站搜索，最近更新）",
+    "分类": "AI 模型",
+    "子分类": "语音与音频模型",
+    "enabled": false,
+    "run_installer": false,
+    "open_page_only": true,
+    "open_page_url": "https://huggingface.co/models?search=GPT-SoVITS&sort=modified",
+    "aliases": [
+      "Hugging Face",
+      "HF",
+      "GPT-SoVITS",
+      "语音合成",
+      "配音",
+      "声音克隆",
+      "AI 模型",
+      "模型与资源",
+      "模型入口",
+      "模型下载",
+      "语音与音频模型"
+    ]
+  },
+  {
+    "id": "hf-author-opengvlab",
+    "简介": "OpenGVLab · InternVL（Hugging Face 组织目录，最近更新）",
+    "分类": "AI 模型",
+    "子分类": "视觉与OCR模型",
+    "enabled": false,
+    "run_installer": false,
+    "open_page_only": true,
+    "open_page_url": "https://huggingface.co/models?author=OpenGVLab&sort=modified",
+    "aliases": [
+      "Hugging Face",
+      "HF",
+      "OpenGVLab",
+      "InternVL",
+      "AI 模型",
+      "模型与资源",
+      "模型入口",
+      "模型下载",
+      "视觉与OCR模型"
+    ]
+  },
+  {
+    "id": "hf-author-paddlepaddle",
+    "简介": "PaddlePaddle · PaddleOCR（Hugging Face 组织目录，最近更新）",
+    "分类": "AI 模型",
+    "子分类": "视觉与OCR模型",
+    "enabled": false,
+    "run_installer": false,
+    "open_page_only": true,
+    "open_page_url": "https://huggingface.co/models?author=PaddlePaddle&sort=modified",
+    "aliases": [
+      "Hugging Face",
+      "HF",
+      "PaddlePaddle",
+      "PaddleOCR",
+      "文档识别",
+      "文字识别",
+      "AI 模型",
+      "模型与资源",
+      "模型入口",
+      "模型下载",
+      "视觉与OCR模型"
+    ]
+  },
+  {
+    "id": "hf-author-docling-project",
+    "简介": "docling-project · Docling（Hugging Face 组织目录，最近更新）",
+    "分类": "AI 模型",
+    "子分类": "视觉与OCR模型",
+    "enabled": false,
+    "run_installer": false,
+    "open_page_only": true,
+    "open_page_url": "https://huggingface.co/models?author=docling-project&sort=modified",
+    "aliases": [
+      "Hugging Face",
+      "HF",
+      "docling-project",
+      "Docling",
+      "AI 模型",
+      "模型与资源",
+      "模型入口",
+      "模型下载",
+      "视觉与OCR模型"
+    ]
+  },
+  {
+    "id": "hf-author-rednote-hilab",
+    "简介": "rednote-hilab · dots.ocr（Hugging Face 组织目录，最近更新）",
+    "分类": "AI 模型",
+    "子分类": "视觉与OCR模型",
+    "enabled": false,
+    "run_installer": false,
+    "open_page_only": true,
+    "open_page_url": "https://huggingface.co/models?author=rednote-hilab&sort=modified",
+    "aliases": [
+      "Hugging Face",
+      "HF",
+      "rednote-hilab",
+      "dots.ocr",
+      "AI 模型",
+      "模型与资源",
+      "模型入口",
+      "模型下载",
+      "视觉与OCR模型"
+    ]
+  },
+  {
+    "id": "hf-author-opendatalab",
+    "简介": "opendatalab · MinerU（Hugging Face 组织目录，最近更新）",
+    "分类": "AI 模型",
+    "子分类": "视觉与OCR模型",
+    "enabled": false,
+    "run_installer": false,
+    "open_page_only": true,
+    "open_page_url": "https://huggingface.co/models?author=opendatalab&sort=modified",
+    "aliases": [
+      "Hugging Face",
+      "HF",
+      "opendatalab",
+      "MinerU",
+      "文档解析",
+      "PDF",
+      "AI 模型",
+      "模型与资源",
+      "模型入口",
+      "模型下载",
+      "视觉与OCR模型"
+    ]
+  },
+  {
+    "id": "hf-author-llava-hf",
+    "简介": "llava-hf · LLaVA（Hugging Face 组织目录，最近更新）",
+    "分类": "AI 模型",
+    "子分类": "视觉与OCR模型",
+    "enabled": false,
+    "run_installer": false,
+    "open_page_only": true,
+    "open_page_url": "https://huggingface.co/models?author=llava-hf&sort=modified",
+    "aliases": [
+      "Hugging Face",
+      "HF",
+      "llava-hf",
+      "LLaVA",
+      "AI 模型",
+      "模型与资源",
+      "模型入口",
+      "模型下载",
+      "视觉与OCR模型"
+    ]
+  },
+  {
+    "id": "hf-author-baai",
+    "简介": "BAAI · BGE（Hugging Face 组织目录，最近更新）",
+    "分类": "AI 模型",
+    "子分类": "向量与知识库模型",
+    "enabled": false,
+    "run_installer": false,
+    "open_page_only": true,
+    "open_page_url": "https://huggingface.co/models?author=BAAI&sort=modified",
+    "aliases": [
+      "Hugging Face",
+      "HF",
+      "BAAI",
+      "BGE",
+      "向量检索",
+      "Embedding",
+      "RAG",
+      "AI 模型",
+      "模型与资源",
+      "模型入口",
+      "模型下载",
+      "向量与知识库模型"
+    ]
+  },
+  {
+    "id": "hf-author-jinaai",
+    "简介": "jinaai · Jina（Hugging Face 组织目录，最近更新）",
+    "分类": "AI 模型",
+    "子分类": "向量与知识库模型",
+    "enabled": false,
+    "run_installer": false,
+    "open_page_only": true,
+    "open_page_url": "https://huggingface.co/models?author=jinaai&sort=modified",
+    "aliases": [
+      "Hugging Face",
+      "HF",
+      "jinaai",
+      "Jina",
+      "向量检索",
+      "Embedding",
+      "RAG",
+      "AI 模型",
+      "模型与资源",
+      "模型入口",
+      "模型下载",
+      "向量与知识库模型"
+    ]
+  },
+  {
+    "id": "hf-author-nomic-ai",
+    "简介": "nomic-ai · Nomic（Hugging Face 组织目录，最近更新）",
+    "分类": "AI 模型",
+    "子分类": "向量与知识库模型",
+    "enabled": false,
+    "run_installer": false,
+    "open_page_only": true,
+    "open_page_url": "https://huggingface.co/models?author=nomic-ai&sort=modified",
+    "aliases": [
+      "Hugging Face",
+      "HF",
+      "nomic-ai",
+      "Nomic",
+      "向量检索",
+      "Embedding",
+      "RAG",
+      "AI 模型",
+      "模型与资源",
+      "模型入口",
+      "模型下载",
+      "向量与知识库模型"
+    ]
+  },
+  {
+    "id": "hf-author-alibaba-nlp",
+    "简介": "Alibaba-NLP · GTE（Hugging Face 组织目录，最近更新）",
+    "分类": "AI 模型",
+    "子分类": "向量与知识库模型",
+    "enabled": false,
+    "run_installer": false,
+    "open_page_only": true,
+    "open_page_url": "https://huggingface.co/models?author=Alibaba-NLP&sort=modified",
+    "aliases": [
+      "Hugging Face",
+      "HF",
+      "Alibaba-NLP",
+      "GTE",
+      "向量检索",
+      "Embedding",
+      "RAG",
+      "AI 模型",
+      "模型与资源",
+      "模型入口",
+      "模型下载",
+      "向量与知识库模型"
+    ]
+  },
+  {
+    "id": "hf-author-mixedbread-ai",
+    "简介": "mixedbread-ai · Mixedbread（Hugging Face 组织目录，最近更新）",
+    "分类": "AI 模型",
+    "子分类": "向量与知识库模型",
+    "enabled": false,
+    "run_installer": false,
+    "open_page_only": true,
+    "open_page_url": "https://huggingface.co/models?author=mixedbread-ai&sort=modified",
+    "aliases": [
+      "Hugging Face",
+      "HF",
+      "mixedbread-ai",
+      "Mixedbread",
+      "向量检索",
+      "Embedding",
+      "RAG",
+      "AI 模型",
+      "模型与资源",
+      "模型入口",
+      "模型下载",
+      "向量与知识库模型"
+    ]
+  },
+  {
+    "id": "hf-author-intfloat",
+    "简介": "intfloat · E5（Hugging Face 组织目录，最近更新）",
+    "分类": "AI 模型",
+    "子分类": "向量与知识库模型",
+    "enabled": false,
+    "run_installer": false,
+    "open_page_only": true,
+    "open_page_url": "https://huggingface.co/models?author=intfloat&sort=modified",
+    "aliases": [
+      "Hugging Face",
+      "HF",
+      "intfloat",
+      "E5",
+      "向量检索",
+      "Embedding",
+      "RAG",
+      "AI 模型",
+      "模型与资源",
+      "模型入口",
+      "模型下载",
+      "向量与知识库模型"
+    ]
+  },
+  {
+    "id": "hf-author-nousresearch",
+    "简介": "NousResearch · Nous（Hugging Face 组织目录，最近更新）",
+    "分类": "AI 模型",
+    "子分类": "社区微调与特殊版本",
+    "enabled": false,
+    "run_installer": false,
+    "open_page_only": true,
+    "open_page_url": "https://huggingface.co/models?author=NousResearch&sort=modified",
+    "aliases": [
+      "Hugging Face",
+      "HF",
+      "NousResearch",
+      "Nous",
+      "AI 模型",
+      "模型与资源",
+      "模型入口",
+      "模型下载",
+      "社区微调与特殊版本"
+    ]
+  },
+  {
+    "id": "hf-search-fine-tuned",
+    "简介": "fine-tuned · 微调（Hugging Face 全站搜索，最近更新）",
+    "分类": "AI 模型",
+    "子分类": "社区微调与特殊版本",
+    "enabled": false,
+    "run_installer": false,
+    "open_page_only": true,
+    "open_page_url": "https://huggingface.co/models?search=fine-tuned&sort=modified",
+    "aliases": [
+      "Hugging Face",
+      "HF",
+      "fine-tuned",
+      "微调",
+      "AI 模型",
+      "模型与资源",
+      "模型入口",
+      "模型下载",
+      "社区微调与特殊版本"
+    ]
+  },
+  {
+    "id": "hf-search-distill",
+    "简介": "distill · 蒸馏（Hugging Face 全站搜索，最近更新）",
+    "分类": "AI 模型",
+    "子分类": "社区微调与特殊版本",
+    "enabled": false,
+    "run_installer": false,
+    "open_page_only": true,
+    "open_page_url": "https://huggingface.co/models?search=distill&sort=modified",
+    "aliases": [
+      "Hugging Face",
+      "HF",
+      "distill",
+      "蒸馏",
+      "AI 模型",
+      "模型与资源",
+      "模型入口",
+      "模型下载",
+      "社区微调与特殊版本"
+    ]
+  },
+  {
+    "id": "hf-search-merge",
+    "简介": "merge · 模型合并（Hugging Face 全站搜索，最近更新）",
+    "分类": "AI 模型",
+    "子分类": "社区微调与特殊版本",
+    "enabled": false,
+    "run_installer": false,
+    "open_page_only": true,
+    "open_page_url": "https://huggingface.co/models?search=merge&sort=modified",
+    "aliases": [
+      "Hugging Face",
+      "HF",
+      "merge",
+      "模型合并",
+      "AI 模型",
+      "模型与资源",
+      "模型入口",
+      "模型下载",
+      "社区微调与特殊版本"
+    ]
+  },
+  {
+    "id": "hf-search-long-context",
+    "简介": "long-context · 长上下文（Hugging Face 全站搜索，最近更新）",
+    "分类": "AI 模型",
+    "子分类": "社区微调与特殊版本",
+    "enabled": false,
+    "run_installer": false,
+    "open_page_only": true,
+    "open_page_url": "https://huggingface.co/models?search=long-context&sort=modified",
+    "aliases": [
+      "Hugging Face",
+      "HF",
+      "long-context",
+      "长上下文",
+      "AI 模型",
+      "模型与资源",
+      "模型入口",
+      "模型下载",
+      "社区微调与特殊版本"
+    ]
+  },
+  {
+    "id": "hf-search-thinking",
+    "简介": "thinking · 思考（Hugging Face 全站搜索，最近更新）",
+    "分类": "AI 模型",
+    "子分类": "编程与推理模型",
+    "enabled": false,
+    "run_installer": false,
+    "open_page_only": true,
+    "open_page_url": "https://huggingface.co/models?search=thinking&sort=modified",
+    "aliases": [
+      "Hugging Face",
+      "HF",
+      "thinking",
+      "思考",
+      "AI 模型",
+      "模型与资源",
+      "模型入口",
+      "模型下载",
+      "编程与推理模型"
+    ]
+  },
+  {
+    "id": "hf-search-reasoning",
+    "简介": "reasoning · 推理（Hugging Face 全站搜索，最近更新）",
+    "分类": "AI 模型",
+    "子分类": "编程与推理模型",
+    "enabled": false,
+    "run_installer": false,
+    "open_page_only": true,
+    "open_page_url": "https://huggingface.co/models?search=reasoning&sort=modified",
+    "aliases": [
+      "Hugging Face",
+      "HF",
+      "reasoning",
+      "推理",
+      "AI 模型",
+      "模型与资源",
+      "模型入口",
+      "模型下载",
+      "编程与推理模型"
+    ]
+  },
+  {
+    "id": "hf-author-bartowski",
+    "简介": "bartowski · GGUF社区（Hugging Face 组织目录，最近更新）",
+    "分类": "AI 模型",
+    "子分类": "量化与低显存模型",
+    "enabled": false,
+    "run_installer": false,
+    "open_page_only": true,
+    "open_page_url": "https://huggingface.co/models?author=bartowski&sort=modified",
+    "aliases": [
+      "Hugging Face",
+      "HF",
+      "bartowski",
+      "GGUF社区",
+      "量化",
+      "低显存",
+      "AI 模型",
+      "模型与资源",
+      "模型入口",
+      "模型下载",
+      "量化与低显存模型"
+    ]
+  },
+  {
+    "id": "hf-search-gptq",
+    "简介": "GPTQ（Hugging Face 全站搜索，最近更新）",
+    "分类": "AI 模型",
+    "子分类": "量化与低显存模型",
+    "enabled": false,
+    "run_installer": false,
+    "open_page_only": true,
+    "open_page_url": "https://huggingface.co/models?search=GPTQ&sort=modified",
+    "aliases": [
+      "Hugging Face",
+      "HF",
+      "GPTQ",
+      "量化",
+      "低显存",
+      "AI 模型",
+      "模型与资源",
+      "模型入口",
+      "模型下载",
+      "量化与低显存模型"
+    ]
+  },
+  {
+    "id": "hf-search-awq",
+    "简介": "AWQ（Hugging Face 全站搜索，最近更新）",
+    "分类": "AI 模型",
+    "子分类": "量化与低显存模型",
+    "enabled": false,
+    "run_installer": false,
+    "open_page_only": true,
+    "open_page_url": "https://huggingface.co/models?search=AWQ&sort=modified",
+    "aliases": [
+      "Hugging Face",
+      "HF",
+      "AWQ",
+      "量化",
+      "低显存",
+      "AI 模型",
+      "模型与资源",
+      "模型入口",
+      "模型下载",
+      "量化与低显存模型"
+    ]
+  },
+  {
+    "id": "hf-search-exl2",
+    "简介": "EXL2（Hugging Face 全站搜索，最近更新）",
+    "分类": "AI 模型",
+    "子分类": "量化与低显存模型",
+    "enabled": false,
+    "run_installer": false,
+    "open_page_only": true,
+    "open_page_url": "https://huggingface.co/models?search=EXL2&sort=modified",
+    "aliases": [
+      "Hugging Face",
+      "HF",
+      "EXL2",
+      "量化",
+      "低显存",
+      "AI 模型",
+      "模型与资源",
+      "模型入口",
+      "模型下载",
+      "量化与低显存模型"
+    ]
+  },
+  {
+    "id": "hf-search-fp8",
+    "简介": "FP8（Hugging Face 全站搜索，最近更新）",
+    "分类": "AI 模型",
+    "子分类": "量化与低显存模型",
+    "enabled": false,
+    "run_installer": false,
+    "open_page_only": true,
+    "open_page_url": "https://huggingface.co/models?search=FP8&sort=modified",
+    "aliases": [
+      "Hugging Face",
+      "HF",
+      "FP8",
+      "量化",
+      "低显存",
+      "AI 模型",
+      "模型与资源",
+      "模型入口",
+      "模型下载",
+      "量化与低显存模型"
+    ]
+  },
+  {
+    "id": "hf-search-fp4",
+    "简介": "FP4（Hugging Face 全站搜索，最近更新）",
+    "分类": "AI 模型",
+    "子分类": "量化与低显存模型",
+    "enabled": false,
+    "run_installer": false,
+    "open_page_only": true,
+    "open_page_url": "https://huggingface.co/models?search=FP4&sort=modified",
+    "aliases": [
+      "Hugging Face",
+      "HF",
+      "FP4",
+      "量化",
+      "低显存",
+      "AI 模型",
+      "模型与资源",
+      "模型入口",
+      "模型下载",
+      "量化与低显存模型"
+    ]
+  },
+  {
+    "id": "hf-search-nvfp4",
+    "简介": "NVFP4（Hugging Face 全站搜索，最近更新）",
+    "分类": "AI 模型",
+    "子分类": "量化与低显存模型",
+    "enabled": false,
+    "run_installer": false,
+    "open_page_only": true,
+    "open_page_url": "https://huggingface.co/models?search=NVFP4&sort=modified",
+    "aliases": [
+      "Hugging Face",
+      "HF",
+      "NVFP4",
+      "量化",
+      "低显存",
+      "AI 模型",
+      "模型与资源",
+      "模型入口",
+      "模型下载",
+      "量化与低显存模型"
+    ]
+  },
+  {
+    "id": "hf-search-mlx",
+    "简介": "MLX（Hugging Face 全站搜索，最近更新）",
+    "分类": "AI 模型",
+    "子分类": "量化与低显存模型",
+    "enabled": false,
+    "run_installer": false,
+    "open_page_only": true,
+    "open_page_url": "https://huggingface.co/models?search=MLX&sort=modified",
+    "aliases": [
+      "Hugging Face",
+      "HF",
+      "MLX",
+      "量化",
+      "低显存",
+      "AI 模型",
+      "模型与资源",
+      "模型入口",
+      "模型下载",
+      "量化与低显存模型"
+    ]
+  },
+  {
+    "id": "hf-search-q4_k_m",
+    "简介": "Q4_K_M · 四位量化（Hugging Face 全站搜索，最近更新）",
+    "分类": "AI 模型",
+    "子分类": "量化与低显存模型",
+    "enabled": false,
+    "run_installer": false,
+    "open_page_only": true,
+    "open_page_url": "https://huggingface.co/models?search=Q4_K_M&sort=modified",
+    "aliases": [
+      "Hugging Face",
+      "HF",
+      "Q4_K_M",
+      "四位量化",
+      "量化",
+      "低显存",
+      "AI 模型",
+      "模型与资源",
+      "模型入口",
+      "模型下载",
+      "量化与低显存模型"
+    ]
+  },
+  {
+    "id": "hf-search-q8_0",
+    "简介": "Q8_0 · 八位量化（Hugging Face 全站搜索，最近更新）",
+    "分类": "AI 模型",
+    "子分类": "量化与低显存模型",
+    "enabled": false,
+    "run_installer": false,
+    "open_page_only": true,
+    "open_page_url": "https://huggingface.co/models?search=Q8_0&sort=modified",
+    "aliases": [
+      "Hugging Face",
+      "HF",
+      "Q8_0",
+      "八位量化",
+      "量化",
+      "低显存",
+      "AI 模型",
+      "模型与资源",
+      "模型入口",
+      "模型下载",
+      "量化与低显存模型"
+    ]
+  },
+  {
+    "id": "hf-search-qwen3-coder",
+    "简介": "Qwen3-Coder · 千问编程（Hugging Face 全站搜索，最近更新）",
+    "分类": "AI 模型",
+    "子分类": "编程与推理模型",
+    "enabled": false,
+    "run_installer": false,
+    "open_page_only": true,
+    "open_page_url": "https://huggingface.co/models?search=Qwen3-Coder&sort=modified",
+    "aliases": [
+      "Hugging Face",
+      "HF",
+      "Qwen3-Coder",
+      "千问编程",
+      "代码生成",
+      "编程助手",
+      "AI 模型",
+      "模型与资源",
+      "模型入口",
+      "模型下载",
+      "编程与推理模型"
+    ]
+  },
+  {
+    "id": "ms-org-deepseek-ai",
+    "简介": "DeepSeek · deepseek-ai（魔搭组织目录）",
+    "分类": "AI 模型",
+    "子分类": "通用大模型",
+    "enabled": false,
+    "run_installer": false,
+    "open_page_only": true,
+    "open_page_url": "https://modelscope.cn/organization/deepseek-ai",
+    "aliases": [
+      "魔搭",
+      "ModelScope",
+      "deepseek-ai",
+      "DeepSeek",
+      "AI 模型",
+      "模型与资源",
+      "模型入口",
+      "模型下载",
+      "通用大模型"
+    ]
+  },
+  {
+    "id": "ms-org-zhipuai",
+    "简介": "智谱.AI · ZhipuAI（魔搭组织目录）",
+    "分类": "AI 模型",
+    "子分类": "通用大模型",
+    "enabled": false,
+    "run_installer": false,
+    "open_page_only": true,
+    "open_page_url": "https://modelscope.cn/organization/ZhipuAI",
+    "aliases": [
+      "魔搭",
+      "ModelScope",
+      "ZhipuAI",
+      "智谱.AI",
+      "GLM",
+      "AI 模型",
+      "模型与资源",
+      "模型入口",
+      "模型下载",
+      "通用大模型"
+    ]
+  },
+  {
+    "id": "ms-org-minimax",
+    "简介": "MiniMax（魔搭组织目录）",
+    "分类": "AI 模型",
+    "子分类": "通用大模型",
+    "enabled": false,
+    "run_installer": false,
+    "open_page_only": true,
+    "open_page_url": "https://modelscope.cn/organization/MiniMax",
+    "aliases": [
+      "魔搭",
+      "ModelScope",
+      "MiniMax",
+      "AI 模型",
+      "模型与资源",
+      "模型入口",
+      "模型下载",
+      "通用大模型"
+    ]
+  },
+  {
+    "id": "ms-org-moonshotai",
+    "简介": "Moonshot AI · moonshotai（魔搭组织目录）",
+    "分类": "AI 模型",
+    "子分类": "通用大模型",
+    "enabled": false,
+    "run_installer": false,
+    "open_page_only": true,
+    "open_page_url": "https://modelscope.cn/organization/moonshotai",
+    "aliases": [
+      "魔搭",
+      "ModelScope",
+      "moonshotai",
+      "Moonshot AI",
+      "Kimi",
+      "AI 模型",
+      "模型与资源",
+      "模型入口",
+      "模型下载",
+      "通用大模型"
+    ]
+  },
+  {
+    "id": "ms-org-baai",
+    "简介": "北京智源人工智能研究院 · BAAI（魔搭组织目录）",
+    "分类": "AI 模型",
+    "子分类": "向量与知识库模型",
+    "enabled": false,
+    "run_installer": false,
+    "open_page_only": true,
+    "open_page_url": "https://modelscope.cn/organization/BAAI",
+    "aliases": [
+      "魔搭",
+      "ModelScope",
+      "BAAI",
+      "北京智源人工智能研究院",
+      "BGE",
+      "向量检索",
+      "Embedding",
+      "RAG",
+      "AI 模型",
+      "模型与资源",
+      "模型入口",
+      "模型下载",
+      "向量与知识库模型"
+    ]
+  },
+  {
+    "id": "ms-org-iic",
+    "简介": "通义实验室 · iic（魔搭组织目录）",
+    "分类": "AI 模型",
+    "子分类": "通用大模型",
+    "enabled": false,
+    "run_installer": false,
+    "open_page_only": true,
+    "open_page_url": "https://modelscope.cn/organization/iic",
+    "aliases": [
+      "魔搭",
+      "ModelScope",
+      "iic",
+      "通义实验室",
+      "AI 模型",
+      "模型与资源",
+      "模型入口",
+      "模型下载",
+      "通用大模型"
+    ]
+  },
+  {
+    "id": "ms-org-funaudiollm",
+    "简介": "千问语音大模型 · FunAudioLLM（魔搭组织目录）",
+    "分类": "AI 模型",
+    "子分类": "语音与音频模型",
+    "enabled": false,
+    "run_installer": false,
+    "open_page_only": true,
+    "open_page_url": "https://modelscope.cn/organization/FunAudioLLM",
+    "aliases": [
+      "魔搭",
+      "ModelScope",
+      "FunAudioLLM",
+      "千问语音大模型",
+      "SenseVoice",
+      "AI 模型",
+      "模型与资源",
+      "模型入口",
+      "模型下载",
+      "语音与音频模型"
+    ]
+  },
+  {
+    "id": "ms-org-opengvlab",
+    "简介": "OpenGVLab（魔搭组织目录）",
+    "分类": "AI 模型",
+    "子分类": "视觉与OCR模型",
+    "enabled": false,
+    "run_installer": false,
+    "open_page_only": true,
+    "open_page_url": "https://modelscope.cn/organization/OpenGVLab",
+    "aliases": [
+      "魔搭",
+      "ModelScope",
+      "OpenGVLab",
+      "InternVL",
+      "AI 模型",
+      "模型与资源",
+      "模型入口",
+      "模型下载",
+      "视觉与OCR模型"
+    ]
+  },
+  {
+    "id": "ms-org-wan-ai",
+    "简介": "万相 · Wan-AI（魔搭组织目录）",
+    "分类": "AI 模型",
+    "子分类": "视频与数字人模型",
+    "enabled": false,
+    "run_installer": false,
+    "open_page_only": true,
+    "open_page_url": "https://modelscope.cn/organization/Wan-AI",
+    "aliases": [
+      "魔搭",
+      "ModelScope",
+      "Wan-AI",
+      "万相",
+      "AI 模型",
+      "模型与资源",
+      "模型入口",
+      "模型下载",
+      "视频与数字人模型"
+    ]
+  },
+  {
+    "id": "ms-org-tongyi-mai",
+    "简介": "通义多模态交互 · Tongyi-MAI（魔搭组织目录）",
+    "分类": "AI 模型",
+    "子分类": "图像生成模型",
+    "enabled": false,
+    "run_installer": false,
+    "open_page_only": true,
+    "open_page_url": "https://modelscope.cn/organization/Tongyi-MAI",
+    "aliases": [
+      "魔搭",
+      "ModelScope",
+      "Tongyi-MAI",
+      "通义多模态交互",
+      "AI 模型",
+      "模型与资源",
+      "模型入口",
+      "模型下载",
+      "图像生成模型"
+    ]
+  },
+  {
+    "id": "ms-org-tencent-hunyuan",
+    "简介": "腾讯混元 · Tencent-Hunyuan（魔搭组织目录）",
+    "分类": "AI 模型",
+    "子分类": "通用大模型",
+    "enabled": false,
+    "run_installer": false,
+    "open_page_only": true,
+    "open_page_url": "https://modelscope.cn/organization/Tencent-Hunyuan",
+    "aliases": [
+      "魔搭",
+      "ModelScope",
+      "Tencent-Hunyuan",
+      "腾讯混元",
+      "AI 模型",
+      "模型与资源",
+      "模型入口",
+      "模型下载",
+      "通用大模型"
+    ]
+  },
+  {
+    "id": "ms-org-stepfun-ai",
+    "简介": "阶跃星辰 · stepfun-ai（魔搭组织目录）",
+    "分类": "AI 模型",
+    "子分类": "通用大模型",
+    "enabled": false,
+    "run_installer": false,
+    "open_page_only": true,
+    "open_page_url": "https://modelscope.cn/organization/stepfun-ai",
+    "aliases": [
+      "魔搭",
+      "ModelScope",
+      "stepfun-ai",
+      "阶跃星辰",
+      "AI 模型",
+      "模型与资源",
+      "模型入口",
+      "模型下载",
+      "通用大模型"
+    ]
+  },
+  {
+    "id": "ms-org-baidu",
+    "简介": "百度 · baidu（魔搭组织目录）",
+    "分类": "AI 模型",
+    "子分类": "通用大模型",
+    "enabled": false,
+    "run_installer": false,
+    "open_page_only": true,
+    "open_page_url": "https://modelscope.cn/organization/baidu",
+    "aliases": [
+      "魔搭",
+      "ModelScope",
+      "baidu",
+      "百度",
+      "AI 模型",
+      "模型与资源",
+      "模型入口",
+      "模型下载",
+      "通用大模型"
+    ]
+  },
+  {
+    "id": "ms-org-paddlepaddle",
+    "简介": "飞桨PaddlePaddle · PaddlePaddle（魔搭组织目录）",
+    "分类": "AI 模型",
+    "子分类": "视觉与OCR模型",
+    "enabled": false,
+    "run_installer": false,
+    "open_page_only": true,
+    "open_page_url": "https://modelscope.cn/organization/PaddlePaddle",
+    "aliases": [
+      "魔搭",
+      "ModelScope",
+      "PaddlePaddle",
+      "飞桨PaddlePaddle",
+      "PaddleOCR",
+      "AI 模型",
+      "模型与资源",
+      "模型入口",
+      "模型下载",
+      "视觉与OCR模型"
+    ]
+  },
+  {
+    "id": "ms-org-tencentarc",
+    "简介": "ARC Lab, Tencent · TencentARC（魔搭组织目录）",
+    "分类": "AI 模型",
+    "子分类": "图像生成模型",
+    "enabled": false,
+    "run_installer": false,
+    "open_page_only": true,
+    "open_page_url": "https://modelscope.cn/organization/TencentARC",
+    "aliases": [
+      "魔搭",
+      "ModelScope",
+      "TencentARC",
+      "ARC Lab, Tencent",
+      "AI 模型",
+      "模型与资源",
+      "模型入口",
+      "模型下载",
+      "图像生成模型"
+    ]
+  },
+  {
+    "id": "ms-org-lightricks",
+    "简介": "Lightricks（魔搭组织目录）",
+    "分类": "AI 模型",
+    "子分类": "视频与数字人模型",
+    "enabled": false,
+    "run_installer": false,
+    "open_page_only": true,
+    "open_page_url": "https://modelscope.cn/organization/Lightricks",
+    "aliases": [
+      "魔搭",
+      "ModelScope",
+      "Lightricks",
+      "LTX",
+      "AI 模型",
+      "模型与资源",
+      "模型入口",
+      "模型下载",
+      "视频与数字人模型"
+    ]
+  },
+  {
+    "id": "ms-org-opendatalab",
+    "简介": "OpenDataLab（魔搭组织目录）",
+    "分类": "AI 模型",
+    "子分类": "视觉与OCR模型",
+    "enabled": false,
+    "run_installer": false,
+    "open_page_only": true,
+    "open_page_url": "https://modelscope.cn/organization/OpenDataLab",
+    "aliases": [
+      "魔搭",
+      "ModelScope",
+      "OpenDataLab",
+      "MinerU",
+      "AI 模型",
+      "模型与资源",
+      "模型入口",
+      "模型下载",
+      "视觉与OCR模型"
+    ]
+  },
+  {
+    "id": "ms-org-jinaai",
+    "简介": "Jina AI · jinaai（魔搭组织目录）",
+    "分类": "AI 模型",
+    "子分类": "向量与知识库模型",
+    "enabled": false,
+    "run_installer": false,
+    "open_page_only": true,
+    "open_page_url": "https://modelscope.cn/organization/jinaai",
+    "aliases": [
+      "魔搭",
+      "ModelScope",
+      "jinaai",
+      "Jina AI",
+      "向量检索",
+      "Embedding",
+      "RAG",
+      "AI 模型",
+      "模型与资源",
+      "模型入口",
+      "模型下载",
+      "向量与知识库模型"
+    ]
   }
 ]

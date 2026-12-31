@@ -199,6 +199,12 @@ def download_url(url, destination, *, threads=4, digest=None, validator=None, re
             raise ValueError("下载地址返回了网页")
         ranged = response.status_code == 206 and not _stream
         total = _range_info(response, 0, 0) if ranged else int(response.headers.get("Content-Length", 0))
+        # Some ModelScope endpoints return 200 with a one-byte range probe.
+        # Keep single-stream mode, but validate against the full object length.
+        if not ranged and response.headers.get("Content-Range"):
+            probe = re.fullmatch(r"bytes 0-0/(\d+)", response.headers["Content-Range"])
+            if probe:
+                total = int(probe[1])
         etag = response.headers.get("ETag", "")
     strong = bool(etag and not etag.startswith("W/"))
     count = min(max(1, threads), 8, total) if ranged and total >= min_parallel_size else 1

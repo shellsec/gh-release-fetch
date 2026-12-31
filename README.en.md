@@ -42,17 +42,21 @@ For example, a solo developer can research competitors, build a prototype, and p
 
 ## Local MCP
 
+Use `catalog_search` with `page` (from 1) and `page_size` (1–100) for deduplicated results, platforms, total and has_more. Without paging it returns a list of up to 40 entries.
+
+Use `model_search` with a query and provider (`huggingface` by default, or `modelscope`), then `model_files` with the same provider, `model_id` (owner/model) and optional filename filter such as GGUF. Check size and filename-derived quantization before submitting selected URLs to `download` after approval. Hugging Face search covers the first 1,000 hits. Both `convert_link` and `download` use hf-mirror.com by default for public Hugging Face files. Set `model_route=direct` to use the official source. ModelScope uses direct downloads. Use public file links only, without credentials or signed parameters. Downloads share the desktop queue, pause/resume and status tools.
+
 Open **Tools → Local MCP**. For a client on the same Windows computer, copy the setup instruction to register the current executable with `--mcp-stdio`. To connect from another computer, enable LAN access, apply it, and select the LAN address before copying the HTTP setup instruction. The instruction includes a token. Keep it private.
 
 ## Downloads
 
-Windows desktop release **20261231.3** · [Release notes](https://github.com/shellsec/gh-release-fetch/releases/tag/20261231.3)
+Windows desktop release **20261231.4** · [Release notes](https://github.com/shellsec/gh-release-fetch/releases/tag/20261231.4)
 
-Added DSH Go plus BRTEX and RuoJi6/ARTEX catalog entries. DSH Go supports Windows, macOS, Linux, Android, and iOS. Check each project's documentation and license before downloading.
+MCP now supports paged catalog results, Hugging Face and ModelScope search, file previews and queued model downloads.
 
 | Host platform | Accelerated (gh-proxy.com) | GitHub direct |
 | --- | --- | --- |
-| Windows x64 | [EXE](https://gh-proxy.com/https://github.com/shellsec/gh-release-fetch/releases/download/20261231.3/GHReleaseFetch.exe) · [ZIP](https://gh-proxy.com/https://github.com/shellsec/gh-release-fetch/releases/download/20261231.3/gh-release-fetch-windows-20261231.3.zip) | [EXE](https://github.com/shellsec/gh-release-fetch/releases/download/20261231.3/GHReleaseFetch.exe) · [ZIP](https://github.com/shellsec/gh-release-fetch/releases/download/20261231.3/gh-release-fetch-windows-20261231.3.zip) · [SHA-256](https://github.com/shellsec/gh-release-fetch/releases/download/20261231.3/SHA256SUMS-20261231.3.txt) |
+| Windows x64 | [EXE](https://gh-proxy.com/https://github.com/shellsec/gh-release-fetch/releases/download/20261231.4/GHReleaseFetch.exe) · [ZIP](https://gh-proxy.com/https://github.com/shellsec/gh-release-fetch/releases/download/20261231.4/gh-release-fetch-windows-20261231.4.zip) | [EXE](https://github.com/shellsec/gh-release-fetch/releases/download/20261231.4/GHReleaseFetch.exe) · [ZIP](https://github.com/shellsec/gh-release-fetch/releases/download/20261231.4/gh-release-fetch-windows-20261231.4.zip) · [SHA-256](https://github.com/shellsec/gh-release-fetch/releases/download/20261231.4/SHA256SUMS-20261231.4.txt) |
 | macOS ARM64 / Apple Silicon | [tar.gz](https://gh-proxy.com/https://github.com/shellsec/gh-release-fetch/releases/download/20261028/gh-release-fetch-6bd1991-macos-arm64.tar.gz) | [tar.gz](https://github.com/shellsec/gh-release-fetch/releases/download/20261028/gh-release-fetch-6bd1991-macos-arm64.tar.gz) |
 | Linux x86_64 | [tar.gz](https://gh-proxy.com/https://github.com/shellsec/gh-release-fetch/releases/download/20261028/gh-release-fetch-6bd1991-linux-x86_64.tar.gz) | [tar.gz](https://github.com/shellsec/gh-release-fetch/releases/download/20261028/gh-release-fetch-6bd1991-linux-x86_64.tar.gz) |
 | Linux ARM64 | [tar.gz](https://gh-proxy.com/https://github.com/shellsec/gh-release-fetch/releases/download/20261028/gh-release-fetch-6bd1991-linux-arm64.tar.gz) | [tar.gz](https://github.com/shellsec/gh-release-fetch/releases/download/20261028/gh-release-fetch-6bd1991-linux-arm64.tar.gz) |

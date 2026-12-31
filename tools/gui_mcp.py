@@ -19,7 +19,7 @@ from urllib.parse import quote, unquote, urlsplit
 import requests
 
 from lookup_app import match_score
-from tools import program_update
+from tools import program_update, mcp_models as models
 from tools.app_download import resolve_open_page_url
 from tools.download_engine import atomic_json
 from tools.gui_language import tr
@@ -93,17 +93,21 @@ def tool(name, description, required=(), **fields):
 
 TOOLS = {t["name"]: t for t in (
     tool("catalog_categories", "List public local catalog platforms and categories"),
-    tool("catalog_search", "Search the public local catalog, including Agent Skills",
-         query="string", platform="string", category="string"),
+    tool("catalog_search", "Search the public local catalog, including Agent Skills. Pass page (1-based) or page_size for totals and deduplicated pages.",
+         query="string", platform="string", category="string", subcategory="string", page=models.PAGE, page_size=models.SIZE),
+    tool("model_search", "Search public models. Default huggingface, or modelscope. Page starts at 1.",
+         ("query",), query="string", provider=models.PROVIDER, page=models.PAGE, page_size=models.SIZE),
+    tool("model_files", "Preview public model files, sizes, quantization and download URLs. Optional path substring filter.",
+         ("model_id",), model_id="string", provider=models.PROVIDER, filter="string", page=models.PAGE, page_size=models.SIZE),
     tool("github_search", "Search GitHub repositories using official qualifiers such as language: and pushed:.",
          ("query",), query="string"),
     tool("release_assets", "List the latest or specified GitHub release attachments. Select an exact URL before downloading.",
          ("repository",), repository="string"),
-    tool("convert_link", "Select an acceleration route for a GitHub URL.", ("url",), url="string"),
+    tool("convert_link", "Select an acceleration route for GitHub or public model files. model_route applies only to models.", ("url",), url="string", model_route=models.ROUTE),
     tool("extract_links", "Extract and deduplicate download links.", ("text",), text="string"),
     tool("download", "Queue exact HTTPS URLs, or provide a repository plus platform, architecture and package_type. "
          "A repository queues an attachment only when exactly one match remains. Submit only after user approval.",
-         urls={"type": "array", "items": {"type": "string"}, "minItems": 1, "maxItems": 30},
+         model_route=models.ROUTE, urls={"type": "array", "items": {"type": "string"}, "minItems": 1, "maxItems": 30},
          repository="string", platform={"type": "string", "enum": PLATFORMS},
          architecture={"type": "string", "enum": list(ARCHITECTURES)},
          package_type={"type": "string", "enum": list(PACKAGE_TYPES)}),
@@ -115,10 +119,10 @@ TOOLS = {t["name"]: t for t in (
 )}
 
 for name in ("catalog_categories", "catalog_search", "extract_links", "download_status", "catalog_status",
-             "github_search", "release_assets", "convert_link"):
+             "github_search", "release_assets", "convert_link", "model_search", "model_files"):
     TOOLS[name]["annotations"] = {
         "readOnlyHint": True,
-        "openWorldHint": name in ("github_search", "release_assets", "convert_link"),
+        "openWorldHint": name in ("github_search", "release_assets", "convert_link", "model_search", "model_files"),
     }
 
 
@@ -418,6 +422,10 @@ class DesktopMCP:
         update_status(prefer_lan=True)
 
     def invoke(self, name, args):
+        if name == "model_search":
+            return models.search(args)
+        if name == "model_files":
+            return models.preview(args)
         if name == "github_search":
             query = args["query"].strip()
             if not 0 < len(query) <= 256:
@@ -426,11 +434,24 @@ class DesktopMCP:
         if name == "release_assets":
             return get_release_assets(args["repository"])
         if name == "convert_link":
+            target = models.model_target(args["url"], args.get("model_route", "auto"), {})
+            if target:
+                return target
             url = original_url(args["url"])
+            models.public_url(url)
+            if urlsplit(url).query:
+                return dict(original=url, route="direct", url=url)
             route, converted = choose_route(url)
             return {"original": url, "route": route, "url": converted}
         if name == "extract_links":
-            return extract_links(args["text"])[:100]
+            links = []
+            for link in extract_links(args["text"]):
+                try:
+                    models.public_url(link)
+                except ValueError:
+                    continue
+                links.append(link)
+            return links[:100]
         if name == "download" and "repository" in args:
             if "urls" in args:
                 raise ValueError("Provide either URLs or a repository.")
@@ -443,6 +464,19 @@ class DesktopMCP:
                 return dict(state="select_attachment", version=release["version"], matching=matches,
                             assets=release["assets"] if not matches else matches)
             args = dict(urls=[matches[0]["url"]], platform=criteria["platform"])
+        if name == "download":
+            if not self.config["downloads"]:
+                raise ValueError("MCP downloads are disabled.")
+            urls = args.get("urls")
+            if not isinstance(urls, list) or not 1 <= len(urls) <= 30:
+                raise ValueError("Provide 1..30 exact public file URLs.")
+            for url in urls:
+                models.public_url(url)
+            targets, cache = {}, {}
+            for url in dict.fromkeys(urls):
+                info = models.model_target(url, args.get("model_route", "auto"), cache)
+                targets[info["url"] if info else url] = info
+            args = dict(urls=list(targets), platform=args.get("platform"), targets=targets)
         result = Future()
         self.app.events.put(("mcp", result, (name, args)))
         try:
@@ -459,18 +493,30 @@ class DesktopMCP:
             query = args.get("query", "").strip()
             platform = args.get("platform")
             category = args.get("category")
+            paged = "page" in args or "page_size" in args
             matches = {}
             for row in rows:
                 if platform and platform != row["platform"] or category and category not in (row["category"], row["subcategory"]):
                     continue
+                if args.get("subcategory") and args["subcategory"] != row["subcategory"]:
+                    continue
                 item = row["app"]
                 score = match_score(query, item) if query else 40
                 if score >= 40:
-                    key = (row["platform"], item["id"])
-                    matches.setdefault(key, (score, dict(id=item["id"], name=item.get("简介") or item["id"],
-                        platform=row["platform"], category=row["category"], subcategory=row["subcategory"],
-                        repo=item.get("repo_path"), url=resolve_open_page_url(item))))
-            return [item for _, item in sorted(matches.values(), key=lambda match: -match[0])[:40]]
+                    url = resolve_open_page_url(item)
+                    key = (None if item.get("open_page_only") else row["platform"], item["id"], url)
+                    if key in matches:
+                        platforms = matches[key][1]["platforms"]
+                        if row["platform"] not in platforms:
+                            platforms.append(row["platform"])
+                        if score > matches[key][0]:
+                            matches[key] = score, matches[key][1]
+                        continue
+                    matches[key] = score, dict(id=item["id"], name=item.get("简介") or item["id"],
+                        platform=row["platform"], platforms=[row["platform"]], category=row["category"],
+                        subcategory=row["subcategory"], repo=item.get("repo_path"), url=url)
+            items = [item for _, item in sorted(matches.values(), key=lambda match: -match[0])]
+            return models.paginate(items, args) if paged else items[:40]
         if name in ("catalog_refresh", "catalog_status"):
             if name == "catalog_refresh":
                 app.check_catalog()
@@ -490,7 +536,7 @@ class DesktopMCP:
                 raise ValueError("Unknown platform.")
             tasks = []
             for url in dict.fromkeys(urls):
-                address = urlsplit(url)
+                address = models.public_url(url)
                 if address.scheme != "https" or not address.hostname or address.username is not None or address.fragment:
                     raise ValueError("Provide HTTPS file URLs without credentials or fragments.")
                 resource = address.path.strip("/").split("/")[2:]
@@ -501,7 +547,10 @@ class DesktopMCP:
                 ):
                     raise ValueError("Preview the GitHub release and select an attachment URL first.")
                 filename = unquote(address.path.rsplit("/", 1)[-1]) or "download"
-                task = app.make_task(filename, "direct", url, route="auto", mcp=True)
+                info = args.get("targets", {}).get(url)
+                task = app.make_task(filename, "direct", url, route="direct" if info else "auto", mcp=True)
+                if info:
+                    task.update(digest=info["sha256"], model_route=info["route"], model_size=info["size_bytes"])
                 if platform:
                     task["output"] = str(Path(task["output"]) / platform)
                 tasks.append(task)
@@ -520,7 +569,7 @@ class DesktopMCP:
         downloaded = task.get("downloaded_bytes")
         return dict(id=task["id"], title=task["title"], state=task["state"], message=task["message"],
                     path=task.get("result") or task.get("reserved_target"),
-                    route=task.get("transfer_route"), downloaded_bytes=downloaded, total_bytes=total or None,
+                    route=task.get("model_route") or task.get("transfer_route"), downloaded_bytes=downloaded, total_bytes=total or None,
                     speed_mib_s=task.get("speed_mib_s") if task["state"] == "active" else None,
                     percent=100 if task["state"] == "done" else
                     min(100, downloaded * 100 / total) if total and downloaded is not None else None,

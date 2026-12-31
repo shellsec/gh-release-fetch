@@ -98,6 +98,11 @@ def execute(task, root, report, cancelled, resolved=lambda _: None, save_target=
     if kind == "direct":
         if task.get("digest"):
             transfer["digest"] = task["digest"]
+        if task.get("model_size") is not None:
+            def verify_size(path):
+                if path.stat().st_size != task["model_size"]:
+                    raise ValueError("模型文件大小与官方元数据不一致")
+            transfer["validator"] = verify_size
         url = task["source"]
         parsed = urlsplit(url)
         if parsed.scheme not in ("http", "https") or not parsed.hostname or parsed.username is not None:
