@@ -364,5 +364,24 @@
     "open_page_url": "https://testflight.apple.com/join/rSzrhtBH",
     "open_page_only": true,
     "releases_url": "https://testflight.apple.com/join/rSzrhtBH"
+  },
+  {
+    "id": "dsh-go",
+    "简介": "DSH Go（DeepSeek Harness 等 Agent 手机端；未签名 IPA 需自行签名，iOS 15+）",
+    "分类": "AI",
+    "子分类": "Agent 工作台",
+    "aliases": [
+      "dsh-go",
+      "ccch1mneyyy/dsh-go",
+      "DSH Go",
+      "DSH Run",
+      "手机 Agent"
+    ],
+    "enabled": false,
+    "run_installer": false,
+    "repo_path": "ccch1mneyyy/dsh-go",
+    "open_page_only": true,
+    "open_page_url": "https://github.com/ccch1mneyyy/dsh-go/releases",
+    "releases_url": "https://github.com/ccch1mneyyy/dsh-go/releases"
   }
 ]

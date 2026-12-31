@@ -5241,6 +5241,24 @@
     "_目录来源": "GitHub 主题精选"
   },
   {
+    "id": "agent-skill-andyhuo520-digital-human-koubo",
+    "简介": "Digital-Human-Koubo（数字人口播剪辑技能，依赖远程Renoise服务）",
+    "分类": "Agent Skills",
+    "子分类": "视频与自媒体",
+    "repo_path": "andyhuo520/digital-human-koubo",
+    "enabled": false,
+    "run_installer": false,
+    "open_page_url": "https://github.com/andyhuo520/digital-human-koubo",
+    "aliases": [
+      "Digital-Human-Koubo",
+      "视频与自媒体",
+      "andyhuo520/digital-human-koubo",
+      "数字人"
+    ],
+    "open_page_only": true
+  }
+,
+  {
     "id": "trending-wondelai-skills",
     "简介": "skills（智能体技能合集）",
     "分类": "Agent Skills",
@@ -5438,22 +5456,5 @@
     "open_page_only": true,
     "open_page_url": "https://github.com/scenario-labs/skills",
     "子分类": "发现技能"
-  },
-  {
-    "id": "agent-skill-andyhuo520-digital-human-koubo",
-    "简介": "Digital-Human-Koubo（数字人口播剪辑技能，依赖远程Renoise服务）",
-    "分类": "Agent Skills",
-    "子分类": "视频与自媒体",
-    "repo_path": "andyhuo520/digital-human-koubo",
-    "enabled": false,
-    "run_installer": false,
-    "open_page_url": "https://github.com/andyhuo520/digital-human-koubo",
-    "aliases": [
-      "Digital-Human-Koubo",
-      "视频与自媒体",
-      "andyhuo520/digital-human-koubo",
-      "数字人"
-    ],
-    "open_page_only": true
   }
 ]

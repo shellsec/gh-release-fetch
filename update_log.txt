@@ -1,0 +1,464 @@
+2026-11-14 00:21:09,768 - INFO - 使用从页面解析的下载链接: https://github.com/shellsec/gh-release-fetch/releases/download/catalog-data/gh-release-fetch-page-index.zip
+2026-11-14 00:21:09,768 - INFO - 使用从页面解析的下载链接: https://github.com/shellsec/gh-release-fetch/releases/download/catalog-data/gh-release-fetch-page-index.zip?token=sample
+2026-11-19 18:22:38,936 - INFO - 已从配置目录合并：E:\GITHUB\已经发布\gh-release-fetch\dist\catalog-data\tmp36va0eyu\snapshot\apps — windows 1410 项
+2026-11-19 18:22:38,937 - INFO - 使用 platforms.windows（共 1410 项）
+2026-11-19 18:22:38,938 - INFO - === [copyparty] 开始 === [平台: windows] [下载目录: E:\GITHUB\已经发布\gh-release-fetch\dist\catalog-data\tmp36va0eyu\downloads\windows]
+2026-11-19 18:22:38,938 - INFO - 使用从页面解析的下载链接: https://github.com/9001/copyparty/releases/latest/download/copyparty.exe
+2026-11-19 18:22:38,939 - INFO - 开始下载安装程序到: E:\GITHUB\已经发布\gh-release-fetch\dist\catalog-data\tmp36va0eyu\downloads\windows\copyparty.exe [平台: windows]
+2026-11-19 18:22:50,882 - INFO - [copyparty] 安装包已下载: E:\GITHUB\已经发布\gh-release-fetch\dist\catalog-data\tmp36va0eyu\downloads\windows\copyparty.exe
+2026-11-19 18:25:38,427 - INFO - 已从配置目录合并：C:\Users\Administrator\AppData\Local\Temp\tmp4lk_l0qo\catalog\apps — darwin 1323 项
+2026-11-19 18:25:38,427 - INFO - 使用 platforms.darwin（共 1323 项）
+2026-11-19 18:25:38,429 - INFO - === [copyparty] 开始 === [平台: darwin] [下载目录: C:\Users\Administrator\AppData\Local\Temp\tmp4lk_l0qo\downloads\darwin]
+2026-11-19 18:25:38,430 - INFO - 使用从页面解析的下载链接: https://github.com/9001/copyparty/releases/latest/download/copyparty-sfx.py
+2026-11-19 18:25:38,430 - INFO - 开始下载安装程序到: C:\Users\Administrator\AppData\Local\Temp\tmp4lk_l0qo\downloads\darwin\copyparty-sfx.py [平台: darwin]
+2026-11-19 18:25:41,610 - INFO - [copyparty] 安装包已下载: C:\Users\Administrator\AppData\Local\Temp\tmp4lk_l0qo\downloads\darwin\copyparty-sfx.py
+2026-11-19 18:25:41,633 - INFO - 已从配置目录合并：C:\Users\Administrator\AppData\Local\Temp\tmp4lk_l0qo\catalog\apps — linux 1197 项
+2026-11-19 18:25:41,633 - INFO - 使用 platforms.linux（共 1197 项）
+2026-11-19 18:25:41,634 - INFO - === [copyparty] 开始 === [平台: linux] [下载目录: C:\Users\Administrator\AppData\Local\Temp\tmp4lk_l0qo\downloads\linux]
+2026-11-19 18:25:41,634 - INFO - 使用从页面解析的下载链接: https://github.com/9001/copyparty/releases/latest/download/copyparty-sfx.py
+2026-11-19 18:25:41,635 - INFO - 开始下载安装程序到: C:\Users\Administrator\AppData\Local\Temp\tmp4lk_l0qo\downloads\linux\copyparty-sfx.py [平台: linux]
+2026-11-19 18:25:44,250 - INFO - [copyparty] 安装包已下载: C:\Users\Administrator\AppData\Local\Temp\tmp4lk_l0qo\downloads\linux\copyparty-sfx.py
+2026-11-19 18:25:44,288 - INFO - 已从配置目录合并：C:\Users\Administrator\AppData\Local\Temp\tmp4lk_l0qo\catalog\apps — windows 1411 项
+2026-11-19 18:25:44,289 - INFO - 使用 platforms.windows（共 1411 项）
+2026-11-19 18:25:44,290 - INFO - === [coolapk-desktop-shellsec] 开始 === [平台: windows] [下载目录: C:\Users\Administrator\AppData\Local\Temp\tmp4lk_l0qo\downloads\windows]
+2026-11-19 18:25:44,290 - INFO - 使用从页面解析的下载链接: https://github.com/shellsec/coolapk-desktop/releases/latest/download/coolapk_desktop.exe
+2026-11-19 18:25:44,290 - INFO - 开始下载安装程序到: C:\Users\Administrator\AppData\Local\Temp\tmp4lk_l0qo\downloads\windows\setup-fixed.exe [平台: windows]
+2026-11-19 18:26:04,155 - INFO - [coolapk-desktop-shellsec] 安装包已下载: C:\Users\Administrator\AppData\Local\Temp\tmp4lk_l0qo\downloads\windows\setup-fixed.exe
+2026-11-19 18:26:37,613 - INFO - 已从配置目录合并：C:\Users\Administrator\AppData\Local\Temp\tmp2005f_pm\catalog\apps — darwin 1323 项
+2026-11-19 18:26:37,614 - INFO - 使用 platforms.darwin（共 1323 项）
+2026-11-19 18:26:37,615 - INFO - === [copyparty] 开始 === [平台: darwin] [下载目录: C:\Users\Administrator\AppData\Local\Temp\tmp2005f_pm\downloads\darwin]
+2026-11-19 18:26:37,615 - INFO - 使用从页面解析的下载链接: https://github.com/9001/copyparty/releases/latest/download/copyparty-sfx.py
+2026-11-19 18:26:37,616 - INFO - 开始下载安装程序到: C:\Users\Administrator\AppData\Local\Temp\tmp2005f_pm\downloads\darwin\copyparty-sfx.py [平台: darwin]
+2026-11-19 18:26:40,403 - INFO - [copyparty] 安装包已下载: C:\Users\Administrator\AppData\Local\Temp\tmp2005f_pm\downloads\darwin\copyparty-sfx.py
+2026-11-19 18:26:40,433 - INFO - 已从配置目录合并：C:\Users\Administrator\AppData\Local\Temp\tmp2005f_pm\catalog\apps — linux 1197 项
+2026-11-19 18:26:40,433 - INFO - 使用 platforms.linux（共 1197 项）
+2026-11-19 18:26:40,434 - INFO - === [copyparty] 开始 === [平台: linux] [下载目录: C:\Users\Administrator\AppData\Local\Temp\tmp2005f_pm\downloads\linux]
+2026-11-19 18:26:40,434 - INFO - 使用从页面解析的下载链接: https://github.com/9001/copyparty/releases/latest/download/copyparty-sfx.py
+2026-11-19 18:26:40,436 - INFO - 开始下载安装程序到: C:\Users\Administrator\AppData\Local\Temp\tmp2005f_pm\downloads\linux\copyparty-sfx.py [平台: linux]
+2026-11-19 18:26:43,078 - INFO - [copyparty] 安装包已下载: C:\Users\Administrator\AppData\Local\Temp\tmp2005f_pm\downloads\linux\copyparty-sfx.py
+2026-11-19 18:26:43,111 - INFO - 已从配置目录合并：C:\Users\Administrator\AppData\Local\Temp\tmp2005f_pm\catalog\apps — windows 1411 项
+2026-11-19 18:26:43,111 - INFO - 使用 platforms.windows（共 1411 项）
+2026-11-19 18:26:43,113 - INFO - === [coolapk-desktop-shellsec] 开始 === [平台: windows] [下载目录: C:\Users\Administrator\AppData\Local\Temp\tmp2005f_pm\downloads\windows]
+2026-11-19 18:26:43,113 - INFO - 使用从页面解析的下载链接: https://github.com/shellsec/coolapk-desktop/releases/latest/download/coolapk_desktop.exe
+2026-11-19 18:26:43,113 - INFO - 开始下载安装程序到: C:\Users\Administrator\AppData\Local\Temp\tmp2005f_pm\downloads\windows\coolapk_desktop.exe [平台: windows]
+2026-11-19 18:27:02,625 - INFO - [coolapk-desktop-shellsec] 安装包已下载: C:\Users\Administrator\AppData\Local\Temp\tmp2005f_pm\downloads\windows\coolapk_desktop.exe
+2026-11-20 13:25:33,826 - INFO - 已从配置目录合并：E:\GITHUB\已经发布\gh-release-fetch\apps — darwin 1358 项
+2026-11-20 13:25:33,827 - INFO - 使用 platforms.darwin（共 1358 项）
+2026-11-20 13:25:33,828 - INFO - === [openmtp] 开始 === [平台: darwin] [下载目录: C:\Users\Administrator\AppData\Local\Temp\tmp4u5jk3ks\darwin]
+2026-11-20 13:25:33,828 - INFO - 使用从页面解析的下载链接: http://127.0.0.1:4080/intel.dmg
+2026-11-20 13:25:33,828 - INFO - 开始下载安装程序到: C:\Users\Administrator\AppData\Local\Temp\tmp4u5jk3ks\darwin\intel.dmg [平台: darwin]
+2026-11-20 13:25:33,855 - INFO - [openmtp] 安装包已下载: C:\Users\Administrator\AppData\Local\Temp\tmp4u5jk3ks\darwin\intel.dmg
+2026-11-20 13:25:33,890 - INFO - 已从配置目录合并：E:\GITHUB\已经发布\gh-release-fetch\apps — darwin 1358 项
+2026-11-20 13:25:33,890 - INFO - 使用 platforms.darwin（共 1358 项）
+2026-11-20 13:25:33,891 - INFO - === [openmtp] 开始 === [平台: darwin] [下载目录: C:\Users\Administrator\AppData\Local\Temp\tmp4u5jk3ks\darwin]
+2026-11-20 13:25:33,891 - INFO - 使用从页面解析的下载链接: http://127.0.0.1:4080/intel.dmg
+2026-11-20 13:25:33,892 - INFO - 开始下载安装程序到: C:\Users\Administrator\AppData\Local\Temp\tmp4u5jk3ks\darwin\intel.dmg [平台: darwin]
+2026-12-09 10:09:10,192 - INFO - [lmstudio] 下载前刷新 manifest: C:\Program Files\Python310\python.exe E:\GITHUB\已经发布\gh-release-fetch\VibeCodingToolsDown\scripts\build_manifest.py --only lmstudio --output-dir E:\GITHUB\已经发布\gh-release-fetch\VibeCodingToolsDown\dist
+2026-12-09 10:09:10,194 - INFO - [kiro] 下载前刷新 manifest: C:\Program Files\Python310\python.exe E:\GITHUB\已经发布\gh-release-fetch\VibeCodingToolsDown\scripts\build_manifest.py --only kiro --output-dir E:\GITHUB\已经发布\gh-release-fetch\VibeCodingToolsDown\dist
+2026-12-09 10:09:10,195 - INFO - [grok_bot] 下载前刷新 manifest: C:\Program Files\Python310\python.exe E:\GITHUB\已经发布\gh-release-fetch\VibeCodingToolsDown\scripts\build_manifest.py --only grok_bot --output-dir E:\GITHUB\已经发布\gh-release-fetch\VibeCodingToolsDown\dist
+2026-12-09 10:09:10,197 - INFO - [virtualbox] 下载前刷新 manifest: C:\Program Files\Python310\python.exe E:\GITHUB\已经发布\gh-release-fetch\VibeCodingToolsDown\scripts\build_manifest.py --only virtualbox --output-dir E:\GITHUB\已经发布\gh-release-fetch\VibeCodingToolsDown\dist
+2026-12-09 10:09:10,198 - INFO - [termius] 下载前刷新 manifest: C:\Program Files\Python310\python.exe E:\GITHUB\已经发布\gh-release-fetch\VibeCodingToolsDown\scripts\build_manifest.py --only termius --output-dir E:\GITHUB\已经发布\gh-release-fetch\VibeCodingToolsDown\dist
+2026-12-09 10:09:10,203 - INFO - [cyberduck] 下载前刷新 manifest: C:\Program Files\Python310\python.exe E:\GITHUB\已经发布\gh-release-fetch\VibeCodingToolsDown\scripts\build_manifest.py --only cyberduck --output-dir E:\GITHUB\已经发布\gh-release-fetch\VibeCodingToolsDown\dist
+2026-12-09 10:09:10,727 - INFO - [go] go.dev 解析: go1.27.5 -> https://go.dev/dl/go1.27.5.darwin-arm64.pkg
+2026-12-09 10:09:10,931 - INFO - [sunlogin] 下载前刷新 manifest: C:\Program Files\Python310\python.exe E:\GITHUB\已经发布\gh-release-fetch\VibeCodingToolsDown\scripts\build_manifest.py --only sunlogin --output-dir E:\GITHUB\已经发布\gh-release-fetch\VibeCodingToolsDown\dist
+2026-12-09 10:09:11,042 - INFO - [manifest] Wrote E:\GITHUB\�Ѿ�����\gh-release-fetch\VibeCodingToolsDown\dist\vibecoding\manifest.json items 29 refreshed 1 kept 0 errors 0
+2026-12-09 10:09:11,093 - INFO - [manifest] Wrote E:\GITHUB\�Ѿ�����\gh-release-fetch\VibeCodingToolsDown\dist\vibecoding\manifest.json items 29 refreshed 1 kept 0 errors 0
+2026-12-09 10:09:11,375 - INFO - [cursor] 下载前刷新 manifest: C:\Program Files\Python310\python.exe E:\GITHUB\已经发布\gh-release-fetch\VibeCodingToolsDown\scripts\build_manifest.py --only cursor --output-dir E:\GITHUB\已经发布\gh-release-fetch\VibeCodingToolsDown\dist
+2026-12-09 10:09:11,555 - INFO - [manifest] Wrote E:\GITHUB\�Ѿ�����\gh-release-fetch\VibeCodingToolsDown\dist\vibecoding\manifest.json items 29 refreshed 1 kept 0 errors 0
+2026-12-09 10:09:11,601 - INFO - [docker_desktop_intel] Docker Desktop 解析: 4.102.0 build=247973 -> https://desktop.docker.com/mac/main/amd64/247973/Docker.dmg
+2026-12-09 10:09:11,606 - INFO - [docker_desktop] Docker Desktop 解析: 4.102.0 build=247973 -> https://desktop.docker.com/mac/main/arm64/247973/Docker.dmg
+2026-12-09 10:09:11,622 - INFO - [manifest] Wrote E:\GITHUB\�Ѿ�����\gh-release-fetch\VibeCodingToolsDown\dist\vibecoding\manifest.json items 29 refreshed 1 kept 0 errors 0
+2026-12-09 10:09:11,712 - INFO - [cursor_reh] 下载前刷新 manifest: C:\Program Files\Python310\python.exe E:\GITHUB\已经发布\gh-release-fetch\VibeCodingToolsDown\scripts\build_manifest.py --only cursor_reh --output-dir E:\GITHUB\已经发布\gh-release-fetch\VibeCodingToolsDown\dist
+2026-12-09 10:09:12,200 - INFO - [manifest] Wrote E:\GITHUB\�Ѿ�����\gh-release-fetch\VibeCodingToolsDown\dist\vibecoding\manifest.json items 29 refreshed 1 kept 0 errors 0
+2026-12-09 10:09:12,309 - INFO - [trae] 下载前刷新 manifest: C:\Program Files\Python310\python.exe E:\GITHUB\已经发布\gh-release-fetch\VibeCodingToolsDown\scripts\build_manifest.py --only trae --output-dir E:\GITHUB\已经发布\gh-release-fetch\VibeCodingToolsDown\dist
+2026-12-09 10:09:12,357 - INFO - [trae_cn] 下载前刷新 manifest: C:\Program Files\Python310\python.exe E:\GITHUB\已经发布\gh-release-fetch\VibeCodingToolsDown\scripts\build_manifest.py --only trae_cn --output-dir E:\GITHUB\已经发布\gh-release-fetch\VibeCodingToolsDown\dist
+2026-12-09 10:09:12,607 - INFO - [manifest] Wrote E:\GITHUB\�Ѿ�����\gh-release-fetch\VibeCodingToolsDown\dist\vibecoding\manifest.json items 29 refreshed 0 kept 1 errors 1
+2026-12-09 10:09:12,762 - INFO - [manifest] Wrote E:\GITHUB\�Ѿ�����\gh-release-fetch\VibeCodingToolsDown\dist\vibecoding\manifest.json items 29 refreshed 0 kept 1 errors 1
+2026-12-09 10:09:12,831 - INFO - [manifest] Wrote E:\GITHUB\�Ѿ�����\gh-release-fetch\VibeCodingToolsDown\dist\vibecoding\manifest.json items 29 refreshed 1 kept 0 errors 0
+2026-12-09 10:09:13,050 - INFO - [trae_solo] 下载前刷新 manifest: C:\Program Files\Python310\python.exe E:\GITHUB\已经发布\gh-release-fetch\VibeCodingToolsDown\scripts\build_manifest.py --only trae_solo --output-dir E:\GITHUB\已经发布\gh-release-fetch\VibeCodingToolsDown\dist
+2026-12-09 10:09:13,088 - INFO - [qoder] 下载前刷新 manifest: C:\Program Files\Python310\python.exe E:\GITHUB\已经发布\gh-release-fetch\VibeCodingToolsDown\scripts\build_manifest.py --only qoder --output-dir E:\GITHUB\已经发布\gh-release-fetch\VibeCodingToolsDown\dist
+2026-12-09 10:09:13,105 - INFO - [manifest] Wrote E:\GITHUB\�Ѿ�����\gh-release-fetch\VibeCodingToolsDown\dist\vibecoding\manifest.json items 29 refreshed 1 kept 0 errors 0
+2026-12-09 10:09:13,274 - INFO - [qoderwork] 下载前刷新 manifest: C:\Program Files\Python310\python.exe E:\GITHUB\已经发布\gh-release-fetch\VibeCodingToolsDown\scripts\build_manifest.py --only qoderwork --output-dir E:\GITHUB\已经发布\gh-release-fetch\VibeCodingToolsDown\dist
+2026-12-09 10:09:13,493 - INFO - [manifest] Wrote E:\GITHUB\�Ѿ�����\gh-release-fetch\VibeCodingToolsDown\dist\vibecoding\manifest.json items 29 refreshed 1 kept 0 errors 0
+2026-12-09 10:09:13,530 - INFO - [workbuddy] 下载前刷新 manifest: C:\Program Files\Python310\python.exe E:\GITHUB\已经发布\gh-release-fetch\VibeCodingToolsDown\scripts\build_manifest.py --only workbuddy --output-dir E:\GITHUB\已经发布\gh-release-fetch\VibeCodingToolsDown\dist
+2026-12-09 10:09:13,721 - INFO - [codebuddy] 下载前刷新 manifest: C:\Program Files\Python310\python.exe E:\GITHUB\已经发布\gh-release-fetch\VibeCodingToolsDown\scripts\build_manifest.py --only codebuddy --output-dir E:\GITHUB\已经发布\gh-release-fetch\VibeCodingToolsDown\dist
+2026-12-09 10:09:13,754 - INFO - [codebuddy_cn] 下载前刷新 manifest: C:\Program Files\Python310\python.exe E:\GITHUB\已经发布\gh-release-fetch\VibeCodingToolsDown\scripts\build_manifest.py --only codebuddy_cn --output-dir E:\GITHUB\已经发布\gh-release-fetch\VibeCodingToolsDown\dist
+2026-12-09 10:09:14,014 - INFO - [antigravity] 下载前刷新 manifest: C:\Program Files\Python310\python.exe E:\GITHUB\已经发布\gh-release-fetch\VibeCodingToolsDown\scripts\build_manifest.py --only antigravity --output-dir E:\GITHUB\已经发布\gh-release-fetch\VibeCodingToolsDown\dist
+2026-12-09 10:09:14,049 - INFO - [manifest] Wrote E:\GITHUB\�Ѿ�����\gh-release-fetch\VibeCodingToolsDown\dist\vibecoding\manifest.json items 29 refreshed 0 kept 1 errors 1
+2026-12-09 10:09:14,256 - INFO - [manifest] Wrote E:\GITHUB\�Ѿ�����\gh-release-fetch\VibeCodingToolsDown\dist\vibecoding\manifest.json items 29 refreshed 1 kept 0 errors 0
+2026-12-09 10:09:14,336 - INFO - [zcode] 下载前刷新 manifest: C:\Program Files\Python310\python.exe E:\GITHUB\已经发布\gh-release-fetch\VibeCodingToolsDown\scripts\build_manifest.py --only zcode --output-dir E:\GITHUB\已经发布\gh-release-fetch\VibeCodingToolsDown\dist
+2026-12-09 10:09:14,392 - INFO - [manifest] Wrote E:\GITHUB\�Ѿ�����\gh-release-fetch\VibeCodingToolsDown\dist\vibecoding\manifest.json items 29 refreshed 1 kept 0 errors 0
+2026-12-09 10:09:14,394 - INFO - [windsurf] 下载前刷新 manifest: C:\Program Files\Python310\python.exe E:\GITHUB\已经发布\gh-release-fetch\VibeCodingToolsDown\scripts\build_manifest.py --only windsurf --output-dir E:\GITHUB\已经发布\gh-release-fetch\VibeCodingToolsDown\dist
+2026-12-09 10:09:14,472 - INFO - [manifest] Wrote E:\GITHUB\�Ѿ�����\gh-release-fetch\VibeCodingToolsDown\dist\vibecoding\manifest.json items 29 refreshed 1 kept 0 errors 0
+2026-12-09 10:09:14,515 - INFO - [manifest] Wrote E:\GITHUB\�Ѿ�����\gh-release-fetch\VibeCodingToolsDown\dist\vibecoding\manifest.json items 29 refreshed 1 kept 0 errors 0
+2026-12-09 10:09:14,528 - INFO - [vscode] 下载前刷新 manifest: C:\Program Files\Python310\python.exe E:\GITHUB\已经发布\gh-release-fetch\VibeCodingToolsDown\scripts\build_manifest.py --only vscode --output-dir E:\GITHUB\已经发布\gh-release-fetch\VibeCodingToolsDown\dist
+2026-12-09 10:09:15,150 - INFO - [manifest] Wrote E:\GITHUB\�Ѿ�����\gh-release-fetch\VibeCodingToolsDown\dist\vibecoding\manifest.json items 29 refreshed 1 kept 0 errors 0
+2026-12-09 10:09:15,152 - INFO - [manifest] Wrote E:\GITHUB\�Ѿ�����\gh-release-fetch\VibeCodingToolsDown\dist\vibecoding\manifest.json items 29 refreshed 0 kept 1 errors 1
+2026-12-09 10:09:15,837 - INFO - [manifest] Wrote E:\GITHUB\�Ѿ�����\gh-release-fetch\VibeCodingToolsDown\dist\vibecoding\manifest.json items 29 refreshed 1 kept 0 errors 0
+2026-12-09 10:09:16,023 - INFO - [lmstudio] 下载前刷新 manifest: C:\Program Files\Python310\python.exe E:\GITHUB\已经发布\gh-release-fetch\VibeCodingToolsDown\scripts\build_manifest.py --only lmstudio --output-dir E:\GITHUB\已经发布\gh-release-fetch\VibeCodingToolsDown\dist
+2026-12-09 10:09:16,486 - INFO - [manifest] Wrote E:\GITHUB\�Ѿ�����\gh-release-fetch\VibeCodingToolsDown\dist\vibecoding\manifest.json items 29 refreshed 1 kept 0 errors 0
+2026-12-09 10:09:16,494 - INFO - [kiro] 下载前刷新 manifest: C:\Program Files\Python310\python.exe E:\GITHUB\已经发布\gh-release-fetch\VibeCodingToolsDown\scripts\build_manifest.py --only kiro --output-dir E:\GITHUB\已经发布\gh-release-fetch\VibeCodingToolsDown\dist
+2026-12-09 10:09:16,727 - INFO - [grok_bot] 下载前刷新 manifest: C:\Program Files\Python310\python.exe E:\GITHUB\已经发布\gh-release-fetch\VibeCodingToolsDown\scripts\build_manifest.py --only grok_bot --output-dir E:\GITHUB\已经发布\gh-release-fetch\VibeCodingToolsDown\dist
+2026-12-09 10:09:17,577 - INFO - [manifest] Wrote E:\GITHUB\�Ѿ�����\gh-release-fetch\VibeCodingToolsDown\dist\vibecoding\manifest.json items 29 refreshed 1 kept 0 errors 0
+2026-12-09 10:09:17,627 - INFO - [virtualbox] 下载前刷新 manifest: C:\Program Files\Python310\python.exe E:\GITHUB\已经发布\gh-release-fetch\VibeCodingToolsDown\scripts\build_manifest.py --only virtualbox --output-dir E:\GITHUB\已经发布\gh-release-fetch\VibeCodingToolsDown\dist
+2026-12-09 10:09:17,871 - INFO - [termius] 下载前刷新 manifest: C:\Program Files\Python310\python.exe E:\GITHUB\已经发布\gh-release-fetch\VibeCodingToolsDown\scripts\build_manifest.py --only termius --output-dir E:\GITHUB\已经发布\gh-release-fetch\VibeCodingToolsDown\dist
+2026-12-09 10:09:17,926 - INFO - [manifest] Wrote E:\GITHUB\�Ѿ�����\gh-release-fetch\VibeCodingToolsDown\dist\vibecoding\manifest.json items 29 refreshed 1 kept 0 errors 0
+2026-12-09 10:09:18,009 - INFO - [go] go.dev 解析: go1.27.5 -> https://go.dev/dl/go1.27.5.linux-amd64.tar.gz
+2026-12-09 10:09:18,225 - INFO - [cyberduck] 下载前刷新 manifest: C:\Program Files\Python310\python.exe E:\GITHUB\已经发布\gh-release-fetch\VibeCodingToolsDown\scripts\build_manifest.py --only cyberduck --output-dir E:\GITHUB\已经发布\gh-release-fetch\VibeCodingToolsDown\dist
+2026-12-09 10:09:18,468 - INFO - [manifest] Wrote E:\GITHUB\�Ѿ�����\gh-release-fetch\VibeCodingToolsDown\dist\vibecoding\manifest.json items 29 refreshed 1 kept 0 errors 0
+2026-12-09 10:09:18,470 - INFO - [sunlogin] 下载前刷新 manifest: C:\Program Files\Python310\python.exe E:\GITHUB\已经发布\gh-release-fetch\VibeCodingToolsDown\scripts\build_manifest.py --only sunlogin --output-dir E:\GITHUB\已经发布\gh-release-fetch\VibeCodingToolsDown\dist
+2026-12-09 10:09:18,662 - INFO - [cursor] 下载前刷新 manifest: C:\Program Files\Python310\python.exe E:\GITHUB\已经发布\gh-release-fetch\VibeCodingToolsDown\scripts\build_manifest.py --only cursor --output-dir E:\GITHUB\已经发布\gh-release-fetch\VibeCodingToolsDown\dist
+2026-12-09 10:09:18,792 - INFO - [docker_desktop] Docker Desktop 解析: 4.102.0 build=247973 -> https://desktop.docker.com/linux/main/amd64/247973/docker-desktop-amd64.deb
+2026-12-09 10:09:18,801 - INFO - [manifest] Wrote E:\GITHUB\�Ѿ�����\gh-release-fetch\VibeCodingToolsDown\dist\vibecoding\manifest.json items 29 refreshed 1 kept 0 errors 0
+2026-12-09 10:09:18,819 - INFO - [manifest] Wrote E:\GITHUB\�Ѿ�����\gh-release-fetch\VibeCodingToolsDown\dist\vibecoding\manifest.json items 29 refreshed 1 kept 0 errors 0
+2026-12-09 10:09:18,821 - INFO - [cursor_reh] 下载前刷新 manifest: C:\Program Files\Python310\python.exe E:\GITHUB\已经发布\gh-release-fetch\VibeCodingToolsDown\scripts\build_manifest.py --only cursor_reh --output-dir E:\GITHUB\已经发布\gh-release-fetch\VibeCodingToolsDown\dist
+2026-12-09 10:09:18,829 - INFO - [manifest] Wrote E:\GITHUB\�Ѿ�����\gh-release-fetch\VibeCodingToolsDown\dist\vibecoding\manifest.json items 29 refreshed 1 kept 0 errors 0
+2026-12-09 10:09:19,106 - INFO - [trae] 下载前刷新 manifest: C:\Program Files\Python310\python.exe E:\GITHUB\已经发布\gh-release-fetch\VibeCodingToolsDown\scripts\build_manifest.py --only trae --output-dir E:\GITHUB\已经发布\gh-release-fetch\VibeCodingToolsDown\dist
+2026-12-09 10:09:19,149 - INFO - [manifest] Wrote E:\GITHUB\�Ѿ�����\gh-release-fetch\VibeCodingToolsDown\dist\vibecoding\manifest.json items 29 refreshed 1 kept 0 errors 0
+2026-12-09 10:09:19,247 - INFO - [trae_cn] 下载前刷新 manifest: C:\Program Files\Python310\python.exe E:\GITHUB\已经发布\gh-release-fetch\VibeCodingToolsDown\scripts\build_manifest.py --only trae_cn --output-dir E:\GITHUB\已经发布\gh-release-fetch\VibeCodingToolsDown\dist
+2026-12-09 10:09:19,253 - INFO - [trae_solo] 下载前刷新 manifest: C:\Program Files\Python310\python.exe E:\GITHUB\已经发布\gh-release-fetch\VibeCodingToolsDown\scripts\build_manifest.py --only trae_solo --output-dir E:\GITHUB\已经发布\gh-release-fetch\VibeCodingToolsDown\dist
+2026-12-09 10:09:19,443 - INFO - [manifest] Wrote E:\GITHUB\�Ѿ�����\gh-release-fetch\VibeCodingToolsDown\dist\vibecoding\manifest.json items 29 refreshed 1 kept 0 errors 0
+2026-12-09 10:09:19,444 - INFO - [qoder] 下载前刷新 manifest: C:\Program Files\Python310\python.exe E:\GITHUB\已经发布\gh-release-fetch\VibeCodingToolsDown\scripts\build_manifest.py --only qoder --output-dir E:\GITHUB\已经发布\gh-release-fetch\VibeCodingToolsDown\dist
+2026-12-09 10:09:19,537 - INFO - [qoderwork] 下载前刷新 manifest: C:\Program Files\Python310\python.exe E:\GITHUB\已经发布\gh-release-fetch\VibeCodingToolsDown\scripts\build_manifest.py --only qoderwork --output-dir E:\GITHUB\已经发布\gh-release-fetch\VibeCodingToolsDown\dist
+2026-12-09 10:09:19,690 - INFO - [manifest] Wrote E:\GITHUB\�Ѿ�����\gh-release-fetch\VibeCodingToolsDown\dist\vibecoding\manifest.json items 29 refreshed 1 kept 0 errors 0
+2026-12-09 10:09:19,691 - INFO - [workbuddy] 下载前刷新 manifest: C:\Program Files\Python310\python.exe E:\GITHUB\已经发布\gh-release-fetch\VibeCodingToolsDown\scripts\build_manifest.py --only workbuddy --output-dir E:\GITHUB\已经发布\gh-release-fetch\VibeCodingToolsDown\dist
+2026-12-09 10:09:19,698 - INFO - [manifest] Wrote E:\GITHUB\�Ѿ�����\gh-release-fetch\VibeCodingToolsDown\dist\vibecoding\manifest.json items 1 refreshed 1 kept 0 errors 0
+2026-12-09 10:09:19,747 - INFO - [manifest] Wrote E:\GITHUB\�Ѿ�����\gh-release-fetch\VibeCodingToolsDown\dist\vibecoding\manifest.json items 2 refreshed 1 kept 0 errors 0
+2026-12-09 10:09:19,748 - INFO - [codebuddy] 下载前刷新 manifest: C:\Program Files\Python310\python.exe E:\GITHUB\已经发布\gh-release-fetch\VibeCodingToolsDown\scripts\build_manifest.py --only codebuddy --output-dir E:\GITHUB\已经发布\gh-release-fetch\VibeCodingToolsDown\dist
+2026-12-09 10:09:19,807 - INFO - [manifest] Wrote E:\GITHUB\�Ѿ�����\gh-release-fetch\VibeCodingToolsDown\dist\vibecoding\manifest.json items 3 refreshed 1 kept 0 errors 0
+2026-12-09 10:09:19,807 - INFO - [codebuddy_cn] 下载前刷新 manifest: C:\Program Files\Python310\python.exe E:\GITHUB\已经发布\gh-release-fetch\VibeCodingToolsDown\scripts\build_manifest.py --only codebuddy_cn --output-dir E:\GITHUB\已经发布\gh-release-fetch\VibeCodingToolsDown\dist
+2026-12-09 10:09:19,936 - WARNING - [cursor_reh] manifest 刷新失败 (exit 1)，将使用已有快照: WARN: cursor_reh ʧ�ܣ�manifest ����������Ŀ�ɱ���
+δˢ���κ���Ŀ���� manifest ����������Ŀ�ɱ���
+2026-12-09 10:09:19,937 - INFO - [antigravity] 下载前刷新 manifest: C:\Program Files\Python310\python.exe E:\GITHUB\已经发布\gh-release-fetch\VibeCodingToolsDown\scripts\build_manifest.py --only antigravity --output-dir E:\GITHUB\已经发布\gh-release-fetch\VibeCodingToolsDown\dist
+2026-12-09 10:09:19,966 - INFO - [manifest] Wrote E:\GITHUB\�Ѿ�����\gh-release-fetch\VibeCodingToolsDown\dist\vibecoding\manifest.json items 4 refreshed 0 kept 1 errors 1
+2026-12-09 10:09:20,082 - INFO - [zcode] 下载前刷新 manifest: C:\Program Files\Python310\python.exe E:\GITHUB\已经发布\gh-release-fetch\VibeCodingToolsDown\scripts\build_manifest.py --only zcode --output-dir E:\GITHUB\已经发布\gh-release-fetch\VibeCodingToolsDown\dist
+2026-12-09 10:09:20,097 - WARNING - [codebuddy] manifest 刷新失败 (exit 1)，将使用已有快照: WARN: codebuddy ʧ�ܣ�manifest ����������Ŀ�ɱ���
+δˢ���κ���Ŀ���� manifest ����������Ŀ�ɱ���
+2026-12-09 10:09:20,099 - INFO - [windsurf] 下载前刷新 manifest: C:\Program Files\Python310\python.exe E:\GITHUB\已经发布\gh-release-fetch\VibeCodingToolsDown\scripts\build_manifest.py --only windsurf --output-dir E:\GITHUB\已经发布\gh-release-fetch\VibeCodingToolsDown\dist
+2026-12-09 10:09:20,367 - INFO - [manifest] Wrote E:\GITHUB\�Ѿ�����\gh-release-fetch\VibeCodingToolsDown\dist\vibecoding\manifest.json items 5 refreshed 1 kept 0 errors 0
+2026-12-09 10:09:20,367 - INFO - [vscode] 下载前刷新 manifest: C:\Program Files\Python310\python.exe E:\GITHUB\已经发布\gh-release-fetch\VibeCodingToolsDown\scripts\build_manifest.py --only vscode --output-dir E:\GITHUB\已经发布\gh-release-fetch\VibeCodingToolsDown\dist
+2026-12-09 10:09:20,500 - INFO - [manifest] Wrote E:\GITHUB\�Ѿ�����\gh-release-fetch\VibeCodingToolsDown\dist\vibecoding\manifest.json items 6 refreshed 1 kept 0 errors 0
+2026-12-09 10:09:20,849 - INFO - [manifest] Wrote E:\GITHUB\�Ѿ�����\gh-release-fetch\VibeCodingToolsDown\dist\vibecoding\manifest.json items 7 refreshed 1 kept 0 errors 0
+2026-12-09 10:09:20,858 - WARNING - [vscode] manifest 刷新失败 (exit 1)，将使用已有快照: WARN: vscode ʧ�ܣ�manifest ����������Ŀ�ɱ���
+δˢ���κ���Ŀ���� manifest ����������Ŀ�ɱ���
+2026-12-09 10:09:20,860 - INFO - [lmstudio] 下载前刷新 manifest: C:\Program Files\Python310\python.exe E:\GITHUB\已经发布\gh-release-fetch\VibeCodingToolsDown\scripts\build_manifest.py --only lmstudio --output-dir E:\GITHUB\已经发布\gh-release-fetch\VibeCodingToolsDown\dist
+2026-12-09 10:09:20,958 - INFO - [kiro] 下载前刷新 manifest: C:\Program Files\Python310\python.exe E:\GITHUB\已经发布\gh-release-fetch\VibeCodingToolsDown\scripts\build_manifest.py --only kiro --output-dir E:\GITHUB\已经发布\gh-release-fetch\VibeCodingToolsDown\dist
+2026-12-09 10:09:20,998 - INFO - [grok_bot] 下载前刷新 manifest: C:\Program Files\Python310\python.exe E:\GITHUB\已经发布\gh-release-fetch\VibeCodingToolsDown\scripts\build_manifest.py --only grok_bot --output-dir E:\GITHUB\已经发布\gh-release-fetch\VibeCodingToolsDown\dist
+2026-12-09 10:09:21,646 - INFO - [manifest] Wrote E:\GITHUB\�Ѿ�����\gh-release-fetch\VibeCodingToolsDown\dist\vibecoding\manifest.json items 8 refreshed 1 kept 0 errors 0
+2026-12-09 10:09:21,822 - INFO - [manifest] Wrote E:\GITHUB\�Ѿ�����\gh-release-fetch\VibeCodingToolsDown\dist\vibecoding\manifest.json items 9 refreshed 1 kept 0 errors 0
+2026-12-09 10:09:22,012 - INFO - [manifest] Wrote E:\GITHUB\�Ѿ�����\gh-release-fetch\VibeCodingToolsDown\dist\vibecoding\manifest.json items 10 refreshed 1 kept 0 errors 0
+2026-12-09 10:09:22,046 - INFO - [manifest] Wrote E:\GITHUB\�Ѿ�����\gh-release-fetch\VibeCodingToolsDown\dist\vibecoding\manifest.json items 11 refreshed 1 kept 0 errors 0
+2026-12-09 10:09:22,503 - INFO - [go] go.dev 解析: go1.27.5 -> https://go.dev/dl/go1.27.5.windows-amd64.msi
+2026-12-09 10:09:22,604 - INFO - [virtualbox] 下载前刷新 manifest: C:\Program Files\Python310\python.exe E:\GITHUB\已经发布\gh-release-fetch\VibeCodingToolsDown\scripts\build_manifest.py --only virtualbox --output-dir E:\GITHUB\已经发布\gh-release-fetch\VibeCodingToolsDown\dist
+2026-12-09 10:09:22,975 - INFO - [termius] 下载前刷新 manifest: C:\Program Files\Python310\python.exe E:\GITHUB\已经发布\gh-release-fetch\VibeCodingToolsDown\scripts\build_manifest.py --only termius --output-dir E:\GITHUB\已经发布\gh-release-fetch\VibeCodingToolsDown\dist
+2026-12-09 10:09:22,987 - INFO - [cyberduck] 下载前刷新 manifest: C:\Program Files\Python310\python.exe E:\GITHUB\已经发布\gh-release-fetch\VibeCodingToolsDown\scripts\build_manifest.py --only cyberduck --output-dir E:\GITHUB\已经发布\gh-release-fetch\VibeCodingToolsDown\dist
+2026-12-09 10:09:23,130 - INFO - [sunlogin] 下载前刷新 manifest: C:\Program Files\Python310\python.exe E:\GITHUB\已经发布\gh-release-fetch\VibeCodingToolsDown\scripts\build_manifest.py --only sunlogin --output-dir E:\GITHUB\已经发布\gh-release-fetch\VibeCodingToolsDown\dist
+2026-12-09 10:09:23,464 - INFO - [docker_desktop] Docker Desktop 解析: 4.102.0 build=247973 -> https://desktop.docker.com/win/main/amd64/247973/Docker%20Desktop%20Installer.exe
+2026-12-09 10:09:23,526 - INFO - [manifest] Wrote E:\GITHUB\�Ѿ�����\gh-release-fetch\VibeCodingToolsDown\dist\vibecoding\manifest.json items 12 refreshed 1 kept 0 errors 0
+2026-12-09 10:09:23,844 - INFO - [manifest] Wrote E:\GITHUB\�Ѿ�����\gh-release-fetch\VibeCodingToolsDown\dist\vibecoding\manifest.json items 13 refreshed 1 kept 0 errors 0
+2026-12-09 10:09:23,896 - INFO - [manifest] Wrote E:\GITHUB\�Ѿ�����\gh-release-fetch\VibeCodingToolsDown\dist\vibecoding\manifest.json items 14 refreshed 1 kept 0 errors 0
+2026-12-09 10:09:23,927 - INFO - [vscode] 下载前刷新 manifest: C:\Program Files\Python310\python.exe E:\GITHUB\已经发布\gh-release-fetch\VibeCodingToolsDown\scripts\build_manifest.py --only vscode --output-dir E:\GITHUB\已经发布\gh-release-fetch\VibeCodingToolsDown\dist
+2026-12-09 10:09:23,999 - INFO - [cursor] 下载前刷新 manifest: C:\Program Files\Python310\python.exe E:\GITHUB\已经发布\gh-release-fetch\VibeCodingToolsDown\scripts\build_manifest.py --only cursor --output-dir E:\GITHUB\已经发布\gh-release-fetch\VibeCodingToolsDown\dist
+2026-12-09 10:09:24,147 - INFO - [cursor_reh] 下载前刷新 manifest: C:\Program Files\Python310\python.exe E:\GITHUB\已经发布\gh-release-fetch\VibeCodingToolsDown\scripts\build_manifest.py --only cursor_reh --output-dir E:\GITHUB\已经发布\gh-release-fetch\VibeCodingToolsDown\dist
+2026-12-09 10:09:24,163 - INFO - [manifest] Wrote E:\GITHUB\�Ѿ�����\gh-release-fetch\VibeCodingToolsDown\dist\vibecoding\manifest.json items 15 refreshed 1 kept 0 errors 0
+2026-12-09 10:09:24,237 - INFO - [manifest] Wrote E:\GITHUB\�Ѿ�����\gh-release-fetch\VibeCodingToolsDown\dist\vibecoding\manifest.json items 16 refreshed 1 kept 0 errors 0
+2026-12-09 10:09:24,359 - INFO - [trae] 下载前刷新 manifest: C:\Program Files\Python310\python.exe E:\GITHUB\已经发布\gh-release-fetch\VibeCodingToolsDown\scripts\build_manifest.py --only trae --output-dir E:\GITHUB\已经发布\gh-release-fetch\VibeCodingToolsDown\dist
+2026-12-09 10:09:24,472 - WARNING - [vscode] manifest 刷新失败 (exit 1)，将使用已有快照: WARN: vscode ʧ�ܣ�manifest ����������Ŀ�ɱ���
+δˢ���κ���Ŀ���� manifest ����������Ŀ�ɱ���
+2026-12-09 10:09:24,473 - INFO - [trae_cn] 下载前刷新 manifest: C:\Program Files\Python310\python.exe E:\GITHUB\已经发布\gh-release-fetch\VibeCodingToolsDown\scripts\build_manifest.py --only trae_cn --output-dir E:\GITHUB\已经发布\gh-release-fetch\VibeCodingToolsDown\dist
+2026-12-09 10:09:24,786 - INFO - [trae_solo] 下载前刷新 manifest: C:\Program Files\Python310\python.exe E:\GITHUB\已经发布\gh-release-fetch\VibeCodingToolsDown\scripts\build_manifest.py --only trae_solo --output-dir E:\GITHUB\已经发布\gh-release-fetch\VibeCodingToolsDown\dist
+2026-12-09 10:09:24,953 - INFO - [manifest] Wrote E:\GITHUB\�Ѿ�����\gh-release-fetch\VibeCodingToolsDown\dist\vibecoding\manifest.json items 16 refreshed 1 kept 0 errors 0
+2026-12-09 10:09:24,969 - INFO - [manifest] Wrote E:\GITHUB\�Ѿ�����\gh-release-fetch\VibeCodingToolsDown\dist\vibecoding\manifest.json items 17 refreshed 1 kept 0 errors 0
+2026-12-09 10:09:25,094 - INFO - [manifest] Wrote E:\GITHUB\�Ѿ�����\gh-release-fetch\VibeCodingToolsDown\dist\vibecoding\manifest.json items 18 refreshed 1 kept 0 errors 0
+2026-12-09 10:09:25,095 - INFO - [qoder] 下载前刷新 manifest: C:\Program Files\Python310\python.exe E:\GITHUB\已经发布\gh-release-fetch\VibeCodingToolsDown\scripts\build_manifest.py --only qoder --output-dir E:\GITHUB\已经发布\gh-release-fetch\VibeCodingToolsDown\dist
+2026-12-09 10:09:25,106 - INFO - [manifest] Wrote E:\GITHUB\�Ѿ�����\gh-release-fetch\VibeCodingToolsDown\dist\vibecoding\manifest.json items 17 refreshed 1 kept 0 errors 0
+2026-12-09 10:09:25,108 - INFO - [qoderwork] 下载前刷新 manifest: C:\Program Files\Python310\python.exe E:\GITHUB\已经发布\gh-release-fetch\VibeCodingToolsDown\scripts\build_manifest.py --only qoderwork --output-dir E:\GITHUB\已经发布\gh-release-fetch\VibeCodingToolsDown\dist
+2026-12-09 10:09:25,157 - INFO - [workbuddy] 下载前刷新 manifest: C:\Program Files\Python310\python.exe E:\GITHUB\已经发布\gh-release-fetch\VibeCodingToolsDown\scripts\build_manifest.py --only workbuddy --output-dir E:\GITHUB\已经发布\gh-release-fetch\VibeCodingToolsDown\dist
+2026-12-09 10:09:25,261 - INFO - [codebuddy] 下载前刷新 manifest: C:\Program Files\Python310\python.exe E:\GITHUB\已经发布\gh-release-fetch\VibeCodingToolsDown\scripts\build_manifest.py --only codebuddy --output-dir E:\GITHUB\已经发布\gh-release-fetch\VibeCodingToolsDown\dist
+2026-12-09 10:09:25,367 - INFO - [manifest] Wrote E:\GITHUB\�Ѿ�����\gh-release-fetch\VibeCodingToolsDown\dist\vibecoding\manifest.json items 1 refreshed 1 kept 0 errors 0
+2026-12-09 10:09:25,454 - INFO - [manifest] Wrote E:\GITHUB\�Ѿ�����\gh-release-fetch\VibeCodingToolsDown\dist\vibecoding\manifest.json items 2 refreshed 1 kept 0 errors 0
+2026-12-09 10:09:25,455 - INFO - [codebuddy_cn] 下载前刷新 manifest: C:\Program Files\Python310\python.exe E:\GITHUB\已经发布\gh-release-fetch\VibeCodingToolsDown\scripts\build_manifest.py --only codebuddy_cn --output-dir E:\GITHUB\已经发布\gh-release-fetch\VibeCodingToolsDown\dist
+2026-12-09 10:09:25,624 - WARNING - [codebuddy] manifest 刷新失败 (exit 1)，将使用已有快照: WARN: codebuddy ʧ�ܣ�manifest ����������Ŀ�ɱ���
+δˢ���κ���Ŀ���� manifest ����������Ŀ�ɱ���
+2026-12-09 10:09:25,625 - INFO - [antigravity] 下载前刷新 manifest: C:\Program Files\Python310\python.exe E:\GITHUB\已经发布\gh-release-fetch\VibeCodingToolsDown\scripts\build_manifest.py --only antigravity --output-dir E:\GITHUB\已经发布\gh-release-fetch\VibeCodingToolsDown\dist
+2026-12-09 10:09:25,718 - INFO - [manifest] Wrote E:\GITHUB\�Ѿ�����\gh-release-fetch\VibeCodingToolsDown\dist\vibecoding\manifest.json items 3 refreshed 1 kept 0 errors 0
+2026-12-09 10:09:25,857 - INFO - [manifest] Wrote E:\GITHUB\�Ѿ�����\gh-release-fetch\VibeCodingToolsDown\dist\vibecoding\manifest.json items 4 refreshed 1 kept 0 errors 0
+2026-12-09 10:09:25,908 - INFO - [zcode] 下载前刷新 manifest: C:\Program Files\Python310\python.exe E:\GITHUB\已经发布\gh-release-fetch\VibeCodingToolsDown\scripts\build_manifest.py --only zcode --output-dir E:\GITHUB\已经发布\gh-release-fetch\VibeCodingToolsDown\dist
+2026-12-09 10:09:25,958 - INFO - [windsurf] 下载前刷新 manifest: C:\Program Files\Python310\python.exe E:\GITHUB\已经发布\gh-release-fetch\VibeCodingToolsDown\scripts\build_manifest.py --only windsurf --output-dir E:\GITHUB\已经发布\gh-release-fetch\VibeCodingToolsDown\dist
+2026-12-09 10:09:26,127 - INFO - [manifest] Wrote E:\GITHUB\�Ѿ�����\gh-release-fetch\VibeCodingToolsDown\dist\vibecoding\manifest.json items 5 refreshed 1 kept 0 errors 0
+2026-12-09 10:09:26,520 - INFO - [manifest] Wrote E:\GITHUB\�Ѿ�����\gh-release-fetch\VibeCodingToolsDown\dist\vibecoding\manifest.json items 6 refreshed 1 kept 0 errors 0
+2026-12-09 10:09:27,427 - INFO - [manifest] Wrote E:\GITHUB\�Ѿ�����\gh-release-fetch\VibeCodingToolsDown\dist\vibecoding\manifest.json items 7 refreshed 1 kept 0 errors 0
+2026-12-09 10:09:27,863 - INFO - [manifest] Wrote E:\GITHUB\�Ѿ�����\gh-release-fetch\VibeCodingToolsDown\dist\vibecoding\manifest.json items 8 refreshed 1 kept 0 errors 0
+2026-12-09 10:09:29,983 - INFO - [manifest] Wrote E:\GITHUB\�Ѿ�����\gh-release-fetch\VibeCodingToolsDown\dist\vibecoding\manifest.json items 9 refreshed 1 kept 0 errors 0
+2026-12-09 10:09:30,196 - INFO - [manifest] Wrote E:\GITHUB\�Ѿ�����\gh-release-fetch\VibeCodingToolsDown\dist\vibecoding\manifest.json items 9 refreshed 1 kept 0 errors 0
+2026-12-09 10:10:18,635 - INFO - [go] go.dev 解析: go1.27.5 -> https://go.dev/dl/go1.27.5.darwin-arm64.pkg
+2026-12-09 10:10:18,925 - INFO - [docker_desktop] Docker Desktop 解析: 4.102.0 build=247973 -> https://desktop.docker.com/mac/main/arm64/247973/Docker.dmg
+2026-12-09 10:10:18,995 - INFO - [docker_desktop_intel] Docker Desktop 解析: 4.102.0 build=247973 -> https://desktop.docker.com/mac/main/amd64/247973/Docker.dmg
+2026-12-09 10:10:21,188 - INFO - [go] go.dev 解析: go1.27.5 -> https://go.dev/dl/go1.27.5.linux-amd64.tar.gz
+2026-12-09 10:10:21,369 - INFO - [docker_desktop] Docker Desktop 解析: 4.102.0 build=247973 -> https://desktop.docker.com/linux/main/amd64/247973/docker-desktop-amd64.deb
+2026-12-09 10:10:22,661 - INFO - [go] go.dev 解析: go1.27.5 -> https://go.dev/dl/go1.27.5.windows-amd64.msi
+2026-12-09 10:10:23,210 - INFO - [docker_desktop] Docker Desktop 解析: 4.102.0 build=247973 -> https://desktop.docker.com/win/main/amd64/247973/Docker%20Desktop%20Installer.exe
+2026-12-23 18:15:53,588 - INFO - === [package_exe_c9f540b034] 开始 === [平台: windows] [下载目录: C:\Users\Administrator\AppData\Local\Temp\tmpaekdvh0j\windows\package_exe_c9f540b034]
+2026-12-23 18:15:53,588 - INFO - 使用从页面解析的下载链接: http://127.0.0.1:13818/package.exe
+2026-12-23 18:15:53,588 - INFO - 开始下载安装程序到: C:\Users\Administrator\AppData\Local\Temp\tmpaekdvh0j\windows\package_exe_c9f540b034\package.exe [平台: windows]
+2026-12-23 18:15:53,588 - INFO - 尝试下载源 1/1: http://127.0.0.1:13818/package.exe
+2026-12-23 18:15:53,607 - INFO - 
+下载完成: C:\Users\Administrator\AppData\Local\Temp\tmpaekdvh0j\windows\package_exe_c9f540b034\package.exe (2800 字节)
+2026-12-23 18:15:53,607 - INFO - 成功使用下载源 http://127.0.0.1:13818/package.exe
+2026-12-23 18:15:53,607 - INFO - [package_exe_c9f540b034] 安装包已下载: C:\Users\Administrator\AppData\Local\Temp\tmpaekdvh0j\windows\package_exe_c9f540b034\package.exe
+2026-12-23 18:15:53,607 - INFO - [package_exe_c9f540b034] 配置为仅下载，跳过结束进程与启动安装包；打开所在目录
+2026-12-23 18:15:54,180 - INFO - [acme_player_d0a8abfa50] 尝试使用 GitHub API: https://api.github.com/repos/acme/player/releases/latest
+2026-12-23 18:15:54,194 - INFO - 使用从页面解析的下载链接: https://example.org/player.exe
+2026-12-23 18:15:54,194 - INFO - 开始下载安装程序到: C:\Users\Administrator\AppData\Local\Temp\tmp1b7i3mm_\player.exe
+2026-12-23 18:15:54,194 - INFO - 尝试下载源 1/1: https://example.org/player.exe
+2026-12-23 18:15:54,195 - ERROR - 下载请求出错: connection interrupted
+2026-12-23 18:15:54,196 - WARNING - 当前下载源失败，尝试下一个
+2026-12-23 18:15:54,200 - INFO - [player] 尝试使用 GitHub API: https://api.github.com/repos/acme/player/releases/latest
+2026-12-23 18:15:54,202 - WARNING - [player] GitHub API 限流，改用发布页 HTML 解析（可设置 GITHUB_TOKEN 提高额度）
+2026-12-23 18:15:54,202 - INFO - [player] 已保存发布页 HTML: C:\Users\Administrator\AppData\Local\Temp\tmpuv59z_fe\release.html
+2026-12-23 18:15:54,203 - INFO - [player] 尝试从页面中查找下载链接...
+2026-12-23 18:15:54,204 - INFO - [player] 找到最新版本: v1.2.3
+2026-12-23 18:15:54,204 - INFO - [player] 成功使用发布页来源: https://github.com/acme/player/releases/latest
+2026-12-23 18:15:54,205 - INFO - [player] 同时找到下载链接: https://github.com/acme/player/releases/download/v1.2.3/player-1.2.3-x64.exe
+2026-12-23 18:17:12,503 - INFO - === [package_exe_d94d01bf1f] 开始 === [平台: windows] [下载目录: C:\Users\Administrator\AppData\Local\Temp\tmpspd6q0c4\windows\package_exe_d94d01bf1f]
+2026-12-23 18:17:12,504 - INFO - 使用从页面解析的下载链接: http://127.0.0.1:6043/package.exe
+2026-12-23 18:17:12,504 - INFO - 开始下载安装程序到: C:\Users\Administrator\AppData\Local\Temp\tmpspd6q0c4\windows\package_exe_d94d01bf1f\package.exe [平台: windows]
+2026-12-23 18:17:12,504 - INFO - 尝试下载源 1/1: http://127.0.0.1:6043/package.exe
+2026-12-23 18:17:12,509 - INFO - 
+下载完成: C:\Users\Administrator\AppData\Local\Temp\tmpspd6q0c4\windows\package_exe_d94d01bf1f\package.exe (2800 字节)
+2026-12-23 18:17:12,509 - INFO - 成功使用下载源 http://127.0.0.1:6043/package.exe
+2026-12-23 18:17:12,510 - INFO - [package_exe_d94d01bf1f] 安装包已下载: C:\Users\Administrator\AppData\Local\Temp\tmpspd6q0c4\windows\package_exe_d94d01bf1f\package.exe
+2026-12-23 18:17:12,510 - INFO - [package_exe_d94d01bf1f] 配置为仅下载，跳过结束进程与启动安装包；打开所在目录
+2026-12-23 18:17:13,069 - INFO - [acme_player_d0a8abfa50] 尝试使用 GitHub API: https://api.github.com/repos/acme/player/releases/latest
+2026-12-23 18:17:13,081 - INFO - 使用从页面解析的下载链接: https://example.org/player.exe
+2026-12-23 18:17:13,081 - INFO - 开始下载安装程序到: C:\Users\Administrator\AppData\Local\Temp\tmpct4yq8_a\player.exe
+2026-12-23 18:17:13,081 - INFO - 尝试下载源 1/1: https://example.org/player.exe
+2026-12-23 18:17:13,082 - ERROR - 下载请求出错: connection interrupted
+2026-12-23 18:17:13,083 - WARNING - 当前下载源失败，尝试下一个
+2026-12-23 18:17:13,086 - INFO - [player] 尝试使用 GitHub API: https://api.github.com/repos/acme/player/releases/latest
+2026-12-23 18:17:13,087 - WARNING - [player] GitHub API 限流，改用发布页 HTML 解析（可设置 GITHUB_TOKEN 提高额度）
+2026-12-23 18:17:13,087 - INFO - [player] 已保存发布页 HTML: C:\Users\Administrator\AppData\Local\Temp\tmpf5t9pdo_\release.html
+2026-12-23 18:17:13,088 - INFO - [player] 尝试从页面中查找下载链接...
+2026-12-23 18:17:13,090 - INFO - [player] 找到最新版本: v1.2.3
+2026-12-23 18:17:13,090 - INFO - [player] 成功使用发布页来源: https://github.com/acme/player/releases/latest
+2026-12-23 18:17:13,090 - INFO - [player] 同时找到下载链接: https://github.com/acme/player/releases/download/v1.2.3/player-1.2.3-x64.exe
+2026-12-23 18:20:55,098 - INFO - === [package_exe_877f3bdacf] 开始 === [平台: windows] [下载目录: C:\Users\Administrator\AppData\Local\Temp\tmp4kmzcn2_\windows\package_exe_877f3bdacf]
+2026-12-23 18:20:55,098 - INFO - 使用从页面解析的下载链接: http://127.0.0.1:6211/package.exe
+2026-12-23 18:20:55,098 - INFO - 开始下载安装程序到: C:\Users\Administrator\AppData\Local\Temp\tmp4kmzcn2_\windows\package_exe_877f3bdacf\package.exe [平台: windows]
+2026-12-23 18:20:55,098 - INFO - 尝试下载源 1/1: http://127.0.0.1:6211/package.exe
+2026-12-23 18:20:55,127 - INFO - 
+下载完成: C:\Users\Administrator\AppData\Local\Temp\tmp4kmzcn2_\windows\package_exe_877f3bdacf\package.exe (2800 字节)
+2026-12-23 18:20:55,127 - INFO - 成功使用下载源 http://127.0.0.1:6211/package.exe
+2026-12-23 18:20:55,127 - INFO - [package_exe_877f3bdacf] 安装包已下载: C:\Users\Administrator\AppData\Local\Temp\tmp4kmzcn2_\windows\package_exe_877f3bdacf\package.exe
+2026-12-23 18:20:55,127 - INFO - [package_exe_877f3bdacf] 配置为仅下载，跳过结束进程与启动安装包；打开所在目录
+2026-12-23 18:20:55,672 - INFO - [acme_player_d0a8abfa50] 尝试使用 GitHub API: https://api.github.com/repos/acme/player/releases/latest
+2026-12-23 18:20:55,683 - INFO - 使用从页面解析的下载链接: https://example.org/player.exe
+2026-12-23 18:20:55,683 - INFO - 开始下载安装程序到: C:\Users\Administrator\AppData\Local\Temp\tmppc8_fh_n\player.exe
+2026-12-23 18:20:55,683 - INFO - 尝试下载源 1/1: https://example.org/player.exe
+2026-12-23 18:20:55,684 - ERROR - 下载请求出错: connection interrupted
+2026-12-23 18:20:55,684 - WARNING - 当前下载源失败，尝试下一个
+2026-12-23 18:20:55,689 - INFO - [player] 尝试使用 GitHub API: https://api.github.com/repos/acme/player/releases/latest
+2026-12-23 18:20:55,690 - WARNING - [player] GitHub API 限流，改用发布页 HTML 解析（可设置 GITHUB_TOKEN 提高额度）
+2026-12-23 18:20:55,690 - INFO - [player] 已保存发布页 HTML: C:\Users\Administrator\AppData\Local\Temp\tmpvqrj5zsl\release.html
+2026-12-23 18:20:55,690 - INFO - [player] 尝试从页面中查找下载链接...
+2026-12-23 18:20:55,692 - INFO - [player] 找到最新版本: v1.2.3
+2026-12-23 18:20:55,692 - INFO - [player] 成功使用发布页来源: https://github.com/acme/player/releases/latest
+2026-12-23 18:20:55,692 - INFO - [player] 同时找到下载链接: https://github.com/acme/player/releases/download/v1.2.3/player-1.2.3-x64.exe
+2026-12-23 18:39:45,869 - INFO - === [package_exe_7ff7d243f0] 开始 === [平台: windows] [下载目录: C:\Users\Administrator\AppData\Local\Temp\tmpfty1a5a7\windows\package_exe_7ff7d243f0]
+2026-12-23 18:39:45,869 - INFO - 使用从页面解析的下载链接: http://127.0.0.1:13673/package.exe
+2026-12-23 18:39:45,869 - INFO - 开始下载安装程序到: C:\Users\Administrator\AppData\Local\Temp\tmpfty1a5a7\windows\package_exe_7ff7d243f0\package.exe [平台: windows]
+2026-12-23 18:39:45,869 - INFO - 尝试下载源 1/1: http://127.0.0.1:13673/package.exe
+2026-12-23 18:39:45,875 - INFO - 
+下载完成: C:\Users\Administrator\AppData\Local\Temp\tmpfty1a5a7\windows\package_exe_7ff7d243f0\package.exe (2800 字节)
+2026-12-23 18:39:45,875 - INFO - 成功使用下载源 http://127.0.0.1:13673/package.exe
+2026-12-23 18:39:45,875 - INFO - [package_exe_7ff7d243f0] 安装包已下载: C:\Users\Administrator\AppData\Local\Temp\tmpfty1a5a7\windows\package_exe_7ff7d243f0\package.exe
+2026-12-23 18:39:45,875 - INFO - [package_exe_7ff7d243f0] 配置为仅下载，跳过结束进程与启动安装包；打开所在目录
+2026-12-23 18:39:46,464 - INFO - [acme_player_d0a8abfa50] 尝试使用 GitHub API: https://api.github.com/repos/acme/player/releases/latest
+2026-12-23 18:39:46,477 - INFO - 使用从页面解析的下载链接: https://example.org/player.exe
+2026-12-23 18:39:46,477 - INFO - 开始下载安装程序到: C:\Users\Administrator\AppData\Local\Temp\tmpcj8qrupm\player.exe
+2026-12-23 18:39:46,478 - INFO - 尝试下载源 1/1: https://example.org/player.exe
+2026-12-23 18:39:46,479 - ERROR - 下载请求出错: connection interrupted
+2026-12-23 18:39:46,479 - WARNING - 当前下载源失败，尝试下一个
+2026-12-23 18:39:46,483 - INFO - [player] 尝试使用 GitHub API: https://api.github.com/repos/acme/player/releases/latest
+2026-12-23 18:39:46,483 - WARNING - [player] GitHub API 限流，改用发布页 HTML 解析（可设置 GITHUB_TOKEN 提高额度）
+2026-12-23 18:39:46,484 - INFO - [player] 已保存发布页 HTML: C:\Users\Administrator\AppData\Local\Temp\tmpspxs6f3g\release.html
+2026-12-23 18:39:46,484 - INFO - [player] 尝试从页面中查找下载链接...
+2026-12-23 18:39:46,487 - INFO - [player] 找到最新版本: v1.2.3
+2026-12-23 18:39:46,487 - INFO - [player] 成功使用发布页来源: https://github.com/acme/player/releases/latest
+2026-12-23 18:39:46,487 - INFO - [player] 同时找到下载链接: https://github.com/acme/player/releases/download/v1.2.3/player-1.2.3-x64.exe
+2026-12-23 18:59:05,963 - INFO - === [package_exe_98d46296b4] 开始 === [平台: windows] [下载目录: C:\Users\Administrator\AppData\Local\Temp\tmp303ovefj\windows\package_exe_98d46296b4]
+2026-12-23 18:59:05,964 - INFO - 使用从页面解析的下载链接: http://127.0.0.1:4859/package.exe
+2026-12-23 18:59:05,964 - INFO - 开始下载安装程序到: C:\Users\Administrator\AppData\Local\Temp\tmp303ovefj\windows\package_exe_98d46296b4\package.exe [平台: windows]
+2026-12-23 18:59:05,964 - INFO - 尝试下载源 1/1: http://127.0.0.1:4859/package.exe
+2026-12-23 18:59:05,971 - INFO - 
+下载完成: C:\Users\Administrator\AppData\Local\Temp\tmp303ovefj\windows\package_exe_98d46296b4\package.exe (2800 字节)
+2026-12-23 18:59:05,971 - INFO - 成功使用下载源 http://127.0.0.1:4859/package.exe
+2026-12-23 18:59:05,971 - INFO - [package_exe_98d46296b4] 安装包已下载: C:\Users\Administrator\AppData\Local\Temp\tmp303ovefj\windows\package_exe_98d46296b4\package.exe
+2026-12-23 18:59:05,971 - INFO - [package_exe_98d46296b4] 配置为仅下载，跳过结束进程与启动安装包；打开所在目录
+2026-12-23 18:59:06,562 - INFO - [acme_player_d0a8abfa50] 尝试使用 GitHub API: https://api.github.com/repos/acme/player/releases/latest
+2026-12-23 18:59:06,573 - INFO - 使用从页面解析的下载链接: https://example.org/player.exe
+2026-12-23 18:59:06,573 - INFO - 开始下载安装程序到: C:\Users\Administrator\AppData\Local\Temp\tmpafshmrw9\player.exe
+2026-12-23 18:59:06,573 - INFO - 尝试下载源 1/1: https://example.org/player.exe
+2026-12-23 18:59:06,576 - ERROR - 下载请求出错: connection interrupted
+2026-12-23 18:59:06,576 - WARNING - 当前下载源失败，尝试下一个
+2026-12-23 18:59:06,580 - INFO - [player] 尝试使用 GitHub API: https://api.github.com/repos/acme/player/releases/latest
+2026-12-23 18:59:06,580 - WARNING - [player] GitHub API 限流，改用发布页 HTML 解析（可设置 GITHUB_TOKEN 提高额度）
+2026-12-23 18:59:06,581 - INFO - [player] 已保存发布页 HTML: C:\Users\Administrator\AppData\Local\Temp\tmpguj7e5ke\release.html
+2026-12-23 18:59:06,581 - INFO - [player] 尝试从页面中查找下载链接...
+2026-12-23 18:59:06,583 - INFO - [player] 找到最新版本: v1.2.3
+2026-12-23 18:59:06,583 - INFO - [player] 成功使用发布页来源: https://github.com/acme/player/releases/latest
+2026-12-23 18:59:06,583 - INFO - [player] 同时找到下载链接: https://github.com/acme/player/releases/download/v1.2.3/player-1.2.3-x64.exe
+2026-12-24 11:39:53,684 - INFO - === [package_exe_debde48407] 开始 === [平台: windows] [下载目录: C:\Users\Administrator\AppData\Local\Temp\tmpansf1_q0\windows\package_exe_debde48407]
+2026-12-24 11:39:53,684 - INFO - 使用从页面解析的下载链接: http://127.0.0.1:7388/package.exe
+2026-12-24 11:39:53,684 - INFO - 开始下载安装程序到: C:\Users\Administrator\AppData\Local\Temp\tmpansf1_q0\windows\package_exe_debde48407\package.exe [平台: windows]
+2026-12-24 11:39:53,686 - INFO - 尝试下载源 1/1: http://127.0.0.1:7388/package.exe
+2026-12-24 11:39:53,691 - INFO - 
+下载完成: C:\Users\Administrator\AppData\Local\Temp\tmpansf1_q0\windows\package_exe_debde48407\package.exe (2800 字节)
+2026-12-24 11:39:53,691 - INFO - 成功使用下载源 http://127.0.0.1:7388/package.exe
+2026-12-24 11:39:53,691 - INFO - [package_exe_debde48407] 安装包已下载: C:\Users\Administrator\AppData\Local\Temp\tmpansf1_q0\windows\package_exe_debde48407\package.exe
+2026-12-24 11:39:53,691 - INFO - [package_exe_debde48407] 配置为仅下载，跳过结束进程与启动安装包；打开所在目录
+2026-12-24 11:39:54,269 - INFO - [acme_player_d0a8abfa50] 尝试使用 GitHub API: https://api.github.com/repos/acme/player/releases/latest
+2026-12-24 11:39:54,282 - INFO - 使用从页面解析的下载链接: https://example.org/player.exe
+2026-12-24 11:39:54,282 - INFO - 开始下载安装程序到: C:\Users\Administrator\AppData\Local\Temp\tmpn701e40d\player.exe
+2026-12-24 11:39:54,282 - INFO - 尝试下载源 1/1: https://example.org/player.exe
+2026-12-24 11:39:54,284 - ERROR - 下载请求出错: connection interrupted
+2026-12-24 11:39:54,284 - WARNING - 当前下载源失败，尝试下一个
+2026-12-24 11:39:54,290 - INFO - [player] 尝试使用 GitHub API: https://api.github.com/repos/acme/player/releases/latest
+2026-12-24 11:39:54,290 - WARNING - [player] GitHub API 限流，改用发布页 HTML 解析（可设置 GITHUB_TOKEN 提高额度）
+2026-12-24 11:39:54,291 - INFO - [player] 已保存发布页 HTML: C:\Users\Administrator\AppData\Local\Temp\tmpthequf5x\release.html
+2026-12-24 11:39:54,291 - INFO - [player] 尝试从页面中查找下载链接...
+2026-12-24 11:39:54,293 - INFO - [player] 找到最新版本: v1.2.3
+2026-12-24 11:39:54,293 - INFO - [player] 成功使用发布页来源: https://github.com/acme/player/releases/latest
+2026-12-24 11:39:54,293 - INFO - [player] 同时找到下载链接: https://github.com/acme/player/releases/download/v1.2.3/player-1.2.3-x64.exe
+2026-12-24 12:01:24,889 - INFO - === [package_exe_803237d783] 开始 === [平台: windows] [下载目录: C:\Users\Administrator\AppData\Local\Temp\tmpuf0m6s0a\windows\package_exe_803237d783]
+2026-12-24 12:01:24,889 - INFO - 使用从页面解析的下载链接: http://127.0.0.1:13902/package.exe
+2026-12-24 12:01:24,890 - INFO - 开始下载安装程序到: C:\Users\Administrator\AppData\Local\Temp\tmpuf0m6s0a\windows\package_exe_803237d783\package.exe [平台: windows]
+2026-12-24 12:01:24,890 - INFO - 尝试下载源 1/1: http://127.0.0.1:13902/package.exe
+2026-12-24 12:01:24,896 - INFO - 
+下载完成: C:\Users\Administrator\AppData\Local\Temp\tmpuf0m6s0a\windows\package_exe_803237d783\package.exe (2800 字节)
+2026-12-24 12:01:24,896 - INFO - 成功使用下载源 http://127.0.0.1:13902/package.exe
+2026-12-24 12:01:24,896 - INFO - [package_exe_803237d783] 安装包已下载: C:\Users\Administrator\AppData\Local\Temp\tmpuf0m6s0a\windows\package_exe_803237d783\package.exe
+2026-12-24 12:01:24,896 - INFO - [package_exe_803237d783] 配置为仅下载，跳过结束进程与启动安装包；打开所在目录
+2026-12-24 12:01:25,475 - INFO - [acme_player_d0a8abfa50] 尝试使用 GitHub API: https://api.github.com/repos/acme/player/releases/latest
+2026-12-24 12:01:25,486 - INFO - 使用从页面解析的下载链接: https://example.org/player.exe
+2026-12-24 12:01:25,486 - INFO - 开始下载安装程序到: C:\Users\Administrator\AppData\Local\Temp\tmpnf5lgo7k\player.exe
+2026-12-24 12:01:25,487 - INFO - 尝试下载源 1/1: https://example.org/player.exe
+2026-12-24 12:01:25,488 - ERROR - 下载请求出错: connection interrupted
+2026-12-24 12:01:25,488 - WARNING - 当前下载源失败，尝试下一个
+2026-12-24 12:01:25,494 - INFO - [player] 尝试使用 GitHub API: https://api.github.com/repos/acme/player/releases/latest
+2026-12-24 12:01:25,495 - WARNING - [player] GitHub API 限流，改用发布页 HTML 解析（可设置 GITHUB_TOKEN 提高额度）
+2026-12-24 12:01:25,495 - INFO - [player] 已保存发布页 HTML: C:\Users\Administrator\AppData\Local\Temp\tmp4c97_sp8\release.html
+2026-12-24 12:01:25,496 - INFO - [player] 尝试从页面中查找下载链接...
+2026-12-24 12:01:25,497 - INFO - [player] 找到最新版本: v1.2.3
+2026-12-24 12:01:25,498 - INFO - [player] 成功使用发布页来源: https://github.com/acme/player/releases/latest
+2026-12-24 12:01:25,498 - INFO - [player] 同时找到下载链接: https://github.com/acme/player/releases/download/v1.2.3/player-1.2.3-x64.exe
+2026-12-24 13:04:43,154 - INFO - === [package_exe_094e68d0e7] 开始 === [平台: windows] [下载目录: C:\Users\Administrator\AppData\Local\Temp\tmpykiccx7e\windows\package_exe_094e68d0e7]
+2026-12-24 13:04:43,154 - INFO - 使用从页面解析的下载链接: http://127.0.0.1:6614/package.exe
+2026-12-24 13:04:43,154 - INFO - 开始下载安装程序到: C:\Users\Administrator\AppData\Local\Temp\tmpykiccx7e\windows\package_exe_094e68d0e7\package.exe [平台: windows]
+2026-12-24 13:04:43,154 - INFO - 尝试下载源 1/1: http://127.0.0.1:6614/package.exe
+2026-12-24 13:04:43,160 - INFO - 
+下载完成: C:\Users\Administrator\AppData\Local\Temp\tmpykiccx7e\windows\package_exe_094e68d0e7\package.exe (2800 字节)
+2026-12-24 13:04:43,161 - INFO - 成功使用下载源 http://127.0.0.1:6614/package.exe
+2026-12-24 13:04:43,161 - INFO - [package_exe_094e68d0e7] 安装包已下载: C:\Users\Administrator\AppData\Local\Temp\tmpykiccx7e\windows\package_exe_094e68d0e7\package.exe
+2026-12-24 13:04:43,161 - INFO - [package_exe_094e68d0e7] 配置为仅下载，跳过结束进程与启动安装包；打开所在目录
+2026-12-24 13:04:43,748 - INFO - [acme_player_d0a8abfa50] 尝试使用 GitHub API: https://api.github.com/repos/acme/player/releases/latest
+2026-12-24 13:04:43,763 - INFO - 使用从页面解析的下载链接: https://example.org/player.exe
+2026-12-24 13:04:43,763 - INFO - 开始下载安装程序到: C:\Users\Administrator\AppData\Local\Temp\tmp694jlb6m\player.exe
+2026-12-24 13:04:43,764 - INFO - 尝试下载源 1/1: https://example.org/player.exe
+2026-12-24 13:04:43,765 - ERROR - 下载请求出错: connection interrupted
+2026-12-24 13:04:43,765 - WARNING - 当前下载源失败，尝试下一个
+2026-12-24 13:04:43,771 - INFO - [player] 尝试使用 GitHub API: https://api.github.com/repos/acme/player/releases/latest
+2026-12-24 13:04:43,771 - WARNING - [player] GitHub API 限流，改用发布页 HTML 解析（可设置 GITHUB_TOKEN 提高额度）
+2026-12-24 13:04:43,773 - INFO - [player] 已保存发布页 HTML: C:\Users\Administrator\AppData\Local\Temp\tmp8sx2aqfc\release.html
+2026-12-24 13:04:43,773 - INFO - [player] 尝试从页面中查找下载链接...
+2026-12-24 13:04:43,775 - INFO - [player] 找到最新版本: v1.2.3
+2026-12-24 13:04:43,775 - INFO - [player] 成功使用发布页来源: https://github.com/acme/player/releases/latest
+2026-12-24 13:04:43,775 - INFO - [player] 同时找到下载链接: https://github.com/acme/player/releases/download/v1.2.3/player-1.2.3-x64.exe
+2026-12-25 09:58:30,636 - INFO - === [package_exe_65149b28e9] 开始 === [平台: windows] [下载目录: C:\Users\Administrator\AppData\Local\Temp\tmphwg55xok\windows\package_exe_65149b28e9]
+2026-12-25 09:58:30,636 - INFO - 使用从页面解析的下载链接: http://127.0.0.1:8799/package.exe
+2026-12-25 09:58:30,636 - INFO - 开始下载安装程序到: C:\Users\Administrator\AppData\Local\Temp\tmphwg55xok\windows\package_exe_65149b28e9\package.exe [平台: windows]
+2026-12-25 09:58:30,637 - INFO - 尝试下载源 1/1: http://127.0.0.1:8799/package.exe
+2026-12-25 09:58:30,643 - INFO - 
+下载完成: C:\Users\Administrator\AppData\Local\Temp\tmphwg55xok\windows\package_exe_65149b28e9\package.exe (2800 字节)
+2026-12-25 09:58:30,644 - INFO - 成功使用下载源 http://127.0.0.1:8799/package.exe
+2026-12-25 09:58:30,644 - INFO - [package_exe_65149b28e9] 安装包已下载: C:\Users\Administrator\AppData\Local\Temp\tmphwg55xok\windows\package_exe_65149b28e9\package.exe
+2026-12-25 09:58:30,644 - INFO - [package_exe_65149b28e9] 配置为仅下载，跳过结束进程与启动安装包；打开所在目录
+2026-12-25 09:58:31,215 - INFO - [acme_player_d0a8abfa50] 尝试使用 GitHub API: https://api.github.com/repos/acme/player/releases/latest
+2026-12-25 09:58:31,229 - INFO - 使用从页面解析的下载链接: https://example.org/player.exe
+2026-12-25 09:58:31,229 - INFO - 开始下载安装程序到: C:\Users\Administrator\AppData\Local\Temp\tmp5hncox9m\player.exe
+2026-12-25 09:58:31,229 - INFO - 尝试下载源 1/1: https://example.org/player.exe
+2026-12-25 09:58:31,231 - ERROR - 下载请求出错: connection interrupted
+2026-12-25 09:58:31,231 - WARNING - 当前下载源失败，尝试下一个
+2026-12-25 09:58:31,236 - INFO - [player] 尝试使用 GitHub API: https://api.github.com/repos/acme/player/releases/latest
+2026-12-25 09:58:31,236 - WARNING - [player] GitHub API 限流，改用发布页 HTML 解析（可设置 GITHUB_TOKEN 提高额度）
+2026-12-25 09:58:31,238 - INFO - [player] 已保存发布页 HTML: C:\Users\Administrator\AppData\Local\Temp\tmp65t5j2q9\release.html
+2026-12-25 09:58:31,238 - INFO - [player] 尝试从页面中查找下载链接...
+2026-12-25 09:58:31,240 - INFO - [player] 找到最新版本: v1.2.3
+2026-12-25 09:58:31,240 - INFO - [player] 成功使用发布页来源: https://github.com/acme/player/releases/latest
+2026-12-25 09:58:31,241 - INFO - [player] 同时找到下载链接: https://github.com/acme/player/releases/download/v1.2.3/player-1.2.3-x64.exe
+2026-12-28 11:35:32,665 - INFO - === [package_exe_4d279564b8] 开始 === [平台: windows] [下载目录: C:\Users\Administrator\AppData\Local\Temp\tmpche72lci\windows\package_exe_4d279564b8]
+2026-12-28 11:35:32,665 - INFO - 使用从页面解析的下载链接: http://127.0.0.1:4848/package.exe
+2026-12-28 11:35:32,666 - INFO - 开始下载安装程序到: C:\Users\Administrator\AppData\Local\Temp\tmpche72lci\windows\package_exe_4d279564b8\package.exe [平台: windows]
+2026-12-28 11:35:32,666 - INFO - 尝试下载源 1/1: http://127.0.0.1:4848/package.exe
+2026-12-28 11:35:32,672 - INFO - 
+下载完成: C:\Users\Administrator\AppData\Local\Temp\tmpche72lci\windows\package_exe_4d279564b8\package.exe (2800 字节)
+2026-12-28 11:35:32,672 - INFO - 成功使用下载源 http://127.0.0.1:4848/package.exe
+2026-12-28 11:35:32,672 - INFO - [package_exe_4d279564b8] 安装包已下载: C:\Users\Administrator\AppData\Local\Temp\tmpche72lci\windows\package_exe_4d279564b8\package.exe
+2026-12-28 11:35:32,672 - INFO - [package_exe_4d279564b8] 配置为仅下载，跳过结束进程与启动安装包；打开所在目录
+2026-12-28 11:35:33,269 - INFO - [acme_player_d0a8abfa50] 尝试使用 GitHub API: https://api.github.com/repos/acme/player/releases/latest
+2026-12-28 11:35:33,281 - INFO - 使用从页面解析的下载链接: https://example.org/player.exe
+2026-12-28 11:35:33,281 - INFO - 开始下载安装程序到: C:\Users\Administrator\AppData\Local\Temp\tmpou_qzsn3\player.exe
+2026-12-28 11:35:33,281 - INFO - 尝试下载源 1/1: https://example.org/player.exe
+2026-12-28 11:35:33,283 - ERROR - 下载请求出错: connection interrupted
+2026-12-28 11:35:33,283 - WARNING - 当前下载源失败，尝试下一个
+2026-12-28 11:35:33,288 - INFO - [player] 尝试使用 GitHub API: https://api.github.com/repos/acme/player/releases/latest
+2026-12-28 11:35:33,289 - WARNING - [player] GitHub API 限流，改用发布页 HTML 解析（可设置 GITHUB_TOKEN 提高额度）
+2026-12-28 11:35:33,289 - INFO - [player] 已保存发布页 HTML: C:\Users\Administrator\AppData\Local\Temp\tmphq7o2jsy\release.html
+2026-12-28 11:35:33,290 - INFO - [player] 尝试从页面中查找下载链接...
+2026-12-28 11:35:33,291 - INFO - [player] 找到最新版本: v1.2.3
+2026-12-28 11:35:33,291 - INFO - [player] 成功使用发布页来源: https://github.com/acme/player/releases/latest
+2026-12-28 11:35:33,292 - INFO - [player] 同时找到下载链接: https://github.com/acme/player/releases/download/v1.2.3/player-1.2.3-x64.exe
+2026-12-28 11:39:11,626 - INFO - === [package_exe_c1b76c8183] 开始 === [平台: windows] [下载目录: C:\Users\Administrator\AppData\Local\Temp\tmp166ka7za\windows\package_exe_c1b76c8183]
+2026-12-28 11:39:11,626 - INFO - 使用从页面解析的下载链接: http://127.0.0.1:12618/package.exe
+2026-12-28 11:39:11,626 - INFO - 开始下载安装程序到: C:\Users\Administrator\AppData\Local\Temp\tmp166ka7za\windows\package_exe_c1b76c8183\package.exe [平台: windows]
+2026-12-28 11:39:11,626 - INFO - 尝试下载源 1/1: http://127.0.0.1:12618/package.exe
+2026-12-28 11:39:11,634 - INFO - 
+下载完成: C:\Users\Administrator\AppData\Local\Temp\tmp166ka7za\windows\package_exe_c1b76c8183\package.exe (2800 字节)
+2026-12-28 11:39:11,634 - INFO - 成功使用下载源 http://127.0.0.1:12618/package.exe
+2026-12-28 11:39:11,634 - INFO - [package_exe_c1b76c8183] 安装包已下载: C:\Users\Administrator\AppData\Local\Temp\tmp166ka7za\windows\package_exe_c1b76c8183\package.exe
+2026-12-28 11:39:11,635 - INFO - [package_exe_c1b76c8183] 配置为仅下载，跳过结束进程与启动安装包；打开所在目录
+2026-12-28 11:39:12,273 - INFO - [acme_player_d0a8abfa50] 尝试使用 GitHub API: https://api.github.com/repos/acme/player/releases/latest
+2026-12-28 11:39:12,291 - INFO - 使用从页面解析的下载链接: https://example.org/player.exe
+2026-12-28 11:39:12,291 - INFO - 开始下载安装程序到: C:\Users\Administrator\AppData\Local\Temp\tmpu81wfxfj\player.exe
+2026-12-28 11:39:12,291 - INFO - 尝试下载源 1/1: https://example.org/player.exe
+2026-12-28 11:39:12,293 - ERROR - 下载请求出错: connection interrupted
+2026-12-28 11:39:12,293 - WARNING - 当前下载源失败，尝试下一个
+2026-12-28 11:39:12,301 - INFO - [player] 尝试使用 GitHub API: https://api.github.com/repos/acme/player/releases/latest
+2026-12-28 11:39:12,301 - WARNING - [player] GitHub API 限流，改用发布页 HTML 解析（可设置 GITHUB_TOKEN 提高额度）
+2026-12-28 11:39:12,302 - INFO - [player] 已保存发布页 HTML: C:\Users\Administrator\AppData\Local\Temp\tmpq70y_szm\release.html
+2026-12-28 11:39:12,302 - INFO - [player] 尝试从页面中查找下载链接...
+2026-12-28 11:39:12,304 - INFO - [player] 找到最新版本: v1.2.3
+2026-12-28 11:39:12,304 - INFO - [player] 成功使用发布页来源: https://github.com/acme/player/releases/latest
+2026-12-28 11:39:12,305 - INFO - [player] 同时找到下载链接: https://github.com/acme/player/releases/download/v1.2.3/player-1.2.3-x64.exe
+2026-12-28 14:59:29,592 - INFO - === [package_exe_928e0889cf] 开始 === [平台: windows] [下载目录: C:\Users\Administrator\AppData\Local\Temp\tmpaibwnovz\windows\package_exe_928e0889cf]
+2026-12-28 14:59:29,592 - INFO - 使用从页面解析的下载链接: http://127.0.0.1:7168/package.exe
+2026-12-28 14:59:29,592 - INFO - 开始下载安装程序到: C:\Users\Administrator\AppData\Local\Temp\tmpaibwnovz\windows\package_exe_928e0889cf\package.exe [平台: windows]
+2026-12-28 14:59:29,592 - INFO - 尝试下载源 1/1: http://127.0.0.1:7168/package.exe
+2026-12-28 14:59:29,621 - INFO - 
+下载完成: C:\Users\Administrator\AppData\Local\Temp\tmpaibwnovz\windows\package_exe_928e0889cf\package.exe (2800 字节)
+2026-12-28 14:59:29,621 - INFO - 成功使用下载源 http://127.0.0.1:7168/package.exe
+2026-12-28 14:59:29,621 - INFO - [package_exe_928e0889cf] 安装包已下载: C:\Users\Administrator\AppData\Local\Temp\tmpaibwnovz\windows\package_exe_928e0889cf\package.exe
+2026-12-28 14:59:29,621 - INFO - [package_exe_928e0889cf] 配置为仅下载，跳过结束进程与启动安装包；打开所在目录
+2026-12-28 14:59:30,180 - INFO - [acme_player_d0a8abfa50] 尝试使用 GitHub API: https://api.github.com/repos/acme/player/releases/latest
+2026-12-28 14:59:30,193 - INFO - 使用从页面解析的下载链接: https://example.org/player.exe
+2026-12-28 14:59:30,193 - INFO - 开始下载安装程序到: C:\Users\Administrator\AppData\Local\Temp\tmpkku9sb7u\player.exe
+2026-12-28 14:59:30,194 - INFO - 尝试下载源 1/1: https://example.org/player.exe
+2026-12-28 14:59:30,195 - ERROR - 下载请求出错: connection interrupted
+2026-12-28 14:59:30,195 - WARNING - 当前下载源失败，尝试下一个
+2026-12-28 14:59:30,201 - INFO - [player] 尝试使用 GitHub API: https://api.github.com/repos/acme/player/releases/latest
+2026-12-28 14:59:30,201 - WARNING - [player] GitHub API 限流，改用发布页 HTML 解析（可设置 GITHUB_TOKEN 提高额度）
+2026-12-28 14:59:30,202 - INFO - [player] 已保存发布页 HTML: C:\Users\Administrator\AppData\Local\Temp\tmp4ljf81cg\release.html
+2026-12-28 14:59:30,202 - INFO - [player] 尝试从页面中查找下载链接...
+2026-12-28 14:59:30,204 - INFO - [player] 找到最新版本: v1.2.3
+2026-12-28 14:59:30,204 - INFO - [player] 成功使用发布页来源: https://github.com/acme/player/releases/latest
+2026-12-28 14:59:30,204 - INFO - [player] 同时找到下载链接: https://github.com/acme/player/releases/download/v1.2.3/player-1.2.3-x64.exe
