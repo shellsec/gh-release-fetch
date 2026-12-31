@@ -8015,18 +8015,21 @@
   },
   {
     "id": "trending-jesdga95-basalt",
-    "简介": "Basalt（NVIDIA Blackwell推理引擎，默认x64，Linux tar.gz）",
+    "简介": "Basalt（RTX 50 系 · Blackwell 推理加速，linux-x64.tar.gz）",
     "分类": "AI",
     "repo_path": "jesdga95/basalt",
     "aliases": [
-      "basalt",
-      "推理加速",
+      "Basalt",
       "推理与加速",
       "Strata",
       "Strata 生态",
       "MoE",
       "jesdga95/basalt",
       "RTX 50",
+      "RTX50",
+      "Blackwell",
+      "sm_120",
+      "NVIDIA",
       "DGX Spark"
     ],
     "enabled": false,
@@ -8039,7 +8042,9 @@
     "installer_extensions": [
       ".tar.gz"
     ],
-    "installer_filename_regex": "^basalt-v[\\d.]+-linux-x64\\.tar\\.gz$"
+    "installer_filename_regex": "^basalt-v[\\d.]+-linux\\-x64\\.tar\\.gz$",
+    "url_hint": "basalt",
+    "version_tag_as_on_github": true
   },
   {
     "id": "trending-antirez-ds4",
@@ -16015,5 +16020,96 @@
       "模型入口",
       "硬件适配与选型"
     ]
+  },
+  {
+    "id": "ai-basalt-ada",
+    "简介": "Basalt-Ada（RTX 40 系 · Ada Lovelace 推理加速，linux-x64.tar.gz）",
+    "分类": "AI",
+    "repo_path": "KurrynDev13/Basalt-Ada",
+    "aliases": [
+      "Basalt",
+      "推理与加速",
+      "Strata",
+      "Strata 生态",
+      "MoE",
+      "KurrynDev13/Basalt-Ada",
+      "RTX 40",
+      "RTX40",
+      "Ada Lovelace",
+      "sm_89",
+      "NVIDIA"
+    ],
+    "enabled": false,
+    "run_installer": false,
+    "open_page_url": "https://github.com/KurrynDev13/Basalt-Ada",
+    "子分类": "推理与加速",
+    "releases_url": "https://github.com/KurrynDev13/Basalt-Ada/releases",
+    "prefer_api_assets": true,
+    "use_download_filename": true,
+    "installer_extensions": [
+      ".tar.gz"
+    ],
+    "installer_filename_regex": "^basalt-v[\\d.]+-ada\\.[\\d.]+-linux\\-x64\\.tar\\.gz$",
+    "url_hint": "basalt",
+    "version_tag_as_on_github": true
+  },
+  {
+    "id": "ai-basalt-ampere",
+    "简介": "Basalt-Ampere（RTX 30 系 · Ampere 推理加速，linux-x64.tar.gz）",
+    "分类": "AI",
+    "repo_path": "dunkman/Basalt-Ampere",
+    "aliases": [
+      "Basalt",
+      "推理与加速",
+      "Strata",
+      "Strata 生态",
+      "MoE",
+      "dunkman/Basalt-Ampere",
+      "RTX 30",
+      "RTX30",
+      "Ampere",
+      "sm_86",
+      "NVIDIA"
+    ],
+    "enabled": false,
+    "run_installer": false,
+    "open_page_url": "https://github.com/dunkman/Basalt-Ampere",
+    "子分类": "推理与加速",
+    "releases_url": "https://github.com/dunkman/Basalt-Ampere/releases",
+    "prefer_api_assets": true,
+    "use_download_filename": true,
+    "installer_extensions": [
+      ".tar.gz"
+    ],
+    "installer_filename_regex": "^basalt-v[\\d.]+-ampere\\.[\\d.]+-linux\\-x64\\.tar\\.gz$",
+    "url_hint": "basalt",
+    "version_tag_as_on_github": true
+  },
+  {
+    "id": "ai-basalt-turing",
+    "简介": "Basalt-Turing（RTX 20 系，双 RTX 2080 Ti 验证，TP2 实验分支，Linux 源码）",
+    "分类": "AI",
+    "repo_path": "hicaonmb/basalt-turing",
+    "aliases": [
+      "Basalt",
+      "推理与加速",
+      "Strata",
+      "Strata 生态",
+      "MoE",
+      "hicaonmb/basalt-turing",
+      "RTX 20",
+      "RTX20",
+      "Turing",
+      "sm_75",
+      "NVIDIA",
+      "2080 Ti",
+      "双卡",
+      "TP2"
+    ],
+    "enabled": false,
+    "run_installer": false,
+    "open_page_url": "https://github.com/hicaonmb/basalt-turing",
+    "子分类": "推理与加速",
+    "open_page_only": true
   }
 ]

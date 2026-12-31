@@ -9421,12 +9421,17 @@
     "分类": "AI",
     "子分类": "推理与加速",
     "aliases": [
+      "Basalt",
       "推理与加速",
       "Strata",
       "Strata 生态",
       "MoE",
       "jesdga95/basalt",
       "RTX 50",
+      "RTX50",
+      "Blackwell",
+      "sm_120",
+      "NVIDIA",
       "DGX Spark"
     ],
     "open_page_url": "https://github.com/jesdga95/basalt",
@@ -9436,8 +9441,10 @@
     "installer_extensions": [
       ".zip"
     ],
-    "installer_filename_regex": "^basalt-v[\\d.]+-windows-x64\\.zip$",
-    "简介": "Basalt（NVIDIA Blackwell推理引擎，默认x64，Windows zip）"
+    "installer_filename_regex": "^basalt-v[\\d.]+-windows\\-x64\\.zip$",
+    "简介": "Basalt（RTX 50 系 · Blackwell 推理加速，windows-x64.zip）",
+    "url_hint": "basalt",
+    "version_tag_as_on_github": true
   },
   {
     "id": "ai-devdock-ai-speedy",
@@ -13876,5 +13883,69 @@
       "模型入口",
       "硬件适配与选型"
     ]
+  },
+  {
+    "id": "ai-basalt-ada",
+    "repo_path": "KurrynDev13/Basalt-Ada",
+    "enabled": false,
+    "run_installer": false,
+    "分类": "AI",
+    "子分类": "推理与加速",
+    "aliases": [
+      "Basalt",
+      "推理与加速",
+      "Strata",
+      "Strata 生态",
+      "MoE",
+      "KurrynDev13/Basalt-Ada",
+      "RTX 40",
+      "RTX40",
+      "Ada Lovelace",
+      "sm_89",
+      "NVIDIA"
+    ],
+    "open_page_url": "https://github.com/KurrynDev13/Basalt-Ada",
+    "releases_url": "https://github.com/KurrynDev13/Basalt-Ada/releases",
+    "prefer_api_assets": true,
+    "use_download_filename": true,
+    "installer_extensions": [
+      ".zip"
+    ],
+    "installer_filename_regex": "^basalt-v[\\d.]+-ada\\.[\\d.]+-windows\\-x64\\.zip$",
+    "简介": "Basalt-Ada（RTX 40 系 · Ada Lovelace 推理加速，windows-x64.zip）",
+    "url_hint": "basalt",
+    "version_tag_as_on_github": true
+  },
+  {
+    "id": "ai-basalt-ampere",
+    "repo_path": "dunkman/Basalt-Ampere",
+    "enabled": false,
+    "run_installer": false,
+    "分类": "AI",
+    "子分类": "推理与加速",
+    "aliases": [
+      "Basalt",
+      "推理与加速",
+      "Strata",
+      "Strata 生态",
+      "MoE",
+      "dunkman/Basalt-Ampere",
+      "RTX 30",
+      "RTX30",
+      "Ampere",
+      "sm_86",
+      "NVIDIA"
+    ],
+    "open_page_url": "https://github.com/dunkman/Basalt-Ampere",
+    "releases_url": "https://github.com/dunkman/Basalt-Ampere/releases",
+    "prefer_api_assets": true,
+    "use_download_filename": true,
+    "installer_extensions": [
+      ".zip"
+    ],
+    "installer_filename_regex": "^basalt-v[\\d.]+-ampere\\.[\\d.]+-windows\\-x64\\.zip$",
+    "简介": "Basalt-Ampere（RTX 30 系 · Ampere 推理加速，windows-x64.zip）",
+    "url_hint": "basalt",
+    "version_tag_as_on_github": true
   }
 ]
