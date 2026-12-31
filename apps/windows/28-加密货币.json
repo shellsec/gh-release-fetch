@@ -70,30 +70,15 @@
     "version_tag_as_on_github": true,
     "releases_url": "https://bgithub.xyz/sparrowwallet/sparrow/releases",
     "repo_path": "sparrowwallet/sparrow",
-    "installer_markers_match_all": true,
-    "installer_markers": [
-      "Sparrow-",
-      ".msi"
-    ],
-    "href_exclude_substrings": [
-      ".zip",
-      ".asc",
-      "sparrowserver",
-      "aarch64",
-      "x86_64.dmg",
-      ".deb",
-      ".rpm",
-      ".tar.gz",
-      "manifest"
-    ],
     "windows_installer": true,
-    "download_names": [
-      "Sparrow-{ver}.msi"
-    ],
-    "save_name": "Sparrow-{ver}.msi",
     "process_name": "",
     "kill_before_install": false,
-    "run_installer": true
+    "run_installer": true,
+    "installer_filename_regex": "Sparrow-.+\\.msi",
+    "installer_extensions": [
+      ".msi"
+    ],
+    "use_download_filename": true
   },
   {
     "id": "wasabi_wallet",
@@ -104,28 +89,15 @@
     "version_tag_as_on_github": true,
     "releases_url": "https://bgithub.xyz/zkSNACKs/WalletWasabi/releases",
     "repo_path": "zkSNACKs/WalletWasabi",
-    "installer_markers_match_all": true,
-    "installer_markers": [
-      "Wasabi-",
-      ".msi"
-    ],
-    "href_exclude_substrings": [
-      ".asc",
-      "linux",
-      "macOS",
-      ".dmg",
-      ".deb",
-      "win-x64.zip",
-      "arm64"
-    ],
     "windows_installer": true,
-    "download_names": [
-      "Wasabi-{ver}.msi"
-    ],
-    "save_name": "Wasabi-{ver}.msi",
     "process_name": "",
     "kill_before_install": false,
-    "run_installer": true
+    "run_installer": true,
+    "installer_filename_regex": "Wasabi-.+\\.msi",
+    "installer_extensions": [
+      ".msi"
+    ],
+    "use_download_filename": true
   },
   {
     "id": "feather_wallet",
@@ -267,13 +239,9 @@
     "enabled": false,
     "prefer_api_assets": true,
     "version_tag_as_on_github": true,
-    "releases_url": "https://bgithub.xyz/spesmilo/electrum/releases",
+    "releases_url": "https://electrum.org/#download",
     "repo_path": "spesmilo/electrum",
     "installer_markers_match_all": true,
-    "installer_markers": [
-      "electrum-",
-      "-setup.exe"
-    ],
     "href_exclude_substrings": [
       ".asc",
       "linux",
@@ -284,12 +252,10 @@
       "portable"
     ],
     "windows_installer": true,
-    "download_names": [
-      "electrum-{ver}-setup.exe"
-    ],
-    "save_name": "electrum-{ver}-setup.exe",
     "process_name": "",
     "kill_before_install": false,
-    "run_installer": true
+    "run_installer": false,
+    "open_page_only": true,
+    "open_page_url": "https://electrum.org/#download"
   }
 ]

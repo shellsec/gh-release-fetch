@@ -519,18 +519,15 @@
     "process_name": "",
     "kill_before_install": false,
     "run_installer": false,
-    "installer_markers": [
-      "gallery-dl"
-    ],
     "href_exclude_substrings": [
       "win",
       "linux",
       ".bin"
     ],
-    "use_download_filename": true,
-    "save_name": "gallery-dl",
-    "releases_url": "https://bgithub.xyz/mikf/gallery-dl/releases",
-    "repo_path": "mikf/gallery-dl"
+    "releases_url": "https://github.com/mikf/gallery-dl#installation",
+    "repo_path": "mikf/gallery-dl",
+    "open_page_only": true,
+    "open_page_url": "https://github.com/mikf/gallery-dl#installation"
   },
   {
     "releases_url": "https://bgithub.xyz/happycola233/tchMaterial-parser/releases",
@@ -624,23 +621,15 @@
     "kill_before_install": false,
     "run_installer": false,
     "use_download_filename": true,
-    "href_exclude_substrings": [
-      ".exe",
-      ".deb",
-      "AppImage",
-      "app.tar.gz",
-      ".sig"
-    ],
-    "installer_markers_match_all": true,
-    "installer_markers": [
-      "MotrixNext_",
-      "aarch64.dmg"
-    ],
     "installer_extensions": [
       ".dmg"
     ],
     "releases_url": "https://bgithub.xyz/AnInsomniacy/motrix-next/releases",
-    "repo_path": "AnInsomniacy/motrix-next"
+    "repo_path": "AnInsomniacy/motrix-next",
+    "installer_filename_regex": "Rayburst_[\\d.]+_aarch64\\.dmg",
+    "aliases": [
+      "Rayburst"
+    ]
   },
   {
     "id": "ghost_downloader_3",
@@ -929,5 +918,25 @@
       "发布标签": "v1.12.0",
       "发布日期": "2026-11-11"
     }
+  },
+  {
+    "id": "piko",
+    "简介": "Piko（第三方 PikPak 网盘客户端，支持云端文件管理与播放，Apple Silicon，实验性）",
+    "分类": "下载",
+    "子分类": "网盘客户端",
+    "enabled": false,
+    "run_installer": false,
+    "repo_path": "NihilDigit/piko",
+    "aliases": [
+      "PikPak",
+      "网盘客户端"
+    ],
+    "releases_url": "https://github.com/NihilDigit/piko/releases",
+    "prefer_api_assets": true,
+    "use_download_filename": true,
+    "installer_extensions": [
+      ".dmg"
+    ],
+    "installer_filename_regex": "^piko\\-macos\\-arm64\\-\\d+(?:\\.\\d+)+\\.dmg$"
   }
 ]

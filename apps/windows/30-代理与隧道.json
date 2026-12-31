@@ -106,8 +106,8 @@
     "enabled": false,
     "prefer_api_assets": true,
     "version_tag_as_on_github": true,
-    "releases_url": "https://bgithub.xyz/chen08209/FlClash/releases",
-    "repo_path": "chen08209/FlClash",
+    "releases_url": "https://github.com/concord-net/FlClash/releases",
+    "repo_path": "concord-net/FlClash",
     "installer_markers_match_all": true,
     "installer_markers": [
       "FlClash-",
@@ -124,13 +124,12 @@
       ".apk"
     ],
     "windows_installer": true,
-    "download_names": [
-      "FlClash-{ver}-windows-amd64-setup.exe"
-    ],
     "save_name": "FlClash-{ver}-windows-amd64-setup.exe",
     "process_name": "",
     "kill_before_install": false,
-    "run_installer": true
+    "run_installer": true,
+    "installer_filename_regex": "FlClash-\\d+(?:\\.\\d+)+-windows\\-amd64\\-setup\\.exe",
+    "use_download_filename": true
   },
   {
     "id": "sing_box",
@@ -222,69 +221,15 @@
     "version_tag_as_on_github": true,
     "releases_url": "https://bgithub.xyz/luckjiawei/frpc-desktop/releases",
     "repo_path": "luckjiawei/frpc-desktop",
-    "installer_markers_match_all": true,
-    "installer_markers": [
-      "Frpc-Desktop-Setup-",
-      ".exe"
-    ],
-    "href_exclude_substrings": [
-      "blockmap",
-      "ia32",
-      "-win.zip",
-      "mac",
-      "linux",
-      "AppImage",
-      "deb",
-      "dmg",
-      ".yml"
-    ],
     "windows_installer": true,
-    "download_names": [
-      "Frpc-Desktop-Setup-{ver}.exe"
-    ],
-    "save_name": "Frpc-Desktop-Setup-{ver}.exe",
     "process_name": "",
     "kill_before_install": false,
-    "run_installer": true
-  },
-  {
-    "id": "dev_sidecar",
-    "简介": "开发者边车：加速 GitHub、git clone、Release 下载等开发网络请求",
-    "分类": "代理与隧道",
-    "enabled": false,
-    "prefer_api_assets": true,
-    "version_tag_as_on_github": true,
-    "releases_url": "https://bgithub.xyz/docmirror/dev-sidecar/releases",
-    "repo_path": "docmirror/dev-sidecar",
-    "url_hint": "dev-sidecar",
-    "installer_markers_match_all": true,
-    "installer_markers": [
-      "DevSidecar-",
-      "windows-x86_64"
-    ],
-    "href_exclude_substrings": [
-      "arm64",
-      "ia32",
-      "universal",
-      "macos",
-      "linux",
-      ".dmg",
-      ".deb",
-      ".rpm",
-      ".AppImage",
-      ".tar.gz"
-    ],
-    "windows_installer": true,
+    "run_installer": true,
+    "installer_filename_regex": "Frpc-Desktop_.+_x64-setup\\.exe",
     "installer_extensions": [
       ".exe"
     ],
-    "download_names": [
-      "DevSidecar-{ver}-windows-x86_64.exe"
-    ],
-    "save_name": "DevSidecar-{ver}-windows-x86_64.exe",
-    "process_name": "",
-    "kill_before_install": false,
-    "run_installer": true
+    "use_download_filename": true
   },
   {
     "id": "xray_core",
@@ -592,5 +537,22 @@
     ],
     "releases_url": "https://bgithub.xyz/GUI-for-Cores/GUI.for.Clash/releases",
     "repo_path": "GUI-for-Cores/GUI.for.Clash"
+  },
+  {
+    "id": "agent-deploy-memory-muse",
+    "简介": "Agent Deploy Memory（Muse 版 · 代理节点部署参考文档）",
+    "分类": "代理与隧道",
+    "子分类": "部署文档",
+    "enabled": false,
+    "repo_path": "free-dam-man/agent-deploy-memory-muse",
+    "open_page_only": true,
+    "open_page_url": "https://github.com/free-dam-man/agent-deploy-memory-muse",
+    "run_installer": false,
+    "aliases": [
+      "Agent Deploy Memory",
+      "Muse",
+      "代理部署文档",
+      "代理节点"
+    ]
   }
 ]

@@ -4,12 +4,9 @@
     "简介": "kubectl 命令行（单文件）",
     "分类": "云原生",
     "enabled": false,
-    "releases_url": "https://bgithub.xyz/kubernetes/kubernetes/releases",
+    "releases_url": "https://kubernetes.io/docs/tasks/tools/",
     "repo_path": "kubernetes/kubernetes",
     "version_tag_as_on_github": true,
-    "installer_markers": [
-      "kubernetes-client-windows-amd64.tar.gz"
-    ],
     "href_exclude_substrings": [
       "linux",
       "darwin",
@@ -19,13 +16,11 @@
     "installer_extensions": [
       ".zip"
     ],
-    "download_names": [
-      "kubernetes-client-windows-amd64.tar.gz"
-    ],
-    "save_name": "kubernetes-client-windows-amd64.tar.gz",
     "process_name": "",
     "kill_before_install": false,
-    "run_installer": false
+    "run_installer": false,
+    "open_page_only": true,
+    "open_page_url": "https://kubernetes.io/docs/tasks/tools/"
   },
   {
     "id": "helm",
@@ -64,25 +59,16 @@
     "releases_url": "https://bgithub.xyz/kubernetes/minikube/releases",
     "repo_path": "kubernetes/minikube",
     "version_tag_as_on_github": true,
-    "installer_markers": [
-      "minikube-installer.exe"
-    ],
-    "href_exclude_substrings": [
-      "arm64",
-      "linux",
-      "darwin"
-    ],
     "windows_installer": false,
-    "installer_extensions": [
-      ".zip"
-    ],
-    "download_names": [
-      "minikube-installer.exe"
-    ],
-    "save_name": "minikube-installer.exe",
     "process_name": "",
     "kill_before_install": false,
-    "run_installer": false
+    "run_installer": false,
+    "installer_filename_regex": "minikube-windows-amd64\\.exe",
+    "prefer_api_assets": true,
+    "use_download_filename": true,
+    "installer_extensions": [
+      ".exe"
+    ]
   },
   {
     "id": "k9s",
@@ -118,25 +104,16 @@
     "releases_url": "https://bgithub.xyz/GoogleContainerTools/skaffold/releases",
     "repo_path": "GoogleContainerTools/skaffold",
     "version_tag_as_on_github": true,
-    "installer_markers": [
-      "skaffold-windows-amd64.exe"
-    ],
-    "href_exclude_substrings": [
-      "linux",
-      "darwin",
-      "arm"
-    ],
     "windows_installer": false,
     "installer_extensions": [
-      ".zip"
+      ".exe"
     ],
-    "download_names": [
-      "skaffold-windows-amd64.exe"
-    ],
-    "save_name": "skaffold-windows-amd64.exe",
     "process_name": "",
     "kill_before_install": false,
-    "run_installer": false
+    "run_installer": false,
+    "installer_filename_regex": "skaffold-windows-amd64\\.exe",
+    "prefer_api_assets": true,
+    "use_download_filename": true
   },
   {
     "id": "kompose",
@@ -146,24 +123,16 @@
     "releases_url": "https://bgithub.xyz/kubernetes/kompose/releases",
     "repo_path": "kubernetes/kompose",
     "version_tag_as_on_github": true,
-    "installer_markers": [
-      "kompose-windows-amd64.exe"
-    ],
-    "href_exclude_substrings": [
-      "linux",
-      "darwin"
-    ],
     "windows_installer": false,
-    "installer_extensions": [
-      ".zip"
-    ],
-    "download_names": [
-      "kompose-windows-amd64.exe"
-    ],
-    "save_name": "kompose-windows-amd64.exe",
     "process_name": "",
     "kill_before_install": false,
-    "run_installer": false
+    "run_installer": false,
+    "installer_filename_regex": "kompose-windows-amd64\\.exe",
+    "prefer_api_assets": true,
+    "use_download_filename": true,
+    "installer_extensions": [
+      ".exe"
+    ]
   },
   {
     "id": "tilt",
@@ -199,27 +168,21 @@
     "简介": "Lens Kubernetes IDE（OpenLens 分支常见）",
     "分类": "云原生",
     "enabled": false,
-    "releases_url": "https://bgithub.xyz/lensapp/lens/releases",
+    "releases_url": "https://k8slens.dev/download",
     "repo_path": "lensapp/lens",
-    "installer_markers": [
-      "OpenLens-Setup-",
-      ".exe"
-    ],
     "href_exclude_substrings": [
       "mac",
       "arm64",
       "AppImage"
     ],
     "windows_installer": true,
-    "download_names": [
-      "OpenLens-Setup-{ver}.exe"
-    ],
-    "save_name": "OpenLens-Setup-{ver}.exe",
     "process_name": "Lens.exe",
     "kill_before_install": true,
-    "run_installer": true,
+    "run_installer": false,
     "version_tag_as_on_github": true,
-    "url_hint": "OpenLens"
+    "url_hint": "OpenLens",
+    "open_page_only": true,
+    "open_page_url": "https://k8slens.dev/download"
   },
   {
     "id": "podman_desktop",
@@ -341,13 +304,9 @@
     "简介": "工作负载调度与编排",
     "分类": "云原生",
     "enabled": false,
-    "releases_url": "https://bgithub.xyz/hashicorp/nomad/releases",
+    "releases_url": "https://developer.hashicorp.com/nomad/install",
     "repo_path": "hashicorp/nomad",
     "version_tag_as_on_github": true,
-    "installer_markers": [
-      "nomad_",
-      "windows_amd64.zip"
-    ],
     "href_exclude_substrings": [
       "linux",
       "darwin"
@@ -356,26 +315,20 @@
     "installer_extensions": [
       ".zip"
     ],
-    "download_names": [
-      "nomad_{ver}_windows_amd64.zip"
-    ],
-    "save_name": "nomad_{ver}_windows_amd64.zip",
     "process_name": "",
     "kill_before_install": false,
-    "run_installer": false
+    "run_installer": false,
+    "open_page_only": true,
+    "open_page_url": "https://developer.hashicorp.com/nomad/install"
   },
   {
     "id": "consul",
     "简介": "服务网格与服务发现",
     "分类": "云原生",
     "enabled": false,
-    "releases_url": "https://bgithub.xyz/hashicorp/consul/releases",
+    "releases_url": "https://developer.hashicorp.com/consul/install",
     "repo_path": "hashicorp/consul",
     "version_tag_as_on_github": true,
-    "installer_markers": [
-      "consul_",
-      "windows_amd64.zip"
-    ],
     "href_exclude_substrings": [
       "linux",
       "darwin"
@@ -384,26 +337,20 @@
     "installer_extensions": [
       ".zip"
     ],
-    "download_names": [
-      "consul_{ver}_windows_amd64.zip"
-    ],
-    "save_name": "consul_{ver}_windows_amd64.zip",
     "process_name": "",
     "kill_before_install": false,
-    "run_installer": false
+    "run_installer": false,
+    "open_page_only": true,
+    "open_page_url": "https://developer.hashicorp.com/consul/install"
   },
   {
     "id": "packer",
     "简介": "镜像构建自动化",
     "分类": "云原生",
     "enabled": false,
-    "releases_url": "https://bgithub.xyz/hashicorp/packer/releases",
+    "releases_url": "https://developer.hashicorp.com/packer/install",
     "repo_path": "hashicorp/packer",
     "version_tag_as_on_github": true,
-    "installer_markers": [
-      "packer_",
-      "windows_amd64.zip"
-    ],
     "href_exclude_substrings": [
       "linux",
       "darwin"
@@ -412,27 +359,21 @@
     "installer_extensions": [
       ".zip"
     ],
-    "download_names": [
-      "packer_{ver}_windows_amd64.zip"
-    ],
-    "save_name": "packer_{ver}_windows_amd64.zip",
     "process_name": "",
     "kill_before_install": false,
-    "run_installer": false
+    "run_installer": false,
+    "open_page_only": true,
+    "open_page_url": "https://developer.hashicorp.com/packer/install"
   },
   {
     "id": "terraform",
     "简介": "基础设施即代码（IaC）",
     "分类": "云原生",
     "enabled": false,
-    "releases_url": "https://bgithub.xyz/hashicorp/terraform/releases",
+    "releases_url": "https://developer.hashicorp.com/terraform/install",
     "repo_path": "hashicorp/terraform",
     "version_tag_as_on_github": true,
     "url_hint": "terraform",
-    "installer_markers": [
-      "terraform_",
-      "windows_amd64.zip"
-    ],
     "href_exclude_substrings": [
       "linux",
       "darwin",
@@ -442,13 +383,11 @@
     "installer_extensions": [
       ".zip"
     ],
-    "download_names": [
-      "terraform_{ver}_windows_amd64.zip"
-    ],
-    "save_name": "terraform_{ver}_windows_amd64.zip",
     "process_name": "",
     "kill_before_install": false,
-    "run_installer": false
+    "run_installer": false,
+    "open_page_only": true,
+    "open_page_url": "https://developer.hashicorp.com/terraform/install"
   },
   {
     "id": "devspace",
@@ -760,5 +699,21 @@
     ],
     "releases_url": "https://bgithub.xyz/pulumi/pulumi/releases",
     "repo_path": "pulumi/pulumi"
+  },
+  {
+    "id": "kiri",
+    "简介": "Kiri（兼容 Docker 与 Compose 的容器运行时，Beta；Windows 10/11，需 WSL2）",
+    "分类": "云原生",
+    "enabled": false,
+    "open_page_only": true,
+    "open_page_url": "https://runkiri.com/download/",
+    "releases_url": "https://runkiri.com/download/",
+    "run_installer": false,
+    "aliases": [
+      "RunKiri",
+      "Kiri",
+      "Docker Desktop 替代",
+      "容器运行时"
+    ]
   }
 ]

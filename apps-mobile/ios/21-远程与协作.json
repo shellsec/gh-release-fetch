@@ -185,5 +185,21 @@
     "open_page_only": true,
     "open_page_url": "https://apps.apple.com/cn/app/id1642306791",
     "releases_url": "https://apps.apple.com/cn/app/id1642306791"
+  },
+  {
+    "id": "crossdesk",
+    "简介": "CrossDesk（远程桌面 · iOS 未签名包见发布页）",
+    "分类": "远程与协作",
+    "子分类": "远程桌面",
+    "enabled": false,
+    "repo_path": "kunkundi/crossdesk",
+    "open_page_only": true,
+    "open_page_url": "https://github.com/kunkundi/crossdesk/releases",
+    "run_installer": false,
+    "aliases": [
+      "CrossDesk",
+      "远程桌面",
+      "远程控制"
+    ]
   }
 ]

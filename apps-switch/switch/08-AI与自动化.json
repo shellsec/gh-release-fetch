@@ -1,7 +1,7 @@
 [
   {
     "id": "switch-dsh-client",
-    "简介": "在 Switch 上与 DeepSeek 对话",
+    "简介": "switch-dsh-client｜在 Switch 上与 DeepSeek 对话",
     "分类": "AI与自动化",
     "enabled": false,
     "aliases": [
@@ -11,7 +11,7 @@
       "AI聊天"
     ],
     "repo_path": "ArakiW/switch-dsh-client",
-    "releases_url": "https://github.com/ArakiW/switch-dsh-client/releases",
+    "releases_url": "https://github.com/ArakiW/switch-dsh-client/releases/latest",
     "run_installer": false,
     "kill_before_install": false,
     "windows_installer": false,
@@ -23,8 +23,7 @@
       ".nro"
     ],
     "installer_markers": [
-      "switch-dsh-client",
-      ".nro"
+      "switch-dsh-client.nro"
     ],
     "installer_markers_match_all": true,
     "use_download_filename": true,
@@ -52,7 +51,9 @@
     },
     "download_names": [
       "switch-dsh-client.nro"
-    ]
+    ],
+    "installer_filename_regex": "^switch\\-dsh\\-client\\.nro$",
+    "_目录来源": "BoleSync"
   },
   {
     "id": "nxcourier",
@@ -85,7 +86,7 @@
   },
   {
     "id": "claude-code-switch",
-    "简介": "在 Switch 上使用 Claude Code",
+    "简介": "claude-code-switch｜在 Switch 上使用 Claude Code",
     "分类": "AI与自动化",
     "enabled": false,
     "aliases": [
@@ -94,7 +95,7 @@
       "AI聊天"
     ],
     "repo_path": "CommunityPokeOrg/claude-code-switch",
-    "releases_url": "https://github.com/CommunityPokeOrg/claude-code-switch/releases",
+    "releases_url": "https://github.com/CommunityPokeOrg/claude-code-switch/releases/latest",
     "run_installer": false,
     "kill_before_install": false,
     "windows_installer": false,
@@ -106,8 +107,7 @@
       ".nro"
     ],
     "installer_markers": [
-      "claude-code-switch",
-      ".nro"
+      "claude-code-switch.nro"
     ],
     "installer_markers_match_all": true,
     "use_download_filename": true,
@@ -135,11 +135,13 @@
     },
     "download_names": [
       "claude-code-switch.nro"
-    ]
+    ],
+    "installer_filename_regex": "^claude\\-code\\-switch\\.nro$",
+    "_目录来源": "BoleSync"
   },
   {
     "id": "chatnx",
-    "简介": "在 Switch 上使用 AI 聊天工具",
+    "简介": "ChatNX｜在 Switch 上使用 AI 聊天工具",
     "分类": "AI与自动化",
     "enabled": false,
     "aliases": [
@@ -147,7 +149,7 @@
       "AI聊天"
     ],
     "repo_path": "Jonathan8520/ChatNX",
-    "releases_url": "https://github.com/Jonathan8520/ChatNX/releases",
+    "releases_url": "https://github.com/Jonathan8520/ChatNX/releases/latest",
     "run_installer": false,
     "kill_before_install": false,
     "windows_installer": false,
@@ -159,8 +161,7 @@
       ".nro"
     ],
     "installer_markers": [
-      "ChatNX",
-      ".nro"
+      "ChatNX.nro"
     ],
     "installer_markers_match_all": true,
     "use_download_filename": true,
@@ -188,6 +189,8 @@
     },
     "download_names": [
       "ChatNX.nro"
-    ]
+    ],
+    "installer_filename_regex": "^ChatNX\\.nro$",
+    "_目录来源": "BoleSync"
   }
 ]

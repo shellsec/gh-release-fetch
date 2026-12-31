@@ -91,11 +91,6 @@
       ".apk"
     ],
     "installer_markers_match_all": true,
-    "installer_markers": [
-      "Osmand-",
-      "universal",
-      ".apk"
-    ],
     "href_exclude_substrings": [
       "nightly",
       "debug",
@@ -107,10 +102,10 @@
       ".json",
       ".txt"
     ],
-    "use_download_filename": true,
-    "save_name": "osmand.apk",
-    "releases_url": "https://bgithub.xyz/osmandapp/OsmAnd/releases",
-    "repo_path": "osmandapp/OsmAnd"
+    "releases_url": "https://osmand.net/docs/user/start-with/first-steps",
+    "repo_path": "osmandapp/OsmAnd",
+    "open_page_only": true,
+    "open_page_url": "https://osmand.net/docs/user/start-with/first-steps"
   },
   {
     "id": "jellyfin_android",
@@ -158,27 +153,36 @@
     "kill_before_install": false,
     "windows_installer": false,
     "process_name": "",
+    "use_download_filename": true,
+    "releases_url": "https://bgithub.xyz/jmshrv/finamp/releases",
+    "repo_path": "jmshrv/finamp",
+    "installer_filename_regex": "Finamp-[\\d.]+-universal\\.apk",
+    "installer_extensions": [
+      ".apk"
+    ]
+  },
+  {
+    "id": "hentaipark",
+    "简介": "HentaiPark（成人内容聚合客户端 · Android 手机 ARM64）",
+    "分类": "多媒体",
+    "aliases": [
+      "Hentai-Park",
+      "Hentai Park"
+    ],
+    "enabled": false,
+    "repo_path": "twobirdsfly/Hentai-Park",
+    "releases_url": "https://github.com/twobirdsfly/Hentai-Park/releases",
+    "open_page_url": "https://github.com/twobirdsfly/Hentai-Park/releases",
+    "prefer_api_assets": true,
     "installer_extensions": [
       ".apk"
     ],
-    "installer_markers_match_all": true,
     "installer_markers": [
-      "finamp-",
-      "release.apk"
+      "android-arm64-v8a.apk"
     ],
     "href_exclude_substrings": [
-      "debug",
-      ".aab",
-      "debug",
-      "test",
-      "unsigned",
-      "sources",
-      ".json",
-      ".txt"
+      ".sha256"
     ],
-    "use_download_filename": true,
-    "save_name": "finamp.apk",
-    "releases_url": "https://bgithub.xyz/jmshrv/finamp/releases",
-    "repo_path": "jmshrv/finamp"
+    "run_installer": false
   }
 ]

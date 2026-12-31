@@ -362,39 +362,19 @@
     "enabled": false,
     "prefer_api_assets": true,
     "version_tag_as_on_github": true,
-    "releases_url": "https://bgithub.xyz/UniClipboard/UniClipboard/releases",
+    "releases_url": "https://github.com/UniClipboard/UniClipboard/releases/tag/desktop%2Fv2.3.0-build.10",
     "repo_path": "UniClipboard/UniClipboard",
-    "installer_markers_match_all": true,
-    "installer_markers": [
-      "UniClipboard_",
-      "amd64.AppImage"
-    ],
-    "href_exclude_substrings": [
-      ".exe",
-      ".msi",
-      ".dmg",
-      ".deb",
-      ".rpm",
-      "aarch64",
-      "portable",
-      ".sig",
-      "SHA256",
-      "cli-",
-      "tar.gz",
-      "windows",
-      "darwin"
-    ],
     "windows_installer": false,
     "installer_extensions": [
       ".AppImage"
     ],
-    "download_names": [
-      "UniClipboard_{ver}_amd64.AppImage"
-    ],
-    "save_name": "UniClipboard_{ver}_amd64.AppImage",
     "process_name": "",
     "kill_before_install": false,
-    "run_installer": false
+    "run_installer": false,
+    "installer_filename_regex": "uniclipboard-.+-linux-amd64\\.AppImage",
+    "use_download_filename": true,
+    "pinned_release_tag": "desktop/v2.3.0-build.10",
+    "open_page_url": "https://github.com/UniClipboard/UniClipboard/releases/tag/desktop%2Fv2.3.0-build.10"
   },
   {
     "id": "flameshot",
@@ -435,7 +415,7 @@
     "id": "snipaste",
     "简介": "Snipaste（Linux x86_64 AppImage，官方 archives CDN）",
     "分类": "效率",
-    "releases_url": "https://zh.snipaste.com/download.html",
+    "releases_url": "https://www.snipaste.com/",
     "repo_path": "snipaste-cn/desktop",
     "enabled": false,
     "prefer_api_assets": false,
@@ -445,10 +425,6 @@
     "kill_before_install": false,
     "run_installer": false,
     "installer_markers_match_all": true,
-    "installer_markers": [
-      "Snipaste-",
-      "x86_64.AppImage"
-    ],
     "href_exclude_substrings": [
       "-x86.zip",
       "arm64",
@@ -461,17 +437,12 @@
       "Snipaste-2.8",
       "Snipaste-2.7"
     ],
-    "download_url_templates": [
-      "https://download.snipaste.com/archives/Snipaste-{ver_plain}-x86_64.AppImage"
-    ],
     "installer_extensions": [
       ".AppImage"
     ],
-    "download_names": [
-      "Snipaste-{ver}-x86_64.AppImage"
-    ],
-    "save_name": "Snipaste-{ver}-x86_64.AppImage",
-    "url_hint": "Snipaste"
+    "url_hint": "Snipaste",
+    "open_page_only": true,
+    "open_page_url": "https://www.snipaste.com/"
   },
   {
     "id": "picpick",
@@ -630,9 +601,11 @@
     "process_name": "",
     "kill_before_install": false,
     "run_installer": false,
-    "releases_url": "https://bgithub.xyz/pixpin-cn/desktop/releases",
+    "releases_url": "https://pixpin.cn/",
     "url_hint": "pixpin",
-    "repo_path": "pixpin-cn/desktop"
+    "repo_path": "pixpin-cn/desktop",
+    "open_page_only": true,
+    "open_page_url": "https://pixpin.cn/"
   },
   {
     "id": "rambox",
@@ -737,7 +710,6 @@
     "process_name": "",
     "kill_before_install": false,
     "run_installer": false,
-    "use_download_filename": true,
     "href_exclude_substrings": [
       "source",
       "src.",
@@ -752,8 +724,10 @@
       ".md",
       "checksum"
     ],
-    "releases_url": "https://bgithub.xyz/anufrievroman/calcure/releases",
-    "repo_path": "anufrievroman/calcure"
+    "releases_url": "https://github.com/anufrievroman/calcure#installation",
+    "repo_path": "anufrievroman/calcure",
+    "open_page_only": true,
+    "open_page_url": "https://github.com/anufrievroman/calcure#installation"
   },
   {
     "id": "calendar_diary",
@@ -957,7 +931,7 @@
   {
     "id": "handy",
     "简介": "Handy（开源语音输入；Linux x64 AppImage）",
-    "分类": "效率",
+    "分类": "输入法",
     "enabled": false,
     "prefer_api_assets": true,
     "version_tag_as_on_github": true,
@@ -1002,10 +976,14 @@
     ],
     "aliases": [
       "handy",
-      "Handy"
+      "Handy",
+      "输入法",
+      "AI 语音输入",
+      "语音输入"
     ],
     "releases_url": "https://bgithub.xyz/cjpais/Handy/releases",
-    "repo_path": "cjpais/Handy"
+    "repo_path": "cjpais/Handy",
+    "子分类": "AI 语音输入"
   },
   {
     "id": "pot",
@@ -1197,5 +1175,89 @@
     ],
     "releases_url": "https://bgithub.xyz/ActivityWatch/activitywatch/releases",
     "repo_path": "ActivityWatch/activitywatch"
+  },
+  {
+    "id": "damaihelper",
+    "简介": "DamaiHelper（大麦、淘票票、缤玩岛购票脚本）",
+    "分类": "效率",
+    "子分类": "票务工具",
+    "enabled": false,
+    "repo_path": "Guyungy/damaihelper",
+    "open_page_only": true,
+    "open_page_url": "https://github.com/Guyungy/damaihelper",
+    "run_installer": false,
+    "aliases": [
+      "damaihelper",
+      "多平台抢票",
+      "演唱会",
+      "大麦",
+      "淘票票",
+      "缤玩岛"
+    ]
+  },
+  {
+    "id": "damai-ticket-purchase",
+    "简介": "Ticket Purchase（大麦 Web 与移动端购票自动化脚本）",
+    "分类": "效率",
+    "子分类": "票务工具",
+    "enabled": false,
+    "repo_path": "WECENG/ticket-purchase",
+    "open_page_only": true,
+    "open_page_url": "https://github.com/WECENG/ticket-purchase",
+    "run_installer": false,
+    "aliases": [
+      "ticket-purchase",
+      "大麦抢票",
+      "Web 购票",
+      "移动端购票"
+    ]
+  },
+  {
+    "id": "selfuse-ticket-bot",
+    "简介": "Self-use Ticket Bot（海外场次余票辅助项目）",
+    "分类": "效率",
+    "子分类": "票务工具",
+    "enabled": false,
+    "repo_path": "brokenleg13/selfuse-ticket-bot",
+    "open_page_only": true,
+    "open_page_url": "https://github.com/brokenleg13/selfuse-ticket-bot",
+    "run_installer": false,
+    "aliases": [
+      "selfuse-ticket-bot",
+      "捡漏",
+      "余票",
+      "YES24",
+      "Melon Ticket",
+      "Interpark"
+    ]
+  },
+  {
+    "id": "blurt",
+    "简介": "Blurt / 口喷鸡（语音输入与远程控制，Linux x64 AppImage 测试版）",
+    "分类": "输入法",
+    "repo_path": "AGIHunt/blurt",
+    "enabled": false,
+    "run_installer": false,
+    "prefer_api_assets": true,
+    "version_tag_as_on_github": true,
+    "use_download_filename": true,
+    "installer_extensions": [
+      ".AppImage"
+    ],
+    "installer_markers": [
+      "Blurt_",
+      "amd64.AppImage"
+    ],
+    "installer_markers_match_all": true,
+    "releases_url": "https://github.com/AGIHunt/blurt/releases",
+    "aliases": [
+      "Blurt",
+      "口喷鸡",
+      "语音输入",
+      "输入法",
+      "AI 语音输入"
+    ],
+    "pinned_release_tag": "v1.2.0",
+    "子分类": "AI 语音输入"
   }
 ]

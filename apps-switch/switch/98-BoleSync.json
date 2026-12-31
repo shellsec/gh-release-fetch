@@ -1,0 +1,104 @@
+[
+  {
+    "id": "nx-activity-log-zdm",
+    "简介": "游玩时间｜用中文查看各游戏的游玩时长",
+    "分类": "游玩统计",
+    "enabled": false,
+    "aliases": [
+      "游玩时间",
+      "游戏时长"
+    ],
+    "repo_path": "zdm65477730/NX-Activity-Log",
+    "releases_url": "https://github.com/zdm65477730/NX-Activity-Log/releases/latest",
+    "run_installer": false,
+    "kill_before_install": false,
+    "使用说明": "游玩时间记录工具汉化分支；主机端 NRO。",
+    "_核查": {
+      "日期": "2026-10-19",
+      "状态": "release",
+      "来源": "https://github.com/zdm65477730/NX-Activity-Log/releases/tag/v1.5.9",
+      "发布标签": "v1.5.9",
+      "发布时间": "2026-08-24T08:28:23Z"
+    },
+    "prefer_api_assets": true,
+    "version_tag_as_on_github": true,
+    "windows_installer": false,
+    "process_name": "",
+    "installer_extensions": [
+      ".nro"
+    ],
+    "installer_markers": [
+      "NX-Activity-Log.nro"
+    ],
+    "installer_markers_match_all": true,
+    "use_download_filename": true,
+    "save_name": "nx-activity-log-zdm.nro",
+    "save_subdir": "nx-activity-log-zdm",
+    "href_exclude_substrings": [
+      "source",
+      "Source",
+      "debug",
+      "Debug"
+    ],
+    "download_names": [
+      "NX-Activity-Log.nro"
+    ],
+    "installer_filename_regex": "^NX\\-Activity\\-Log\\.nro$",
+    "_目录来源": "BoleSync"
+  },
+  {
+    "id": "moonlight-switch",
+    "简介": "Moonlight-Switch｜把电脑游戏的画面和声音串流到 Switch",
+    "分类": "电脑串流",
+    "enabled": false,
+    "aliases": [
+      "Moonlight-Switch",
+      "月光",
+      "电脑串流"
+    ],
+    "repo_path": "XITRIX/Moonlight-Switch",
+    "releases_url": "https://github.com/XITRIX/Moonlight-Switch/releases/latest",
+    "run_installer": false,
+    "kill_before_install": false,
+    "windows_installer": false,
+    "process_name": "",
+    "save_subdir": "moonlight-switch",
+    "prefer_api_assets": true,
+    "version_tag_as_on_github": true,
+    "installer_extensions": [
+      ".nro"
+    ],
+    "installer_markers": [
+      "Moonlight-Switch.nro"
+    ],
+    "installer_markers_match_all": true,
+    "use_download_filename": true,
+    "save_name": "moonlight-switch.nro",
+    "href_exclude_substrings": [
+      "source",
+      "Source",
+      "windows",
+      "Windows",
+      "linux",
+      "Linux",
+      "macOS",
+      "Overlay",
+      "overlay",
+      "debug",
+      "Debug"
+    ],
+    "使用说明": "下载 Switch 版文件。放置位置和依赖见项目说明。",
+    "_核查": {
+      "日期": "2026-10-19",
+      "来源": "https://github.com/XITRIX/Moonlight-Switch/releases/tag/v1.5.0",
+      "状态": "release",
+      "发布标签": "v1.5.0",
+      "发布时间": "2026-05-24T20:04:16Z"
+    },
+    "download_names": [
+      "Moonlight-Switch.nro"
+    ],
+    "installer_filename_regex": "^Moonlight\\-Switch\\.nro$",
+    "_目录来源": "BoleSync"
+  }
+]

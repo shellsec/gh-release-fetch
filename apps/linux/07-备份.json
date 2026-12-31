@@ -86,25 +86,13 @@
     "process_name": "",
     "kill_before_install": false,
     "run_installer": false,
-    "installer_markers_match_all": true,
-    "installer_markers": [
-      "restic_",
-      "linux_amd64.zip"
-    ],
-    "href_exclude_substrings": [
-      "windows",
-      "darwin",
-      "386",
-      "arm",
+    "installer_extensions": [
       ".bz2"
     ],
-    "installer_extensions": [
-      ".zip"
-    ],
     "use_download_filename": true,
-    "save_name": "restic-linux-amd64.zip",
     "releases_url": "https://bgithub.xyz/restic/restic/releases",
-    "repo_path": "restic/restic"
+    "repo_path": "restic/restic",
+    "installer_filename_regex": "restic_[\\d.]+_linux_amd64\\.bz2"
   },
   {
     "id": "duplicacy",

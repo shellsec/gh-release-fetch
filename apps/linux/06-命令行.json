@@ -218,37 +218,24 @@
   },
   {
     "id": "uniclipboard_cli",
-    "简介": "UniClipboard CLI（Linux x86_64 musl tar.gz）",
+    "简介": "UniClipboard CLI（Linux x64 · TGZ）",
     "分类": "命令行",
     "enabled": false,
     "prefer_api_assets": true,
     "version_tag_as_on_github": true,
-    "releases_url": "https://bgithub.xyz/UniClipboard/UniClipboard/releases",
+    "releases_url": "https://github.com/UniClipboard/UniClipboard/releases/tag/cli%2Fv2.3.0-build.9",
     "repo_path": "UniClipboard/UniClipboard",
-    "installer_markers_match_all": true,
-    "installer_markers": [
-      "uniclipboard-cli-",
-      "x86_64-unknown-linux-musl.tar.gz"
-    ],
-    "href_exclude_substrings": [
-      "windows-msvc",
-      "apple-darwin",
-      "aarch64",
-      ".sig",
-      "SHA256",
-      "UniClipboard_"
-    ],
     "windows_installer": false,
     "installer_extensions": [
-      ".tar.gz"
+      ".tgz"
     ],
-    "download_names": [
-      "uniclipboard-cli-{ver}-x86_64-unknown-linux-musl.tar.gz"
-    ],
-    "save_name": "uniclipboard-cli-{ver}-x86_64-unknown-linux-musl.tar.gz",
     "process_name": "",
     "kill_before_install": false,
-    "run_installer": false
+    "run_installer": false,
+    "installer_filename_regex": "uniclipboard-cli-linux-x64-.+\\.tgz",
+    "use_download_filename": true,
+    "pinned_release_tag": "cli/v2.3.0-build.9",
+    "open_page_url": "https://github.com/UniClipboard/UniClipboard/releases/tag/cli%2Fv2.3.0-build.9"
   },
   {
     "id": "oh_my_posh",
@@ -391,10 +378,6 @@
     "kill_before_install": false,
     "run_installer": false,
     "installer_markers_match_all": true,
-    "installer_markers": [
-      "whisper-bin-ubuntu-x64",
-      ".tar.gz"
-    ],
     "href_exclude_substrings": [
       "arm64",
       "Win32",
@@ -403,13 +386,14 @@
     "installer_extensions": [
       ".tar.gz"
     ],
-    "use_download_filename": true,
     "aliases": [
       "whisper.cpp",
       "whisper-cpp"
     ],
-    "releases_url": "https://bgithub.xyz/ggml-org/whisper.cpp/releases",
-    "repo_path": "ggml-org/whisper.cpp"
+    "releases_url": "https://github.com/ggml-org/whisper.cpp#quick-start",
+    "repo_path": "ggml-org/whisper.cpp",
+    "open_page_only": true,
+    "open_page_url": "https://github.com/ggml-org/whisper.cpp#quick-start"
   },
   {
     "id": "lf",
@@ -557,5 +541,73 @@
       "附件": "coreutils-0.12.0-aarch64-unknown-linux-gnu.tar.gz"
     },
     "使用说明": "命令行工具，解压后在终端使用，具体参数见上游文档。"
+  },
+  {
+    "id": "kiri-x64",
+    "简介": "Kiri（容器运行时，x64）",
+    "分类": "命令行",
+    "repo_path": "libracoder/kiri",
+    "releases_url": "https://github.com/libracoder/kiri/releases",
+    "enabled": false,
+    "run_installer": false,
+    "prefer_api_assets": true,
+    "version_tag_as_on_github": true,
+    "use_download_filename": true,
+    "installer_filename_regex": "kiri_\\d+(?:\\.\\d+)+_amd64\\.deb",
+    "aliases": [
+      "Kiri",
+      "容器"
+    ]
+  },
+  {
+    "id": "kiri-arm64",
+    "简介": "Kiri（容器运行时，ARM64）",
+    "分类": "命令行",
+    "repo_path": "libracoder/kiri",
+    "releases_url": "https://github.com/libracoder/kiri/releases",
+    "enabled": false,
+    "run_installer": false,
+    "prefer_api_assets": true,
+    "version_tag_as_on_github": true,
+    "use_download_filename": true,
+    "installer_filename_regex": "kiri_\\d+(?:\\.\\d+)+_arm64\\.deb",
+    "aliases": [
+      "Kiri",
+      "容器"
+    ]
+  },
+  {
+    "id": "rust-anything-x64",
+    "简介": "Rust Anything（逐步迁移到 Rust 的命令行工具，x64）",
+    "分类": "命令行",
+    "repo_path": "erkamyaman/rust-anything",
+    "releases_url": "https://github.com/erkamyaman/rust-anything/releases",
+    "enabled": false,
+    "run_installer": false,
+    "prefer_api_assets": true,
+    "version_tag_as_on_github": true,
+    "use_download_filename": true,
+    "installer_filename_regex": "rust\\-anything\\-v\\d+(?:\\.\\d+)+\\-x86_64\\-unknown\\-linux\\-gnu\\.tar\\.gz",
+    "aliases": [
+      "Rust Anything",
+      "Rust 重构"
+    ]
+  },
+  {
+    "id": "rust-anything-arm64",
+    "简介": "Rust Anything（逐步迁移到 Rust 的命令行工具，ARM64）",
+    "分类": "命令行",
+    "repo_path": "erkamyaman/rust-anything",
+    "releases_url": "https://github.com/erkamyaman/rust-anything/releases",
+    "enabled": false,
+    "run_installer": false,
+    "prefer_api_assets": true,
+    "version_tag_as_on_github": true,
+    "use_download_filename": true,
+    "installer_filename_regex": "rust\\-anything\\-v\\d+(?:\\.\\d+)+\\-aarch64\\-unknown\\-linux\\-gnu\\.tar\\.gz",
+    "aliases": [
+      "Rust Anything",
+      "Rust 重构"
+    ]
   }
 ]

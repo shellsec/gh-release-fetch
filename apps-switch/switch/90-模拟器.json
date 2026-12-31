@@ -32,5 +32,31 @@
       ".7z"
     ],
     "installer_filename_regex": "^mGBA\\-\\d+(?:\\.\\d+)+\\-switch\\.7z$"
+  },
+  {
+    "id": "vista",
+    "repo_path": "aks796/Vista",
+    "分类": "模拟器",
+    "enabled": false,
+    "run_installer": false,
+    "windows_installer": false,
+    "aliases": [
+      "PS Vita",
+      "PSV",
+      "PlayStation Vita",
+      "原生运行",
+      "Vista",
+      "Xenosphere",
+      "Atmosphere"
+    ],
+    "简介": "Vista（Switch 上原生运行 PS Vita 游戏，需配套 Xenosphere，默认 ZIP）",
+    "open_page_url": "https://aks796.github.io/vista/",
+    "releases_url": "https://github.com/aks796/Vista/releases",
+    "prefer_api_assets": true,
+    "use_download_filename": true,
+    "installer_extensions": [
+      ".zip"
+    ],
+    "installer_filename_regex": "(?i)^vista-[0-9][\\w.-]*\\.zip$"
   }
 ]

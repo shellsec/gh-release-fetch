@@ -253,12 +253,13 @@
     ],
     "enabled": false,
     "open_page_only": true,
-    "open_page_url": "https://play.google.com/store/apps/details?id=com.youku.phone",
+    "open_page_url": "https://mobile.youku.com/",
     "url_hint": "youku 优酷",
     "run_installer": false,
     "kill_before_install": false,
     "windows_installer": false,
-    "process_name": ""
+    "process_name": "",
+    "releases_url": "https://mobile.youku.com/"
   },
   {
     "id": "iqiyi",
@@ -270,12 +271,13 @@
     ],
     "enabled": false,
     "open_page_only": true,
-    "open_page_url": "https://play.google.com/store/apps/details?id=com.qiyi.video",
+    "open_page_url": "https://app.iqiyi.com/",
     "url_hint": "iqiyi 爱奇艺",
     "run_installer": false,
     "kill_before_install": false,
     "windows_installer": false,
-    "process_name": ""
+    "process_name": "",
+    "releases_url": "https://app.iqiyi.com/"
   },
   {
     "id": "capcut_android",
@@ -609,6 +611,26 @@
       "播客精读",
       "YouTube 字幕",
       "AI 问答"
+    ]
+  },
+  {
+    "id": "micyou",
+    "简介": "MicYou（将手机用作电脑麦克风 · APK）",
+    "分类": "音视频",
+    "repo_path": "MicYou-Dev/MicYou",
+    "releases_url": "https://github.com/MicYou-Dev/MicYou/releases",
+    "prefer_api_assets": true,
+    "use_download_filename": true,
+    "run_installer": false,
+    "installer_extensions": [
+      ".apk"
+    ],
+    "installer_filename_regex": "^MicYou\\-Android\\-\\d+(?:\\.\\d+)+\\.apk$",
+    "aliases": [
+      "MicYou",
+      "手机麦克风",
+      "手机当麦克风",
+      "无线麦克风"
     ]
   }
 ]

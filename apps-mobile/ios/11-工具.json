@@ -218,5 +218,19 @@
     "kill_before_install": false,
     "windows_installer": false,
     "process_name": ""
+  },
+  {
+    "open_page_only": true,
+    "open_page_url": "https://apps.apple.com/app/id1586449703",
+    "id": "trending-ios-lollipopkit-serverbox",
+    "简介": "ServerBox（服务器监控与管理工具）",
+    "分类": "工具",
+    "repo_path": "lollipopkit/ServerBox",
+    "aliases": [
+      "lollipopkit/ServerBox",
+      "ios"
+    ],
+    "enabled": false,
+    "run_installer": false
   }
 ]

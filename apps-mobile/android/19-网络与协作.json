@@ -10,29 +10,13 @@
     "kill_before_install": false,
     "windows_installer": false,
     "process_name": "",
+    "use_download_filename": true,
+    "releases_url": "https://bgithub.xyz/nextcloud/talk-android/releases",
+    "repo_path": "nextcloud/talk-android",
+    "installer_filename_regex": "nextcloud-talk-generic-\\d+\\.apk",
     "installer_extensions": [
       ".apk"
-    ],
-    "installer_markers_match_all": true,
-    "installer_markers": [
-      "talk-",
-      "release.apk"
-    ],
-    "href_exclude_substrings": [
-      "debug",
-      "beta",
-      ".aab",
-      "debug",
-      "test",
-      "unsigned",
-      "sources",
-      ".json",
-      ".txt"
-    ],
-    "use_download_filename": true,
-    "save_name": "nextcloud_talk.apk",
-    "releases_url": "https://bgithub.xyz/nextcloud/talk-android/releases",
-    "repo_path": "nextcloud/talk-android"
+    ]
   },
   {
     "id": "jitsi_meet",

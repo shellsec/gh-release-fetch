@@ -67,5 +67,20 @@
     "save_name": "termux_widget.apk",
     "releases_url": "https://bgithub.xyz/termux/termux-widget/releases",
     "repo_path": "termux/termux-widget"
+  },
+  {
+    "id": "znaide_arm64",
+    "简介": "znaide（arm64，中文终端通用助手，支持本地及云端模型）",
+    "分类": "终端",
+    "子分类": "终端工具",
+    "repo_path": "twowb/znaide",
+    "enabled": false,
+    "run_installer": false,
+    "releases_url": "https://github.com/twowb/znaide/releases",
+    "prefer_api_assets": true,
+    "installer_filename_regex": "znaide-android-arm64-v[\\d.]+",
+    "version_tag_as_on_github": true,
+    "use_download_filename": false,
+    "save_name": "znaide-android-arm64-v{ver}"
   }
 ]

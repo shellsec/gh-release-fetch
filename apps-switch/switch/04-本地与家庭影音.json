@@ -1,7 +1,7 @@
 [
   {
     "id": "switchfin",
-    "简介": "播放 Jellyfin 或 Emby 服务器里的影音",
+    "简介": "switchfin｜播放 Jellyfin 或 Emby 服务器里的影音",
     "分类": "本地与家庭影音",
     "enabled": false,
     "aliases": [
@@ -11,7 +11,7 @@
       "媒体库"
     ],
     "repo_path": "dragonflylee/switchfin",
-    "releases_url": "https://github.com/dragonflylee/switchfin/releases",
+    "releases_url": "https://github.com/dragonflylee/switchfin/releases/latest",
     "run_installer": false,
     "kill_before_install": false,
     "windows_installer": false,
@@ -23,8 +23,7 @@
       ".nro"
     ],
     "installer_markers": [
-      "Switchfin",
-      ".nro"
+      "Switchfin.nro"
     ],
     "installer_markers_match_all": true,
     "use_download_filename": true,
@@ -52,7 +51,9 @@
     },
     "download_names": [
       "Switchfin.nro"
-    ]
+    ],
+    "installer_filename_regex": "^Switchfin\\.nro$",
+    "_目录来源": "BoleSync"
   },
   {
     "id": "nxmp",

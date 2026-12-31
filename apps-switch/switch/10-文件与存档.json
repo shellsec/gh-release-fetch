@@ -212,7 +212,7 @@
   },
   {
     "id": "nxshare",
-    "简介": "用浏览器查看和下载 Switch 相册里的截图与视频",
+    "简介": "NXShare｜用浏览器查看和下载 Switch 相册里的截图与视频",
     "分类": "文件与存档",
     "enabled": false,
     "aliases": [
@@ -222,7 +222,7 @@
       "视频导出"
     ],
     "repo_path": "musebrot1/NXShare",
-    "releases_url": "https://github.com/musebrot1/NXShare/releases",
+    "releases_url": "https://github.com/musebrot1/NXShare/releases/latest",
     "run_installer": false,
     "kill_before_install": false,
     "windows_installer": false,
@@ -234,8 +234,7 @@
       ".nro"
     ],
     "installer_markers": [
-      "NXShare",
-      ".nro"
+      "NXShare.nro"
     ],
     "installer_markers_match_all": true,
     "use_download_filename": true,
@@ -263,13 +262,15 @@
     },
     "download_names": [
       "NXShare.nro"
-    ]
+    ],
+    "installer_filename_regex": "^NXShare\\.nro$",
+    "_目录来源": "BoleSync"
   },
   {
     "id": "checkpoint",
     "repo_path": "BernardoGiordano/Checkpoint",
-    "releases_url": "https://github.com/BernardoGiordano/Checkpoint/releases",
-    "简介": "备份或还原 Switch 游戏存档",
+    "releases_url": "https://github.com/BernardoGiordano/Checkpoint/releases/latest",
+    "简介": "存档备份｜备份或还原 Switch 游戏存档",
     "分类": "文件与存档",
     "enabled": false,
     "aliases": [
@@ -313,13 +314,15 @@
     },
     "download_names": [
       "Checkpoint.nro"
-    ]
+    ],
+    "installer_filename_regex": "^Checkpoint\\.nro$",
+    "_目录来源": "BoleSync"
   },
   {
     "id": "nxdumptool",
     "repo_path": "DarkMatterCore/nxdumptool",
-    "releases_url": "https://github.com/DarkMatterCore/nxdumptool/releases",
-    "简介": "导出自己主机上的游戏卡带或已安装内容",
+    "releases_url": "https://github.com/DarkMatterCore/nxdumptool/releases/latest",
+    "简介": "游戏备份｜导出自己主机上的游戏卡带或已安装内容",
     "分类": "文件与存档",
     "enabled": false,
     "aliases": [
@@ -363,13 +366,15 @@
     },
     "download_names": [
       "nxdumptool.nro"
-    ]
+    ],
+    "installer_filename_regex": "^nxdumptool\\.nro$",
+    "_目录来源": "BoleSync"
   },
   {
     "id": "goldleaf",
     "repo_path": "XorTroll/Goldleaf",
-    "releases_url": "https://github.com/XorTroll/Goldleaf/releases",
-    "简介": "在 Switch 上浏览文件和管理已安装内容",
+    "releases_url": "https://github.com/XorTroll/Goldleaf/releases/latest",
+    "简介": "金叶｜在 Switch 上浏览文件和管理已安装内容",
     "分类": "文件与存档",
     "enabled": false,
     "aliases": [
@@ -413,7 +418,9 @@
     },
     "download_names": [
       "Goldleaf.nro"
-    ]
+    ],
+    "installer_filename_regex": "^Goldleaf\\.nro$",
+    "_目录来源": "BoleSync"
   },
   {
     "id": "dbipatcher",
@@ -463,7 +470,7 @@
   },
   {
     "id": "n-xplorer",
-    "简介": "在 Switch 上整理文件并编辑文本",
+    "简介": "文本编辑｜在 Switch 上整理文件并编辑文本",
     "分类": "文件与存档",
     "enabled": false,
     "aliases": [
@@ -504,10 +511,9 @@
     "download_names": [
       "N-Xplorer.nro"
     ],
-    "pinned_release_tag": "0.7.1-crash-fix",
-    "download_url_templates": [
-      "https://github.com/Craftyawesome/N-Xplorer/releases/download/0.7.1-crash-fix/N-Xplorer.nro"
-    ]
+    "installer_filename_regex": "^N\\-Xplorer\\.nro$",
+    "_目录来源": "BoleSync",
+    "pinned_release_tag": "0.7.1-crash-fix"
   },
   {
     "id": "dbi-translation-zhcn",

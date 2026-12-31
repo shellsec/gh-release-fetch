@@ -29,60 +29,6 @@
     }
   },
   {
-    "id": "moonlight-switch",
-    "简介": "把电脑游戏的画面和声音串流到 Switch",
-    "分类": "游戏与串流",
-    "enabled": false,
-    "aliases": [
-      "Moonlight-Switch",
-      "月光",
-      "电脑串流"
-    ],
-    "repo_path": "XITRIX/Moonlight-Switch",
-    "releases_url": "https://github.com/XITRIX/Moonlight-Switch/releases",
-    "run_installer": false,
-    "kill_before_install": false,
-    "windows_installer": false,
-    "process_name": "",
-    "save_subdir": "moonlight-switch",
-    "prefer_api_assets": true,
-    "version_tag_as_on_github": true,
-    "installer_extensions": [
-      ".nro"
-    ],
-    "installer_markers": [
-      "Moonlight-Switch",
-      ".nro"
-    ],
-    "installer_markers_match_all": true,
-    "use_download_filename": true,
-    "save_name": "moonlight-switch.nro",
-    "href_exclude_substrings": [
-      "source",
-      "Source",
-      "windows",
-      "Windows",
-      "linux",
-      "Linux",
-      "macOS",
-      "Overlay",
-      "overlay",
-      "debug",
-      "Debug"
-    ],
-    "使用说明": "下载 Switch 版文件。放置位置和依赖见项目说明。",
-    "_核查": {
-      "日期": "2026-10-19",
-      "来源": "https://github.com/XITRIX/Moonlight-Switch/releases/tag/v1.5.0",
-      "状态": "release",
-      "发布标签": "v1.5.0",
-      "发布时间": "2026-05-24T20:04:16Z"
-    },
-    "download_names": [
-      "Moonlight-Switch.nro"
-    ]
-  },
-  {
     "id": "corkdeck",
     "简介": "尝试在 Switch 上运行部分 Windows 游戏",
     "分类": "游戏与串流",

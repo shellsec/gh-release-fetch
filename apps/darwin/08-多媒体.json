@@ -330,7 +330,7 @@
     "enabled": false,
     "prefer_api_assets": true,
     "version_tag_as_on_github": true,
-    "releases_url": "https://bgithub.xyz/mixxxdj/mixxx/releases",
+    "releases_url": "https://mixxx.org/download/",
     "repo_path": "mixxxdj/mixxx",
     "windows_installer": false,
     "process_name": "",
@@ -354,7 +354,9 @@
       ".exe",
       ".msi",
       "arm64"
-    ]
+    ],
+    "open_page_only": true,
+    "open_page_url": "https://mixxx.org/download/"
   },
   {
     "id": "notenoughav1encodes",
@@ -533,10 +535,6 @@
     "kill_before_install": false,
     "run_installer": false,
     "installer_markers_match_all": true,
-    "installer_markers": [
-      "vlc-",
-      "darwin.dmg"
-    ],
     "href_exclude_substrings": [
       "win",
       "linux",
@@ -545,12 +543,8 @@
     "installer_extensions": [
       ".dmg"
     ],
-    "download_names": [
-      "vlc-{ver}-darwin.dmg"
-    ],
-    "save_name": "vlc-{ver}-darwin.dmg",
     "url_hint": "vlc",
-    "releases_url": "https://bgithub.xyz/videolan/vlc/releases",
+    "releases_url": "https://www.videolan.org/vlc/",
     "repo_path": "videolan/vlc",
     "aliases": [
       "IPTV",
@@ -559,7 +553,9 @@
       "直播播放器"
     ],
     "子分类": "IPTV 播放工具",
-    "使用说明": "播放 IPTV 时需自行导入直播源或播放列表。"
+    "使用说明": "播放 IPTV 时需自行导入直播源或播放列表。",
+    "open_page_only": true,
+    "open_page_url": "https://www.videolan.org/vlc/"
   },
   {
     "id": "lmms",
@@ -600,10 +596,6 @@
     "process_name": "",
     "kill_before_install": false,
     "run_installer": false,
-    "installer_markers": [
-      "MediaInfo_GUI_",
-      "_Mac.dmg"
-    ],
     "href_exclude_substrings": [
       "Windows",
       "Ubuntu",
@@ -612,38 +604,10 @@
     "installer_extensions": [
       ".dmg"
     ],
-    "use_download_filename": true,
-    "save_name": "MediaInfo_GUI.dmg",
-    "releases_url": "https://bgithub.xyz/MediaArea/MediaInfo/releases",
-    "repo_path": "MediaArea/MediaInfo"
-  },
-  {
-    "id": "spotube",
-    "简介": "Spotube（Spotify 客户端）",
-    "分类": "多媒体",
-    "enabled": false,
-    "prefer_api_assets": true,
-    "version_tag_as_on_github": true,
-    "windows_installer": false,
-    "process_name": "",
-    "kill_before_install": false,
-    "run_installer": false,
-    "installer_markers": [
-      "spotube-",
-      "macos-universal.dmg"
-    ],
-    "href_exclude_substrings": [
-      "windows",
-      "linux",
-      "deb"
-    ],
-    "installer_extensions": [
-      ".dmg"
-    ],
-    "use_download_filename": true,
-    "save_name": "spotube-macos.dmg",
-    "releases_url": "https://bgithub.xyz/KRTirtho/spotube/releases",
-    "repo_path": "KRTirtho/spotube"
+    "releases_url": "https://mediaarea.net/MediaInfo/Download",
+    "repo_path": "MediaArea/MediaInfo",
+    "open_page_only": true,
+    "open_page_url": "https://mediaarea.net/MediaInfo/Download"
   },
   {
     "id": "avidemux",
@@ -1215,6 +1179,95 @@
       "BoxPlayer",
       "媒体播放器",
       "网盘播放器"
+    ]
+  },
+  {
+    "id": "autoclip-arm64",
+    "简介": "AutoClip（AI 视频剪辑工具，ARM64）",
+    "分类": "多媒体",
+    "repo_path": "zhouxiaoka/autoclip",
+    "releases_url": "https://github.com/zhouxiaoka/autoclip/releases",
+    "enabled": false,
+    "run_installer": false,
+    "prefer_api_assets": true,
+    "version_tag_as_on_github": true,
+    "use_download_filename": true,
+    "installer_filename_regex": "AutoClip\\.Desktop_\\d+(?:\\.\\d+)+_aarch64\\.dmg",
+    "aliases": [
+      "AutoClip",
+      "AI 剪辑"
+    ]
+  },
+  {
+    "id": "spotube",
+    "简介": "Spotube（跨平台音乐客户端）",
+    "分类": "多媒体",
+    "enabled": false,
+    "aliases": [],
+    "run_installer": false,
+    "windows_installer": false,
+    "repo_path": "team-spotube/spotube",
+    "releases_url": "https://github.com/team-spotube/spotube/releases/latest",
+    "prefer_api_assets": true,
+    "version_tag_as_on_github": true,
+    "installer_filename_regex": "Spotube-macos-(?:apple-silicon|intel)\\.dmg",
+    "use_download_filename": true,
+    "installer_extensions": [
+      ".dmg"
+    ]
+  },
+  {
+    "id": "crest-browser",
+    "简介": "Crest Browser（浏览器）",
+    "分类": "浏览器",
+    "enabled": false,
+    "aliases": [],
+    "run_installer": false,
+    "windows_installer": false,
+    "repo_path": "crest-browser/Crest",
+    "releases_url": "https://github.com/crest-browser/Crest/releases/latest",
+    "prefer_api_assets": true,
+    "version_tag_as_on_github": true,
+    "installer_filename_regex": "Installer-Crest-[\\d.]+\\.dmg",
+    "use_download_filename": true,
+    "installer_extensions": [
+      ".dmg"
+    ]
+  },
+  {
+    "id": "expanded-simpmusic",
+    "简介": "SimpMusic（音乐播放器）",
+    "分类": "音乐",
+    "enabled": false,
+    "aliases": [],
+    "run_installer": false,
+    "windows_installer": false,
+    "repo_path": "maxrave-dev/SimpMusic",
+    "releases_url": "https://github.com/maxrave-dev/SimpMusic/releases/latest",
+    "prefer_api_assets": true,
+    "version_tag_as_on_github": true,
+    "installer_filename_regex": "(?i)SimpMusic-[\\d.]+-mac-(?:aarch64|amd64)\\.dmg",
+    "use_download_filename": true,
+    "installer_extensions": [
+      ".dmg"
+    ]
+  },
+  {
+    "id": "expanded-venera-next",
+    "简介": "Venera Next（支持本地漫画与 WebDAV 的阅读器）",
+    "分类": "阅读",
+    "enabled": false,
+    "aliases": [],
+    "run_installer": false,
+    "windows_installer": false,
+    "repo_path": "CyrilPeng/Venera-Next",
+    "releases_url": "https://github.com/CyrilPeng/Venera-Next/releases/latest",
+    "prefer_api_assets": true,
+    "version_tag_as_on_github": true,
+    "installer_filename_regex": "(?i)VeneraNext-[\\d.]+\\+\\d+\\.dmg",
+    "use_download_filename": true,
+    "installer_extensions": [
+      ".dmg"
     ]
   }
 ]

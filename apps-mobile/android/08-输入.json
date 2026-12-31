@@ -2,7 +2,7 @@
   {
     "id": "openboard",
     "简介": "OpenBoard（开源 Gboard 替代键盘）",
-    "分类": "输入",
+    "分类": "输入法",
     "enabled": false,
     "prefer_api_assets": true,
     "version_tag_as_on_github": true,
@@ -10,29 +10,18 @@
     "kill_before_install": false,
     "windows_installer": false,
     "process_name": "",
+    "use_download_filename": true,
+    "releases_url": "https://bgithub.xyz/openboard-team/openboard/releases",
+    "repo_path": "openboard-team/openboard",
+    "installer_filename_regex": "app-release\\.apk",
     "installer_extensions": [
       ".apk"
     ],
-    "installer_markers_match_all": true,
-    "installer_markers": [
-      "OpenBoard_",
-      ".apk"
-    ],
-    "href_exclude_substrings": [
-      "debug",
-      "test",
-      ".aab",
-      "debug",
-      "test",
-      "unsigned",
-      "sources",
-      ".json",
-      ".txt"
-    ],
-    "use_download_filename": true,
-    "save_name": "openboard.apk",
-    "releases_url": "https://bgithub.xyz/openboard-team/openboard/releases",
-    "repo_path": "openboard-team/openboard"
+    "子分类": "开源输入法",
+    "aliases": [
+      "输入法",
+      "开源输入法"
+    ]
   },
   {
     "id": "helium",
@@ -79,29 +68,13 @@
     "kill_before_install": false,
     "windows_installer": false,
     "process_name": "",
+    "use_download_filename": true,
+    "releases_url": "https://bgithub.xyz/florisboard/florisboard/releases",
+    "repo_path": "florisboard/florisboard",
+    "installer_filename_regex": "florisboard-[\\d.]+-stable\\.apk",
     "installer_extensions": [
       ".apk"
-    ],
-    "installer_markers_match_all": true,
-    "installer_markers": [
-      "FlorisBoard-",
-      "release.apk"
-    ],
-    "href_exclude_substrings": [
-      "debug",
-      "beta",
-      ".aab",
-      "debug",
-      "test",
-      "unsigned",
-      "sources",
-      ".json",
-      ".txt"
-    ],
-    "use_download_filename": true,
-    "save_name": "florisboard.apk",
-    "releases_url": "https://bgithub.xyz/florisboard/florisboard/releases",
-    "repo_path": "florisboard/florisboard"
+    ]
   },
   {
     "id": "simple_keyboard",
@@ -140,11 +113,13 @@
   {
     "id": "gboard",
     "简介": "Gboard 谷歌输入法（lookup 打开商店页；开源替代 openboard）",
-    "分类": "输入",
+    "分类": "输入法",
     "aliases": [
       "gboard",
       "谷歌输入法",
-      "Gboard"
+      "Gboard",
+      "输入法",
+      "主流输入法"
     ],
     "enabled": false,
     "open_page_only": true,
@@ -153,16 +128,19 @@
     "run_installer": false,
     "kill_before_install": false,
     "windows_installer": false,
-    "process_name": ""
+    "process_name": "",
+    "子分类": "主流输入法"
   },
   {
     "id": "sogou_pinyin_android",
     "简介": "搜狗输入法 Android（lookup 打开官网）",
-    "分类": "输入",
+    "分类": "输入法",
     "aliases": [
       "sogou",
       "搜狗",
-      "搜狗输入法"
+      "搜狗输入法",
+      "输入法",
+      "主流输入法"
     ],
     "enabled": false,
     "open_page_only": true,
@@ -171,17 +149,20 @@
     "run_installer": false,
     "kill_before_install": false,
     "windows_installer": false,
-    "process_name": ""
+    "process_name": "",
+    "子分类": "主流输入法"
   },
   {
     "id": "baidu_ime_android",
     "简介": "百度输入法 Android（lookup 打开官网）",
-    "分类": "输入",
+    "分类": "输入法",
     "aliases": [
       "baidu_ime",
       "百度输入法",
       "百度拼音",
-      "百度"
+      "百度",
+      "输入法",
+      "主流输入法"
     ],
     "enabled": false,
     "open_page_only": true,
@@ -190,6 +171,173 @@
     "windows_installer": false,
     "process_name": "",
     "kill_before_install": false,
-    "run_installer": false
+    "run_installer": false,
+    "子分类": "主流输入法"
+  },
+  {
+    "id": "blurt",
+    "简介": "Blurt / 口喷鸡（远程键盘、语音输入，Android 8+）",
+    "分类": "输入法",
+    "repo_path": "AGIHunt/blurt",
+    "enabled": false,
+    "run_installer": false,
+    "prefer_api_assets": true,
+    "version_tag_as_on_github": true,
+    "use_download_filename": true,
+    "installer_extensions": [
+      ".apk"
+    ],
+    "installer_markers": [
+      "Blurt-",
+      "-android.apk"
+    ],
+    "installer_markers_match_all": true,
+    "releases_url": "https://github.com/AGIHunt/blurt/releases",
+    "aliases": [
+      "Blurt",
+      "口喷鸡",
+      "语音输入",
+      "输入法",
+      "AI 语音输入"
+    ],
+    "子分类": "AI 语音输入"
+  },
+  {
+    "id": "doubao_ime_android",
+    "简介": "豆包输入法（中文拼音与语音输入，官方下载页）",
+    "分类": "输入法",
+    "子分类": "主流输入法",
+    "aliases": [
+      "Doubao IME",
+      "豆包语音输入",
+      "输入法",
+      "拼音输入法",
+      "语音输入",
+      "主流输入法"
+    ],
+    "enabled": false,
+    "run_installer": false,
+    "open_page_only": true,
+    "open_page_url": "https://shurufa.doubao.com/",
+    "releases_url": "https://shurufa.doubao.com/"
+  },
+  {
+    "id": "wetype_android",
+    "简介": "微信输入法（中文拼音与语音输入，官方下载页）",
+    "分类": "输入法",
+    "子分类": "主流输入法",
+    "aliases": [
+      "WeType",
+      "微信键盘",
+      "WeChat Keyboard",
+      "输入法",
+      "拼音输入法",
+      "语音输入",
+      "主流输入法"
+    ],
+    "enabled": false,
+    "run_installer": false,
+    "open_page_only": true,
+    "open_page_url": "https://z.weixin.qq.com/",
+    "releases_url": "https://z.weixin.qq.com/"
+  },
+  {
+    "id": "fcitx5",
+    "简介": "Fcitx5 Android（小企鹅输入法，ARM64）",
+    "enabled": false,
+    "run_installer": false,
+    "aliases": [
+      "输入法",
+      "开源输入法"
+    ],
+    "repo_path": "fcitx5-android/fcitx5-android",
+    "releases_url": "https://github.com/fcitx5-android/fcitx5-android/releases",
+    "prefer_api_assets": true,
+    "use_download_filename": true,
+    "installer_filename_regex": "^org\\.fcitx\\.fcitx5\\.android-\\d.*-arm64-v8a-release\\.apk$",
+    "分类": "输入法",
+    "子分类": "开源输入法"
+  },
+  {
+    "id": "trime",
+    "简介": "同文输入法 Trime（Android Rime，ARM64）",
+    "enabled": false,
+    "run_installer": false,
+    "aliases": [
+      "输入法",
+      "开源输入法"
+    ],
+    "repo_path": "osfans/trime",
+    "releases_url": "https://github.com/osfans/trime/releases",
+    "prefer_api_assets": true,
+    "use_download_filename": true,
+    "installer_filename_regex": "^com\\.osfans\\.trime-.*-arm64-v8a-release\\.apk$",
+    "分类": "输入法",
+    "子分类": "开源输入法"
+  },
+  {
+    "id": "ifly_ime",
+    "简介": "讯飞输入法（语音与手写，官网）",
+    "enabled": false,
+    "run_installer": false,
+    "aliases": [
+      "iFlytek",
+      "输入法",
+      "主流输入法"
+    ],
+    "open_page_only": true,
+    "open_page_url": "https://srf.xunfei.cn/",
+    "releases_url": "https://srf.xunfei.cn/",
+    "分类": "输入法",
+    "子分类": "主流输入法"
+  },
+  {
+    "id": "swiftkey",
+    "简介": "微软 Microsoft SwiftKey（Google Play）",
+    "enabled": false,
+    "run_installer": false,
+    "aliases": [
+      "输入法",
+      "主流输入法"
+    ],
+    "open_page_only": true,
+    "open_page_url": "https://play.google.com/store/apps/details?id=com.touchtype.swiftkey",
+    "releases_url": "https://play.google.com/store/apps/details?id=com.touchtype.swiftkey",
+    "分类": "输入法",
+    "子分类": "主流输入法"
+  },
+  {
+    "id": "typeless",
+    "简介": "Typeless（AI 语音听写与整理，官方下载页）",
+    "enabled": false,
+    "run_installer": false,
+    "aliases": [
+      "输入法",
+      "AI 语音输入",
+      "语音输入"
+    ],
+    "open_page_only": true,
+    "open_page_url": "https://www.typeless.com/downloads",
+    "releases_url": "https://www.typeless.com/downloads",
+    "分类": "输入法",
+    "子分类": "AI 语音输入"
+  },
+  {
+    "id": "shandianshuo",
+    "简介": "闪电说（AI 语音输入，内测申请，非正式版）",
+    "enabled": false,
+    "run_installer": false,
+    "aliases": [
+      "代体",
+      "shandianshuo",
+      "输入法",
+      "AI 语音输入",
+      "语音输入"
+    ],
+    "open_page_only": true,
+    "open_page_url": "https://shandianshuo.cn/",
+    "releases_url": "https://shandianshuo.cn/",
+    "分类": "输入法",
+    "子分类": "AI 语音输入"
   }
 ]

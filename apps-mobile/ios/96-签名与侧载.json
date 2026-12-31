@@ -1,0 +1,53 @@
+[
+  {
+    "id": "altstore_ios",
+    "简介": "AltStore Classic（个人开发签名与 IPA 侧载；需 AltServer）",
+    "分类": "签名与侧载",
+    "enabled": false,
+    "repo_path": "altstoreio/AltStore",
+    "releases_url": "https://altstore.io/#Downloads",
+    "open_page_only": true,
+    "open_page_url": "https://altstore.io/#Downloads",
+    "run_installer": false,
+    "aliases": [
+      "AltStore",
+      "IPA",
+      "签名",
+      "续签"
+    ]
+  },
+  {
+    "id": "sidestore_ios",
+    "简介": "SideStore（个人开发签名与应用续签）",
+    "分类": "签名与侧载",
+    "enabled": false,
+    "repo_path": "SideStore/SideStore",
+    "releases_url": "https://sidestore.io/",
+    "open_page_only": true,
+    "open_page_url": "https://sidestore.io/",
+    "run_installer": false,
+    "aliases": [
+      "SideStore",
+      "IPA",
+      "签名",
+      "续签"
+    ]
+  },
+  {
+    "id": "livecontainer-ios",
+    "简介": "LiveContainer（iOS 应用容器，支持已签名 IPA；容器内应用数据不完全隔离）",
+    "分类": "签名与侧载",
+    "enabled": false,
+    "repo_path": "LiveContainer/LiveContainer",
+    "releases_url": "https://github.com/LiveContainer/LiveContainer/releases",
+    "open_page_only": true,
+    "open_page_url": "https://github.com/LiveContainer/LiveContainer/releases",
+    "run_installer": false,
+    "aliases": [
+      "LiveContainer",
+      "IPA 容器",
+      "iOS 侧载",
+      "应用容器"
+    ]
+  }
+]

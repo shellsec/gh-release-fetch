@@ -34,5 +34,69 @@
     "open_page_only": true,
     "open_page_url": "https://apps.apple.com/app/id6496972903",
     "releases_url": "https://apps.apple.com/app/id6496972903"
+  },
+  {
+    "id": "game-liji32-sameboy",
+    "分类": "模拟器",
+    "子分类": "掌机模拟器",
+    "repo_path": "LIJI32/SameBoy",
+    "enabled": false,
+    "run_installer": false,
+    "aliases": [
+      "掌机模拟器",
+      "SameBoy",
+      "LIJI32/SameBoy"
+    ],
+    "open_page_only": true,
+    "open_page_url": "https://github.com/LIJI32/SameBoy/releases/tag/v1.0.5",
+    "简介": "SameBoy（GB和GBC模拟器，IPA 发布页）"
+  },
+  {
+    "id": "game-skylersaleh-skyemu",
+    "分类": "模拟器",
+    "子分类": "掌机模拟器",
+    "repo_path": "skylersaleh/SkyEmu",
+    "enabled": false,
+    "run_installer": false,
+    "aliases": [
+      "掌机模拟器",
+      "SkyEmu",
+      "skylersaleh/SkyEmu"
+    ],
+    "open_page_only": true,
+    "open_page_url": "https://github.com/skylersaleh/SkyEmu/releases/tag/v5",
+    "简介": "SkyEmu（任天堂掌机模拟器，IPA 发布页）"
+  },
+  {
+    "id": "game-provenance-emu-provenance",
+    "分类": "模拟器",
+    "子分类": "多合一模拟器",
+    "repo_path": "Provenance-Emu/Provenance",
+    "enabled": false,
+    "run_installer": false,
+    "aliases": [
+      "多合一模拟器",
+      "Provenance",
+      "Provenance-Emu/Provenance"
+    ],
+    "open_page_only": true,
+    "open_page_url": "https://github.com/Provenance-Emu/Provenance/releases/tag/3.3.0",
+    "简介": "Provenance（苹果设备多系统模拟器，IPA 发布页）"
+  },
+  {
+    "id": "game-yoshisuga-mame4ios",
+    "分类": "模拟器",
+    "子分类": "街机模拟器",
+    "repo_path": "yoshisuga/MAME4iOS",
+    "enabled": false,
+    "run_installer": false,
+    "aliases": [
+      "街机模拟器",
+      "MAME4iOS",
+      "yoshisuga/MAME4iOS"
+    ],
+    "open_page_only": true,
+    "open_page_url": "https://github.com/yoshisuga/MAME4iOS/releases/tag/2022.5",
+    "简介": "MAME4iOS（iOS街机模拟器，IPA 发布页）"
   }
 ]

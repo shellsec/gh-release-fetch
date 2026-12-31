@@ -14,10 +14,6 @@
       ".apk"
     ],
     "installer_markers_match_all": true,
-    "installer_markers": [
-      "Shelter",
-      ".apk"
-    ],
     "href_exclude_substrings": [
       "debug",
       ".aab",
@@ -28,10 +24,10 @@
       ".json",
       ".txt"
     ],
-    "use_download_filename": true,
-    "save_name": "shelter.apk",
-    "releases_url": "https://bgithub.xyz/PeterCxy/Shelter/releases",
-    "repo_path": "PeterCxy/Shelter"
+    "releases_url": "https://f-droid.org/packages/net.typeblog.shelter/",
+    "repo_path": "PeterCxy/Shelter",
+    "open_page_only": true,
+    "open_page_url": "https://f-droid.org/packages/net.typeblog.shelter/"
   },
   {
     "id": "lawnchair",

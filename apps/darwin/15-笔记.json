@@ -78,8 +78,16 @@
   {
     "id": "standardnotes",
     "enabled": false,
-    "releases_url": "https://bgithub.xyz/standardnotes/app/releases",
-    "repo_path": "standardnotes/app"
+    "releases_url": "https://github.com/standardnotes/app/releases/tag/%40standardnotes%2Fdesktop%403.203.0",
+    "repo_path": "standardnotes/app",
+    "pinned_release_tag": "@standardnotes/desktop@3.203.0",
+    "open_page_url": "https://github.com/standardnotes/app/releases/tag/%40standardnotes%2Fdesktop%403.203.0",
+    "prefer_api_assets": true,
+    "use_download_filename": true,
+    "installer_filename_regex": "standard-notes-[\\d.]+-mac-arm64\\.dmg",
+    "installer_extensions": [
+      ".dmg"
+    ]
   },
   {
     "id": "rowboat",
@@ -177,23 +185,10 @@
     "kill_before_install": false,
     "run_installer": false,
     "url_hint": "trilium_notes",
+    "installer_filename_regex": "TriliumNotes-v[\\d.]+-macos-arm64\\.dmg",
+    "use_download_filename": true,
     "installer_extensions": [
-      ".dmg",
-      ".pkg",
-      ".zip"
-    ],
-    "href_exclude_substrings": [
-      "windows",
-      "win64",
-      "win32",
-      "win-",
-      "linux",
-      ".AppImage",
-      ".deb",
-      ".rpm",
-      ".exe",
-      ".msi",
-      "arm64"
+      ".dmg"
     ]
   },
   {
@@ -244,23 +239,10 @@
     "run_installer": false,
     "url_hint": "beaver_notes",
     "installer_extensions": [
-      ".dmg",
-      ".pkg",
-      ".zip"
+      ".dmg"
     ],
-    "href_exclude_substrings": [
-      "windows",
-      "win64",
-      "win32",
-      "win-",
-      "linux",
-      ".AppImage",
-      ".deb",
-      ".rpm",
-      ".exe",
-      ".msi",
-      "arm64"
-    ]
+    "installer_filename_regex": "Beaver\\.Notes_[\\d.]+_universal\\.dmg",
+    "use_download_filename": true
   },
   {
     "id": "pinny_notes",
@@ -496,22 +478,12 @@
     "kill_before_install": false,
     "run_installer": false,
     "use_download_filename": true,
-    "href_exclude_substrings": [
-      "source",
-      "src.",
-      "-src",
-      "symbols",
-      "debug",
-      "pdb",
-      "sha256",
-      ".sig",
-      ".json",
-      ".txt",
-      ".md",
-      "checksum"
-    ],
     "releases_url": "https://bgithub.xyz/codexu/note-gen/releases",
-    "repo_path": "codexu/note-gen"
+    "repo_path": "codexu/note-gen",
+    "installer_filename_regex": "NoteGen_[\\d.]+_aarch64\\.dmg",
+    "installer_extensions": [
+      ".dmg"
+    ]
   },
   {
     "id": "markflowy",

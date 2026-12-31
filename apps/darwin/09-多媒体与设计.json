@@ -20,8 +20,11 @@
   {
     "id": "krita",
     "enabled": false,
-    "releases_url": "https://bgithub.xyz/krita/krita/releases",
-    "repo_path": "krita/krita"
+    "releases_url": "https://krita.org/en/download/",
+    "repo_path": "krita/krita",
+    "open_page_only": true,
+    "open_page_url": "https://krita.org/en/download/",
+    "run_installer": false
   },
   {
     "id": "blender",
@@ -284,21 +287,13 @@
     "process_name": "",
     "kill_before_install": false,
     "run_installer": false,
-    "installer_markers": [
-      "RawTherapee_",
-      "osx64.dmg"
-    ],
-    "href_exclude_substrings": [
-      "win",
-      "appimage"
-    ],
     "installer_extensions": [
-      ".dmg"
+      ".zip"
     ],
     "use_download_filename": true,
-    "save_name": "RawTherapee.dmg",
     "releases_url": "https://bgithub.xyz/Beep6581/RawTherapee/releases",
-    "repo_path": "Beep6581/RawTherapee"
+    "repo_path": "Beep6581/RawTherapee",
+    "installer_filename_regex": "RawTherapee_MacOS_.+_Universal_[\\d.]+\\.zip"
   },
   {
     "id": "ente_photos",
@@ -359,5 +354,53 @@
       "录屏"
     ],
     "open_page_only": true
+  },
+  {
+    "id": "expanded-markeron",
+    "简介": "MarkerOn（屏幕标注工具）",
+    "分类": "屏幕标注",
+    "enabled": false,
+    "aliases": [],
+    "run_installer": false,
+    "windows_installer": false,
+    "repo_path": "ifer47/markeron",
+    "releases_url": "https://github.com/ifer47/markeron/releases/latest",
+    "prefer_api_assets": true,
+    "version_tag_as_on_github": true,
+    "installer_filename_regex": "(?i)MarkerOn_[\\d.]+_(?:x64|aarch64)\\.dmg",
+    "use_download_filename": true,
+    "installer_extensions": [
+      ".dmg"
+    ]
+  },
+  {
+    "id": "excalidraw",
+    "简介": "Excalidraw（在线白板，适合分镜、草图和流程图）",
+    "分类": "多媒体与设计",
+    "子分类": "设计与绘图",
+    "repo_path": "excalidraw/excalidraw",
+    "enabled": false,
+    "open_page_only": true,
+    "open_page_url": "https://excalidraw.com/",
+    "run_installer": false,
+    "aliases": [
+      "分镜",
+      "在线白板"
+    ]
+  },
+  {
+    "id": "mg-styles-15",
+    "简介": "MG Styles 15（15 套程序化动效成片、提示词和源码）",
+    "分类": "多媒体与设计",
+    "子分类": "视频与自媒体",
+    "repo_path": "Vincentwei1021/mg-styles-15",
+    "enabled": false,
+    "open_page_only": true,
+    "open_page_url": "https://github.com/Vincentwei1021/mg-styles-15",
+    "run_installer": false,
+    "aliases": [
+      "MG 动画",
+      "动效模板"
+    ]
   }
 ]

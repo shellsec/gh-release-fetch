@@ -18,20 +18,11 @@
     "kill_before_install": false,
     "run_installer": false,
     "分类": "远程与协作",
-    "installer_markers_match_all": true,
-    "installer_markers": [
-      "Barrier-",
-      "release.dmg"
-    ],
-    "href_exclude_substrings": [
-      "exe",
-      "deb",
-      "sha256"
-    ],
+    "use_download_filename": true,
+    "installer_filename_regex": "Barrier-[\\d.]+-release\\.dmg",
     "installer_extensions": [
       ".dmg"
-    ],
-    "use_download_filename": true
+    ]
   },
   {
     "id": "escrcpy",
@@ -587,5 +578,125 @@
     "run_installer": false,
     "open_page_only": true,
     "open_page_url": "https://github.com/lejianwen/rustdesk-api#readme"
+  },
+  {
+    "id": "cc-desk-tunnel",
+    "简介": "CC Desk Tunnel（连接自有服务器与桌面环境的 Claude Code 客户端）",
+    "分类": "远程与协作",
+    "子分类": "远程开发",
+    "repo_path": "sun168567/cc-desk-tunnel",
+    "aliases": [
+      "cc-desk-tunnel",
+      "CC Desk Tunnel",
+      "Claude Code",
+      "远程开发"
+    ],
+    "run_installer": false,
+    "releases_url": "https://github.com/sun168567/cc-desk-tunnel/releases",
+    "prefer_api_assets": true,
+    "use_download_filename": true,
+    "installer_extensions": [
+      ".dmg"
+    ],
+    "installer_filename_regex": "^CC-Desk-Tunnel-\\d+(?:\\.\\d+)+\\-mac\\-arm64\\.dmg$"
+  },
+  {
+    "id": "crossdesk",
+    "简介": "CrossDesk（跨平台远程桌面与设备协作）",
+    "分类": "远程与协作",
+    "子分类": "远程桌面",
+    "repo_path": "kunkundi/crossdesk",
+    "releases_url": "https://github.com/kunkundi/crossdesk/releases",
+    "prefer_api_assets": true,
+    "use_download_filename": true,
+    "run_installer": false,
+    "installer_filename_regex": "crossdesk-macos-arm64-v[\\d.]+(?:-\\d+)?-\\d{8}\\.pkg",
+    "aliases": [
+      "CrossDesk",
+      "远程桌面",
+      "远程控制"
+    ],
+    "installer_extensions": [
+      ".pkg"
+    ]
+  },
+  {
+    "id": "snug",
+    "简介": "Snug（远程 Mac 的显示与触控增强，支持 UU 远程、CrossDesk 和向日葵适配版）",
+    "分类": "远程与协作",
+    "repo_path": "zephyr4123/snug",
+    "releases_url": "https://github.com/zephyr4123/snug/releases",
+    "enabled": false,
+    "run_installer": false,
+    "prefer_api_assets": true,
+    "version_tag_as_on_github": true,
+    "use_download_filename": true,
+    "installer_markers": [
+      "Snug-",
+      ".dmg"
+    ],
+    "installer_markers_match_all": true,
+    "installer_extensions": [
+      ".dmg"
+    ],
+    "aliases": [
+      "Snug",
+      "SnugWin",
+      "远程显示",
+      "远程触控"
+    ]
+  },
+  {
+    "id": "phonebox-intel",
+    "简介": "PhoneBox（用安卓手机做电脑状态面板和触控台，Intel）",
+    "分类": "远程与协作",
+    "repo_path": "ersinkoc/phonebox",
+    "releases_url": "https://github.com/ersinkoc/phonebox/releases",
+    "enabled": false,
+    "run_installer": false,
+    "prefer_api_assets": true,
+    "version_tag_as_on_github": true,
+    "use_download_filename": true,
+    "installer_filename_regex": "PhoneBox\\-\\d+(?:\\.\\d+)+\\-osx\\-x64\\.dmg",
+    "aliases": [
+      "PhoneBox",
+      "触控台",
+      "系统状态面板"
+    ]
+  },
+  {
+    "id": "phonebox-arm64",
+    "简介": "PhoneBox（用安卓手机做电脑状态面板和触控台，ARM64）",
+    "分类": "远程与协作",
+    "repo_path": "ersinkoc/phonebox",
+    "releases_url": "https://github.com/ersinkoc/phonebox/releases",
+    "enabled": false,
+    "run_installer": false,
+    "prefer_api_assets": true,
+    "version_tag_as_on_github": true,
+    "use_download_filename": true,
+    "installer_filename_regex": "PhoneBox\\-\\d+(?:\\.\\d+)+\\-osx\\-arm64\\.dmg",
+    "aliases": [
+      "PhoneBox",
+      "触控台",
+      "系统状态面板"
+    ]
+  },
+  {
+    "id": "tailremote_arm64",
+    "简介": "TailRemote（Tailscale / LAN，arm64）",
+    "分类": "远程与协作",
+    "子分类": "远程桌面",
+    "repo_path": "LewisOrton/tailremote",
+    "open_page_url": "https://github.com/LewisOrton/tailremote",
+    "releases_url": "https://github.com/LewisOrton/tailremote/releases",
+    "prefer_api_assets": true,
+    "use_download_filename": true,
+    "installer_filename_regex": "TailRemote-[\\d.]+-arm64\\.dmg",
+    "installer_extensions": [
+      ".dmg"
+    ],
+    "enabled": false,
+    "run_installer": false
   }
 ]

@@ -33,7 +33,14 @@
     "id": "nodejs",
     "enabled": false,
     "releases_url": "https://bgithub.xyz/nodejs/node/releases",
-    "repo_path": "nodejs/node"
+    "repo_path": "nodejs/node",
+    "open_page_url": "https://nodejs.org/api/single-executable-applications.html",
+    "aliases": [
+      "Node SEA",
+      "single executable applications",
+      "单文件打包",
+      "npm 包打成单 EXE"
+    ]
   },
   {
     "id": "go",
@@ -71,13 +78,26 @@
     "id": "deno",
     "enabled": false,
     "releases_url": "https://bgithub.xyz/denoland/deno/releases",
-    "repo_path": "denoland/deno"
+    "repo_path": "denoland/deno",
+    "open_page_url": "https://docs.deno.com/runtime/reference/cli/compile/",
+    "aliases": [
+      "deno compile",
+      "单文件打包",
+      "npm 包打成单 EXE"
+    ]
   },
   {
     "id": "bun",
     "enabled": false,
     "releases_url": "https://bgithub.xyz/oven-sh/bun/releases",
-    "repo_path": "oven-sh/bun"
+    "repo_path": "oven-sh/bun",
+    "open_page_url": "https://bun.com/docs/compiler",
+    "aliases": [
+      "bun --compile",
+      "bun build --compile",
+      "单文件打包",
+      "npm 包打成单 EXE"
+    ]
   },
   {
     "id": "chezmoi",
@@ -210,7 +230,7 @@
     "id": "forgejo",
     "简介": "Forgejo（macOS amd64）",
     "分类": "开发",
-    "releases_url": "https://bgithub.xyz/forgejo/forgejo/releases",
+    "releases_url": "https://forgejo.org/download/",
     "repo_path": "forgejo/forgejo",
     "enabled": false,
     "prefer_api_assets": true,
@@ -220,10 +240,6 @@
     "kill_before_install": false,
     "run_installer": false,
     "installer_markers_match_all": true,
-    "installer_markers": [
-      "forgejo-",
-      "darwin-4.0-amd64.zip"
-    ],
     "href_exclude_substrings": [
       "windows",
       "linux",
@@ -233,16 +249,14 @@
     "installer_extensions": [
       ".zip"
     ],
-    "download_names": [
-      "forgejo-{ver}-darwin-4.0-amd64.zip"
-    ],
-    "save_name": "forgejo-{ver}-darwin-4.0-amd64.zip"
+    "open_page_only": true,
+    "open_page_url": "https://forgejo.org/download/"
   },
   {
     "id": "playwright_cli",
     "简介": "Playwright CLI（darwin zip）",
     "分类": "开发",
-    "releases_url": "https://bgithub.xyz/microsoft/playwright/releases",
+    "releases_url": "https://playwright.dev/docs/intro",
     "repo_path": "microsoft/playwright",
     "enabled": false,
     "prefer_api_assets": true,
@@ -251,10 +265,6 @@
     "process_name": "",
     "kill_before_install": false,
     "run_installer": false,
-    "installer_markers": [
-      "playwright-",
-      "mac-arm64.zip"
-    ],
     "href_exclude_substrings": [
       "win64",
       "linux"
@@ -262,10 +272,8 @@
     "installer_extensions": [
       ".zip"
     ],
-    "download_names": [
-      "playwright-{ver}-mac-arm64.zip"
-    ],
-    "save_name": "playwright-{ver}-mac-arm64.zip"
+    "open_page_only": true,
+    "open_page_url": "https://playwright.dev/docs/intro"
   },
   {
     "id": "cmake",
@@ -407,23 +415,10 @@
     "kill_before_install": false,
     "run_installer": false,
     "url_hint": "pe_bear",
+    "installer_filename_regex": "PE-bear_[\\d.]+_qt6_x64_macos\\.app\\.zip",
+    "use_download_filename": true,
     "installer_extensions": [
-      ".dmg",
-      ".pkg",
       ".zip"
-    ],
-    "href_exclude_substrings": [
-      "windows",
-      "win64",
-      "win32",
-      "win-",
-      "linux",
-      ".AppImage",
-      ".deb",
-      ".rpm",
-      ".exe",
-      ".msi",
-      "arm64"
     ]
   },
   {
@@ -605,10 +600,6 @@
     "kill_before_install": false,
     "run_installer": false,
     "installer_markers_match_all": true,
-    "installer_markers": [
-      "glab_",
-      "darwin_amd64"
-    ],
     "href_exclude_substrings": [
       "windows",
       "linux",
@@ -618,12 +609,10 @@
     "installer_extensions": [
       ".zip"
     ],
-    "download_names": [
-      "glab_{ver}_darwin_amd64.zip"
-    ],
-    "save_name": "glab_{ver}_darwin_amd64.zip",
-    "releases_url": "https://bgithub.xyz/gitlab-org/cli/releases",
-    "repo_path": "gitlab-org/cli"
+    "releases_url": "https://docs.gitlab.com/cli/",
+    "repo_path": "gitlab-org/cli",
+    "open_page_only": true,
+    "open_page_url": "https://docs.gitlab.com/cli/"
   },
   {
     "id": "gitea",
@@ -1710,5 +1699,425 @@
     "installer_filename_regex": "^mujoco\\-\\d+(?:[.-]\\d+)*\\-macos\\-universal2\\.dmg$",
     "use_download_filename": true,
     "windows_installer": false
+  },
+  {
+    "id": "rea",
+    "简介": "REA（应用行为与原生二进制分析）",
+    "分类": "开发",
+    "子分类": "逆向工程",
+    "enabled": false,
+    "repo_path": "morluto/rea",
+    "open_page_only": true,
+    "open_page_url": "https://github.com/morluto/rea",
+    "run_installer": false,
+    "aliases": [
+      "REA",
+      "逆向工程",
+      "二进制分析",
+      "CLI",
+      "MCP",
+      "dsh-plugin"
+    ]
+  },
+  {
+    "id": "vibegame",
+    "简介": "VibeGame（多 Agent 的 2D 网页游戏开发框架）",
+    "分类": "开发",
+    "子分类": "游戏开发",
+    "enabled": false,
+    "repo_path": "tettethu/VibeGame",
+    "open_page_only": true,
+    "open_page_url": "https://github.com/tettethu/VibeGame",
+    "run_installer": false,
+    "aliases": [
+      "VibeGame",
+      "AI 游戏引擎",
+      "网页游戏"
+    ]
+  },
+  {
+    "id": "suika-js-vibe",
+    "简介": "suika-js-vibe（骰子合并游戏 · Canvas 与 Matter.js 示例）",
+    "分类": "开发",
+    "子分类": "游戏开发",
+    "enabled": false,
+    "repo_path": "wpieters/suika-js-vibe",
+    "open_page_only": true,
+    "open_page_url": "https://github.com/wpieters/suika-js-vibe",
+    "run_installer": false,
+    "aliases": [
+      "suika-js-vibe",
+      "Matter.js",
+      "Canvas",
+      "Windsurf",
+      "物理游戏"
+    ]
+  },
+  {
+    "id": "awesome-ai-built-games",
+    "简介": "Awesome AI Built Games（AI 辅助开发的可玩游戏案例索引）",
+    "分类": "开发",
+    "子分类": "游戏开发",
+    "enabled": false,
+    "repo_path": "lappemic/awesome-ai-built-games",
+    "open_page_only": true,
+    "open_page_url": "https://github.com/lappemic/awesome-ai-built-games",
+    "run_installer": false,
+    "aliases": [
+      "awesome-ai-built-games",
+      "AI 游戏合集",
+      "游戏案例",
+      "Phaser",
+      "Godot"
+    ]
+  },
+  {
+    "id": "reagent",
+    "简介": "ReAgent（原生程序反编译结果重建与验证）",
+    "分类": "开发",
+    "子分类": "逆向工程",
+    "enabled": false,
+    "repo_path": "Dryxio/reagent",
+    "open_page_only": true,
+    "open_page_url": "https://github.com/Dryxio/reagent",
+    "run_installer": false,
+    "aliases": [
+      "reagent",
+      "反编译",
+      "Ghidra",
+      "二进制分析"
+    ]
+  },
+  {
+    "id": "awesome-rea",
+    "简介": "Awesome REA（AI 辅助反编译、重编译与原生移植资料索引）",
+    "分类": "开发",
+    "子分类": "逆向工程",
+    "enabled": false,
+    "repo_path": "yibie/awesome-rea",
+    "open_page_only": true,
+    "open_page_url": "https://github.com/yibie/awesome-rea",
+    "run_installer": false,
+    "aliases": [
+      "awesome-rea",
+      "反编译",
+      "重编译",
+      "原生移植"
+    ]
+  },
+  {
+    "id": "re-mcp",
+    "简介": "re-mcp（IDA Pro 与 Ghidra 的无头 MCP 接口）",
+    "分类": "开发",
+    "子分类": "逆向工程",
+    "enabled": false,
+    "repo_path": "jtsylve/re-mcp",
+    "open_page_only": true,
+    "open_page_url": "https://github.com/jtsylve/re-mcp",
+    "run_installer": false,
+    "aliases": [
+      "re-mcp",
+      "idalib",
+      "pyghidra",
+      "二进制分析"
+    ]
+  },
+  {
+    "id": "reverify",
+    "简介": "ReVerify（用确定性工具核验模型结论并保留证据）",
+    "分类": "开发",
+    "子分类": "逆向工程",
+    "enabled": false,
+    "repo_path": "2akouwu/reverify",
+    "open_page_only": true,
+    "open_page_url": "https://github.com/2akouwu/reverify",
+    "run_installer": false,
+    "aliases": [
+      "reverify",
+      "证据验证",
+      "MCP",
+      "CLI"
+    ]
+  },
+  {
+    "id": "kuna",
+    "简介": "Kuna（基于 Rust 的反编译器）",
+    "分类": "开发",
+    "子分类": "逆向工程",
+    "enabled": false,
+    "repo_path": "Noelo-Lab/kuna",
+    "open_page_only": true,
+    "open_page_url": "https://github.com/Noelo-Lab/kuna",
+    "run_installer": false,
+    "aliases": [
+      "kuna",
+      "Rust",
+      "反编译",
+      "Ghidra"
+    ]
+  },
+  {
+    "id": "agent-desktop",
+    "简介": "agent-desktop（供 Agent 使用的桌面界面操作 CLI）",
+    "分类": "开发",
+    "子分类": "界面自动化",
+    "repo_path": "vercel-labs/agent-desktop",
+    "aliases": [
+      "agent-desktop",
+      "界面自动化"
+    ],
+    "run_installer": false,
+    "releases_url": "https://github.com/vercel-labs/agent-desktop/releases",
+    "prefer_api_assets": true,
+    "use_download_filename": true,
+    "installer_extensions": [
+      ".tar.gz"
+    ],
+    "installer_filename_regex": "^agent-desktop-v\\d+(?:\\.\\d+)+-aarch64\\-apple\\-darwin\\.tar\\.gz$"
+  },
+  {
+    "id": "awesome-claude-motion-videos",
+    "简介": "Awesome Claude Motion Videos（动效视频案例索引）",
+    "分类": "开发",
+    "子分类": "动画与 3D",
+    "repo_path": "yihui-dev/awesome-claude-motion-videos",
+    "aliases": [
+      "awesome-claude-motion-videos",
+      "动效案例",
+      "Claude Motion"
+    ],
+    "run_installer": false,
+    "enabled": false,
+    "open_page_only": true,
+    "open_page_url": "https://github.com/yihui-dev/awesome-claude-motion-videos"
+  },
+  {
+    "id": "gsap",
+    "简介": "GSAP（JavaScript 网页动画库）",
+    "分类": "开发",
+    "子分类": "动画与 3D",
+    "repo_path": "greensock/GSAP",
+    "aliases": [
+      "GSAP",
+      "GreenSock",
+      "网页动效"
+    ],
+    "run_installer": false,
+    "enabled": false,
+    "open_page_only": true,
+    "open_page_url": "https://github.com/greensock/GSAP"
+  },
+  {
+    "id": "fast-anything",
+    "简介": "fast-anything（定位性能热点，辅助将慢函数移植到 Rust，并验证行为一致性）",
+    "分类": "开发",
+    "子分类": "性能分析与优化",
+    "repo_path": "EL4CTEO/fast-anything",
+    "enabled": false,
+    "run_installer": false,
+    "releases_url": "https://github.com/EL4CTEO/fast-anything/releases",
+    "prefer_api_assets": true,
+    "use_download_filename": true,
+    "installer_extensions": [
+      ".tar.gz"
+    ],
+    "installer_filename_regex": "^fast\\-anything\\-aarch64\\-apple\\-darwin\\.tar\\.gz$",
+    "aliases": [
+      "Rust 性能优化",
+      "性能热点",
+      "性能分析"
+    ]
+  },
+  {
+    "id": "plannotator",
+    "简介": "Plannotator（在浏览器批注 Agent 方案和代码差异）",
+    "分类": "开发",
+    "子分类": "开发协作",
+    "enabled": false,
+    "repo_path": "backnotprop/plannotator",
+    "open_page_only": true,
+    "open_page_url": "https://github.com/backnotprop/plannotator",
+    "run_installer": false
+  },
+  {
+    "id": "univer",
+    "简介": "Univer（在应用中嵌入表格与文档编辑的 SDK）",
+    "分类": "开发",
+    "子分类": "办公组件",
+    "enabled": false,
+    "repo_path": "dream-num/univer",
+    "open_page_only": true,
+    "open_page_url": "https://github.com/dream-num/univer",
+    "run_installer": false
+  },
+  {
+    "id": "ag-ui",
+    "简介": "AG-UI（连接 Agent 与前端的交互协议）",
+    "分类": "开发",
+    "子分类": "Agent 开发",
+    "enabled": false,
+    "repo_path": "ag-ui-protocol/ag-ui",
+    "open_page_only": true,
+    "open_page_url": "https://github.com/ag-ui-protocol/ag-ui",
+    "run_installer": false
+  },
+  {
+    "id": "expanded-lerd",
+    "简介": "Lerd（本地 PHP 开发环境）",
+    "分类": "开发环境",
+    "enabled": false,
+    "aliases": [],
+    "run_installer": false,
+    "windows_installer": false,
+    "repo_path": "lerd-env/lerd",
+    "releases_url": "https://github.com/lerd-env/lerd/releases/latest",
+    "prefer_api_assets": true,
+    "version_tag_as_on_github": true,
+    "installer_filename_regex": "(?i)lerd_[\\d.]+_darwin_(?:amd64|arm64)\\.tar\\.gz",
+    "use_download_filename": true,
+    "installer_extensions": [
+      ".gz"
+    ]
+  },
+  {
+    "id": "cli-anything",
+    "简介": "CLI-Anything（为软件生成命令行接口的开发工具）",
+    "分类": "开发",
+    "enabled": false,
+    "repo_path": "HKUDS/CLI-Anything",
+    "releases_url": "https://github.com/HKUDS/CLI-Anything",
+    "open_page_only": true,
+    "open_page_url": "https://github.com/HKUDS/CLI-Anything",
+    "run_installer": false,
+    "aliases": [
+      "cli-anything",
+      "CLI 生成"
+    ]
+  },
+  {
+    "id": "open-code-review",
+    "简介": "OpenCodeReview（Git diff 规则检查和 AI 代码审阅）",
+    "分类": "开发",
+    "enabled": false,
+    "repo_path": "alibaba/open-code-review",
+    "releases_url": "https://github.com/alibaba/open-code-review",
+    "open_page_only": true,
+    "open_page_url": "https://github.com/alibaba/open-code-review",
+    "run_installer": false,
+    "aliases": [
+      "OCR",
+      "代码审阅",
+      "Open Code Review"
+    ]
+  },
+  {
+    "id": "yao_pkg",
+    "简介": "@yao-pkg/pkg（将 Node.js 应用打包成单文件，支持 SEA）",
+    "repo_path": "yao-pkg/pkg",
+    "aliases": [
+      "pkg",
+      "pkg --sea",
+      "npm 单文件打包"
+    ],
+    "open_page_url": "https://yao-pkg.github.io/pkg/guide/getting-started",
+    "open_page_only": true,
+    "releases_url": "https://yao-pkg.github.io/pkg/guide/getting-started",
+    "分类": "开发",
+    "子分类": "打包与分发",
+    "enabled": false,
+    "run_installer": false
+  },
+  {
+    "id": "thinpack_aarch64_apple_darwin",
+    "简介": "Thinpack.js（单文件打包，aarch64-apple-darwin）",
+    "repo_path": "thinpack-js/thinpack.js",
+    "aliases": [
+      "Thinpack",
+      "QuickJS",
+      "npm 单文件打包"
+    ],
+    "open_page_url": "https://github.com/thinpack-js/thinpack.js",
+    "releases_url": "https://github.com/thinpack-js/thinpack.js/releases",
+    "prefer_api_assets": true,
+    "installer_filename_regex": "thinpack-[\\d.]+-aarch64-apple-darwin\\.tar\\.gz",
+    "installer_extensions": [
+      ".tar.gz"
+    ],
+    "use_download_filename": true,
+    "version_tag_as_on_github": true,
+    "分类": "开发",
+    "子分类": "打包与分发",
+    "enabled": false,
+    "run_installer": false
+  },
+  {
+    "id": "thinpack_x86_64_apple_darwin",
+    "简介": "Thinpack.js（单文件打包，x86_64-apple-darwin）",
+    "repo_path": "thinpack-js/thinpack.js",
+    "aliases": [
+      "Thinpack",
+      "QuickJS",
+      "npm 单文件打包"
+    ],
+    "open_page_url": "https://github.com/thinpack-js/thinpack.js",
+    "releases_url": "https://github.com/thinpack-js/thinpack.js/releases",
+    "prefer_api_assets": true,
+    "installer_filename_regex": "thinpack-[\\d.]+-x86_64-apple-darwin\\.tar\\.gz",
+    "installer_extensions": [
+      ".tar.gz"
+    ],
+    "use_download_filename": true,
+    "version_tag_as_on_github": true,
+    "分类": "开发",
+    "子分类": "打包与分发",
+    "enabled": false,
+    "run_installer": false
+  },
+  {
+    "id": "trending-thesysdev-openui",
+    "简介": "openui（生成式用户界面的开放标准）",
+    "分类": "开发",
+    "repo_path": "thesysdev/openui",
+    "aliases": [
+      "openui"
+    ],
+    "enabled": false,
+    "run_installer": false,
+    "open_page_only": true,
+    "open_page_url": "https://github.com/thesysdev/openui"
+  },
+  {
+    "id": "md_markdown_text_editor",
+    "分类": "开发",
+    "子分类": "编辑器组件",
+    "aliases": [
+      "Markdown",
+      "编辑器组件",
+      "Markdown Text Editor"
+    ],
+    "repo_path": "nezanuha/markdown-text-editor",
+    "enabled": false,
+    "run_installer": false,
+    "open_page_only": true,
+    "open_page_url": "https://github.com/nezanuha/markdown-text-editor",
+    "releases_url": "https://github.com/nezanuha/markdown-text-editor",
+    "简介": "Markdown Text Editor（Markdown Web编辑器组件，项目页）"
+  },
+  {
+    "id": "md_umo_editor",
+    "分类": "开发",
+    "子分类": "编辑器组件",
+    "aliases": [
+      "Markdown",
+      "编辑器组件",
+      "Umo Editor"
+    ],
+    "repo_path": "umodoc/editor",
+    "enabled": false,
+    "run_installer": false,
+    "open_page_only": true,
+    "open_page_url": "https://github.com/umodoc/editor",
+    "releases_url": "https://github.com/umodoc/editor",
+    "简介": "Umo Editor（Markdown 富文本与Markdown编辑器组件，项目页）"
   }
 ]

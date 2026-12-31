@@ -1,0 +1,33 @@
+[
+  {
+    "id": "sileo_ios",
+    "简介": "Sileo（已越狱设备的 APT 包管理器）",
+    "分类": "越狱后工具",
+    "enabled": false,
+    "repo_path": "Sileo/Sileo",
+    "releases_url": "https://github.com/Sileo/Sileo",
+    "open_page_only": true,
+    "open_page_url": "https://github.com/Sileo/Sileo",
+    "run_installer": false,
+    "aliases": [
+      "Sileo",
+      "包管理器"
+    ]
+  },
+  {
+    "id": "zebra_ios",
+    "简介": "Zebra（已越狱设备的包和软件源管理器）",
+    "分类": "越狱后工具",
+    "enabled": false,
+    "repo_path": "zbrateam/Zebra",
+    "releases_url": "https://github.com/zbrateam/Zebra",
+    "open_page_only": true,
+    "open_page_url": "https://github.com/zbrateam/Zebra",
+    "run_installer": false,
+    "aliases": [
+      "Zebra",
+      "斑马",
+      "包管理器"
+    ]
+  }
+]

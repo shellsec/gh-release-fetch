@@ -10,29 +10,13 @@
     "kill_before_install": false,
     "windows_installer": false,
     "process_name": "",
+    "use_download_filename": true,
+    "releases_url": "https://bgithub.xyz/syncthing/syncthing-android/releases",
+    "repo_path": "syncthing/syncthing-android",
+    "installer_filename_regex": "app-release\\.apk",
     "installer_extensions": [
       ".apk"
-    ],
-    "installer_markers_match_all": true,
-    "installer_markers": [
-      "syncthing-android-",
-      "universal",
-      ".apk"
-    ],
-    "href_exclude_substrings": [
-      "debug",
-      ".aab",
-      "debug",
-      "test",
-      "unsigned",
-      "sources",
-      ".json",
-      ".txt"
-    ],
-    "use_download_filename": true,
-    "save_name": "syncthing_android.apk",
-    "releases_url": "https://bgithub.xyz/syncthing/syncthing-android/releases",
-    "repo_path": "syncthing/syncthing-android"
+    ]
   },
   {
     "id": "tailscale_android",
@@ -207,5 +191,28 @@
     "save_name": "wireguard_android.apk",
     "releases_url": "https://bgithub.xyz/WireGuard/wireguard-android/releases",
     "repo_path": "WireGuard/wireguard-android"
+  },
+  {
+    "id": "tailcat",
+    "简介": "Tailcat（基于 WireGuard 的点对点连接工具，Android ARM64 命令行压缩包）",
+    "分类": "网络",
+    "enabled": false,
+    "repo_path": "tailscale/tailcat",
+    "releases_url": "https://github.com/tailscale/tailcat/releases/latest",
+    "run_installer": false,
+    "prefer_api_assets": true,
+    "version_tag_as_on_github": true,
+    "installer_filename_regex": "tailcat_[\\d.]+_android_arm64\\.tar\\.gz",
+    "installer_extensions": [
+      ".gz"
+    ],
+    "use_download_filename": true,
+    "aliases": [
+      "Tailcat",
+      "尾猫",
+      "Tailscale",
+      "WireGuard",
+      "点对点连接"
+    ]
   }
 ]

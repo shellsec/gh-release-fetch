@@ -50,8 +50,11 @@
   {
     "id": "librewolf",
     "enabled": false,
-    "releases_url": "https://bgithub.xyz/librewolf-community/browser/releases",
-    "repo_path": "librewolf-community/browser"
+    "releases_url": "https://librewolf.net/installation/",
+    "repo_path": "librewolf-community/browser",
+    "open_page_only": true,
+    "open_page_url": "https://librewolf.net/installation/",
+    "run_installer": false
   },
   {
     "id": "floorp",

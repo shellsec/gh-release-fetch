@@ -1911,6 +1911,9 @@ def run_window(window):
 
 if __name__ == "__main__":
     mode = sys.argv[1] if len(sys.argv) > 1 else ""
+    if mode == "--model-link-self-test":
+        from tools.model_link_smoke import run
+        sys.exit(run())
     if mode == "--copy-self-test":
         from tools.copy_smoke import run
         sys.exit(run())

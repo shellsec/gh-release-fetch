@@ -526,5 +526,62 @@
     ],
     "releases_url": "https://bgithub.xyz/aoyiduo/woterm/releases",
     "repo_path": "aoyiduo/woterm"
+  },
+  {
+    "id": "otty-sh",
+    "简介": "Otty（otty.sh 原生终端，官方安装入口）",
+    "分类": "终端",
+    "子分类": "终端工作区",
+    "enabled": false,
+    "run_installer": false,
+    "open_page_only": true,
+    "open_page_url": "https://otty.sh/",
+    "aliases": [
+      "Otty",
+      "otty.sh"
+    ]
+  },
+  {
+    "id": "otty-shell",
+    "简介": "OTTY（otty.run 开源终端工作区）",
+    "分类": "终端",
+    "子分类": "终端工作区",
+    "enabled": false,
+    "run_installer": false,
+    "open_page_url": "https://github.com/otty-shell/otty/releases",
+    "aliases": [
+      "OTTY",
+      "otty.run",
+      "命令块"
+    ],
+    "repo_path": "otty-shell/otty",
+    "releases_url": "https://github.com/otty-shell/otty/releases",
+    "prefer_api_assets": true,
+    "installer_filename_regex": "otty-.+-aarch64-apple-darwin\\.dmg",
+    "installer_extensions": [
+      ".dmg"
+    ],
+    "use_download_filename": true
+  },
+  {
+    "id": "manaflow-cmux",
+    "简介": "cmux（带分屏和 Agent 通知的 macOS 终端）",
+    "分类": "终端",
+    "子分类": "终端工作区",
+    "enabled": false,
+    "run_installer": false,
+    "open_page_url": "https://github.com/manaflow-ai/cmux/releases",
+    "aliases": [
+      "cmux",
+      "Agent 通知"
+    ],
+    "repo_path": "manaflow-ai/cmux",
+    "releases_url": "https://github.com/manaflow-ai/cmux/releases",
+    "prefer_api_assets": true,
+    "installer_filename_regex": "cmux-macos-arm64\\.dmg",
+    "installer_extensions": [
+      ".dmg"
+    ],
+    "use_download_filename": true
   }
 ]

@@ -112,5 +112,115 @@
     "installer_filename_regex": "^julius\\-\\d+(?:[.-]\\d+)*\\-vita\\.vpk$",
     "use_download_filename": true,
     "windows_installer": false
+  },
+  {
+    "id": "game-diasurgical-devilutionx",
+    "分类": "游戏",
+    "子分类": "重制与增强版",
+    "repo_path": "diasurgical/DevilutionX",
+    "enabled": false,
+    "run_installer": false,
+    "aliases": [
+      "重制与增强版",
+      "DevilutionX",
+      "diasurgical/DevilutionX",
+      "游戏改版",
+      "增强版",
+      "移植版",
+      "游戏重制",
+      "经典游戏"
+    ],
+    "releases_url": "https://github.com/diasurgical/DevilutionX/releases",
+    "prefer_api_assets": true,
+    "version_tag_as_on_github": true,
+    "use_download_filename": true,
+    "installer_filename_regex": "^devilutionx\\-vita\\.vpk$",
+    "installer_extensions": [
+      ".vpk"
+    ],
+    "windows_installer": false,
+    "简介": "DevilutionX（暗黑破坏神增强引擎，需自备游戏数据，vpk）"
+  },
+  {
+    "id": "game-ihhub-fheroes2",
+    "分类": "游戏",
+    "子分类": "重制与增强版",
+    "repo_path": "ihhub/fheroes2",
+    "enabled": false,
+    "run_installer": false,
+    "aliases": [
+      "重制与增强版",
+      "fheroes2",
+      "ihhub/fheroes2",
+      "游戏改版",
+      "增强版",
+      "移植版",
+      "游戏重制",
+      "经典游戏"
+    ],
+    "releases_url": "https://github.com/ihhub/fheroes2/releases",
+    "prefer_api_assets": true,
+    "version_tag_as_on_github": true,
+    "use_download_filename": true,
+    "installer_filename_regex": "^fheroes2_psv\\.zip$",
+    "installer_extensions": [
+      ".zip"
+    ],
+    "windows_installer": false,
+    "简介": "fheroes2（英雄无敌2高清引擎，需自备游戏数据，zip）"
+  },
+  {
+    "id": "game-xproger-openlara",
+    "分类": "游戏",
+    "子分类": "重制与增强版",
+    "repo_path": "XProger/OpenLara",
+    "enabled": false,
+    "run_installer": false,
+    "aliases": [
+      "重制与增强版",
+      "OpenLara",
+      "XProger/OpenLara",
+      "游戏改版",
+      "增强版",
+      "移植版",
+      "游戏重制",
+      "经典游戏"
+    ],
+    "releases_url": "https://github.com/XProger/OpenLara/releases",
+    "prefer_api_assets": true,
+    "version_tag_as_on_github": true,
+    "use_download_filename": true,
+    "installer_filename_regex": "^OpenLara_psv\\.zip$",
+    "installer_extensions": [
+      ".zip"
+    ],
+    "windows_installer": false,
+    "简介": "OpenLara（古墓丽影引擎，需自备游戏数据，zip）"
+  },
+  {
+    "id": "game-thextech-thextech",
+    "分类": "游戏",
+    "子分类": "重制与增强版",
+    "repo_path": "TheXTech/TheXTech",
+    "enabled": false,
+    "run_installer": false,
+    "aliases": [
+      "重制与增强版",
+      "TheXTech",
+      "TheXTech/TheXTech",
+      "游戏改版",
+      "增强版",
+      "移植版"
+    ],
+    "releases_url": "https://github.com/TheXTech/TheXTech/releases",
+    "prefer_api_assets": true,
+    "version_tag_as_on_github": true,
+    "use_download_filename": true,
+    "installer_filename_regex": "^thextech\\-vita\\-v\\d+(?:\\.\\d+){1,3}\\.zip$",
+    "installer_extensions": [
+      ".zip"
+    ],
+    "windows_installer": false,
+    "简介": "TheXTech（横版平台游戏引擎，运行环境，素材另备，zip）"
   }
 ]

@@ -159,28 +159,22 @@
     "简介": "Standard Notes 加密笔记",
     "分类": "笔记",
     "enabled": false,
-    "releases_url": "https://bgithub.xyz/standardnotes/app/releases",
+    "releases_url": "https://github.com/standardnotes/app/releases/tag/%40standardnotes%2Fdesktop%403.203.0",
     "repo_path": "standardnotes/app",
-    "installer_markers": [
-      "standard-notes-",
-      "x64.exe"
-    ],
-    "href_exclude_substrings": [
-      "arm64",
-      "mac",
-      "linux",
-      "AppImage"
-    ],
     "windows_installer": true,
-    "download_names": [
-      "standard-notes-{ver}-windows-x64.exe"
-    ],
-    "save_name": "standard-notes-{ver}-windows-x64.exe",
     "process_name": "Standard Notes.exe",
     "kill_before_install": true,
     "run_installer": true,
     "version_tag_as_on_github": true,
-    "url_hint": "standard-notes"
+    "url_hint": "standard-notes",
+    "pinned_release_tag": "@standardnotes/desktop@3.203.0",
+    "open_page_url": "https://github.com/standardnotes/app/releases/tag/%40standardnotes%2Fdesktop%403.203.0",
+    "prefer_api_assets": true,
+    "use_download_filename": true,
+    "installer_filename_regex": "standard-notes-[\\d.]+-win-x64\\.exe",
+    "installer_extensions": [
+      ".exe"
+    ]
   },
   {
     "id": "xournalpp",
@@ -483,14 +477,15 @@
     "releases_url": "https://bgithub.xyz/zadam/trilium/releases",
     "repo_path": "zadam/trilium",
     "windows_installer": true,
-    "installer_extensions": [
-      ".exe",
-      ".msi"
-    ],
     "process_name": "",
     "kill_before_install": false,
     "run_installer": false,
-    "url_hint": "trilium_notes"
+    "url_hint": "trilium_notes",
+    "installer_filename_regex": "TriliumNotes-v[\\d.]+-windows-x64\\.exe",
+    "use_download_filename": true,
+    "installer_extensions": [
+      ".exe"
+    ]
   },
   {
     "id": "notesnook",
@@ -522,13 +517,14 @@
     "repo_path": "Beaver-Notes/Beaver-Notes",
     "windows_installer": true,
     "installer_extensions": [
-      ".exe",
-      ".msi"
+      ".exe"
     ],
     "process_name": "",
     "kill_before_install": false,
     "run_installer": false,
-    "url_hint": "beaver_notes"
+    "url_hint": "beaver_notes",
+    "installer_filename_regex": "Beaver\\.Notes_[\\d.]+_x64-setup\\.exe",
+    "use_download_filename": true
   },
   {
     "id": "pinny_notes",
@@ -540,14 +536,15 @@
     "releases_url": "https://bgithub.xyz/63BeetleSmurf/PinnyNotes/releases",
     "repo_path": "63BeetleSmurf/PinnyNotes",
     "windows_installer": true,
-    "installer_extensions": [
-      ".exe",
-      ".msi"
-    ],
     "process_name": "",
     "kill_before_install": false,
     "run_installer": false,
-    "url_hint": "pinny_notes"
+    "url_hint": "pinny_notes",
+    "installer_filename_regex": "PinnyNotes-Setup-[\\d.]+-x64\\.msi",
+    "use_download_filename": true,
+    "installer_extensions": [
+      ".msi"
+    ]
   },
   {
     "id": "desktopnote",
@@ -560,13 +557,14 @@
     "repo_path": "changbowen/DesktopNote",
     "windows_installer": true,
     "installer_extensions": [
-      ".exe",
-      ".msi"
+      ".zip"
     ],
     "process_name": "",
     "kill_before_install": false,
     "run_installer": false,
-    "url_hint": "desktopnote"
+    "url_hint": "desktopnote",
+    "installer_filename_regex": "DesktopNote\\.zip",
+    "use_download_filename": true
   },
   {
     "id": "crypto_notepad",
@@ -578,14 +576,15 @@
     "releases_url": "https://bgithub.xyz/Crypto-Notepad/Crypto-Notepad/releases",
     "repo_path": "Crypto-Notepad/Crypto-Notepad",
     "windows_installer": true,
-    "installer_extensions": [
-      ".exe",
-      ".msi"
-    ],
     "process_name": "",
     "kill_before_install": false,
     "run_installer": false,
-    "url_hint": "crypto_notepad"
+    "url_hint": "crypto_notepad",
+    "installer_filename_regex": "Crypto\\.Notepad\\.zip",
+    "use_download_filename": true,
+    "installer_extensions": [
+      ".zip"
+    ]
   },
   {
     "id": "note_gen",
@@ -599,22 +598,12 @@
     "kill_before_install": false,
     "run_installer": false,
     "use_download_filename": true,
-    "href_exclude_substrings": [
-      "source",
-      "src.",
-      "-src",
-      "symbols",
-      "debug",
-      "pdb",
-      "sha256",
-      ".sig",
-      ".json",
-      ".txt",
-      ".md",
-      "checksum"
-    ],
     "releases_url": "https://bgithub.xyz/codexu/note-gen/releases",
-    "repo_path": "codexu/note-gen"
+    "repo_path": "codexu/note-gen",
+    "installer_filename_regex": "NoteGen_[\\d.]+_x64-setup\\.exe",
+    "installer_extensions": [
+      ".exe"
+    ]
   },
   {
     "id": "markflowy",

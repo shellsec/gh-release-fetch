@@ -1,7 +1,7 @@
 [
   {
     "id": "jksv",
-    "简介": "把游戏存档备份到 SD 卡，或从备份还原",
+    "简介": "JKSV｜把游戏存档备份到 SD 卡，或从备份还原",
     "分类": "日常工具",
     "enabled": false,
     "aliases": [
@@ -10,7 +10,7 @@
       "存档还原"
     ],
     "repo_path": "J-D-K/JKSV",
-    "releases_url": "https://github.com/J-D-K/JKSV/releases",
+    "releases_url": "https://github.com/J-D-K/JKSV/releases/latest",
     "run_installer": false,
     "kill_before_install": false,
     "windows_installer": false,
@@ -22,8 +22,7 @@
       ".nro"
     ],
     "installer_markers": [
-      "JKSV",
-      ".nro"
+      "JKSV.nro"
     ],
     "installer_markers_match_all": true,
     "use_download_filename": true,
@@ -51,7 +50,9 @@
     },
     "download_names": [
       "JKSV.nro"
-    ]
+    ],
+    "installer_filename_regex": "^JKSV\\.nro$",
+    "_目录来源": "BoleSync"
   },
   {
     "id": "sys-clk",
@@ -158,7 +159,7 @@
   },
   {
     "id": "ftpd",
-    "简介": "用手机或电脑通过 FTP 读写 SD 卡文件",
+    "简介": "ftpd｜用手机或电脑通过 FTP 读写 SD 卡文件",
     "分类": "日常工具",
     "enabled": false,
     "aliases": [
@@ -167,7 +168,7 @@
       "无线传输"
     ],
     "repo_path": "mtheall/ftpd",
-    "releases_url": "https://github.com/mtheall/ftpd/releases",
+    "releases_url": "https://github.com/mtheall/ftpd/releases/latest",
     "run_installer": false,
     "kill_before_install": false,
     "windows_installer": false,
@@ -207,7 +208,9 @@
     },
     "download_names": [
       "ftpd.nro"
-    ]
+    ],
+    "installer_filename_regex": "^ftpd\\.nro$",
+    "_目录来源": "BoleSync"
   },
   {
     "id": "tesla-menu",
@@ -319,7 +322,7 @@
   },
   {
     "id": "nx-shell",
-    "简介": "在 Switch 上浏览和整理 SD 卡文件",
+    "简介": "NX-Shell｜在 Switch 上浏览和整理 SD 卡文件",
     "分类": "日常工具",
     "enabled": false,
     "aliases": [
@@ -327,7 +330,7 @@
       "文件管理"
     ],
     "repo_path": "joel16/NX-Shell",
-    "releases_url": "https://github.com/joel16/NX-Shell/releases",
+    "releases_url": "https://github.com/joel16/NX-Shell/releases/latest",
     "run_installer": false,
     "kill_before_install": false,
     "windows_installer": false,
@@ -339,8 +342,7 @@
       ".nro"
     ],
     "installer_markers": [
-      "NX-Shell",
-      ".nro"
+      "NX-Shell.nro"
     ],
     "installer_markers_match_all": true,
     "use_download_filename": true,
@@ -368,11 +370,13 @@
     },
     "download_names": [
       "NX-Shell.nro"
-    ]
+    ],
+    "installer_filename_regex": "^NX\\-Shell\\.nro$",
+    "_目录来源": "BoleSync"
   },
   {
     "id": "edizon",
-    "简介": "备份、还原或编辑游戏存档",
+    "简介": "EdiZon｜备份、还原或编辑游戏存档",
     "分类": "日常工具",
     "enabled": false,
     "aliases": [
@@ -381,7 +385,7 @@
       "存档修改"
     ],
     "repo_path": "WerWolv/EdiZon",
-    "releases_url": "https://github.com/WerWolv/EdiZon/releases",
+    "releases_url": "https://github.com/WerWolv/EdiZon/releases/latest",
     "run_installer": false,
     "kill_before_install": false,
     "windows_installer": false,
@@ -393,8 +397,7 @@
       ".nro"
     ],
     "installer_markers": [
-      "EdiZon",
-      ".nro"
+      "EdiZon.nro"
     ],
     "installer_markers_match_all": true,
     "use_download_filename": true,
@@ -422,7 +425,9 @@
     },
     "download_names": [
       "EdiZon.nro"
-    ]
+    ],
+    "installer_filename_regex": "^EdiZon\\.nro$",
+    "_目录来源": "BoleSync"
   },
   {
     "id": "homeguard",
@@ -478,8 +483,8 @@
   {
     "id": "dbi",
     "repo_path": "rashevskyv/dbi",
-    "releases_url": "https://github.com/rashevskyv/dbi/releases",
-    "简介": "通过 USB 或 MTP 在电脑和 Switch 之间传文件",
+    "releases_url": "https://github.com/rashevskyv/dbi/releases/latest",
+    "简介": "DBI｜通过 USB 或 MTP 在电脑和 Switch 之间传文件",
     "分类": "日常工具",
     "enabled": false,
     "aliases": [
@@ -524,7 +529,9 @@
     },
     "download_names": [
       "DBI.nro"
-    ]
+    ],
+    "installer_filename_regex": "^DBI\\.nro$",
+    "_目录来源": "BoleSync"
   },
   {
     "id": "hb-appstore",
@@ -1045,51 +1052,6 @@
     ]
   },
   {
-    "id": "nx-activity-log-zdm",
-    "简介": "用中文查看各游戏的游玩时长",
-    "分类": "日常工具",
-    "enabled": false,
-    "aliases": [
-      "游玩时间",
-      "游戏时长"
-    ],
-    "repo_path": "zdm65477730/NX-Activity-Log",
-    "releases_url": "https://github.com/zdm65477730/NX-Activity-Log/releases",
-    "run_installer": false,
-    "kill_before_install": false,
-    "使用说明": "游玩时间记录工具汉化分支；主机端 NRO。",
-    "_核查": {
-      "日期": "2026-10-19",
-      "状态": "release",
-      "来源": "https://github.com/zdm65477730/NX-Activity-Log/releases/tag/v1.5.9",
-      "发布标签": "v1.5.9",
-      "发布时间": "2026-08-24T08:28:23Z"
-    },
-    "prefer_api_assets": true,
-    "version_tag_as_on_github": true,
-    "windows_installer": false,
-    "process_name": "",
-    "installer_extensions": [
-      ".nro"
-    ],
-    "installer_markers": [
-      "NX-Activity-Log.nro"
-    ],
-    "installer_markers_match_all": true,
-    "use_download_filename": true,
-    "save_name": "nx-activity-log-zdm.nro",
-    "save_subdir": "nx-activity-log-zdm",
-    "href_exclude_substrings": [
-      "source",
-      "Source",
-      "debug",
-      "Debug"
-    ],
-    "download_names": [
-      "NX-Activity-Log.nro"
-    ]
-  },
-  {
     "id": "sphaira",
     "简介": "在一个菜单里启动自制应用、浏览文件和找工具",
     "分类": "日常工具",
@@ -1137,7 +1099,7 @@
   },
   {
     "id": "switch-time",
-    "简介": "联网校准 Switch 的系统时间",
+    "简介": "联网校时｜联网校准 Switch 的系统时间",
     "分类": "日常工具",
     "enabled": false,
     "aliases": [
@@ -1146,7 +1108,7 @@
       "switchtime"
     ],
     "repo_path": "3096/switch-time",
-    "releases_url": "https://github.com/3096/switch-time/releases",
+    "releases_url": "https://github.com/3096/switch-time/releases/latest",
     "run_installer": false,
     "kill_before_install": false,
     "使用说明": "下载校时 NRO。使用前请确认 Switch 已联网。",
@@ -1179,11 +1141,13 @@
     ],
     "download_names": [
       "switch-time.nro"
-    ]
+    ],
+    "installer_filename_regex": "^switch\\-time\\.nro$",
+    "_目录来源": "BoleSync"
   },
   {
     "id": "tencent-switcher-gui",
-    "简介": "在 Switch 上切换系统区域",
+    "简介": "国行｜在 Switch 上切换系统区域",
     "分类": "日常工具",
     "enabled": false,
     "aliases": [
@@ -1192,7 +1156,7 @@
       "腾讯"
     ],
     "repo_path": "CaiMiao/Tencent-switcher-GUI",
-    "releases_url": "https://github.com/CaiMiao/Tencent-switcher-GUI/releases",
+    "releases_url": "https://github.com/CaiMiao/Tencent-switcher-GUI/releases/latest",
     "run_installer": false,
     "kill_before_install": false,
     "使用说明": "下载当前公开 Release。可切换的区域和使用条件以项目说明为准。",
@@ -1225,7 +1189,9 @@
     ],
     "download_names": [
       "tencent-switcher-gui.nro"
-    ]
+    ],
+    "installer_filename_regex": "^tencent\\-switcher\\-gui\\.nro$",
+    "_目录来源": "BoleSync"
   },
   {
     "id": "tinwoo",
@@ -1306,5 +1272,46 @@
     ],
     "save_subdir": "saltynx",
     "save_name": "SaltyNX.zip"
+  },
+  {
+    "id": "simplemodmanager",
+    "简介": "SimpleModManager｜在 Switch 上启用、停用和整理游戏模组",
+    "分类": "日常工具",
+    "enabled": false,
+    "aliases": [
+      "SimpleModManager",
+      "模组管理",
+      "MOD 管理"
+    ],
+    "repo_path": "nadrino/SimpleModManager",
+    "releases_url": "https://github.com/nadrino/SimpleModManager/releases/latest",
+    "run_installer": false,
+    "prefer_api_assets": true,
+    "version_tag_as_on_github": true,
+    "installer_extensions": [
+      ".nro"
+    ],
+    "download_names": [
+      "SimpleModManager.nro"
+    ],
+    "href_exclude_substrings": [
+      "SimpleModManagerConsole"
+    ],
+    "use_download_filename": true,
+    "save_subdir": "simplemodmanager",
+    "save_name": "SimpleModManager.nro",
+    "使用说明": "下载图形版 NRO。模组目录和兼容性见项目说明。",
+    "_核查": {
+      "日期": "2026-11-06",
+      "来源": "https://github.com/nadrino/SimpleModManager/releases/expanded_assets/2.1.4",
+      "状态": "release",
+      "发布标签": "2.1.4"
+    },
+    "installer_markers": [
+      "SimpleModManager.nro"
+    ],
+    "installer_filename_regex": "^SimpleModManager\\.nro$",
+    "windows_installer": false,
+    "_目录来源": "BoleSync"
   }
 ]

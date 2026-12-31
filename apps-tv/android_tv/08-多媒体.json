@@ -443,5 +443,40 @@
       "媒体播放器",
       "网盘播放器"
     ]
+  },
+  {
+    "id": "tvapp",
+    "简介": "TVAPP（Android TV 应用与 TVBox 配置资源索引）",
+    "分类": "多媒体",
+    "子分类": "电视盒子资源",
+    "enabled": false,
+    "open_page_only": true,
+    "open_page_url": "https://github.com/youhunwl/TVAPP",
+    "run_installer": false,
+    "aliases": [
+      "TVAPP",
+      "IPTV",
+      "TVBox",
+      "电视盒子",
+      "配置资源"
+    ],
+    "repo_path": "youhunwl/TVAPP"
+  },
+  {
+    "id": "tvbox-resource-guide",
+    "简介": "TVBox 全家桶（软件与配置资源导航）",
+    "分类": "多媒体",
+    "子分类": "电视盒子资源",
+    "enabled": false,
+    "open_page_only": true,
+    "open_page_url": "https://zoo.ink/tvbox.html",
+    "run_installer": false,
+    "aliases": [
+      "TVBox",
+      "全家桶",
+      "yxzhi",
+      "电视盒子",
+      "配置资源"
+    ]
   }
 ]

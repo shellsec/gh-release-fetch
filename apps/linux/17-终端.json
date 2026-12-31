@@ -542,5 +542,27 @@
     ],
     "releases_url": "https://bgithub.xyz/aoyiduo/woterm/releases",
     "repo_path": "aoyiduo/woterm"
+  },
+  {
+    "id": "otty-shell",
+    "简介": "OTTY（otty.run 开源终端工作区）",
+    "分类": "终端",
+    "子分类": "终端工作区",
+    "enabled": false,
+    "run_installer": false,
+    "open_page_url": "https://github.com/otty-shell/otty/releases",
+    "aliases": [
+      "OTTY",
+      "otty.run",
+      "命令块"
+    ],
+    "repo_path": "otty-shell/otty",
+    "releases_url": "https://github.com/otty-shell/otty/releases",
+    "prefer_api_assets": true,
+    "installer_filename_regex": "otty-.+-linux-x86_64\\.AppImage",
+    "installer_extensions": [
+      ".AppImage"
+    ],
+    "use_download_filename": true
   }
 ]

@@ -30,9 +30,10 @@
       ".txt"
     ],
     "use_download_filename": true,
-    "save_name": "ente_photos.apk",
-    "releases_url": "https://bgithub.xyz/ente-io/ente/releases",
-    "repo_path": "ente-io/ente"
+    "releases_url": "https://github.com/ente-io/ente/releases/tag/photos-v1.3.71",
+    "repo_path": "ente-io/ente",
+    "pinned_release_tag": "photos-v1.3.71",
+    "open_page_url": "https://github.com/ente-io/ente/releases/tag/photos-v1.3.71"
   },
   {
     "id": "floccus",
@@ -113,28 +114,13 @@
     "kill_before_install": false,
     "windows_installer": false,
     "process_name": "",
+    "use_download_filename": true,
+    "releases_url": "https://bgithub.xyz/wallabag/android-app/releases",
+    "repo_path": "wallabag/android-app",
+    "installer_filename_regex": "wallabag-[\\d.]+\\.apk",
     "installer_extensions": [
       ".apk"
-    ],
-    "installer_markers_match_all": true,
-    "installer_markers": [
-      "wallabag",
-      "release.apk"
-    ],
-    "href_exclude_substrings": [
-      "debug",
-      ".aab",
-      "debug",
-      "test",
-      "unsigned",
-      "sources",
-      ".json",
-      ".txt"
-    ],
-    "use_download_filename": true,
-    "save_name": "wallabag.apk",
-    "releases_url": "https://bgithub.xyz/wallabag/android-app/releases",
-    "repo_path": "wallabag/android-app"
+    ]
   },
   {
     "id": "proton_drive",
@@ -274,5 +260,26 @@
     "installer_filename_regex": "^app\\-universal\\-release\\.apk$",
     "use_download_filename": true,
     "windows_installer": false
+  },
+  {
+    "id": "trending-android-mahmud0808-teledrive",
+    "repo_path": "Mahmud0808/TeleDrive",
+    "open_page_only": false,
+    "open_page_url": "https://github.com/Mahmud0808/TeleDrive/releases",
+    "prefer_api_assets": true,
+    "use_download_filename": true,
+    "releases_url": "https://github.com/Mahmud0808/TeleDrive/releases",
+    "installer_extensions": [
+      ".apk"
+    ],
+    "installer_filename_regex": "^TeleDrive\\-\\d+(?:\\.\\d+){1,3}\\-universal\\-release\\.apk$",
+    "简介": "TeleDrive（云盘与文件备份管理）",
+    "分类": "备份",
+    "aliases": [
+      "Mahmud0808/TeleDrive",
+      "android"
+    ],
+    "enabled": false,
+    "run_installer": false
   }
 ]

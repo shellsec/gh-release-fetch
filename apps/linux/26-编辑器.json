@@ -214,7 +214,7 @@
     "enabled": false,
     "prefer_api_assets": true,
     "version_tag_as_on_github": true,
-    "releases_url": "https://bgithub.xyz/Alexey-T/CudaText/releases",
+    "releases_url": "https://cudatext.github.io/download.html",
     "repo_path": "Alexey-T/CudaText",
     "windows_installer": false,
     "process_name": "",
@@ -238,7 +238,9 @@
       ".pkg",
       ".exe",
       ".msi"
-    ]
+    ],
+    "open_page_only": true,
+    "open_page_url": "https://cudatext.github.io/download.html"
   },
   {
     "id": "atom_editor",
@@ -544,25 +546,24 @@
     "简介": "ZCode（GLM 官方 AI 编程桌面端，manifest：cdn-zcode.z.ai）",
     "分类": "编辑器",
     "enabled": false,
-    "resolve_via": "github_pages_manifest",
-    "manifest_item_id": "zcode",
     "version_tag_as_on_github": true,
     "use_download_filename": true,
     "url_hint": "zcode",
     "windows_installer": false,
     "process_name": "",
     "kill_before_install": false,
-    "run_installer": false
+    "run_installer": false,
+    "fixed_download_url": "https://cdn-zcode.z.ai/zcode/electron/releases/4.2.0/linux-x64/ZCode-4.2.0-linux-x64.AppImage",
+    "installer_extensions": [
+      ".AppImage"
+    ]
   },
   {
     "id": "windsurf",
     "简介": "Windsurf / Devin Desktop Linux（manifest；tar.gz）",
     "分类": "编辑器",
     "enabled": false,
-    "resolve_via": "github_pages_manifest",
-    "manifest_item_id": "windsurf",
     "version_tag_as_on_github": true,
-    "use_download_filename": true,
     "windows_installer": false,
     "process_name": "",
     "kill_before_install": false,
@@ -570,7 +571,10 @@
     "installer_extensions": [
       ".tar.gz"
     ],
-    "url_hint": "windsurf"
+    "url_hint": "windsurf",
+    "open_page_only": true,
+    "open_page_url": "https://devin.ai/download",
+    "releases_url": "https://devin.ai/download"
   },
   {
     "id": "helix",
@@ -636,10 +640,6 @@
     "process_name": "",
     "kill_before_install": false,
     "run_installer": false,
-    "installer_markers": [
-      "sublime_merge_build",
-      "_x64.deb"
-    ],
     "href_exclude_substrings": [
       "win",
       "osx",
@@ -648,10 +648,10 @@
     "installer_extensions": [
       ".deb"
     ],
-    "use_download_filename": true,
-    "save_name": "sublime_merge.deb",
-    "releases_url": "https://bgithub.xyz/sublimehq/sublime_merge/releases",
-    "repo_path": "sublimehq/sublime_merge"
+    "releases_url": "https://www.sublimemerge.com/download",
+    "repo_path": "sublimehq/sublime_merge",
+    "open_page_only": true,
+    "open_page_url": "https://www.sublimemerge.com/download"
   },
   {
     "id": "markdown_it",
@@ -732,39 +732,6 @@
     "run_installer": false
   },
   {
-    "id": "t3code",
-    "简介": "T3 Code（Linux x86_64 AppImage）",
-    "分类": "编辑器",
-    "enabled": false,
-    "prefer_api_assets": true,
-    "version_tag_as_on_github": true,
-    "windows_installer": false,
-    "process_name": "",
-    "kill_before_install": false,
-    "run_installer": false,
-    "use_download_filename": true,
-    "href_exclude_substrings": [
-      ".exe",
-      ".dmg",
-      ".zip"
-    ],
-    "installer_markers_match_all": true,
-    "installer_markers": [
-      "T3-Code-",
-      "x86_64.AppImage"
-    ],
-    "installer_extensions": [
-      ".AppImage"
-    ],
-    "aliases": [
-      "t3code",
-      "t3 code",
-      "T3 Code"
-    ],
-    "releases_url": "https://bgithub.xyz/pingdotgg/t3code/releases",
-    "repo_path": "pingdotgg/t3code"
-  },
-  {
     "id": "microsoft_edit",
     "简介": "Microsoft Edit（Linux x86_64 tar.gz）",
     "分类": "编辑器",
@@ -797,5 +764,64 @@
     ],
     "releases_url": "https://bgithub.xyz/microsoft/edit/releases",
     "repo_path": "microsoft/edit"
+  },
+  {
+    "id": "openidea-x64",
+    "简介": "OpenIDEA（Rust 开发的多语言 IDE，x64 AppImage）",
+    "分类": "编辑器",
+    "repo_path": "l0ng-ai/openidea",
+    "releases_url": "https://github.com/l0ng-ai/openidea/releases",
+    "enabled": false,
+    "run_installer": false,
+    "prefer_api_assets": true,
+    "version_tag_as_on_github": true,
+    "use_download_filename": true,
+    "installer_filename_regex": "OpenIDEA_\\d+(?:\\.\\d+)+_amd64\\.AppImage",
+    "aliases": [
+      "OpenIDEA",
+      "OpenIdea",
+      "Rust IDE"
+    ]
+  },
+  {
+    "id": "openidea-arm64",
+    "简介": "OpenIDEA（Rust 开发的多语言 IDE，arm64 AppImage）",
+    "分类": "编辑器",
+    "repo_path": "l0ng-ai/openidea",
+    "releases_url": "https://github.com/l0ng-ai/openidea/releases",
+    "enabled": false,
+    "run_installer": false,
+    "prefer_api_assets": true,
+    "version_tag_as_on_github": true,
+    "use_download_filename": true,
+    "installer_filename_regex": "OpenIDEA_\\d+(?:\\.\\d+)+_aarch64\\.AppImage",
+    "aliases": [
+      "OpenIDEA",
+      "OpenIdea",
+      "Rust IDE"
+    ]
+  },
+  {
+    "id": "typora_plugin",
+    "简介": "Typora Plugin（Typora 插件合集，需先安装 Typora，解压后按仓库说明安装）",
+    "分类": "编辑器",
+    "子分类": "编辑器插件",
+    "aliases": [
+      "Typora 插件",
+      "Typora 增强",
+      "Markdown 插件",
+      "typora-plugin"
+    ],
+    "repo_path": "obgnail/typora_plugin",
+    "open_page_url": "https://github.com/obgnail/typora_plugin",
+    "releases_url": "https://github.com/obgnail/typora_plugin/releases",
+    "prefer_api_assets": true,
+    "use_download_filename": true,
+    "installer_filename_regex": "^typora-plugin@v\\d+(?:\\.\\d+)+\\.zip$",
+    "installer_extensions": [
+      ".zip"
+    ],
+    "enabled": false,
+    "run_installer": false
   }
 ]

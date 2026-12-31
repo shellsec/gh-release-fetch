@@ -295,10 +295,6 @@
     "process_name": "",
     "kill_before_install": false,
     "run_installer": false,
-    "installer_markers": [
-      "scummvm-",
-      "Linux-x86_64.AppImage"
-    ],
     "href_exclude_substrings": [
       "win",
       "mac"
@@ -306,10 +302,10 @@
     "installer_extensions": [
       ".AppImage"
     ],
-    "use_download_filename": true,
-    "save_name": "scummvm.AppImage",
-    "releases_url": "https://bgithub.xyz/scummvm/scummvm/releases",
-    "repo_path": "scummvm/scummvm"
+    "releases_url": "https://www.scummvm.org/downloads/",
+    "repo_path": "scummvm/scummvm",
+    "open_page_only": true,
+    "open_page_url": "https://www.scummvm.org/downloads/"
   },
   {
     "id": "sunshine",
@@ -945,5 +941,1651 @@
     "子分类": "经典游戏",
     "open_page_only": true,
     "open_page_url": "https://hypersomnia.io/"
+  },
+  {
+    "id": "game-diasurgical-devilutionx",
+    "分类": "游戏",
+    "子分类": "重制与增强版",
+    "repo_path": "diasurgical/DevilutionX",
+    "enabled": false,
+    "run_installer": false,
+    "aliases": [
+      "重制与增强版",
+      "DevilutionX",
+      "diasurgical/DevilutionX",
+      "游戏改版",
+      "增强版",
+      "移植版",
+      "游戏重制",
+      "经典游戏"
+    ],
+    "releases_url": "https://github.com/diasurgical/DevilutionX/releases",
+    "prefer_api_assets": true,
+    "version_tag_as_on_github": true,
+    "use_download_filename": true,
+    "installer_filename_regex": "^devilutionx\\-linux\\-x86_64\\.appimage$",
+    "installer_extensions": [
+      ".appimage"
+    ],
+    "windows_installer": false,
+    "简介": "DevilutionX（暗黑破坏神增强引擎，需自备游戏数据，x64 appimage）"
+  },
+  {
+    "id": "game-vcmi-vcmi",
+    "分类": "游戏",
+    "子分类": "重制与增强版",
+    "repo_path": "vcmi/vcmi",
+    "enabled": false,
+    "run_installer": false,
+    "aliases": [
+      "重制与增强版",
+      "vcmi",
+      "vcmi/vcmi",
+      "游戏改版",
+      "增强版",
+      "移植版",
+      "游戏重制",
+      "经典游戏"
+    ],
+    "releases_url": "https://github.com/vcmi/vcmi/releases",
+    "prefer_api_assets": true,
+    "version_tag_as_on_github": true,
+    "use_download_filename": true,
+    "installer_filename_regex": "^VCMI\\-Linux\\-x64\\.AppImage$",
+    "installer_extensions": [
+      ".AppImage"
+    ],
+    "windows_installer": false,
+    "简介": "vcmi（英雄无敌3引擎与模组支持，需自备游戏数据，x64 AppImage）"
+  },
+  {
+    "id": "game-ihhub-fheroes2",
+    "分类": "游戏",
+    "子分类": "重制与增强版",
+    "repo_path": "ihhub/fheroes2",
+    "enabled": false,
+    "run_installer": false,
+    "aliases": [
+      "重制与增强版",
+      "fheroes2",
+      "ihhub/fheroes2",
+      "游戏改版",
+      "增强版",
+      "移植版",
+      "游戏重制",
+      "经典游戏"
+    ],
+    "releases_url": "https://github.com/ihhub/fheroes2/releases",
+    "prefer_api_assets": true,
+    "version_tag_as_on_github": true,
+    "use_download_filename": true,
+    "installer_filename_regex": "^fheroes2_ubuntu_x86\\-64_SDL2\\.zip$",
+    "installer_extensions": [
+      ".zip"
+    ],
+    "windows_installer": false,
+    "简介": "fheroes2（英雄无敌2高清引擎，需自备游戏数据，x64 zip）"
+  },
+  {
+    "id": "game-xproger-openlara",
+    "分类": "游戏",
+    "子分类": "重制与增强版",
+    "repo_path": "XProger/OpenLara",
+    "enabled": false,
+    "run_installer": false,
+    "aliases": [
+      "重制与增强版",
+      "OpenLara",
+      "XProger/OpenLara",
+      "游戏改版",
+      "增强版",
+      "移植版",
+      "游戏重制",
+      "经典游戏"
+    ],
+    "releases_url": "https://github.com/XProger/OpenLara/releases",
+    "prefer_api_assets": true,
+    "version_tag_as_on_github": true,
+    "use_download_filename": true,
+    "installer_filename_regex": "^OpenLara_nix\\.zip$",
+    "installer_extensions": [
+      ".zip"
+    ],
+    "windows_installer": false,
+    "简介": "OpenLara（古墓丽影引擎，需自备游戏数据，zip）"
+  },
+  {
+    "id": "game-thextech-thextech",
+    "分类": "游戏",
+    "子分类": "重制与增强版",
+    "repo_path": "TheXTech/TheXTech",
+    "enabled": false,
+    "run_installer": false,
+    "aliases": [
+      "重制与增强版",
+      "TheXTech",
+      "TheXTech/TheXTech",
+      "游戏改版",
+      "增强版",
+      "移植版"
+    ],
+    "releases_url": "https://github.com/TheXTech/TheXTech/releases",
+    "prefer_api_assets": true,
+    "version_tag_as_on_github": true,
+    "use_download_filename": true,
+    "installer_filename_regex": "^thextech\\-bin\\-v\\d+(?:\\.\\d+){1,3}\\-x86\\-64\\.flatpak$",
+    "installer_extensions": [
+      ".flatpak"
+    ],
+    "windows_installer": false,
+    "简介": "TheXTech（横版平台游戏引擎，运行环境，素材另备，x64 flatpak）"
+  },
+  {
+    "id": "game-gameflorist-dunedynasty",
+    "分类": "游戏",
+    "子分类": "重制与增强版",
+    "repo_path": "gameflorist/dunedynasty",
+    "enabled": false,
+    "run_installer": false,
+    "aliases": [
+      "重制与增强版",
+      "dunedynasty",
+      "gameflorist/dunedynasty",
+      "游戏改版",
+      "增强版",
+      "移植版",
+      "游戏重制",
+      "经典游戏"
+    ],
+    "releases_url": "https://github.com/gameflorist/dunedynasty/releases",
+    "prefer_api_assets": true,
+    "version_tag_as_on_github": true,
+    "use_download_filename": true,
+    "installer_filename_regex": "^dunedynasty\\-v\\d+(?:\\.\\d+){1,3}\\-linux\\-x86\\-64\\.zip$",
+    "installer_extensions": [
+      ".zip"
+    ],
+    "windows_installer": false,
+    "简介": "dunedynasty（沙丘2增强版，需自备游戏数据，x64 zip）"
+  },
+  {
+    "id": "game-fabiangreffrath-woof",
+    "分类": "游戏",
+    "子分类": "重制与增强版",
+    "repo_path": "fabiangreffrath/woof",
+    "enabled": false,
+    "run_installer": false,
+    "aliases": [
+      "重制与增强版",
+      "woof",
+      "fabiangreffrath/woof",
+      "游戏改版",
+      "增强版",
+      "移植版"
+    ],
+    "releases_url": "https://github.com/fabiangreffrath/woof/releases",
+    "prefer_api_assets": true,
+    "version_tag_as_on_github": true,
+    "use_download_filename": true,
+    "installer_filename_regex": "^Woof\\-\\d+(?:\\.\\d+){1,3}\\-Linux\\.AppImage$",
+    "installer_extensions": [
+      ".AppImage"
+    ],
+    "windows_installer": false,
+    "简介": "woof（毁灭战士增强端口，需自备游戏数据，AppImage）"
+  },
+  {
+    "id": "game-uzdoom-uzdoom",
+    "分类": "游戏",
+    "子分类": "重制与增强版",
+    "repo_path": "UZDoom/UZDoom",
+    "enabled": false,
+    "run_installer": false,
+    "aliases": [
+      "重制与增强版",
+      "UZDoom",
+      "UZDoom/UZDoom",
+      "游戏改版",
+      "增强版",
+      "移植版"
+    ],
+    "releases_url": "https://github.com/UZDoom/UZDoom/releases",
+    "prefer_api_assets": true,
+    "version_tag_as_on_github": true,
+    "use_download_filename": true,
+    "installer_filename_regex": "^Linux\\-UZDoom\\-Release\\-x86_64\\.AppImage$",
+    "installer_extensions": [
+      ".AppImage"
+    ],
+    "windows_installer": false,
+    "简介": "UZDoom（GZDoom社区分支，需自备游戏数据，x64 AppImage）"
+  },
+  {
+    "id": "game-bibendovsky-bstone",
+    "分类": "游戏",
+    "子分类": "重制与增强版",
+    "repo_path": "bibendovsky/bstone",
+    "enabled": false,
+    "run_installer": false,
+    "aliases": [
+      "重制与增强版",
+      "bstone",
+      "bibendovsky/bstone",
+      "游戏改版",
+      "增强版",
+      "移植版"
+    ],
+    "releases_url": "https://github.com/bibendovsky/bstone/releases",
+    "prefer_api_assets": true,
+    "version_tag_as_on_github": true,
+    "use_download_filename": true,
+    "installer_filename_regex": "^bstone\\-\\d+(?:\\.\\d+){1,3}\\+[a-f0-9]+\\-Linux\\.zip$",
+    "installer_extensions": [
+      ".zip"
+    ],
+    "windows_installer": false,
+    "简介": "bstone（BlakeStone增强引擎，需自备游戏数据，zip）"
+  },
+  {
+    "id": "game-novum-vkquake",
+    "分类": "游戏",
+    "子分类": "重制与增强版",
+    "repo_path": "Novum/vkQuake",
+    "enabled": false,
+    "run_installer": false,
+    "aliases": [
+      "重制与增强版",
+      "vkQuake",
+      "Novum/vkQuake",
+      "游戏改版",
+      "增强版",
+      "移植版"
+    ],
+    "releases_url": "https://github.com/Novum/vkQuake/releases",
+    "prefer_api_assets": true,
+    "version_tag_as_on_github": true,
+    "use_download_filename": true,
+    "installer_filename_regex": "^vkQuake\\-\\d+(?:\\.\\d+){1,3}\\-x86_64\\.AppImage$",
+    "installer_extensions": [
+      ".AppImage"
+    ],
+    "windows_installer": false,
+    "简介": "vkQuake（雷神之锤Vulkan版，需自备游戏数据，x64 AppImage）"
+  },
+  {
+    "id": "game-jacoders-openjk",
+    "分类": "游戏",
+    "子分类": "重制与增强版",
+    "repo_path": "JACoders/OpenJK",
+    "enabled": false,
+    "run_installer": false,
+    "aliases": [
+      "重制与增强版",
+      "OpenJK",
+      "JACoders/OpenJK",
+      "游戏改版",
+      "增强版",
+      "移植版"
+    ],
+    "releases_url": "https://github.com/JACoders/OpenJK/releases",
+    "prefer_api_assets": true,
+    "version_tag_as_on_github": true,
+    "use_download_filename": true,
+    "installer_filename_regex": "^OpenJK\\-linux\\-x86_64\\.tar\\.gz$",
+    "installer_extensions": [
+      ".tar.gz"
+    ],
+    "windows_installer": false,
+    "简介": "OpenJK（绝地武士系列引擎，需自备游戏数据，x64 tar.gz）"
+  },
+  {
+    "id": "game-interkarma-daggerfall-unity",
+    "分类": "游戏",
+    "子分类": "重制与增强版",
+    "repo_path": "Interkarma/daggerfall-unity",
+    "enabled": false,
+    "run_installer": false,
+    "aliases": [
+      "重制与增强版",
+      "daggerfall-unity",
+      "Interkarma/daggerfall-unity",
+      "游戏改版",
+      "增强版",
+      "移植版"
+    ],
+    "releases_url": "https://github.com/Interkarma/daggerfall-unity/releases",
+    "prefer_api_assets": true,
+    "version_tag_as_on_github": true,
+    "use_download_filename": true,
+    "installer_filename_regex": "^dfu_linux_64bit\\-v\\d+(?:\\.\\d+){1,3}\\.zip$",
+    "installer_extensions": [
+      ".zip"
+    ],
+    "windows_installer": false,
+    "简介": "daggerfall-unity（上古卷轴2引擎，需自备游戏数据，zip）"
+  },
+  {
+    "id": "game-alexbatalov-fallout1-ce",
+    "分类": "游戏",
+    "子分类": "重制与增强版",
+    "repo_path": "alexbatalov/fallout1-ce",
+    "enabled": false,
+    "run_installer": false,
+    "aliases": [
+      "重制与增强版",
+      "fallout1-ce",
+      "alexbatalov/fallout1-ce",
+      "游戏改版",
+      "增强版",
+      "移植版",
+      "游戏重制",
+      "经典游戏"
+    ],
+    "releases_url": "https://github.com/alexbatalov/fallout1-ce/releases",
+    "prefer_api_assets": true,
+    "version_tag_as_on_github": true,
+    "use_download_filename": true,
+    "installer_filename_regex": "^fallout\\-ce\\-linux\\-x64\\.tar\\.gz$",
+    "installer_extensions": [
+      ".tar.gz"
+    ],
+    "windows_installer": false,
+    "简介": "fallout1-ce（辐射1社区版，需自备游戏数据，x64 tar.gz）"
+  },
+  {
+    "id": "game-alexbatalov-fallout2-ce",
+    "分类": "游戏",
+    "子分类": "重制与增强版",
+    "repo_path": "alexbatalov/fallout2-ce",
+    "enabled": false,
+    "run_installer": false,
+    "aliases": [
+      "重制与增强版",
+      "fallout2-ce",
+      "alexbatalov/fallout2-ce",
+      "游戏改版",
+      "增强版",
+      "移植版",
+      "游戏重制",
+      "经典游戏"
+    ],
+    "releases_url": "https://github.com/alexbatalov/fallout2-ce/releases",
+    "prefer_api_assets": true,
+    "version_tag_as_on_github": true,
+    "use_download_filename": true,
+    "installer_filename_regex": "^fallout2\\-ce\\-linux\\-x64\\.tar\\.gz$",
+    "installer_extensions": [
+      ".tar.gz"
+    ],
+    "windows_installer": false,
+    "简介": "fallout2-ce（辐射2社区版，需自备游戏数据，x64 tar.gz）"
+  },
+  {
+    "id": "game-supertux-supertux",
+    "分类": "游戏",
+    "子分类": "开源游戏",
+    "repo_path": "SuperTux/supertux",
+    "enabled": false,
+    "run_installer": false,
+    "aliases": [
+      "开源游戏",
+      "supertux",
+      "SuperTux/supertux"
+    ],
+    "releases_url": "https://github.com/SuperTux/supertux/releases",
+    "prefer_api_assets": true,
+    "version_tag_as_on_github": true,
+    "use_download_filename": true,
+    "installer_filename_regex": "^SuperTux\\-v\\d+(?:\\.\\d+){1,3}\\.glibc2\\.43\\-x86_64\\.AppImage$",
+    "installer_extensions": [
+      ".AppImage"
+    ],
+    "windows_installer": false,
+    "简介": "supertux（横版平台冒险，glibc 2.43，x64 AppImage）"
+  },
+  {
+    "id": "game-teeworlds-teeworlds",
+    "分类": "游戏",
+    "子分类": "开源游戏",
+    "repo_path": "teeworlds/teeworlds",
+    "enabled": false,
+    "run_installer": false,
+    "aliases": [
+      "开源游戏",
+      "teeworlds",
+      "teeworlds/teeworlds"
+    ],
+    "releases_url": "https://github.com/teeworlds/teeworlds/releases",
+    "prefer_api_assets": true,
+    "version_tag_as_on_github": true,
+    "use_download_filename": true,
+    "installer_filename_regex": "^teeworlds\\-\\d+(?:\\.\\d+){1,3}\\-linux_x86_64\\.tar\\.gz$",
+    "installer_extensions": [
+      ".tar.gz"
+    ],
+    "windows_installer": false,
+    "简介": "teeworlds（横版多人对战，x64 tar.gz）"
+  },
+  {
+    "id": "game-00-evan-shattered-pixel-dungeon",
+    "分类": "游戏",
+    "子分类": "开源游戏",
+    "repo_path": "00-Evan/shattered-pixel-dungeon",
+    "enabled": false,
+    "run_installer": false,
+    "aliases": [
+      "开源游戏",
+      "shattered-pixel-dungeon",
+      "00-Evan/shattered-pixel-dungeon"
+    ],
+    "releases_url": "https://github.com/00-Evan/shattered-pixel-dungeon/releases",
+    "prefer_api_assets": true,
+    "version_tag_as_on_github": true,
+    "use_download_filename": true,
+    "installer_filename_regex": "^ShatteredPD\\-v\\d+(?:\\.\\d+){1,3}\\-Linux\\.zip$",
+    "installer_extensions": [
+      ".zip"
+    ],
+    "windows_installer": false,
+    "简介": "shattered-pixel-dungeon（破碎的像素地牢，zip）"
+  },
+  {
+    "id": "game-crawl-crawl",
+    "分类": "游戏",
+    "子分类": "开源游戏",
+    "repo_path": "crawl/crawl",
+    "enabled": false,
+    "run_installer": false,
+    "aliases": [
+      "开源游戏",
+      "Dungeon Crawl Stone Soup",
+      "crawl/crawl"
+    ],
+    "releases_url": "https://github.com/crawl/crawl/releases",
+    "prefer_api_assets": true,
+    "version_tag_as_on_github": true,
+    "use_download_filename": true,
+    "installer_filename_regex": "^dcss\\-\\d+(?:\\.\\d+){1,3}\\-linux\\-tiles\\.x86_64\\.AppImage$",
+    "installer_extensions": [
+      ".AppImage"
+    ],
+    "windows_installer": false,
+    "简介": "Dungeon Crawl Stone Soup（石头汤地牢探险，x64 AppImage）"
+  },
+  {
+    "id": "game-broguece-broguece",
+    "分类": "游戏",
+    "子分类": "开源游戏",
+    "repo_path": "BrogueCE/BrogueCE",
+    "enabled": false,
+    "run_installer": false,
+    "aliases": [
+      "开源游戏",
+      "BrogueCE",
+      "BrogueCE/BrogueCE",
+      "游戏改版",
+      "社区分支"
+    ],
+    "releases_url": "https://github.com/BrogueCE/BrogueCE/releases",
+    "prefer_api_assets": true,
+    "version_tag_as_on_github": true,
+    "use_download_filename": true,
+    "installer_filename_regex": "^BrogueCE\\-v\\d+(?:\\.\\d+){1,3}\\-linux\\-x86_64\\.zip$",
+    "installer_extensions": [
+      ".zip"
+    ],
+    "windows_installer": false,
+    "简介": "BrogueCE（Brogue社区版，x64 zip）"
+  },
+  {
+    "id": "game-cataclysmbn-cataclysm-bn",
+    "分类": "游戏",
+    "子分类": "开源游戏",
+    "repo_path": "cataclysmbn/Cataclysm-BN",
+    "enabled": false,
+    "run_installer": false,
+    "aliases": [
+      "开源游戏",
+      "Cataclysm: Bright Nights",
+      "cataclysmbn/Cataclysm-BN",
+      "游戏改版",
+      "社区分支"
+    ],
+    "releases_url": "https://github.com/cataclysmbn/Cataclysm-BN/releases",
+    "prefer_api_assets": true,
+    "version_tag_as_on_github": true,
+    "use_download_filename": true,
+    "installer_filename_regex": "^cbn\\-linux\\-tiles\\-x64\\-v\\d+(?:\\.\\d+){1,3}\\.tar\\.gz$",
+    "installer_extensions": [
+      ".tar.gz"
+    ],
+    "windows_installer": false,
+    "简介": "Cataclysm: Bright Nights（大灾变光明之夜分支，x64 tar.gz）"
+  },
+  {
+    "id": "game-redeclipse-base",
+    "分类": "游戏",
+    "子分类": "开源游戏",
+    "repo_path": "redeclipse/base",
+    "enabled": false,
+    "run_installer": false,
+    "aliases": [
+      "开源游戏",
+      "Red Eclipse",
+      "redeclipse/base"
+    ],
+    "releases_url": "https://github.com/redeclipse/base/releases",
+    "prefer_api_assets": true,
+    "version_tag_as_on_github": true,
+    "use_download_filename": true,
+    "installer_filename_regex": "^redeclipse_\\d+(?:\\.\\d+){1,3}_nix\\.tar\\.bz2$",
+    "installer_extensions": [
+      ".tar.bz2"
+    ],
+    "windows_installer": false,
+    "简介": "Red Eclipse（Red Eclipse竞技射击，tar.bz2）"
+  },
+  {
+    "id": "game-freedoom-freedoom",
+    "分类": "游戏",
+    "子分类": "开源游戏",
+    "repo_path": "freedoom/freedoom",
+    "enabled": false,
+    "run_installer": false,
+    "aliases": [
+      "开源游戏",
+      "freedoom",
+      "freedoom/freedoom"
+    ],
+    "releases_url": "https://github.com/freedoom/freedoom/releases",
+    "prefer_api_assets": true,
+    "version_tag_as_on_github": true,
+    "use_download_filename": true,
+    "installer_filename_regex": "^freedoom\\-\\d+(?:\\.\\d+){1,3}\\.zip$",
+    "installer_extensions": [
+      ".zip"
+    ],
+    "windows_installer": false,
+    "简介": "freedoom（自由内容射击游戏数据，需兼容Doom引擎，zip）"
+  },
+  {
+    "id": "game-naev-naev",
+    "分类": "游戏",
+    "子分类": "开源游戏",
+    "repo_path": "naev/naev",
+    "enabled": false,
+    "run_installer": false,
+    "aliases": [
+      "开源游戏",
+      "naev",
+      "naev/naev"
+    ],
+    "releases_url": "https://github.com/naev/naev/releases",
+    "prefer_api_assets": true,
+    "version_tag_as_on_github": true,
+    "use_download_filename": true,
+    "installer_filename_regex": "^naev\\-\\d+(?:\\.\\d+){1,3}\\-linux\\-x86\\-64\\.AppImage$",
+    "installer_extensions": [
+      ".AppImage"
+    ],
+    "windows_installer": false,
+    "简介": "naev（太空探索，x64 AppImage）"
+  },
+  {
+    "id": "game-performous-performous",
+    "分类": "游戏",
+    "子分类": "开源游戏",
+    "repo_path": "performous/performous",
+    "enabled": false,
+    "run_installer": false,
+    "aliases": [
+      "开源游戏",
+      "performous",
+      "performous/performous"
+    ],
+    "releases_url": "https://github.com/performous/performous/releases",
+    "prefer_api_assets": true,
+    "version_tag_as_on_github": true,
+    "use_download_filename": true,
+    "installer_filename_regex": "^Performous\\-\\d+(?:\\.\\d+){1,3}\\.AppImage$",
+    "installer_extensions": [
+      ".AppImage"
+    ],
+    "windows_installer": false,
+    "简介": "performous（音乐节奏，AppImage）"
+  },
+  {
+    "id": "game-itgmania-itgmania",
+    "分类": "游戏",
+    "子分类": "开源游戏",
+    "repo_path": "itgmania/itgmania",
+    "enabled": false,
+    "run_installer": false,
+    "aliases": [
+      "开源游戏",
+      "itgmania",
+      "itgmania/itgmania",
+      "游戏改版",
+      "社区分支"
+    ],
+    "releases_url": "https://github.com/itgmania/itgmania/releases",
+    "prefer_api_assets": true,
+    "version_tag_as_on_github": true,
+    "use_download_filename": true,
+    "installer_filename_regex": "^ITGmania\\-\\d+(?:\\.\\d+){1,3}\\-Linux\\.tar\\.gz$",
+    "installer_extensions": [
+      ".tar.gz"
+    ],
+    "windows_installer": false,
+    "简介": "itgmania（StepMania增强版，tar.gz）"
+  },
+  {
+    "id": "game-ppy-osu",
+    "分类": "游戏",
+    "子分类": "开源游戏",
+    "repo_path": "ppy/osu",
+    "enabled": false,
+    "run_installer": false,
+    "aliases": [
+      "开源游戏",
+      "osu",
+      "ppy/osu"
+    ],
+    "releases_url": "https://github.com/ppy/osu/releases",
+    "prefer_api_assets": true,
+    "version_tag_as_on_github": true,
+    "use_download_filename": true,
+    "installer_filename_regex": "^osu\\.AppImage$",
+    "installer_extensions": [
+      ".AppImage"
+    ],
+    "windows_installer": false,
+    "简介": "osu（osu节奏游戏，AppImage）"
+  },
+  {
+    "id": "game-pathoschild-smapi",
+    "分类": "游戏",
+    "子分类": "MOD 与扩展",
+    "repo_path": "Pathoschild/SMAPI",
+    "enabled": false,
+    "run_installer": false,
+    "aliases": [
+      "MOD 与扩展",
+      "SMAPI",
+      "Pathoschild/SMAPI"
+    ],
+    "releases_url": "https://github.com/Pathoschild/SMAPI/releases",
+    "prefer_api_assets": true,
+    "version_tag_as_on_github": true,
+    "use_download_filename": true,
+    "installer_filename_regex": "^SMAPI\\-\\d+(?:\\.\\d+){1,3}\\-installer\\.zip$",
+    "installer_extensions": [
+      ".zip"
+    ],
+    "windows_installer": false,
+    "简介": "SMAPI（星露谷物语模组加载器，zip）"
+  },
+  {
+    "id": "game-tmodloader-tmodloader",
+    "分类": "游戏",
+    "子分类": "MOD 与扩展",
+    "repo_path": "tModLoader/tModLoader",
+    "enabled": false,
+    "run_installer": false,
+    "aliases": [
+      "MOD 与扩展",
+      "tModLoader",
+      "tModLoader/tModLoader"
+    ],
+    "releases_url": "https://github.com/tModLoader/tModLoader/releases",
+    "prefer_api_assets": true,
+    "version_tag_as_on_github": true,
+    "use_download_filename": true,
+    "installer_filename_regex": "^tModLoader\\.zip$",
+    "installer_extensions": [
+      ".zip"
+    ],
+    "windows_installer": false,
+    "简介": "tModLoader（泰拉瑞亚模组平台，zip）"
+  },
+  {
+    "id": "game-bepinex-bepinex",
+    "分类": "游戏",
+    "子分类": "MOD 与扩展",
+    "repo_path": "BepInEx/BepInEx",
+    "enabled": false,
+    "run_installer": false,
+    "aliases": [
+      "MOD 与扩展",
+      "BepInEx",
+      "BepInEx/BepInEx"
+    ],
+    "releases_url": "https://github.com/BepInEx/BepInEx/releases",
+    "prefer_api_assets": true,
+    "version_tag_as_on_github": true,
+    "use_download_filename": true,
+    "installer_filename_regex": "^BepInEx_linux_x64_\\d+(?:\\.\\d+){1,3}\\.zip$",
+    "installer_extensions": [
+      ".zip"
+    ],
+    "windows_installer": false,
+    "简介": "BepInEx（Unity游戏插件框架，x64 zip）"
+  },
+  {
+    "id": "game-lavagang-melonloader",
+    "分类": "游戏",
+    "子分类": "MOD 与扩展",
+    "repo_path": "LavaGang/MelonLoader",
+    "enabled": false,
+    "run_installer": false,
+    "aliases": [
+      "MOD 与扩展",
+      "MelonLoader",
+      "LavaGang/MelonLoader"
+    ],
+    "releases_url": "https://github.com/LavaGang/MelonLoader/releases",
+    "prefer_api_assets": true,
+    "version_tag_as_on_github": true,
+    "use_download_filename": true,
+    "installer_filename_regex": "^MelonLoader\\.Linux\\.x64\\.zip$",
+    "installer_extensions": [
+      ".zip"
+    ],
+    "windows_installer": false,
+    "简介": "MelonLoader（Unity游戏模组加载器，x64 zip）"
+  },
+  {
+    "id": "game-ebkr-r2modmanplus",
+    "分类": "游戏",
+    "子分类": "MOD 与扩展",
+    "repo_path": "ebkr/r2modmanPlus",
+    "enabled": false,
+    "run_installer": false,
+    "aliases": [
+      "MOD 与扩展",
+      "r2modman",
+      "ebkr/r2modmanPlus"
+    ],
+    "releases_url": "https://github.com/ebkr/r2modmanPlus/releases",
+    "prefer_api_assets": true,
+    "version_tag_as_on_github": true,
+    "use_download_filename": true,
+    "installer_filename_regex": "^r2modman\\-\\d+(?:\\.\\d+){1,3}\\.AppImage$",
+    "installer_extensions": [
+      ".AppImage"
+    ],
+    "windows_installer": false,
+    "简介": "r2modman（雷神商店模组管理，AppImage）"
+  },
+  {
+    "id": "game-hmcl-dev-hmcl",
+    "分类": "游戏",
+    "子分类": "MOD 与扩展",
+    "repo_path": "HMCL-dev/HMCL",
+    "enabled": false,
+    "run_installer": false,
+    "aliases": [
+      "MOD 与扩展",
+      "HMCL",
+      "HMCL-dev/HMCL"
+    ],
+    "releases_url": "https://github.com/HMCL-dev/HMCL/releases",
+    "prefer_api_assets": true,
+    "version_tag_as_on_github": true,
+    "use_download_filename": true,
+    "installer_filename_regex": "^HMCL\\-\\d+(?:\\.\\d+){1,3}\\.deb$",
+    "installer_extensions": [
+      ".deb"
+    ],
+    "windows_installer": false,
+    "简介": "HMCL（Minecraft中文启动器，deb）"
+  },
+  {
+    "id": "game-doitsujin-dxvk",
+    "分类": "游戏",
+    "子分类": "高清材质与画质增强",
+    "repo_path": "doitsujin/dxvk",
+    "enabled": false,
+    "run_installer": false,
+    "aliases": [
+      "高清材质与画质增强",
+      "dxvk",
+      "doitsujin/dxvk"
+    ],
+    "releases_url": "https://github.com/doitsujin/dxvk/releases",
+    "prefer_api_assets": true,
+    "version_tag_as_on_github": true,
+    "use_download_filename": true,
+    "installer_filename_regex": "^dxvk\\-\\d+(?:\\.\\d+){1,3}\\.tar\\.gz$",
+    "installer_extensions": [
+      ".tar.gz"
+    ],
+    "windows_installer": false,
+    "简介": "dxvk（Direct3D转Vulkan，tar.gz）"
+  },
+  {
+    "id": "game-emmercm-igir",
+    "分类": "游戏",
+    "子分类": "ROM 管理工具",
+    "repo_path": "emmercm/igir",
+    "enabled": false,
+    "run_installer": false,
+    "aliases": [
+      "ROM 管理工具",
+      "igir",
+      "emmercm/igir",
+      "ROM",
+      "复古游戏",
+      "ROM管理",
+      "游戏库"
+    ],
+    "releases_url": "https://github.com/emmercm/igir/releases",
+    "prefer_api_assets": true,
+    "version_tag_as_on_github": true,
+    "use_download_filename": true,
+    "installer_filename_regex": "^igir\\-\\d+(?:\\.\\d+){1,3}\\-Linux\\-amd64\\.tar\\.gz$",
+    "installer_extensions": [
+      ".tar.gz"
+    ],
+    "windows_installer": false,
+    "简介": "igir（ROM整理去重与校验，x64 tar.gz）"
+  },
+  {
+    "id": "game-alucryd-oxyromon",
+    "分类": "游戏",
+    "子分类": "ROM 管理工具",
+    "repo_path": "alucryd/oxyromon",
+    "enabled": false,
+    "run_installer": false,
+    "aliases": [
+      "ROM 管理工具",
+      "oxyromon",
+      "alucryd/oxyromon",
+      "ROM",
+      "复古游戏",
+      "ROM管理",
+      "游戏库"
+    ],
+    "releases_url": "https://github.com/alucryd/oxyromon/releases",
+    "prefer_api_assets": true,
+    "version_tag_as_on_github": true,
+    "use_download_filename": true,
+    "installer_filename_regex": "^oxyromon\\-desktop_\\d+(?:\\.\\d+){1,3}_amd64\\.AppImage$",
+    "installer_extensions": [
+      ".AppImage"
+    ],
+    "windows_installer": false,
+    "简介": "oxyromon（ROM管理与格式转换，x64 AppImage）"
+  },
+  {
+    "id": "game-sabretools-sabretools",
+    "分类": "游戏",
+    "子分类": "ROM 管理工具",
+    "repo_path": "SabreTools/SabreTools",
+    "enabled": false,
+    "run_installer": false,
+    "aliases": [
+      "ROM 管理工具",
+      "SabreTools",
+      "SabreTools/SabreTools",
+      "ROM",
+      "复古游戏"
+    ],
+    "releases_url": "https://github.com/SabreTools/SabreTools/releases",
+    "prefer_api_assets": true,
+    "version_tag_as_on_github": true,
+    "use_download_filename": true,
+    "installer_filename_regex": "^SabreTools_\\d+(?:\\.\\d+){1,3}_net11\\.0_linux\\-x64_release\\.zip$",
+    "installer_extensions": [
+      ".zip"
+    ],
+    "windows_installer": false,
+    "简介": "SabreTools（DAT数据管理，x64 zip）"
+  },
+  {
+    "id": "game-sabretools-mpf",
+    "分类": "游戏",
+    "子分类": "ROM 管理工具",
+    "repo_path": "SabreTools/MPF",
+    "enabled": false,
+    "run_installer": false,
+    "aliases": [
+      "ROM 管理工具",
+      "MPF",
+      "SabreTools/MPF",
+      "ROM",
+      "复古游戏"
+    ],
+    "releases_url": "https://github.com/SabreTools/MPF/releases",
+    "prefer_api_assets": true,
+    "version_tag_as_on_github": true,
+    "use_download_filename": true,
+    "installer_filename_regex": "^MPF\\.Avalonia_\\d+(?:\\.\\d+){1,3}_net11\\.0_linux\\-x64_release\\.zip$",
+    "installer_extensions": [
+      ".zip"
+    ],
+    "windows_installer": false,
+    "简介": "MPF（光盘归档前端，x64 zip）"
+  },
+  {
+    "id": "game-devyukine-rom-converto",
+    "分类": "游戏",
+    "子分类": "ROM 管理工具",
+    "repo_path": "DevYukine/rom-converto",
+    "enabled": false,
+    "run_installer": false,
+    "aliases": [
+      "ROM 管理工具",
+      "rom-converto",
+      "DevYukine/rom-converto",
+      "ROM",
+      "复古游戏",
+      "ROM管理",
+      "游戏库"
+    ],
+    "releases_url": "https://github.com/DevYukine/rom-converto/releases",
+    "prefer_api_assets": true,
+    "version_tag_as_on_github": true,
+    "use_download_filename": true,
+    "installer_filename_regex": "^rom\\-converto\\-gui\\-linux\\-x64\\.AppImage$",
+    "installer_extensions": [
+      ".AppImage"
+    ],
+    "windows_installer": false,
+    "简介": "rom-converto（ROM批量转换与管理，x64 AppImage）"
+  },
+  {
+    "id": "game-chrismaltby-gb-studio",
+    "分类": "游戏",
+    "子分类": "ROM 与自制游戏",
+    "repo_path": "chrismaltby/gb-studio",
+    "enabled": false,
+    "run_installer": false,
+    "aliases": [
+      "ROM 与自制游戏",
+      "gb-studio",
+      "chrismaltby/gb-studio",
+      "ROM",
+      "复古游戏"
+    ],
+    "releases_url": "https://github.com/chrismaltby/gb-studio/releases",
+    "prefer_api_assets": true,
+    "version_tag_as_on_github": true,
+    "use_download_filename": true,
+    "installer_filename_regex": "^gb\\-studio\\-linux\\.AppImage$",
+    "installer_extensions": [
+      ".AppImage"
+    ],
+    "windows_installer": false,
+    "简介": "gb-studio（GB自制游戏编辑器，AppImage）"
+  },
+  {
+    "id": "game-gbdk-2020-gbdk-2020",
+    "分类": "游戏",
+    "子分类": "ROM 与自制游戏",
+    "repo_path": "gbdk-2020/gbdk-2020",
+    "enabled": false,
+    "run_installer": false,
+    "aliases": [
+      "ROM 与自制游戏",
+      "gbdk-2020",
+      "gbdk-2020/gbdk-2020",
+      "ROM",
+      "复古游戏"
+    ],
+    "releases_url": "https://github.com/gbdk-2020/gbdk-2020/releases",
+    "prefer_api_assets": true,
+    "version_tag_as_on_github": true,
+    "use_download_filename": true,
+    "installer_filename_regex": "^gbdk\\-linux64\\.tar\\.gz$",
+    "installer_extensions": [
+      ".tar.gz"
+    ],
+    "windows_installer": false,
+    "简介": "gbdk-2020（GB自制游戏开发套件，x64 tar.gz）"
+  },
+  {
+    "id": "game-gbdev-rgbds",
+    "分类": "游戏",
+    "子分类": "ROM 与自制游戏",
+    "repo_path": "gbdev/rgbds",
+    "enabled": false,
+    "run_installer": false,
+    "aliases": [
+      "ROM 与自制游戏",
+      "rgbds",
+      "gbdev/rgbds",
+      "ROM",
+      "复古游戏"
+    ],
+    "releases_url": "https://github.com/gbdev/rgbds/releases",
+    "prefer_api_assets": true,
+    "version_tag_as_on_github": true,
+    "use_download_filename": true,
+    "installer_filename_regex": "^rgbds\\-linux\\-x86_64\\.tar\\.xz$",
+    "installer_extensions": [
+      ".tar.xz"
+    ],
+    "windows_installer": false,
+    "简介": "rgbds（GB开发工具链，x64 tar.xz）"
+  },
+  {
+    "id": "game-antoniond-ucity",
+    "分类": "游戏",
+    "子分类": "ROM 与自制游戏",
+    "repo_path": "AntonioND/ucity",
+    "enabled": false,
+    "run_installer": false,
+    "aliases": [
+      "ROM 与自制游戏",
+      "ucity",
+      "AntonioND/ucity",
+      "ROM",
+      "复古游戏",
+      "自制游戏",
+      "Game Boy",
+      "Homebrew",
+      "自制ROM"
+    ],
+    "releases_url": "https://github.com/AntonioND/ucity/releases",
+    "prefer_api_assets": true,
+    "version_tag_as_on_github": true,
+    "use_download_filename": true,
+    "installer_filename_regex": "^ucity\\.gbc$",
+    "installer_extensions": [
+      ".gbc"
+    ],
+    "windows_installer": false,
+    "简介": "ucity（GBC城市经营，自制ROM，需对应模拟器，gbc）"
+  },
+  {
+    "id": "game-bbbbbr-gbtoolsid",
+    "分类": "游戏",
+    "子分类": "ROM 管理工具",
+    "repo_path": "bbbbbr/gbtoolsid",
+    "enabled": false,
+    "run_installer": false,
+    "aliases": [
+      "ROM 管理工具",
+      "gbtoolsid",
+      "bbbbbr/gbtoolsid",
+      "ROM",
+      "复古游戏"
+    ],
+    "releases_url": "https://github.com/bbbbbr/gbtoolsid/releases",
+    "prefer_api_assets": true,
+    "version_tag_as_on_github": true,
+    "use_download_filename": true,
+    "installer_filename_regex": "^gbtoolsid_linux\\.zip$",
+    "installer_extensions": [
+      ".zip"
+    ],
+    "windows_installer": false,
+    "简介": "gbtoolsid（GB自制ROM分析，zip）"
+  },
+  {
+    "id": "game-y-ryuzu-minecraftmodslocalizer",
+    "分类": "游戏",
+    "子分类": "汉化与补丁",
+    "repo_path": "Y-RyuZU/MinecraftModsLocalizer",
+    "enabled": false,
+    "run_installer": false,
+    "aliases": [
+      "汉化与补丁",
+      "MinecraftModsLocalizer",
+      "Y-RyuZU/MinecraftModsLocalizer",
+      "汉化补丁",
+      "中文补丁"
+    ],
+    "releases_url": "https://github.com/Y-RyuZU/MinecraftModsLocalizer/releases",
+    "prefer_api_assets": true,
+    "version_tag_as_on_github": true,
+    "use_download_filename": true,
+    "installer_filename_regex": "^05\\-Linux\\-v\\d+(?:\\.\\d+){1,3}\\.AppImage$",
+    "installer_extensions": [
+      ".AppImage"
+    ],
+    "windows_installer": false,
+    "简介": "MinecraftModsLocalizer（Minecraft模组汉化工具，翻译工具，AppImage）"
+  },
+  {
+    "id": "game-openra-ra2",
+    "分类": "游戏",
+    "子分类": "MOD 与扩展",
+    "repo_path": "OpenRA/ra2",
+    "enabled": false,
+    "run_installer": false,
+    "aliases": [
+      "MOD 与扩展",
+      "OpenRA RA2",
+      "OpenRA/ra2"
+    ],
+    "open_page_only": true,
+    "open_page_url": "https://github.com/OpenRA/ra2",
+    "简介": "OpenRA RA2（红警2引擎实验版，项目页）"
+  },
+  {
+    "id": "game-dxx-rebirth-dxx-rebirth",
+    "分类": "游戏",
+    "子分类": "重制与增强版",
+    "repo_path": "dxx-rebirth/dxx-rebirth",
+    "enabled": false,
+    "run_installer": false,
+    "aliases": [
+      "重制与增强版",
+      "dxx-rebirth",
+      "dxx-rebirth/dxx-rebirth",
+      "游戏改版",
+      "增强版",
+      "移植版"
+    ],
+    "open_page_only": true,
+    "open_page_url": "https://github.com/dxx-rebirth/dxx-rebirth",
+    "简介": "dxx-rebirth（Descent一代与二代增强引擎，需自备游戏数据，项目页）"
+  },
+  {
+    "id": "game-openenroth-openenroth",
+    "分类": "游戏",
+    "子分类": "重制与增强版",
+    "repo_path": "OpenEnroth/OpenEnroth",
+    "enabled": false,
+    "run_installer": false,
+    "aliases": [
+      "重制与增强版",
+      "OpenEnroth",
+      "OpenEnroth/OpenEnroth",
+      "游戏改版",
+      "增强版",
+      "移植版"
+    ],
+    "open_page_only": true,
+    "open_page_url": "https://github.com/OpenEnroth/OpenEnroth",
+    "简介": "OpenEnroth（魔法门6至8引擎，需自备游戏数据，项目页）"
+  },
+  {
+    "id": "game-sezero-quakespasm",
+    "分类": "游戏",
+    "子分类": "重制与增强版",
+    "repo_path": "sezero/quakespasm",
+    "enabled": false,
+    "run_installer": false,
+    "aliases": [
+      "重制与增强版",
+      "quakespasm",
+      "sezero/quakespasm",
+      "游戏改版",
+      "增强版",
+      "移植版"
+    ],
+    "open_page_only": true,
+    "open_page_url": "https://github.com/sezero/quakespasm",
+    "简介": "quakespasm（雷神之锤现代移植，需自备游戏数据，项目页）"
+  },
+  {
+    "id": "game-ioquake-ioq3",
+    "分类": "游戏",
+    "子分类": "重制与增强版",
+    "repo_path": "ioquake/ioq3",
+    "enabled": false,
+    "run_installer": false,
+    "aliases": [
+      "重制与增强版",
+      "ioq3",
+      "ioquake/ioq3",
+      "游戏改版",
+      "增强版",
+      "移植版"
+    ],
+    "open_page_only": true,
+    "open_page_url": "https://github.com/ioquake/ioq3",
+    "简介": "ioq3（雷神之锤3引擎，需自备游戏数据，项目页）"
+  },
+  {
+    "id": "game-etlegacy-etlegacy",
+    "分类": "游戏",
+    "子分类": "重制与增强版",
+    "repo_path": "etlegacy/etlegacy",
+    "enabled": false,
+    "run_installer": false,
+    "aliases": [
+      "重制与增强版",
+      "etlegacy",
+      "etlegacy/etlegacy",
+      "游戏改版",
+      "增强版",
+      "移植版"
+    ],
+    "open_page_only": true,
+    "open_page_url": "https://github.com/etlegacy/etlegacy",
+    "简介": "etlegacy（重返德军总部：敌军领土增强版，需自备游戏数据，项目页）"
+  },
+  {
+    "id": "game-ddnet-ddnet",
+    "分类": "游戏",
+    "子分类": "开源游戏",
+    "repo_path": "ddnet/ddnet",
+    "enabled": false,
+    "run_installer": false,
+    "aliases": [
+      "开源游戏",
+      "ddnet",
+      "ddnet/ddnet"
+    ],
+    "open_page_only": true,
+    "open_page_url": "https://github.com/ddnet/ddnet",
+    "简介": "ddnet（Teeworlds合作闯关增强版，项目页）"
+  },
+  {
+    "id": "game-nethack-nethack",
+    "分类": "游戏",
+    "子分类": "开源游戏",
+    "repo_path": "NetHack/NetHack",
+    "enabled": false,
+    "run_installer": false,
+    "aliases": [
+      "开源游戏",
+      "NetHack",
+      "NetHack/NetHack"
+    ],
+    "open_page_only": true,
+    "open_page_url": "https://github.com/NetHack/NetHack",
+    "简介": "NetHack（经典地牢探索，项目页）"
+  },
+  {
+    "id": "game-freeciv-freeciv",
+    "分类": "游戏",
+    "子分类": "开源游戏",
+    "repo_path": "freeciv/freeciv",
+    "enabled": false,
+    "run_installer": false,
+    "aliases": [
+      "开源游戏",
+      "freeciv",
+      "freeciv/freeciv"
+    ],
+    "open_page_only": true,
+    "open_page_url": "https://github.com/freeciv/freeciv",
+    "简介": "freeciv（回合制文明策略，项目页）"
+  },
+  {
+    "id": "game-freecol-freecol",
+    "分类": "游戏",
+    "子分类": "开源游戏",
+    "repo_path": "FreeCol/freecol",
+    "enabled": false,
+    "run_installer": false,
+    "aliases": [
+      "开源游戏",
+      "freecol",
+      "FreeCol/freecol"
+    ],
+    "open_page_only": true,
+    "open_page_url": "https://github.com/FreeCol/freecol",
+    "简介": "freecol（殖民策略，项目页）"
+  },
+  {
+    "id": "game-pathoschild-stardewmods",
+    "分类": "游戏",
+    "子分类": "MOD 与扩展",
+    "repo_path": "Pathoschild/StardewMods",
+    "enabled": false,
+    "run_installer": false,
+    "aliases": [
+      "MOD 与扩展",
+      "StardewMods",
+      "Pathoschild/StardewMods"
+    ],
+    "open_page_only": true,
+    "open_page_url": "https://github.com/Pathoschild/StardewMods",
+    "简介": "StardewMods（星露谷物语模组合集，项目页）"
+  },
+  {
+    "id": "game-fabricmc-fabric-api",
+    "分类": "游戏",
+    "子分类": "MOD 与扩展",
+    "repo_path": "FabricMC/fabric-api",
+    "enabled": false,
+    "run_installer": false,
+    "aliases": [
+      "MOD 与扩展",
+      "fabric-api",
+      "FabricMC/fabric-api"
+    ],
+    "open_page_only": true,
+    "open_page_url": "https://github.com/FabricMC/fabric-api",
+    "简介": "fabric-api（Minecraft模组接口，项目页）"
+  },
+  {
+    "id": "game-fabricmc-fabric-loader",
+    "分类": "游戏",
+    "子分类": "MOD 与扩展",
+    "repo_path": "FabricMC/fabric-loader",
+    "enabled": false,
+    "run_installer": false,
+    "aliases": [
+      "MOD 与扩展",
+      "fabric-loader",
+      "FabricMC/fabric-loader"
+    ],
+    "open_page_only": true,
+    "open_page_url": "https://github.com/FabricMC/fabric-loader",
+    "简介": "fabric-loader（Minecraft模组加载器，项目页）"
+  },
+  {
+    "id": "game-minecraftforge-minecraftforge",
+    "分类": "游戏",
+    "子分类": "MOD 与扩展",
+    "repo_path": "MinecraftForge/MinecraftForge",
+    "enabled": false,
+    "run_installer": false,
+    "aliases": [
+      "MOD 与扩展",
+      "MinecraftForge",
+      "MinecraftForge/MinecraftForge"
+    ],
+    "open_page_only": true,
+    "open_page_url": "https://github.com/MinecraftForge/MinecraftForge",
+    "简介": "MinecraftForge（Minecraft模组平台，项目页）"
+  },
+  {
+    "id": "game-neoforged-neoforge",
+    "分类": "游戏",
+    "子分类": "MOD 与扩展",
+    "repo_path": "neoforged/NeoForge",
+    "enabled": false,
+    "run_installer": false,
+    "aliases": [
+      "MOD 与扩展",
+      "NeoForge",
+      "neoforged/NeoForge"
+    ],
+    "open_page_only": true,
+    "open_page_url": "https://github.com/neoforged/NeoForge",
+    "简介": "NeoForge（Minecraft模组框架，项目页）"
+  },
+  {
+    "id": "game-fabulously-optimized-fabulously-optimized",
+    "分类": "游戏",
+    "子分类": "MOD 与扩展",
+    "repo_path": "Fabulously-Optimized/fabulously-optimized",
+    "enabled": false,
+    "run_installer": false,
+    "aliases": [
+      "MOD 与扩展",
+      "fabulously-optimized",
+      "Fabulously-Optimized/fabulously-optimized"
+    ],
+    "open_page_only": true,
+    "open_page_url": "https://github.com/Fabulously-Optimized/fabulously-optimized",
+    "简介": "fabulously-optimized（Minecraft性能整合包，项目页）"
+  },
+  {
+    "id": "game-libretro-slang-shaders",
+    "分类": "游戏",
+    "子分类": "高清材质与画质增强",
+    "repo_path": "libretro/slang-shaders",
+    "enabled": false,
+    "run_installer": false,
+    "aliases": [
+      "高清材质与画质增强",
+      "slang-shaders",
+      "libretro/slang-shaders"
+    ],
+    "open_page_only": true,
+    "open_page_url": "https://github.com/libretro/slang-shaders",
+    "简介": "slang-shaders（模拟器画面滤镜，项目页）"
+  },
+  {
+    "id": "game-libretro-glsl-shaders",
+    "分类": "游戏",
+    "子分类": "高清材质与画质增强",
+    "repo_path": "libretro/glsl-shaders",
+    "enabled": false,
+    "run_installer": false,
+    "aliases": [
+      "高清材质与画质增强",
+      "glsl-shaders",
+      "libretro/glsl-shaders"
+    ],
+    "open_page_only": true,
+    "open_page_url": "https://github.com/libretro/glsl-shaders",
+    "简介": "glsl-shaders（复古游戏滤镜，项目页）"
+  },
+  {
+    "id": "game-irisshaders-iris",
+    "分类": "游戏",
+    "子分类": "高清材质与画质增强",
+    "repo_path": "IrisShaders/Iris",
+    "enabled": false,
+    "run_installer": false,
+    "aliases": [
+      "高清材质与画质增强",
+      "Iris",
+      "IrisShaders/Iris"
+    ],
+    "open_page_only": true,
+    "open_page_url": "https://github.com/IrisShaders/Iris",
+    "简介": "Iris（Minecraft光影，项目页）"
+  },
+  {
+    "id": "game-caffeinemc-sodium",
+    "分类": "游戏",
+    "子分类": "高清材质与画质增强",
+    "repo_path": "CaffeineMC/sodium",
+    "enabled": false,
+    "run_installer": false,
+    "aliases": [
+      "高清材质与画质增强",
+      "sodium",
+      "CaffeineMC/sodium"
+    ],
+    "open_page_only": true,
+    "open_page_url": "https://github.com/CaffeineMC/sodium",
+    "简介": "sodium（Minecraft渲染优化，项目页）"
+  },
+  {
+    "id": "game-complementarydevelopment-complementaryreimagined",
+    "分类": "游戏",
+    "子分类": "高清材质与画质增强",
+    "repo_path": "ComplementaryDevelopment/ComplementaryReimagined",
+    "enabled": false,
+    "run_installer": false,
+    "aliases": [
+      "高清材质与画质增强",
+      "ComplementaryReimagined",
+      "ComplementaryDevelopment/ComplementaryReimagined"
+    ],
+    "open_page_only": true,
+    "open_page_url": "https://github.com/ComplementaryDevelopment/ComplementaryReimagined",
+    "简介": "ComplementaryReimagined（Minecraft光影包，项目页）"
+  },
+  {
+    "id": "game-rommapp-romm",
+    "分类": "游戏",
+    "子分类": "ROM 管理工具",
+    "repo_path": "rommapp/romm",
+    "enabled": false,
+    "run_installer": false,
+    "aliases": [
+      "ROM 管理工具",
+      "RomM",
+      "rommapp/romm",
+      "ROM",
+      "复古游戏",
+      "ROM管理",
+      "游戏库"
+    ],
+    "open_page_only": true,
+    "open_page_url": "https://github.com/rommapp/romm",
+    "简介": "RomM（自托管ROM库与封面管理，Docker部署，项目页）"
+  },
+  {
+    "id": "game-libretro-libretro-database",
+    "分类": "游戏",
+    "子分类": "ROM 管理工具",
+    "repo_path": "libretro/libretro-database",
+    "enabled": false,
+    "run_installer": false,
+    "aliases": [
+      "ROM 管理工具",
+      "libretro-database",
+      "libretro/libretro-database",
+      "ROM",
+      "复古游戏",
+      "ROM管理",
+      "游戏库"
+    ],
+    "open_page_only": true,
+    "open_page_url": "https://github.com/libretro/libretro-database",
+    "简介": "libretro-database（游戏识别数据库，项目页）"
+  },
+  {
+    "id": "game-marcrobledo-rompatcher-js",
+    "分类": "游戏",
+    "子分类": "ROM 管理工具",
+    "repo_path": "marcrobledo/RomPatcher.js",
+    "enabled": false,
+    "run_installer": false,
+    "aliases": [
+      "ROM 管理工具",
+      "RomPatcher.js",
+      "marcrobledo/RomPatcher.js",
+      "ROM",
+      "复古游戏",
+      "ROM补丁",
+      "IPS",
+      "BPS",
+      "汉化补丁工具"
+    ],
+    "open_page_only": true,
+    "open_page_url": "https://www.marcrobledo.com/RomPatcher.js/",
+    "简介": "RomPatcher.js（在线ROM补丁工具，网页）"
+  },
+  {
+    "id": "game-rom-weaver-rom-weaver",
+    "分类": "游戏",
+    "子分类": "ROM 管理工具",
+    "repo_path": "rom-weaver/rom-weaver",
+    "enabled": false,
+    "run_installer": false,
+    "aliases": [
+      "ROM 管理工具",
+      "rom-weaver",
+      "rom-weaver/rom-weaver",
+      "ROM",
+      "复古游戏",
+      "ROM补丁",
+      "IPS",
+      "BPS",
+      "汉化补丁工具"
+    ],
+    "open_page_only": true,
+    "open_page_url": "https://github.com/rom-weaver/rom-weaver",
+    "简介": "rom-weaver（ROM补丁工具，项目页）"
+  },
+  {
+    "id": "game-gbdev-database",
+    "分类": "游戏",
+    "子分类": "ROM 与自制游戏",
+    "repo_path": "gbdev/database",
+    "enabled": false,
+    "run_installer": false,
+    "aliases": [
+      "ROM 与自制游戏",
+      "Homebrew Hub",
+      "gbdev/database",
+      "ROM",
+      "复古游戏"
+    ],
+    "open_page_only": true,
+    "open_page_url": "https://hh.gbdev.io/",
+    "简介": "Homebrew Hub（Game Boy与GBC自制游戏库，网页）"
+  },
+  {
+    "id": "game-bryantleee-blobbos-apple-catch",
+    "分类": "游戏",
+    "子分类": "ROM 与自制游戏",
+    "repo_path": "bryantleee/blobbos-apple-catch",
+    "enabled": false,
+    "run_installer": false,
+    "aliases": [
+      "ROM 与自制游戏",
+      "Blobbo’s Apple Catch",
+      "bryantleee/blobbos-apple-catch",
+      "ROM",
+      "复古游戏",
+      "自制游戏",
+      "Game Boy",
+      "Homebrew",
+      "自制ROM"
+    ],
+    "releases_url": "https://github.com/bryantleee/blobbos-apple-catch/releases",
+    "prefer_api_assets": true,
+    "version_tag_as_on_github": true,
+    "use_download_filename": true,
+    "installer_filename_regex": "^blobbos\\-apple\\-catch\\.gb$",
+    "installer_extensions": [
+      ".gb"
+    ],
+    "windows_installer": false,
+    "简介": "Blobbo’s Apple Catch（GB接苹果游戏，自制ROM，需对应模拟器，gb）"
+  },
+  {
+    "id": "game-mwehrstedt-maxpirateextra",
+    "分类": "游戏",
+    "子分类": "ROM 与自制游戏",
+    "repo_path": "MWehrstedt/MaxPirateExtra",
+    "enabled": false,
+    "run_installer": false,
+    "aliases": [
+      "ROM 与自制游戏",
+      "MaxPirateExtra",
+      "MWehrstedt/MaxPirateExtra",
+      "ROM",
+      "复古游戏",
+      "自制游戏",
+      "Game Boy",
+      "Homebrew",
+      "自制ROM"
+    ],
+    "releases_url": "https://github.com/MWehrstedt/MaxPirateExtra/releases",
+    "prefer_api_assets": true,
+    "version_tag_as_on_github": true,
+    "use_download_filename": true,
+    "installer_filename_regex": "^maxpirateeb\\.gb$",
+    "installer_extensions": [
+      ".gb"
+    ],
+    "windows_installer": false,
+    "简介": "MaxPirateExtra（GB俯视动作游戏，自制ROM，需对应模拟器，gb）"
+  },
+  {
+    "id": "game-steph4n-gh-starfall-salvage",
+    "分类": "游戏",
+    "子分类": "ROM 与自制游戏",
+    "repo_path": "steph4n-gh/starfall-salvage",
+    "enabled": false,
+    "run_installer": false,
+    "aliases": [
+      "ROM 与自制游戏",
+      "Starfall Salvage",
+      "steph4n-gh/starfall-salvage",
+      "ROM",
+      "复古游戏",
+      "自制游戏",
+      "Game Boy",
+      "Homebrew",
+      "自制ROM"
+    ],
+    "releases_url": "https://github.com/steph4n-gh/starfall-salvage/releases",
+    "prefer_api_assets": true,
+    "version_tag_as_on_github": true,
+    "use_download_filename": true,
+    "installer_filename_regex": "^Starfall\\-Salvage\\-\\d+(?:\\.\\d+){1,3}\\.gbc$",
+    "installer_extensions": [
+      ".gbc"
+    ],
+    "windows_installer": false,
+    "简介": "Starfall Salvage（GBC太空救援冒险，自制ROM，需对应模拟器，gbc）"
   }
 ]

@@ -274,25 +274,16 @@
     "repo_path": "mikefarah/yq",
     "version_tag_as_on_github": true,
     "url_hint": "yq",
-    "installer_markers": [
-      "yq_windows_amd64.exe"
-    ],
-    "href_exclude_substrings": [
-      "arm64",
-      "darwin",
-      "linux"
-    ],
     "windows_installer": false,
-    "installer_extensions": [
-      ".zip"
-    ],
-    "download_names": [
-      "yq_windows_amd64.exe"
-    ],
-    "save_name": "yq_windows_amd64.exe",
     "process_name": "",
     "kill_before_install": false,
-    "run_installer": false
+    "run_installer": false,
+    "installer_filename_regex": "yq_windows_amd64\\.exe",
+    "prefer_api_assets": true,
+    "use_download_filename": true,
+    "installer_extensions": [
+      ".exe"
+    ]
   },
   {
     "id": "eza",
@@ -417,26 +408,16 @@
     "releases_url": "https://bgithub.xyz/charmbracelet/glow/releases",
     "repo_path": "charmbracelet/glow",
     "version_tag_as_on_github": true,
-    "installer_markers": [
-      "glow_",
-      "Windows_x86_64.zip"
-    ],
-    "href_exclude_substrings": [
-      "Linux",
-      "Darwin",
-      "arm"
-    ],
     "windows_installer": false,
     "installer_extensions": [
       ".zip"
     ],
-    "download_names": [
-      "glow_{ver}_Windows_x86_64.zip"
-    ],
-    "save_name": "glow_{ver}_Windows_x86_64.zip",
     "process_name": "",
     "kill_before_install": false,
-    "run_installer": false
+    "run_installer": false,
+    "installer_filename_regex": "glow_.+_Windows_x86_64\\.zip",
+    "use_download_filename": true,
+    "prefer_api_assets": true
   },
   {
     "id": "sd",
@@ -701,37 +682,24 @@
   },
   {
     "id": "uniclipboard_cli",
-    "简介": "UniClipboard CLI（Windows x64 zip）",
+    "简介": "UniClipboard CLI（Windows x64 · TGZ）",
     "分类": "命令行",
     "enabled": false,
     "prefer_api_assets": true,
     "version_tag_as_on_github": true,
-    "releases_url": "https://bgithub.xyz/UniClipboard/UniClipboard/releases",
+    "releases_url": "https://github.com/UniClipboard/UniClipboard/releases/tag/cli%2Fv2.3.0-build.9",
     "repo_path": "UniClipboard/UniClipboard",
-    "installer_markers_match_all": true,
-    "installer_markers": [
-      "uniclipboard-cli-",
-      "x86_64-pc-windows-msvc.zip"
-    ],
-    "href_exclude_substrings": [
-      "apple-darwin",
-      "linux",
-      "aarch64",
-      ".sig",
-      "SHA256",
-      "UniClipboard_"
-    ],
     "windows_installer": false,
     "installer_extensions": [
-      ".zip"
+      ".tgz"
     ],
-    "download_names": [
-      "uniclipboard-cli-{ver}-x86_64-pc-windows-msvc.zip"
-    ],
-    "save_name": "uniclipboard-cli-{ver}-x86_64-pc-windows-msvc.zip",
     "process_name": "",
     "kill_before_install": false,
-    "run_installer": false
+    "run_installer": false,
+    "installer_filename_regex": "uniclipboard-cli-win32-x64-.+\\.tgz",
+    "use_download_filename": true,
+    "pinned_release_tag": "cli/v2.3.0-build.9",
+    "open_page_url": "https://github.com/UniClipboard/UniClipboard/releases/tag/cli%2Fv2.3.0-build.9"
   },
   {
     "id": "oh_my_posh",
@@ -778,10 +746,6 @@
     "kill_before_install": false,
     "run_installer": false,
     "installer_markers_match_all": true,
-    "installer_markers": [
-      "whisper-bin-x64",
-      ".zip"
-    ],
     "href_exclude_substrings": [
       "Win32",
       "blas",
@@ -791,13 +755,14 @@
     "installer_extensions": [
       ".zip"
     ],
-    "use_download_filename": true,
     "aliases": [
       "whisper.cpp",
       "whisper-cpp"
     ],
-    "releases_url": "https://bgithub.xyz/ggml-org/whisper.cpp/releases",
-    "repo_path": "ggml-org/whisper.cpp"
+    "releases_url": "https://github.com/ggml-org/whisper.cpp#quick-start",
+    "repo_path": "ggml-org/whisper.cpp",
+    "open_page_only": true,
+    "open_page_url": "https://github.com/ggml-org/whisper.cpp#quick-start"
   },
   {
     "id": "lf",
@@ -954,5 +919,56 @@
       "附件": "coreutils-0.12.0-aarch64-pc-windows-msvc.zip"
     },
     "使用说明": "命令行工具，解压后在终端使用，具体参数见上游文档。"
+  },
+  {
+    "id": "kiri-x64",
+    "简介": "Kiri（容器运行时，x64）",
+    "分类": "命令行",
+    "repo_path": "libracoder/kiri",
+    "releases_url": "https://github.com/libracoder/kiri/releases",
+    "enabled": false,
+    "run_installer": false,
+    "prefer_api_assets": true,
+    "version_tag_as_on_github": true,
+    "use_download_filename": true,
+    "installer_filename_regex": "Kiri\\-\\d+(?:\\.\\d+)+\\-x86_64\\.msi",
+    "aliases": [
+      "Kiri",
+      "容器"
+    ]
+  },
+  {
+    "id": "kiri-arm64",
+    "简介": "Kiri（容器运行时，ARM64）",
+    "分类": "命令行",
+    "repo_path": "libracoder/kiri",
+    "releases_url": "https://github.com/libracoder/kiri/releases",
+    "enabled": false,
+    "run_installer": false,
+    "prefer_api_assets": true,
+    "version_tag_as_on_github": true,
+    "use_download_filename": true,
+    "installer_filename_regex": "Kiri\\-\\d+(?:\\.\\d+)+\\-arm64\\.msi",
+    "aliases": [
+      "Kiri",
+      "容器"
+    ]
+  },
+  {
+    "id": "rust-anything-x64",
+    "简介": "Rust Anything（逐步迁移到 Rust 的命令行工具，x64）",
+    "分类": "命令行",
+    "repo_path": "erkamyaman/rust-anything",
+    "releases_url": "https://github.com/erkamyaman/rust-anything/releases",
+    "enabled": false,
+    "run_installer": false,
+    "prefer_api_assets": true,
+    "version_tag_as_on_github": true,
+    "use_download_filename": true,
+    "installer_filename_regex": "rust\\-anything\\-v\\d+(?:\\.\\d+)+\\-x86_64\\-pc\\-windows\\-msvc\\.zip",
+    "aliases": [
+      "Rust Anything",
+      "Rust 重构"
+    ]
   }
 ]

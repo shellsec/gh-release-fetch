@@ -334,5 +334,21 @@
     "分类": "系统与插件",
     "enabled": false,
     "run_installer": false
+  },
+  {
+    "id": "bazzite",
+    "简介": "Bazzite（支持 Steam Deck 的游戏 Linux 系统）",
+    "分类": "系统与插件",
+    "enabled": false,
+    "aliases": [
+      "Steam Deck",
+      "掌机系统"
+    ],
+    "run_installer": false,
+    "windows_installer": false,
+    "repo_path": "ublue-os/bazzite",
+    "releases_url": "https://bazzite.gg/",
+    "open_page_only": true,
+    "open_page_url": "https://bazzite.gg/"
   }
 ]

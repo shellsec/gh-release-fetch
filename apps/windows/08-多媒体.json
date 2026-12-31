@@ -192,25 +192,17 @@
     "简介": "VLC 媒体播放器（跨平台）",
     "分类": "多媒体",
     "enabled": false,
-    "releases_url": "https://bgithub.xyz/videolan/vlc/releases",
+    "releases_url": "https://www.videolan.org/vlc/",
     "repo_path": "videolan/vlc",
-    "installer_markers": [
-      "win64.exe",
-      "vlc-"
-    ],
     "href_exclude_substrings": [
       "win32",
       "winarm",
       ".7z"
     ],
     "windows_installer": true,
-    "download_names": [
-      "vlc-{ver}-win64.exe"
-    ],
-    "save_name": "vlc-{ver}-win64.exe",
     "process_name": "vlc.exe",
     "kill_before_install": true,
-    "run_installer": true,
+    "run_installer": false,
     "version_tag_as_on_github": true,
     "url_hint": "vlc",
     "aliases": [
@@ -220,7 +212,9 @@
       "直播播放器"
     ],
     "子分类": "IPTV 播放工具",
-    "使用说明": "播放 IPTV 时需自行导入直播源或播放列表。"
+    "使用说明": "播放 IPTV 时需自行导入直播源或播放列表。",
+    "open_page_only": true,
+    "open_page_url": "https://www.videolan.org/vlc/"
   },
   {
     "id": "audacity",
@@ -260,26 +254,20 @@
     "简介": "非线性视频剪辑（KDE）",
     "分类": "多媒体",
     "enabled": false,
-    "releases_url": "https://bgithub.xyz/KDE/kdenlive/releases",
+    "releases_url": "https://kdenlive.org/download/",
     "repo_path": "KDE/kdenlive",
-    "installer_markers": [
-      "kdenlive-",
-      "standalone.exe"
-    ],
     "href_exclude_substrings": [
       "appimage",
       "macos",
       "aarch64"
     ],
     "windows_installer": true,
-    "download_names": [
-      "kdenlive-{ver}-standalone.exe"
-    ],
-    "save_name": "kdenlive-{ver}-standalone.exe",
     "process_name": "kdenlive.exe",
     "kill_before_install": true,
-    "run_installer": true,
-    "version_tag_as_on_github": true
+    "run_installer": false,
+    "version_tag_as_on_github": true,
+    "open_page_only": true,
+    "open_page_url": "https://kdenlive.org/download/"
   },
   {
     "id": "lmms",
@@ -312,27 +300,21 @@
     "简介": "音视频元数据与技术信息查看",
     "分类": "多媒体",
     "enabled": false,
-    "releases_url": "https://bgithub.xyz/MediaArea/MediaInfo/releases",
+    "releases_url": "https://mediaarea.net/MediaInfo/Download",
     "repo_path": "MediaArea/MediaInfo",
-    "installer_markers": [
-      "MediaInfo_GUI_",
-      "Windows.exe"
-    ],
     "href_exclude_substrings": [
       "CLI",
       "Mac",
       "deb"
     ],
     "windows_installer": true,
-    "download_names": [
-      "MediaInfo_GUI_{ver}_Windows.exe"
-    ],
-    "save_name": "MediaInfo_GUI_{ver}_Windows.exe",
     "process_name": "MediaInfo.exe",
     "kill_before_install": true,
-    "run_installer": true,
+    "run_installer": false,
     "version_tag_as_on_github": true,
-    "url_hint": "MediaInfo"
+    "url_hint": "MediaInfo",
+    "open_page_only": true,
+    "open_page_url": "https://mediaarea.net/MediaInfo/Download"
   },
   {
     "id": "subtitleedit",
@@ -524,38 +506,6 @@
     "prefer_api_assets": true
   },
   {
-    "id": "spotube",
-    "简介": "Spotube（开源 Spotify 客户端，无 Premium 也可用）",
-    "分类": "多媒体",
-    "enabled": false,
-    "prefer_api_assets": true,
-    "version_tag_as_on_github": true,
-    "releases_url": "https://bgithub.xyz/KRTirtho/spotube/releases",
-    "repo_path": "KRTirtho/spotube",
-    "installer_markers_match_all": true,
-    "installer_markers": [
-      "Spotube-windows-x86_64-setup.exe"
-    ],
-    "href_exclude_substrings": [
-      ".nupkg",
-      "android",
-      "linux",
-      "macos",
-      "ipa",
-      "AppImage",
-      ".md5",
-      "sha256"
-    ],
-    "windows_installer": true,
-    "download_names": [
-      "Spotube-windows-x86_64-setup.exe"
-    ],
-    "save_name": "Spotube-windows-x86_64-setup.exe",
-    "process_name": "spotube.exe",
-    "kill_before_install": true,
-    "run_installer": true
-  },
-  {
     "id": "xmanager",
     "简介": "开源免费本地音乐播放器 Dopamine 3.0.5 中文多语免费版（来源：dayanzai）",
     "分类": "多媒体",
@@ -584,14 +534,15 @@
     "releases_url": "https://bgithub.xyz/eibol/ffmpeg_batch/releases",
     "repo_path": "eibol/ffmpeg_batch",
     "windows_installer": true,
-    "installer_extensions": [
-      ".exe",
-      ".msi"
-    ],
     "process_name": "",
     "kill_before_install": false,
     "run_installer": false,
-    "url_hint": "ffmpeg_batch_av_converter"
+    "url_hint": "ffmpeg_batch_av_converter",
+    "installer_filename_regex": "FFBatch_AV_Converter_[\\d.]+_64bit\\.exe",
+    "use_download_filename": true,
+    "installer_extensions": [
+      ".exe"
+    ]
   },
   {
     "id": "tag_editor",
@@ -603,14 +554,15 @@
     "releases_url": "https://bgithub.xyz/Martchus/tageditor/releases",
     "repo_path": "Martchus/tageditor",
     "windows_installer": true,
-    "installer_extensions": [
-      ".exe",
-      ".msi"
-    ],
     "process_name": "",
     "kill_before_install": false,
     "run_installer": false,
-    "url_hint": "tag_editor"
+    "url_hint": "tag_editor",
+    "installer_filename_regex": "tageditor-[\\d.]+-x86_64-w64-mingw32\\.exe\\.zip",
+    "use_download_filename": true,
+    "installer_extensions": [
+      ".zip"
+    ]
   },
   {
     "id": "fastflix",
@@ -660,14 +612,15 @@
     "releases_url": "https://bgithub.xyz/Aleksoid1978/MPC-BE/releases",
     "repo_path": "Aleksoid1978/MPC-BE",
     "windows_installer": true,
-    "installer_extensions": [
-      ".exe",
-      ".msi"
-    ],
     "process_name": "",
     "kill_before_install": false,
     "run_installer": false,
-    "url_hint": "mpc_be"
+    "url_hint": "mpc_be",
+    "installer_filename_regex": "MPC-BE\\.[\\d.]+\\.x64-installer\\.zip",
+    "use_download_filename": true,
+    "installer_extensions": [
+      ".zip"
+    ]
   },
   {
     "id": "qmplay2",
@@ -695,7 +648,7 @@
     "enabled": false,
     "prefer_api_assets": true,
     "version_tag_as_on_github": true,
-    "releases_url": "https://bgithub.xyz/mixxxdj/mixxx/releases",
+    "releases_url": "https://mixxx.org/download/",
     "repo_path": "mixxxdj/mixxx",
     "windows_installer": true,
     "installer_extensions": [
@@ -705,7 +658,9 @@
     "process_name": "",
     "kill_before_install": false,
     "run_installer": false,
-    "url_hint": "mixxx"
+    "url_hint": "mixxx",
+    "open_page_only": true,
+    "open_page_url": "https://mixxx.org/download/"
   },
   {
     "id": "notenoughav1encodes",
@@ -736,14 +691,15 @@
     "releases_url": "https://bgithub.xyz/G-Stas/Volumey/releases",
     "repo_path": "G-Stas/Volumey",
     "windows_installer": true,
-    "installer_extensions": [
-      ".exe",
-      ".msi"
-    ],
     "process_name": "",
     "kill_before_install": false,
     "run_installer": false,
-    "url_hint": "volumey"
+    "url_hint": "volumey",
+    "installer_filename_regex": "Volumey_[\\d.]+_x64\\.zip",
+    "use_download_filename": true,
+    "installer_extensions": [
+      ".zip"
+    ]
   },
   {
     "id": "musicplayer2",
@@ -755,14 +711,15 @@
     "releases_url": "https://bgithub.xyz/zhongyang219/MusicPlayer2/releases",
     "repo_path": "zhongyang219/MusicPlayer2",
     "windows_installer": true,
-    "installer_extensions": [
-      ".exe",
-      ".msi"
-    ],
     "process_name": "",
     "kill_before_install": false,
     "run_installer": false,
-    "url_hint": "musicplayer2"
+    "url_hint": "musicplayer2",
+    "installer_filename_regex": "MusicPlayer2_V[\\d.]+_x64\\.zip",
+    "use_download_filename": true,
+    "installer_extensions": [
+      ".zip"
+    ]
   },
   {
     "id": "cine_encoder",
@@ -1202,28 +1159,8 @@
     "version_tag_as_on_github": true,
     "releases_url": "https://bgithub.xyz/2048895034qq/FormatMaster-EN/releases",
     "repo_path": "2048895034qq/FormatMaster-EN",
-    "installer_markers_match_all": true,
-    "installer_markers": [
-      "FormatMaster-",
-      "-setup.exe"
-    ],
-    "href_exclude_substrings": [
-      "portable",
-      ".zip",
-      ".msi"
-    ],
     "windows_installer": true,
-    "installer_extensions": [
-      ".exe"
-    ],
-    "download_names": [
-      "FormatMaster-{ver}-setup.exe"
-    ],
-    "download_url_templates": [
-      "https://github.com/2048895034qq/FormatMaster-EN/releases/download/{ver}/FormatMaster-{ver_plain}-setup.exe"
-    ],
     "use_download_filename": true,
-    "save_name": "FormatMaster-{ver}-setup.exe",
     "aliases": [
       "FormatMaster",
       "Format Master",
@@ -1231,7 +1168,11 @@
     ],
     "process_name": "FormatMaster.exe",
     "kill_before_install": true,
-    "run_installer": true
+    "run_installer": true,
+    "installer_filename_regex": "FormatMaster_v[\\d.]+_portable\\.zip",
+    "installer_extensions": [
+      ".zip"
+    ]
   },
   {
     "id": "converseen",
@@ -1410,43 +1351,16 @@
     "kill_before_install": false,
     "run_installer": true,
     "use_download_filename": true,
-    "href_exclude_substrings": [
-      "source",
-      "src.",
-      "-src",
-      "symbols",
-      "debug",
-      "pdb",
-      "sha256",
-      ".sig",
-      ".asc",
-      ".json",
-      ".txt",
-      ".md",
-      "checksum",
-      ".yml",
-      ".blockmap",
-      ".minisig",
-      ".apk",
-      "linux",
-      "mac",
-      "AppImage",
-      ".blockmap"
-    ],
-    "installer_markers_match_all": true,
-    "installer_markers": [
-      "YesPlayMusic-Setup-",
-      ".exe"
-    ],
-    "installer_extensions": [
-      ".exe"
-    ],
     "aliases": [
       "yesplaymusic",
       "YesPlayMusic"
     ],
     "releases_url": "https://bgithub.xyz/qier222/YesPlayMusic/releases",
-    "repo_path": "qier222/YesPlayMusic"
+    "repo_path": "qier222/YesPlayMusic",
+    "installer_filename_regex": "YesPlayMusic-[\\d.]+-windows-x64-setup\\.exe",
+    "installer_extensions": [
+      ".exe"
+    ]
   },
   {
     "id": "moneyprinterturbo",
@@ -1492,6 +1406,41 @@
       "BoxPlayer",
       "媒体播放器",
       "网盘播放器"
+    ]
+  },
+  {
+    "id": "autoclip-x64",
+    "简介": "AutoClip（AI 视频剪辑工具，x64）",
+    "分类": "多媒体",
+    "repo_path": "zhouxiaoka/autoclip",
+    "releases_url": "https://github.com/zhouxiaoka/autoclip/releases",
+    "enabled": false,
+    "run_installer": false,
+    "prefer_api_assets": true,
+    "version_tag_as_on_github": true,
+    "use_download_filename": true,
+    "installer_filename_regex": "AutoClip\\.Desktop_\\d+(?:\\.\\d+)+_x64\\-setup\\.exe",
+    "aliases": [
+      "AutoClip",
+      "AI 剪辑"
+    ]
+  },
+  {
+    "id": "spotube",
+    "简介": "Spotube（跨平台音乐客户端）",
+    "分类": "多媒体",
+    "enabled": false,
+    "aliases": [],
+    "run_installer": false,
+    "windows_installer": false,
+    "repo_path": "team-spotube/spotube",
+    "releases_url": "https://github.com/team-spotube/spotube/releases/latest",
+    "prefer_api_assets": true,
+    "version_tag_as_on_github": true,
+    "installer_filename_regex": "Spotube-windows-x86_64-setup\\.exe",
+    "use_download_filename": true,
+    "installer_extensions": [
+      ".exe"
     ]
   }
 ]

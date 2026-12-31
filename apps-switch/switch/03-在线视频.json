@@ -55,7 +55,7 @@
   },
   {
     "id": "switch-newpipe",
-    "简介": "在 Switch 上浏览和播放 YouTube 视频",
+    "简介": "switch-newpipe｜在 Switch 上浏览和播放 YouTube 视频",
     "分类": "在线视频",
     "enabled": false,
     "aliases": [
@@ -64,7 +64,7 @@
       "油管"
     ],
     "repo_path": "mirusu400/switch-newpipe",
-    "releases_url": "https://github.com/mirusu400/switch-newpipe/releases",
+    "releases_url": "https://github.com/mirusu400/switch-newpipe/releases/latest",
     "run_installer": false,
     "kill_before_install": false,
     "windows_installer": false,
@@ -76,8 +76,7 @@
       ".nro"
     ],
     "installer_markers": [
-      "switch_newpipe",
-      ".nro"
+      "switch_newpipe.nro"
     ],
     "installer_markers_match_all": true,
     "use_download_filename": true,
@@ -105,11 +104,13 @@
     },
     "download_names": [
       "switch_newpipe.nro"
-    ]
+    ],
+    "installer_filename_regex": "^switch_newpipe\\.nro$",
+    "_目录来源": "BoleSync"
   },
   {
     "id": "switch-hongguo",
-    "简介": "在 Switch 上浏览红果短剧",
+    "简介": "switch-hongguo｜在 Switch 上浏览红果短剧",
     "分类": "在线视频",
     "enabled": false,
     "aliases": [
@@ -118,7 +119,7 @@
       "短剧"
     ],
     "repo_path": "ZYP-INre/switch-hongguo",
-    "releases_url": "https://github.com/ZYP-INre/switch-hongguo/releases",
+    "releases_url": "https://github.com/ZYP-INre/switch-hongguo/releases/latest",
     "run_installer": false,
     "kill_before_install": false,
     "windows_installer": false,
@@ -130,8 +131,7 @@
       ".nro"
     ],
     "installer_markers": [
-      "hongguo",
-      ".nro"
+      "hongguo.nro"
     ],
     "installer_markers_match_all": true,
     "use_download_filename": true,
@@ -159,7 +159,9 @@
     },
     "download_names": [
       "hongguo.nro"
-    ]
+    ],
+    "installer_filename_regex": "^hongguo\\.nro$",
+    "_目录来源": "BoleSync"
   },
   {
     "id": "switchtvbox",
@@ -315,7 +317,7 @@
   },
   {
     "id": "streamfin",
-    "简介": "在 Switch 上浏览和播放网络媒体",
+    "简介": "StreamFin｜在 Switch 上浏览和播放网络媒体",
     "分类": "在线视频",
     "enabled": false,
     "aliases": [
@@ -323,7 +325,7 @@
       "Stremio"
     ],
     "repo_path": "scamNscoot/StreamFin",
-    "releases_url": "https://github.com/scamNscoot/StreamFin/releases",
+    "releases_url": "https://github.com/scamNscoot/StreamFin/releases/latest",
     "run_installer": false,
     "kill_before_install": false,
     "windows_installer": false,
@@ -335,8 +337,7 @@
       ".nro"
     ],
     "installer_markers": [
-      "StreamFin",
-      ".nro"
+      "StreamFin.nro"
     ],
     "installer_markers_match_all": true,
     "use_download_filename": true,
@@ -364,11 +365,13 @@
     },
     "download_names": [
       "StreamFin.nro"
-    ]
+    ],
+    "installer_filename_regex": "^StreamFin\\.nro$",
+    "_目录来源": "BoleSync"
   },
   {
     "id": "stremnx",
-    "简介": "在 Switch 上使用 Stremio 观看网络媒体",
+    "简介": "StremNX｜在 Switch 上使用 Stremio 观看网络媒体",
     "分类": "在线视频",
     "enabled": false,
     "aliases": [
@@ -376,7 +379,7 @@
       "Stremio"
     ],
     "repo_path": "denpingus/StremNX",
-    "releases_url": "https://github.com/denpingus/StremNX/releases",
+    "releases_url": "https://github.com/denpingus/StremNX/releases/latest",
     "run_installer": false,
     "kill_before_install": false,
     "windows_installer": false,
@@ -388,8 +391,7 @@
       ".nro"
     ],
     "installer_markers": [
-      "stremnx",
-      ".nro"
+      "stremnx.nro"
     ],
     "installer_markers_match_all": true,
     "use_download_filename": true,
@@ -417,7 +419,9 @@
     },
     "download_names": [
       "stremnx.nro"
-    ]
+    ],
+    "installer_filename_regex": "^stremnx\\.nro$",
+    "_目录来源": "BoleSync"
   },
   {
     "id": "twinx",
@@ -472,7 +476,7 @@
   },
   {
     "id": "ytb-player",
-    "简介": "用自制播放器观看 YouTube 视频",
+    "简介": "ytb-player｜用自制播放器观看 YouTube 视频",
     "分类": "在线视频",
     "enabled": false,
     "aliases": [
@@ -481,7 +485,7 @@
       "油管"
     ],
     "repo_path": "murat303/ytb-player",
-    "releases_url": "https://github.com/murat303/ytb-player/releases",
+    "releases_url": "https://github.com/murat303/ytb-player/releases/latest",
     "run_installer": false,
     "kill_before_install": false,
     "windows_installer": false,
@@ -493,8 +497,7 @@
       ".nro"
     ],
     "installer_markers": [
-      "ytb-player",
-      ".nro"
+      "ytb-player.nro"
     ],
     "installer_markers_match_all": true,
     "use_download_filename": true,
@@ -522,7 +525,9 @@
     },
     "download_names": [
       "ytb-player.nro"
-    ]
+    ],
+    "installer_filename_regex": "^ytb\\-player\\.nro$",
+    "_目录来源": "BoleSync"
   },
   {
     "id": "nxtube",

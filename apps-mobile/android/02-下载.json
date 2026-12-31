@@ -81,28 +81,13 @@
     "kill_before_install": false,
     "windows_installer": false,
     "process_name": "",
+    "use_download_filename": true,
+    "releases_url": "https://bgithub.xyz/accrescent/accrescent/releases",
+    "repo_path": "accrescent/accrescent",
+    "installer_filename_regex": "accrescent-[\\d.]+\\.apk",
     "installer_extensions": [
       ".apk"
-    ],
-    "installer_markers_match_all": true,
-    "installer_markers": [
-      "accrescent",
-      "release.apk"
-    ],
-    "href_exclude_substrings": [
-      "debug",
-      ".aab",
-      "debug",
-      "test",
-      "unsigned",
-      "sources",
-      ".json",
-      ".txt"
-    ],
-    "use_download_filename": true,
-    "save_name": "accrescent.apk",
-    "releases_url": "https://bgithub.xyz/accrescent/accrescent/releases",
-    "repo_path": "accrescent/accrescent"
+    ]
   },
   {
     "id": "upgradeall",
@@ -179,5 +164,25 @@
     "use_download_filename": true,
     "windows_installer": false,
     "使用说明": "支持夸克、UC、迅雷、百度、139、123 云盘等分享链接。支持 WebView 登录、剪贴板链接识别、分片并发下载和断点续传。"
+  },
+  {
+    "id": "piko",
+    "简介": "Piko（第三方 PikPak 网盘客户端，支持云端文件管理与播放，通用 APK）",
+    "分类": "下载",
+    "子分类": "网盘客户端",
+    "enabled": false,
+    "run_installer": false,
+    "repo_path": "NihilDigit/piko",
+    "aliases": [
+      "PikPak",
+      "网盘客户端"
+    ],
+    "releases_url": "https://github.com/NihilDigit/piko/releases",
+    "prefer_api_assets": true,
+    "use_download_filename": true,
+    "installer_extensions": [
+      ".apk"
+    ],
+    "installer_filename_regex": "^piko\\-\\d+(?:\\.\\d+)+\\-universal\\.apk$"
   }
 ]

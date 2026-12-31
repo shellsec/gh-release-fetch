@@ -52,11 +52,6 @@
       ".apk"
     ],
     "installer_markers_match_all": true,
-    "installer_markers": [
-      "HopToDesk",
-      "Android",
-      ".apk"
-    ],
     "href_exclude_substrings": [
       "debug",
       "x86",
@@ -68,10 +63,10 @@
       ".json",
       ".txt"
     ],
-    "use_download_filename": true,
-    "save_name": "hop_to_desk.apk",
-    "releases_url": "https://bgithub.xyz/HopToDesk/HopToDesk/releases",
-    "repo_path": "HopToDesk/HopToDesk"
+    "releases_url": "https://www.hoptodesk.com/",
+    "repo_path": "HopToDesk/HopToDesk",
+    "open_page_only": true,
+    "open_page_url": "https://www.hoptodesk.com/"
   },
   {
     "id": "unified_remote",
@@ -221,12 +216,13 @@
     ],
     "enabled": false,
     "open_page_only": true,
-    "open_page_url": "https://play.google.com/store/apps/details?id=com.google.android.apps.meetings",
+    "open_page_url": "https://play.google.com/store/apps/details?id=com.google.android.apps.tachyon",
     "url_hint": "google meet meet 谷歌会议",
     "run_installer": false,
     "kill_before_install": false,
     "windows_installer": false,
-    "process_name": ""
+    "process_name": "",
+    "releases_url": "https://play.google.com/store/apps/details?id=com.google.android.apps.tachyon"
   },
   {
     "id": "tencent_meeting_android",
@@ -324,5 +320,43 @@
     "open_page_only": true,
     "open_page_url": "https://uuyc.163.com/download/",
     "releases_url": "https://uuyc.163.com/download/"
+  },
+  {
+    "id": "crossdesk",
+    "简介": "CrossDesk（跨平台远程桌面与设备协作）",
+    "分类": "远程与协作",
+    "子分类": "远程桌面",
+    "repo_path": "kunkundi/crossdesk",
+    "releases_url": "https://github.com/kunkundi/crossdesk/releases",
+    "prefer_api_assets": true,
+    "use_download_filename": true,
+    "run_installer": false,
+    "installer_filename_regex": "crossdesk-android-arm64-v[\\d.]+(?:-\\d+)?-\\d{8}\\.apk",
+    "aliases": [
+      "CrossDesk",
+      "远程桌面",
+      "远程控制"
+    ],
+    "installer_extensions": [
+      ".apk"
+    ]
+  },
+  {
+    "id": "phonebox-apk",
+    "简介": "PhoneBox（用安卓手机做电脑状态面板和触控台，APK）",
+    "分类": "远程与协作",
+    "repo_path": "ersinkoc/phonebox",
+    "releases_url": "https://github.com/ersinkoc/phonebox/releases",
+    "enabled": false,
+    "run_installer": false,
+    "prefer_api_assets": true,
+    "version_tag_as_on_github": true,
+    "use_download_filename": true,
+    "installer_filename_regex": "PhoneBox\\-\\d+(?:\\.\\d+)+\\.apk",
+    "aliases": [
+      "PhoneBox",
+      "触控台",
+      "系统状态面板"
+    ]
   }
 ]

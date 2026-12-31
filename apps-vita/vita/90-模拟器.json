@@ -62,5 +62,23 @@
     "open_page_only": true,
     "open_page_url": "https://docs.libretro.com/guides/install-psv/",
     "releases_url": "https://docs.libretro.com/guides/install-psv/"
+  },
+  {
+    "id": "vitadhoc",
+    "简介": "VitAdhoc（PS Vita 多平台复古模拟器）",
+    "分类": "模拟器",
+    "enabled": false,
+    "aliases": [],
+    "run_installer": false,
+    "windows_installer": false,
+    "repo_path": "CBOC-Vita-Lab/vitadhoc",
+    "releases_url": "https://github.com/CBOC-Vita-Lab/vitadhoc/releases/latest",
+    "prefer_api_assets": true,
+    "version_tag_as_on_github": true,
+    "installer_filename_regex": "VitAdhoc\\.vpk",
+    "use_download_filename": true,
+    "installer_extensions": [
+      ".vpk"
+    ]
   }
 ]

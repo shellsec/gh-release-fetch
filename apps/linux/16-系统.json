@@ -660,24 +660,13 @@
     "process_name": "",
     "kill_before_install": false,
     "run_installer": false,
-    "installer_markers_match_all": true,
-    "installer_markers": [
-      "balenaEtcher-linux-x64-",
-      ".zip"
-    ],
-    "href_exclude_substrings": [
-      "Setup.exe",
-      "darwin",
-      "deb",
-      "rpm"
-    ],
     "installer_extensions": [
       ".zip"
     ],
     "use_download_filename": true,
-    "save_name": "balenaEtcher-linux-x64.zip",
     "releases_url": "https://bgithub.xyz/balena-io/etcher/releases",
-    "repo_path": "balena-io/etcher"
+    "repo_path": "balena-io/etcher",
+    "installer_filename_regex": "Etcher-linux-x64-[\\d.]+\\.zip"
   },
   {
     "id": "gdu",
@@ -1099,60 +1088,60 @@
     "releases_url": "https://bgithub.xyz/AprilNEA/OpenLogi/releases",
     "repo_path": "AprilNEA/OpenLogi"
   },
-  {
-    "id": "mangodisk",
-    "简介": "MangoDisk（磁盘清理、空间分析与隐私清理；Linux x64 AppImage）",
-    "分类": "系统",
-    "enabled": false,
-    "prefer_api_assets": true,
-    "version_tag_as_on_github": true,
-    "windows_installer": false,
-    "process_name": "",
-    "kill_before_install": false,
-    "run_installer": false,
-    "use_download_filename": true,
-    "href_exclude_substrings": [
-      "source",
-      "src.",
-      "-src",
-      "symbols",
-      "debug",
-      "pdb",
-      "sha256",
-      ".sig",
-      ".asc",
-      ".json",
-      ".txt",
-      ".md",
-      "checksum",
-      ".yml",
-      ".blockmap",
-      ".minisig",
-      ".apk",
-      "arm64",
-      ".deb",
-      "-windows",
-      "-macos",
-      ".exe",
-      ".dmg",
-      ".tar.gz",
-      "-cli"
-    ],
-    "installer_markers_match_all": true,
-    "installer_markers": [
-      "MangoDisk-",
-      "-linux-x64.AppImage"
-    ],
-    "installer_extensions": [
-      ".AppImage"
-    ],
-    "aliases": [
-      "mangodisk",
-      "MangoDisk",
-      "芒果磁盘"
-    ],
-    "releases_url": "https://bgithub.xyz/harry0703/MangoDisk/releases",
-    "repo_path": "harry0703/MangoDisk"
+  {
+    "id": "mangodisk",
+    "简介": "MangoDisk（磁盘清理、空间分析与隐私清理；Linux x64 AppImage）",
+    "分类": "系统",
+    "enabled": false,
+    "prefer_api_assets": true,
+    "version_tag_as_on_github": true,
+    "windows_installer": false,
+    "process_name": "",
+    "kill_before_install": false,
+    "run_installer": false,
+    "use_download_filename": true,
+    "href_exclude_substrings": [
+      "source",
+      "src.",
+      "-src",
+      "symbols",
+      "debug",
+      "pdb",
+      "sha256",
+      ".sig",
+      ".asc",
+      ".json",
+      ".txt",
+      ".md",
+      "checksum",
+      ".yml",
+      ".blockmap",
+      ".minisig",
+      ".apk",
+      "arm64",
+      ".deb",
+      "-windows",
+      "-macos",
+      ".exe",
+      ".dmg",
+      ".tar.gz",
+      "-cli"
+    ],
+    "installer_markers_match_all": true,
+    "installer_markers": [
+      "MangoDisk-",
+      "-linux-x64.AppImage"
+    ],
+    "installer_extensions": [
+      ".AppImage"
+    ],
+    "aliases": [
+      "mangodisk",
+      "MangoDisk",
+      "芒果磁盘"
+    ],
+    "releases_url": "https://bgithub.xyz/harry0703/MangoDisk/releases",
+    "repo_path": "harry0703/MangoDisk"
   },
   {
     "id": "topgrade-x64",
@@ -1213,5 +1202,229 @@
       "附件": "topgrade-v17.17.0-aarch64-unknown-linux-gnu.tar.gz"
     },
     "使用说明": "命令行工具，解压后在终端使用，具体参数见上游文档。"
+  },
+  {
+    "id": "wiztree",
+    "简介": "WizTree（扫描磁盘空间、查找大文件和重复文件）",
+    "分类": "系统",
+    "子分类": "磁盘分析",
+    "enabled": false,
+    "open_page_only": true,
+    "open_page_url": "https://diskanalyzer.com/download",
+    "run_installer": false,
+    "aliases": [
+      "磁盘空间",
+      "大文件",
+      "WizTreeMac",
+      "WizTreeNix"
+    ]
+  },
+  {
+    "id": "qdirstat",
+    "简介": "QDirStat（用矩形树图查看目录占用并定位大文件）",
+    "分类": "系统",
+    "子分类": "磁盘分析",
+    "enabled": false,
+    "open_page_only": true,
+    "open_page_url": "https://github.com/shundhammer/qdirstat",
+    "run_installer": false,
+    "aliases": [
+      "目录占用",
+      "磁盘清理",
+      "大文件"
+    ],
+    "repo_path": "shundhammer/qdirstat"
+  },
+  {
+    "id": "disktree",
+    "简介": "disktree（用矩形树图分析磁盘占用，支持通过 SSH 查看远端目录，Linux x64）",
+    "分类": "系统",
+    "子分类": "磁盘分析",
+    "repo_path": "tobi/disktree",
+    "enabled": false,
+    "run_installer": false,
+    "releases_url": "https://github.com/tobi/disktree/releases",
+    "prefer_api_assets": true,
+    "use_download_filename": true,
+    "installer_extensions": [
+      ".tar.gz"
+    ],
+    "installer_filename_regex": "^disktree-\\d+(?:\\.\\d+)+-x86_64\\-linux\\.tar\\.gz$",
+    "aliases": [
+      "磁盘占用",
+      "矩形树图",
+      "磁盘空间"
+    ]
+  },
+  {
+    "id": "nvdriver",
+    "简介": "nvdriver（实验性 Rust NVIDIA Linux 驱动项目）",
+    "分类": "系统",
+    "enabled": false,
+    "repo_path": "QuixiAI/nvdriver",
+    "releases_url": "https://github.com/QuixiAI/nvdriver",
+    "open_page_only": true,
+    "open_page_url": "https://github.com/QuixiAI/nvdriver",
+    "run_installer": false,
+    "aliases": [
+      "nvdriver",
+      "NVIDIA",
+      "Rust 驱动"
+    ]
+  },
+  {
+    "id": "kudu",
+    "简介": "Kudu（跨平台系统清理与扫描工具）",
+    "分类": "系统",
+    "enabled": false,
+    "repo_path": "AdventDevInc/kudu",
+    "releases_url": "https://github.com/AdventDevInc/kudu/releases/latest",
+    "run_installer": false,
+    "prefer_api_assets": true,
+    "version_tag_as_on_github": true,
+    "installer_extensions": [
+      ".AppImage"
+    ],
+    "installer_filename_regex": "Kudu-(?:arm64|x86_64)\\.AppImage",
+    "use_download_filename": true,
+    "aliases": [
+      "kudu",
+      "系统清理",
+      "缓存清理",
+      "磁盘清理"
+    ]
+  },
+  {
+    "id": "fcitx5",
+    "简介": "Fcitx5（Linux 发行版安装指南）",
+    "enabled": false,
+    "run_installer": false,
+    "aliases": [
+      "输入法",
+      "开源输入法"
+    ],
+    "open_page_only": true,
+    "open_page_url": "https://fcitx-im.org/wiki/Install_Fcitx_5",
+    "releases_url": "https://fcitx-im.org/wiki/Install_Fcitx_5",
+    "分类": "输入法",
+    "子分类": "开源输入法"
+  },
+  {
+    "id": "sogou_pinyin",
+    "简介": "搜狗输入法（Linux 官网）",
+    "enabled": false,
+    "run_installer": false,
+    "aliases": [
+      "输入法",
+      "主流输入法"
+    ],
+    "open_page_only": true,
+    "open_page_url": "https://pinyin.sogou.com/linux/",
+    "releases_url": "https://pinyin.sogou.com/linux/",
+    "分类": "输入法",
+    "子分类": "主流输入法"
+  },
+  {
+    "id": "typeless",
+    "简介": "Typeless（AI 语音听写与整理，官方下载页）",
+    "enabled": false,
+    "run_installer": false,
+    "aliases": [
+      "输入法",
+      "AI 语音输入",
+      "语音输入"
+    ],
+    "open_page_only": true,
+    "open_page_url": "https://www.typeless.com/downloads",
+    "releases_url": "https://www.typeless.com/downloads",
+    "分类": "输入法",
+    "子分类": "AI 语音输入"
+  },
+  {
+    "id": "shandianshuo",
+    "简介": "闪电说（AI 语音输入，内测申请，非正式版）",
+    "enabled": false,
+    "run_installer": false,
+    "aliases": [
+      "代体",
+      "shandianshuo",
+      "输入法",
+      "AI 语音输入",
+      "语音输入"
+    ],
+    "open_page_only": true,
+    "open_page_url": "https://shandianshuo.cn/",
+    "releases_url": "https://shandianshuo.cn/",
+    "分类": "输入法",
+    "子分类": "AI 语音输入"
+  },
+  {
+    "id": "openwhispr",
+    "简介": "OpenWhispr（语音听写，Linux x64）",
+    "enabled": false,
+    "run_installer": false,
+    "aliases": [
+      "输入法",
+      "AI 语音输入",
+      "语音输入"
+    ],
+    "repo_path": "OpenWhispr/openwhispr",
+    "releases_url": "https://github.com/OpenWhispr/openwhispr/releases",
+    "prefer_api_assets": true,
+    "use_download_filename": true,
+    "installer_filename_regex": "^OpenWhispr-[\\d.]+-linux-x86_64\\.AppImage$",
+    "分类": "输入法",
+    "子分类": "AI 语音输入"
+  },
+  {
+    "id": "rime_ice",
+    "简介": "雾凇拼音（Rime 完整方案，需安装 Rime）",
+    "enabled": false,
+    "run_installer": false,
+    "aliases": [
+      "输入法",
+      "Rime 方案与词库"
+    ],
+    "repo_path": "iDvel/rime-ice",
+    "releases_url": "https://github.com/iDvel/rime-ice/releases",
+    "prefer_api_assets": true,
+    "use_download_filename": true,
+    "installer_filename_regex": "^full\\.zip$",
+    "分类": "输入法",
+    "子分类": "Rime 方案与词库"
+  },
+  {
+    "id": "rime_wanxiang",
+    "简介": "万象拼音（Rime 基础版，语言模型按项目说明另配）",
+    "enabled": false,
+    "run_installer": false,
+    "aliases": [
+      "输入法",
+      "Rime 方案与词库"
+    ],
+    "repo_path": "amzxyz/rime-wanxiang",
+    "releases_url": "https://github.com/amzxyz/rime-wanxiang/releases",
+    "prefer_api_assets": true,
+    "use_download_filename": true,
+    "installer_filename_regex": "^rime-wanxiang-base\\.zip$",
+    "分类": "输入法",
+    "子分类": "Rime 方案与词库"
+  },
+  {
+    "id": "wind_input",
+    "简介": "清风输入法 WindInput（Linux x64 DEB）",
+    "enabled": false,
+    "run_installer": false,
+    "aliases": [
+      "输入法",
+      "开源输入法"
+    ],
+    "repo_path": "huanfeng/WindInput",
+    "releases_url": "https://github.com/huanfeng/WindInput/releases",
+    "prefer_api_assets": true,
+    "use_download_filename": true,
+    "installer_filename_regex": "^WindInput-[\\d.]+-linux-amd64\\.deb$",
+    "分类": "输入法",
+    "子分类": "开源输入法"
   }
 ]

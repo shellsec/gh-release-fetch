@@ -80,28 +80,13 @@
     "kill_before_install": false,
     "windows_installer": false,
     "process_name": "",
+    "use_download_filename": true,
+    "releases_url": "https://bgithub.xyz/x13a/Wasted/releases",
+    "repo_path": "x13a/Wasted",
+    "installer_filename_regex": "Wasted_[\\d.]+\\.apk",
     "installer_extensions": [
       ".apk"
-    ],
-    "installer_markers_match_all": true,
-    "installer_markers": [
-      "wasted-",
-      "release.apk"
-    ],
-    "href_exclude_substrings": [
-      "debug",
-      ".aab",
-      "debug",
-      "test",
-      "unsigned",
-      "sources",
-      ".json",
-      ".txt"
-    ],
-    "use_download_filename": true,
-    "save_name": "wasted.apk",
-    "releases_url": "https://bgithub.xyz/x13a/Wasted/releases",
-    "repo_path": "x13a/Wasted"
+    ]
   },
   {
     "id": "dns66",

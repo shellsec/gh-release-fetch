@@ -172,8 +172,8 @@
     "enabled": false,
     "prefer_api_assets": true,
     "version_tag_as_on_github": true,
-    "releases_url": "https://bgithub.xyz/chen08209/FlClash/releases",
-    "repo_path": "chen08209/FlClash",
+    "releases_url": "https://github.com/concord-net/FlClash/releases",
+    "repo_path": "concord-net/FlClash",
     "installer_markers_match_all": true,
     "installer_markers": [
       "FlClash-",
@@ -189,14 +189,13 @@
     "installer_extensions": [
       ".dmg"
     ],
-    "download_names": [
-      "FlClash-{ver}-macos-arm64.dmg"
-    ],
     "save_name": "FlClash-{ver}-macos-arm64.dmg",
     "windows_installer": false,
     "run_installer": false,
     "kill_before_install": false,
-    "process_name": ""
+    "process_name": "",
+    "installer_filename_regex": "FlClash-\\d+(?:\\.\\d+)+-macos\\-arm64\\.dmg",
+    "use_download_filename": true
   },
   {
     "简介": "sing-box 代理内核",
@@ -237,34 +236,19 @@
     "enabled": false,
     "prefer_api_assets": true,
     "version_tag_as_on_github": true,
-    "releases_url": "https://bgithub.xyz/SagerNet/sing-box/releases",
-    "repo_path": "SagerNet/sing-box",
+    "releases_url": "https://github.com/MetaCubeX/mihomo/releases",
+    "repo_path": "MetaCubeX/mihomo",
     "windows_installer": false,
     "process_name": "",
     "kill_before_install": false,
     "run_installer": false,
     "id": "mihomo_macos_arm64",
-    "installer_markers_match_all": true,
-    "installer_markers": [
-      "mihomo-darwin-arm64-v",
-      ".gz"
-    ],
-    "href_exclude_substrings": [
-      "go120",
-      "go121",
-      "compatible",
-      "amd64",
-      "windows",
-      "linux",
-      "android"
-    ],
     "installer_extensions": [
       ".gz"
     ],
-    "download_names": [
-      "mihomo-darwin-arm64-v{ver}.gz"
-    ],
-    "save_name": "mihomo-darwin-arm64-v{ver}.gz"
+    "open_page_url": "https://github.com/MetaCubeX/mihomo/releases",
+    "use_download_filename": true,
+    "installer_filename_regex": "mihomo-darwin-arm64-v[\\d.]+\\.gz"
   },
   {
     "id": "frpc_desktop",
@@ -275,33 +259,15 @@
     "version_tag_as_on_github": true,
     "releases_url": "https://bgithub.xyz/luckjiawei/frpc-desktop/releases",
     "repo_path": "luckjiawei/frpc-desktop",
-    "installer_markers_match_all": true,
-    "installer_markers": [
-      "Frpc-Desktop-",
-      "universal.dmg"
-    ],
-    "href_exclude_substrings": [
-      "blockmap",
-      "arm64-mac",
-      "win",
-      "linux",
-      "AppImage",
-      "deb",
-      "exe",
-      ".zip",
-      ".yml"
-    ],
     "windows_installer": false,
     "installer_extensions": [
       ".dmg"
     ],
-    "download_names": [
-      "Frpc-Desktop-{ver}-universal.dmg"
-    ],
-    "save_name": "Frpc-Desktop-{ver}-universal.dmg",
     "process_name": "",
     "kill_before_install": false,
-    "run_installer": false
+    "run_installer": false,
+    "installer_filename_regex": "Frpc-Desktop_.+_universal\\.dmg",
+    "use_download_filename": true
   },
   {
     "id": "mihomo",
@@ -409,82 +375,9 @@
     ],
     "use_download_filename": true,
     "save_name": "FlClash-macos.dmg",
-    "releases_url": "https://bgithub.xyz/chen08209/FlClash/releases",
-    "repo_path": "chen08209/FlClash"
-  },
-  {
-    "id": "dev_sidecar",
-    "简介": "开发者边车：加速 GitHub、git clone、Release 下载等开发网络请求（Apple Silicon）",
-    "分类": "代理与隧道",
-    "enabled": false,
-    "prefer_api_assets": true,
-    "version_tag_as_on_github": true,
-    "releases_url": "https://bgithub.xyz/docmirror/dev-sidecar/releases",
-    "repo_path": "docmirror/dev-sidecar",
-    "url_hint": "dev-sidecar",
-    "installer_markers_match_all": true,
-    "installer_markers": [
-      "DevSidecar-",
-      "macos-arm64.dmg"
-    ],
-    "href_exclude_substrings": [
-      "macos-x86_64",
-      "windows",
-      "linux",
-      ".exe",
-      ".deb",
-      ".rpm",
-      ".AppImage",
-      ".tar.gz"
-    ],
-    "windows_installer": false,
-    "installer_extensions": [
-      ".dmg"
-    ],
-    "download_names": [
-      "DevSidecar-{ver}-macos-arm64.dmg"
-    ],
-    "save_name": "DevSidecar-{ver}-macos-arm64.dmg",
-    "process_name": "",
-    "kill_before_install": false,
-    "run_installer": false
-  },
-  {
-    "id": "dev_sidecar_intel",
-    "简介": "开发者边车：加速 GitHub、git clone、Release 下载等开发网络请求（Intel Mac）",
-    "分类": "代理与隧道",
-    "enabled": false,
-    "prefer_api_assets": true,
-    "version_tag_as_on_github": true,
-    "releases_url": "https://bgithub.xyz/docmirror/dev-sidecar/releases",
-    "repo_path": "docmirror/dev-sidecar",
-    "url_hint": "dev-sidecar",
-    "installer_markers_match_all": true,
-    "installer_markers": [
-      "DevSidecar-",
-      "macos-x86_64.dmg"
-    ],
-    "href_exclude_substrings": [
-      "macos-arm64",
-      "windows",
-      "linux",
-      ".exe",
-      ".deb",
-      ".rpm",
-      ".AppImage",
-      ".tar.gz"
-    ],
-    "windows_installer": false,
-    "installer_extensions": [
-      ".dmg"
-    ],
-    "download_names": [
-      "DevSidecar-{ver}-macos-x86_64.dmg"
-    ],
-    "save_name": "DevSidecar-{ver}-macos-x86_64.dmg",
-    "process_name": "",
-    "kill_before_install": false,
-    "run_installer": false
+    "releases_url": "https://github.com/concord-net/FlClash/releases",
+    "repo_path": "concord-net/FlClash",
+    "installer_filename_regex": "FlClash-\\d+(?:\\.\\d+)+-macos\\-arm64\\.dmg"
   },
   {
     "id": "xray_core",
@@ -782,5 +675,22 @@
     ],
     "releases_url": "https://bgithub.xyz/MetaCubeX/ClashX.Meta/releases",
     "repo_path": "MetaCubeX/ClashX.Meta"
+  },
+  {
+    "id": "agent-deploy-memory-muse",
+    "简介": "Agent Deploy Memory（Muse 版 · 代理节点部署参考文档）",
+    "分类": "代理与隧道",
+    "子分类": "部署文档",
+    "enabled": false,
+    "repo_path": "free-dam-man/agent-deploy-memory-muse",
+    "open_page_only": true,
+    "open_page_url": "https://github.com/free-dam-man/agent-deploy-memory-muse",
+    "run_installer": false,
+    "aliases": [
+      "Agent Deploy Memory",
+      "Muse",
+      "代理部署文档",
+      "代理节点"
+    ]
   }
 ]

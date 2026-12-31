@@ -55,13 +55,9 @@
     "简介": "密钥与机密管理",
     "分类": "安全",
     "enabled": false,
-    "releases_url": "https://bgithub.xyz/hashicorp/vault/releases",
+    "releases_url": "https://developer.hashicorp.com/vault/install",
     "repo_path": "hashicorp/vault",
     "version_tag_as_on_github": true,
-    "installer_markers": [
-      "vault_",
-      "windows_amd64.zip"
-    ],
     "href_exclude_substrings": [
       "linux",
       "darwin"
@@ -70,13 +66,11 @@
     "installer_extensions": [
       ".zip"
     ],
-    "download_names": [
-      "vault_{ver}_windows_amd64.zip"
-    ],
-    "save_name": "vault_{ver}_windows_amd64.zip",
     "process_name": "",
     "kill_before_install": false,
-    "run_installer": false
+    "run_installer": false,
+    "open_page_only": true,
+    "open_page_url": "https://developer.hashicorp.com/vault/install"
   },
   {
     "id": "duplicati",
@@ -164,27 +158,22 @@
     "简介": "Bitwarden 桌面端（发布资产名含 desktop）",
     "分类": "安全",
     "enabled": false,
-    "releases_url": "https://bgithub.xyz/bitwarden/clients/releases",
+    "releases_url": "https://github.com/bitwarden/clients/releases/tag/desktop-v2026.11.0",
     "repo_path": "bitwarden/clients",
-    "installer_markers": [
-      "Bitwarden-Portable",
-      ".exe"
-    ],
-    "href_exclude_substrings": [
-      "mac",
-      "linux",
-      "snap"
-    ],
     "windows_installer": true,
-    "download_names": [
-      "Bitwarden-Portable-{ver}.exe"
-    ],
-    "save_name": "Bitwarden-Portable-{ver}.exe",
     "process_name": "Bitwarden.exe",
     "kill_before_install": true,
     "run_installer": true,
     "version_tag_as_on_github": true,
-    "url_hint": "Bitwarden"
+    "url_hint": "Bitwarden",
+    "pinned_release_tag": "desktop-v2026.11.0",
+    "open_page_url": "https://github.com/bitwarden/clients/releases/tag/desktop-v2026.11.0",
+    "prefer_api_assets": true,
+    "use_download_filename": true,
+    "installer_filename_regex": "bit-Bitwarden-Portable-[\\d.]+\\.exe",
+    "installer_extensions": [
+      ".exe"
+    ]
   },
   {
     "id": "trivy",
@@ -930,17 +919,14 @@
     "分类": "安全",
     "enabled": false,
     "version_tag_as_on_github": true,
-    "releases_url": "https://bgithub.xyz/mitmproxy/mitmproxy/releases",
+    "releases_url": "https://mitmproxy.org/downloads/",
     "repo_path": "mitmproxy/mitmproxy",
-    "download_url_templates": [
-      "https://downloads.mitmproxy.org/{ver_plain}/mitmproxy-{ver_plain}-windows-x86_64-installer.exe"
-    ],
     "windows_installer": true,
-    "download_names": [],
-    "save_name": "mitmproxy-{ver}-windows-x86_64-installer.exe",
     "process_name": "mitmproxy.exe",
     "kill_before_install": true,
-    "run_installer": true
+    "run_installer": false,
+    "open_page_only": true,
+    "open_page_url": "https://mitmproxy.org/downloads/"
   },
   {
     "id": "subfinder",
@@ -1207,7 +1193,7 @@
     "enabled": false,
     "prefer_api_assets": true,
     "version_tag_as_on_github": true,
-    "releases_url": "https://bgithub.xyz/pylorak/TinyWall/releases",
+    "releases_url": "https://tinywall.pados.hu/download.php",
     "repo_path": "pylorak/TinyWall",
     "windows_installer": true,
     "installer_extensions": [
@@ -1217,7 +1203,9 @@
     "process_name": "",
     "kill_before_install": false,
     "run_installer": false,
-    "url_hint": "tinywall"
+    "url_hint": "tinywall",
+    "open_page_only": true,
+    "open_page_url": "https://tinywall.pados.hu/download.php"
   },
   {
     "id": "fort_firewall",
@@ -1229,14 +1217,15 @@
     "releases_url": "https://bgithub.xyz/tnodir/fort/releases",
     "repo_path": "tnodir/fort",
     "windows_installer": true,
-    "installer_extensions": [
-      ".exe",
-      ".msi"
-    ],
     "process_name": "",
     "kill_before_install": false,
     "run_installer": false,
-    "url_hint": "fort_firewall"
+    "url_hint": "fort_firewall",
+    "installer_filename_regex": "FortFirewall-[\\d.]+-windows10-x86_64\\.exe",
+    "use_download_filename": true,
+    "installer_extensions": [
+      ".exe"
+    ]
   },
   {
     "id": "passliss",
@@ -1538,6 +1527,125 @@
     "open_page_url": "https://github.com/sherlock-project/sherlock#readme"
   },
   {
+    "id": "defense-semgrep",
+    "简介": "Semgrep（代码安全）",
+    "分类": "安全",
+    "子分类": "代码安全",
+    "enabled": false,
+    "repo_path": "semgrep/semgrep",
+    "releases_url": "https://github.com/semgrep/semgrep",
+    "open_page_only": true,
+    "open_page_url": "https://github.com/semgrep/semgrep",
+    "run_installer": false,
+    "aliases": [
+      "Semgrep",
+      "代码安全",
+      "防御自动化"
+    ]
+  },
+  {
+    "id": "defense-codeql",
+    "简介": "CodeQL（代码安全）",
+    "分类": "安全",
+    "子分类": "代码安全",
+    "enabled": false,
+    "repo_path": "github/codeql",
+    "releases_url": "https://github.com/github/codeql",
+    "open_page_only": true,
+    "open_page_url": "https://github.com/github/codeql",
+    "run_installer": false,
+    "aliases": [
+      "CodeQL",
+      "代码安全",
+      "防御自动化"
+    ]
+  },
+  {
+    "id": "defense-bandit",
+    "简介": "Bandit（代码安全）",
+    "分类": "安全",
+    "子分类": "代码安全",
+    "enabled": false,
+    "repo_path": "PyCQA/bandit",
+    "releases_url": "https://github.com/PyCQA/bandit",
+    "open_page_only": true,
+    "open_page_url": "https://github.com/PyCQA/bandit",
+    "run_installer": false,
+    "aliases": [
+      "Bandit",
+      "代码安全",
+      "防御自动化"
+    ]
+  },
+  {
+    "id": "defense-gosec",
+    "简介": "Gosec（代码安全）",
+    "分类": "安全",
+    "子分类": "代码安全",
+    "enabled": false,
+    "repo_path": "securego/gosec",
+    "releases_url": "https://github.com/securego/gosec",
+    "open_page_only": true,
+    "open_page_url": "https://github.com/securego/gosec",
+    "run_installer": false,
+    "aliases": [
+      "Gosec",
+      "代码安全",
+      "防御自动化"
+    ]
+  },
+  {
+    "id": "defense-osv-scanner",
+    "简介": "OSV-Scanner（依赖与容器漏洞）",
+    "分类": "安全",
+    "子分类": "依赖与容器漏洞",
+    "enabled": false,
+    "repo_path": "google/osv-scanner",
+    "releases_url": "https://github.com/google/osv-scanner",
+    "open_page_only": true,
+    "open_page_url": "https://github.com/google/osv-scanner",
+    "run_installer": false,
+    "aliases": [
+      "OSV-Scanner",
+      "依赖与容器漏洞",
+      "防御自动化"
+    ]
+  },
+  {
+    "id": "defense-cyclonedx-cli",
+    "简介": "CycloneDX CLI（软件供应链）",
+    "分类": "安全",
+    "子分类": "软件供应链",
+    "enabled": false,
+    "repo_path": "CycloneDX/cyclonedx-cli",
+    "releases_url": "https://github.com/CycloneDX/cyclonedx-cli",
+    "open_page_only": true,
+    "open_page_url": "https://github.com/CycloneDX/cyclonedx-cli",
+    "run_installer": false,
+    "aliases": [
+      "CycloneDX CLI",
+      "软件供应链",
+      "防御自动化"
+    ]
+  },
+  {
+    "id": "defense-detect-secrets",
+    "简介": "detect-secrets（凭据泄露检测）",
+    "分类": "安全",
+    "子分类": "凭据泄露检测",
+    "enabled": false,
+    "repo_path": "Yelp/detect-secrets",
+    "releases_url": "https://github.com/Yelp/detect-secrets",
+    "open_page_only": true,
+    "open_page_url": "https://github.com/Yelp/detect-secrets",
+    "run_installer": false,
+    "aliases": [
+      "detect-secrets",
+      "凭据泄露检测",
+      "防御自动化"
+    ]
+  },
+  {
     "id": "aig-skill-scan",
     "简介": "AI-Infra-Guard · Skill Scan（本地 Agent Skill 静态检查）",
     "分类": "安全",
@@ -1552,6 +1660,69 @@
       "AI-Infra-Guard",
       "Skill 安全扫描",
       "腾讯朱雀"
+    ]
+  },
+  {
+    "id": "have_i_been_pwned",
+    "简介": "Have I Been Pwned（查询邮箱是否出现在已知泄露事件中）",
+    "分类": "安全",
+    "aliases": [
+      "泄露检测",
+      "邮箱泄露"
+    ],
+    "enabled": false,
+    "open_page_only": true,
+    "open_page_url": "https://haveibeenpwned.com/",
+    "releases_url": "https://haveibeenpwned.com/",
+    "run_installer": false
+  },
+  {
+    "id": "mozilla_monitor",
+    "简介": "Mozilla Monitor（邮箱泄露检查与新事件提醒）",
+    "分类": "安全",
+    "aliases": [
+      "泄露检测",
+      "邮箱泄露"
+    ],
+    "enabled": false,
+    "open_page_only": true,
+    "open_page_url": "https://monitor.mozilla.org/",
+    "releases_url": "https://monitor.mozilla.org/",
+    "run_installer": false
+  },
+  {
+    "id": "fsecure_identity_theft_checker",
+    "简介": "F-Secure Identity Theft Checker（将泄露报告发到被查询邮箱）",
+    "分类": "安全",
+    "aliases": [
+      "泄露检测",
+      "邮箱泄露"
+    ],
+    "enabled": false,
+    "open_page_only": true,
+    "open_page_url": "https://www.f-secure.com/us-en/identity-theft-checker",
+    "releases_url": "https://www.f-secure.com/us-en/identity-theft-checker",
+    "run_installer": false
+  },
+  {
+    "id": "sslscan",
+    "简介": "sslscan（SSL/TLS 协议、密码套件与证书配置检查）",
+    "分类": "安全",
+    "子分类": "TLS 配置检查",
+    "aliases": [
+      "SSL TLS",
+      "TLS 审计",
+      "证书检查"
+    ],
+    "repo_path": "rbsec/sslscan",
+    "enabled": false,
+    "run_installer": false,
+    "releases_url": "https://github.com/rbsec/sslscan/releases",
+    "prefer_api_assets": true,
+    "use_download_filename": true,
+    "installer_filename_regex": "sslscan-[\\d.]+\\.zip",
+    "installer_extensions": [
+      ".zip"
     ]
   }
 ]

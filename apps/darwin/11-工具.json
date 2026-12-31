@@ -177,23 +177,10 @@
     "kill_before_install": false,
     "run_installer": false,
     "url_hint": "pineapple_picture",
+    "installer_filename_regex": "pineapple-pictures-[\\d.]+-macOS-arm64\\.zip",
+    "use_download_filename": true,
     "installer_extensions": [
-      ".dmg",
-      ".pkg",
       ".zip"
-    ],
-    "href_exclude_substrings": [
-      "windows",
-      "win64",
-      "win32",
-      "win-",
-      "linux",
-      ".AppImage",
-      ".deb",
-      ".rpm",
-      ".exe",
-      ".msi",
-      "arm64"
     ]
   },
   {
@@ -1550,5 +1537,152 @@
       "安卓传文件"
     ],
     "run_installer": false
+  },
+  {
+    "id": "anytxt-searcher",
+    "简介": "AnyTXT Searcher（本地文件全文搜索，官网提供 OCR 版本）",
+    "分类": "工具",
+    "子分类": "文件搜索",
+    "enabled": false,
+    "run_installer": false,
+    "open_page_only": true,
+    "open_page_url": "https://anytxt.net/download/",
+    "aliases": [
+      "AnyTXT",
+      "全文搜索",
+      "OCR 搜索"
+    ]
+  },
+  {
+    "id": "winehq",
+    "简介": "Wine（在 Linux 或 macOS 运行 Windows 应用的兼容层）",
+    "分类": "工具",
+    "子分类": "Windows 应用兼容",
+    "enabled": false,
+    "run_installer": false,
+    "open_page_only": true,
+    "open_page_url": "https://gitlab.winehq.org/wine/wine/-/wikis/MacOS",
+    "aliases": [
+      "Wine",
+      "WineHQ",
+      "Windows 兼容层"
+    ]
+  },
+  {
+    "id": "expanded-rustyfiles",
+    "简介": "RustyFiles（支持标签页和双窗格的文件管理器）",
+    "分类": "文件管理",
+    "enabled": false,
+    "aliases": [],
+    "run_installer": false,
+    "windows_installer": false,
+    "repo_path": "gelenmedya/rustyfiles",
+    "releases_url": "https://github.com/gelenmedya/rustyfiles/releases/latest",
+    "prefer_api_assets": true,
+    "version_tag_as_on_github": true,
+    "installer_filename_regex": "(?i)rustyfiles-mac(?:-arm64)?\\.dmg",
+    "use_download_filename": true,
+    "installer_extensions": [
+      ".dmg"
+    ]
+  },
+  {
+    "id": "expanded-ardia",
+    "简介": "Ardia（Chromium 浏览器，带侧栏标签页）",
+    "分类": "浏览器",
+    "enabled": false,
+    "aliases": [],
+    "run_installer": false,
+    "windows_installer": false,
+    "repo_path": "ardia-browser/ardia",
+    "releases_url": "https://github.com/ardia-browser/ardia/releases/latest",
+    "prefer_api_assets": true,
+    "version_tag_as_on_github": true,
+    "installer_filename_regex": "(?i)Ardia-[\\d.]+\\.dmg",
+    "use_download_filename": true,
+    "installer_extensions": [
+      ".dmg"
+    ]
+  },
+  {
+    "id": "expanded-flux-markdown",
+    "简介": "Flux Markdown（Finder Markdown 快速预览）",
+    "分类": "文档预览",
+    "enabled": false,
+    "aliases": [],
+    "run_installer": false,
+    "windows_installer": false,
+    "repo_path": "xykong/flux-markdown",
+    "releases_url": "https://github.com/xykong/flux-markdown/releases/latest",
+    "prefer_api_assets": true,
+    "version_tag_as_on_github": true,
+    "installer_filename_regex": "(?i)FluxMarkdown\\.dmg",
+    "use_download_filename": true,
+    "installer_extensions": [
+      ".dmg"
+    ]
+  },
+  {
+    "id": "shellsec-ffrm",
+    "简介": "FFRM（文件解锁与删除工具）",
+    "分类": "工具",
+    "enabled": false,
+    "repo_path": "gaoyia/ffrm",
+    "open_page_url": "https://github.com/gaoyia/ffrm",
+    "releases_url": "https://github.com/gaoyia/ffrm/releases",
+    "run_installer": false,
+    "aliases": [
+      "FFRM",
+      "文件解锁",
+      "强制删除",
+      "文件占用",
+      "解除占用"
+    ],
+    "prefer_api_assets": true,
+    "installer_filename_regex": "ffrm\\-darwin\\-arm64\\.dmg",
+    "installer_extensions": [
+      ".dmg"
+    ],
+    "use_download_filename": true
+  },
+  {
+    "id": "pake",
+    "简介": "Pake（把网站打包成轻量桌面应用；官方 CLI 使用说明）",
+    "分类": "工具",
+    "enabled": false,
+    "repo_path": "tw93/Pake",
+    "open_page_only": true,
+    "open_page_url": "https://github.com/tw93/Pake",
+    "releases_url": "https://github.com/tw93/Pake",
+    "run_installer": false,
+    "aliases": [
+      "Pake",
+      "网页转桌面",
+      "网站打包",
+      "Web App",
+      "网页转应用"
+    ]
+  },
+  {
+    "id": "pake-twitter",
+    "简介": "X / Twitter 桌面版（由 Pake 打包）",
+    "分类": "工具",
+    "enabled": false,
+    "repo_path": "tw93/Pake",
+    "releases_url": "https://github.com/tw93/Pake/releases/latest",
+    "run_installer": false,
+    "prefer_api_assets": true,
+    "version_tag_as_on_github": true,
+    "installer_extensions": [
+      ".dmg"
+    ],
+    "installer_filename_regex": "(?:Twitter\\.dmg)",
+    "use_download_filename": true,
+    "aliases": [
+      "X 桌面版",
+      "Twitter 桌面版",
+      "推特客户端",
+      "Pake Twitter"
+    ]
   }
 ]

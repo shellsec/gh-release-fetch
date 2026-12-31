@@ -155,7 +155,7 @@
   },
   {
     "id": "halyard",
-    "简介": "用 Switch 连接 Shadow 云电脑",
+    "简介": "Halyard｜用 Switch 连接 Shadow 云电脑",
     "分类": "云游戏与远程",
     "enabled": false,
     "aliases": [
@@ -164,7 +164,7 @@
       "云电脑"
     ],
     "repo_path": "Wasabules/Halyard",
-    "releases_url": "https://github.com/Wasabules/Halyard/releases",
+    "releases_url": "https://github.com/Wasabules/Halyard/releases/latest",
     "run_installer": false,
     "kill_before_install": false,
     "windows_installer": false,
@@ -176,8 +176,7 @@
       ".nro"
     ],
     "installer_markers": [
-      "halyard",
-      ".nro"
+      "halyard.nro"
     ],
     "installer_markers_match_all": true,
     "use_download_filename": true,
@@ -205,7 +204,9 @@
     },
     "download_names": [
       "halyard.nro"
-    ]
+    ],
+    "installer_filename_regex": "^halyard\\.nro$",
+    "_目录来源": "BoleSync"
   },
   {
     "id": "nsteamlink",

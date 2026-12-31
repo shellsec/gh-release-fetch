@@ -31,53 +31,41 @@
     "简介": "Signal 端到端加密通讯",
     "分类": "网络与通讯",
     "enabled": false,
-    "releases_url": "https://bgithub.xyz/signalapp/Signal-Desktop/releases",
+    "releases_url": "https://signal.org/download/",
     "repo_path": "signalapp/Signal-Desktop",
-    "installer_markers": [
-      "Signal-win-",
-      ".exe"
-    ],
     "href_exclude_substrings": [
       "arm64",
       "mac",
       "linux"
     ],
     "windows_installer": true,
-    "download_names": [
-      "Signal-win-{ver}.exe"
-    ],
-    "save_name": "Signal-win-{ver}.exe",
     "process_name": "Signal.exe",
     "kill_before_install": true,
-    "run_installer": true,
-    "version_tag_as_on_github": true
+    "run_installer": false,
+    "version_tag_as_on_github": true,
+    "open_page_only": true,
+    "open_page_url": "https://signal.org/download/"
   },
   {
     "id": "thunderbird",
     "简介": "Mozilla Thunderbird 邮件客户端",
     "分类": "网络与通讯",
     "enabled": false,
-    "releases_url": "https://bgithub.xyz/thunderbird/thunderbird/releases",
+    "releases_url": "https://www.thunderbird.net/download/",
     "repo_path": "thunderbird/thunderbird",
-    "installer_markers": [
-      "Thunderbird Setup",
-      ".exe"
-    ],
     "href_exclude_substrings": [
       "MSIX",
       "linux",
       "mac"
     ],
     "windows_installer": true,
-    "download_names": [
-      "Thunderbird Setup {ver}.exe"
-    ],
-    "save_name": "Thunderbird Setup {ver}.exe",
     "process_name": "thunderbird.exe",
     "kill_before_install": true,
-    "run_installer": true,
+    "run_installer": false,
     "version_tag_as_on_github": true,
-    "url_hint": "Thunderbird"
+    "url_hint": "Thunderbird",
+    "open_page_only": true,
+    "open_page_url": "https://www.thunderbird.net/download/"
   },
   {
     "id": "chatterino",
@@ -144,7 +132,7 @@
     "enabled": false,
     "prefer_api_assets": true,
     "version_tag_as_on_github": true,
-    "releases_url": "https://bgithub.xyz/mozilla/kitsune/releases",
+    "releases_url": "https://www.thunderbird.net/download/",
     "repo_path": "mozilla/kitsune",
     "windows_installer": true,
     "installer_extensions": [
@@ -154,7 +142,9 @@
     "process_name": "",
     "kill_before_install": false,
     "run_installer": false,
-    "url_hint": "thunderbird_2"
+    "url_hint": "thunderbird_2",
+    "open_page_only": true,
+    "open_page_url": "https://www.thunderbird.net/download/"
   },
   {
     "id": "betterwx_ui",
@@ -578,5 +568,43 @@
     "process_name": "",
     "kill_before_install": false,
     "run_installer": false
+  },
+  {
+    "id": "mithka",
+    "简介": "Mithka（开源第三方 Telegram 客户端，x64 安装包）",
+    "分类": "网络与通讯",
+    "子分类": "即时通讯",
+    "enabled": false,
+    "run_installer": false,
+    "repo_path": "iebb/mithka",
+    "aliases": [
+      "Telegram 客户端",
+      "即时通讯"
+    ],
+    "releases_url": "https://github.com/iebb/mithka/releases",
+    "prefer_api_assets": true,
+    "use_download_filename": true,
+    "installer_extensions": [
+      ".exe"
+    ],
+    "installer_filename_regex": "^mithka-[0-9.]+-\\d{8}-windows\\-x64\\-setup\\.exe$"
+  },
+  {
+    "id": "expanded-nectarlink",
+    "简介": "Nectarlink（手机与电脑之间的文件传输和设备协作）",
+    "分类": "设备互联",
+    "enabled": false,
+    "aliases": [],
+    "run_installer": false,
+    "windows_installer": false,
+    "repo_path": "thtbee/nectarlink",
+    "releases_url": "https://github.com/thtbee/nectarlink/releases/latest",
+    "prefer_api_assets": true,
+    "version_tag_as_on_github": true,
+    "installer_filename_regex": "(?i)Nectarlink-[\\d.]+-(?:arm64|x64)-setup\\.exe",
+    "use_download_filename": true,
+    "installer_extensions": [
+      ".exe"
+    ]
   }
 ]

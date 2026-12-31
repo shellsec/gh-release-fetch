@@ -148,13 +148,13 @@
     "releases_url": "https://github.com/Elaine-Lynn/GenTV/releases/latest",
     "prefer_api_assets": true,
     "version_tag_as_on_github": true,
-    "installer_extensions": [
-      ".apk"
-    ],
-    "installer_filename_regex": "^gentv\\-tv\\-\\d+(?:\\.\\d+)+\\.apk$",
+    "installer_filename_regex": "gentv-tv-v[\\d.]+-code\\d+\\.apk",
     "use_download_filename": true,
     "windows_installer": false,
-    "run_installer": false
+    "run_installer": false,
+    "installer_extensions": [
+      ".apk"
+    ]
   },
   {
     "id": "tigris",
@@ -172,5 +172,41 @@
     "use_download_filename": true,
     "windows_installer": false,
     "run_installer": false
+  },
+  {
+    "id": "couch-tv",
+    "简介": "Couch TV（Android TV 启动器）",
+    "分类": "桌面与启动器",
+    "enabled": false,
+    "aliases": [],
+    "run_installer": false,
+    "windows_installer": false,
+    "repo_path": "Seagey/couch-tv",
+    "releases_url": "https://github.com/Seagey/couch-tv/releases/latest",
+    "prefer_api_assets": true,
+    "version_tag_as_on_github": true,
+    "installer_filename_regex": "couch-tv-home\\.apk",
+    "use_download_filename": true,
+    "installer_extensions": [
+      ".apk"
+    ]
+  },
+  {
+    "id": "halo-tv",
+    "简介": "HaloTV（Android TV 启动器）",
+    "分类": "桌面与启动器",
+    "enabled": false,
+    "aliases": [],
+    "run_installer": false,
+    "windows_installer": false,
+    "repo_path": "Null9797/halo-tv",
+    "releases_url": "https://github.com/Null9797/halo-tv/releases/latest",
+    "prefer_api_assets": true,
+    "version_tag_as_on_github": true,
+    "installer_filename_regex": "HaloTV-[\\d.]+-standard\\.apk",
+    "use_download_filename": true,
+    "installer_extensions": [
+      ".apk"
+    ]
   }
 ]

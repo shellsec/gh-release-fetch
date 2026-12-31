@@ -134,5 +134,109 @@
     },
     "open_page_only": true,
     "open_page_url": "https://github.com/moraroy/NonSteamLaunchers-On-Steam-Deck"
+  },
+  {
+    "id": "game-diasurgical-devilutionx",
+    "分类": "游戏",
+    "子分类": "重制与增强版",
+    "repo_path": "diasurgical/DevilutionX",
+    "enabled": false,
+    "run_installer": false,
+    "aliases": [
+      "重制与增强版",
+      "DevilutionX",
+      "diasurgical/DevilutionX",
+      "游戏改版",
+      "增强版",
+      "移植版",
+      "游戏重制",
+      "经典游戏"
+    ],
+    "releases_url": "https://github.com/diasurgical/DevilutionX/releases",
+    "prefer_api_assets": true,
+    "version_tag_as_on_github": true,
+    "use_download_filename": true,
+    "installer_filename_regex": "^devilutionx\\-miyoo\\-mini\\-onion\\-os\\.zip$",
+    "installer_extensions": [
+      ".zip"
+    ],
+    "windows_installer": false,
+    "简介": "DevilutionX（暗黑破坏神增强引擎，Miyoo Mini，Onion OS，需自备游戏数据，zip）"
+  },
+  {
+    "id": "game-thextech-thextech",
+    "分类": "游戏",
+    "子分类": "重制与增强版",
+    "repo_path": "TheXTech/TheXTech",
+    "enabled": false,
+    "run_installer": false,
+    "aliases": [
+      "重制与增强版",
+      "TheXTech",
+      "TheXTech/TheXTech",
+      "游戏改版",
+      "增强版",
+      "移植版"
+    ],
+    "releases_url": "https://github.com/TheXTech/TheXTech/releases",
+    "prefer_api_assets": true,
+    "version_tag_as_on_github": true,
+    "use_download_filename": true,
+    "installer_filename_regex": "^thextech\\-bin\\-portmaster\\-v\\d+(?:\\.\\d+){1,3}\\.tar\\.gz$",
+    "installer_extensions": [
+      ".tar.gz"
+    ],
+    "windows_installer": false,
+    "简介": "TheXTech（横版平台游戏引擎，PortMaster，素材另备，tar.gz）"
+  },
+  {
+    "id": "game-s0liton-rommdeck",
+    "分类": "游戏",
+    "子分类": "ROM 管理工具",
+    "repo_path": "s0liton/RommDeck",
+    "enabled": false,
+    "run_installer": false,
+    "aliases": [
+      "ROM 管理工具",
+      "RommDeck",
+      "s0liton/RommDeck",
+      "ROM",
+      "复古游戏"
+    ],
+    "releases_url": "https://github.com/s0liton/RommDeck/releases",
+    "prefer_api_assets": true,
+    "version_tag_as_on_github": true,
+    "use_download_filename": true,
+    "installer_filename_regex": "^RommDeck\\-\\d+(?:\\.\\d+){1,3}\\-x86_64\\.AppImage$",
+    "installer_extensions": [
+      ".AppImage"
+    ],
+    "windows_installer": false,
+    "简介": "RommDeck（SteamDeck对接RomM，Steam Deck，x64 AppImage）"
+  },
+  {
+    "id": "game-redtopper-super-haxagon",
+    "分类": "游戏",
+    "子分类": "ROM 与自制游戏",
+    "repo_path": "RedTopper/Super-Haxagon",
+    "enabled": false,
+    "run_installer": false,
+    "aliases": [
+      "ROM 与自制游戏",
+      "Super-Haxagon",
+      "RedTopper/Super-Haxagon",
+      "ROM",
+      "复古游戏"
+    ],
+    "releases_url": "https://github.com/RedTopper/Super-Haxagon/releases",
+    "prefer_api_assets": true,
+    "version_tag_as_on_github": true,
+    "use_download_filename": true,
+    "installer_filename_regex": "^SuperHaxagon\\-SDL2\\-PortMaster\\-arm64\\.zip$",
+    "installer_extensions": [
+      ".zip"
+    ],
+    "windows_installer": false,
+    "简介": "Super-Haxagon（自制街机挑战，PortMaster，ARM64 zip）"
   }
 ]

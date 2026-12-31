@@ -119,24 +119,9 @@
     "installer_extensions": [
       ".apk"
     ],
-    "installer_markers_match_all": true,
-    "installer_markers": [
-      "music-",
-      "release.apk"
-    ],
-    "href_exclude_substrings": [
-      "debug",
-      ".aab",
-      "debug",
-      "test",
-      "unsigned",
-      "sources",
-      ".json",
-      ".txt"
-    ],
     "use_download_filename": true,
-    "save_name": "fossify_music.apk",
     "releases_url": "https://bgithub.xyz/FossifyOrg/Music-Player/releases",
-    "repo_path": "FossifyOrg/Music-Player"
+    "repo_path": "FossifyOrg/Music-Player",
+    "installer_filename_regex": "musicplayer-\\d+-foss-release\\.apk"
   }
 ]

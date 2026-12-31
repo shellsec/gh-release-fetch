@@ -163,19 +163,15 @@
     "kill_before_install": false,
     "run_installer": false,
     "installer_markers_match_all": true,
-    "installer_markers": [
-      "cockroach-v",
-      ".darwin"
-    ],
     "href_exclude_substrings": [
       "windows",
       "linux",
       "src"
     ],
-    "use_download_filename": true,
-    "save_name": "cockroach-darwin.tgz",
-    "releases_url": "https://bgithub.xyz/cockroachdb/cockroach/releases",
-    "repo_path": "cockroachdb/cockroach"
+    "releases_url": "https://www.cockroachlabs.com/docs/releases/",
+    "repo_path": "cockroachdb/cockroach",
+    "open_page_only": true,
+    "open_page_url": "https://www.cockroachlabs.com/docs/releases/"
   },
   {
     "id": "dolt",
@@ -247,25 +243,13 @@
     "process_name": "",
     "kill_before_install": false,
     "run_installer": false,
-    "installer_markers_match_all": true,
-    "installer_markers": [
-      "usql-",
-      "darwin-amd64.zip"
-    ],
-    "href_exclude_substrings": [
-      "windows",
-      "linux",
-      "arm"
-    ],
     "installer_extensions": [
-      ".zip"
+      ".tar.bz2"
     ],
-    "download_names": [
-      "usql-{ver}-darwin-amd64.zip"
-    ],
-    "save_name": "usql-{ver}-darwin-amd64.zip",
     "releases_url": "https://bgithub.xyz/xo/usql/releases",
-    "repo_path": "xo/usql"
+    "repo_path": "xo/usql",
+    "installer_filename_regex": "usql-.+-darwin-amd64\\.tar\\.bz2",
+    "use_download_filename": true
   },
   {
     "id": "dbx",
@@ -520,6 +504,49 @@
     "use_download_filename": true,
     "aliases": [
       "based"
+    ]
+  },
+  {
+    "id": "yzsind-mydb",
+    "简介": "MyDB（兼容 MySQL 的数据库，支持事务、分析与向量检索）",
+    "分类": "数据库",
+    "子分类": "关系型数据库",
+    "repo_path": "yzsind/mydb",
+    "enabled": false,
+    "run_installer": false,
+    "releases_url": "https://github.com/yzsind/mydb/releases",
+    "prefer_api_assets": true,
+    "use_download_filename": true,
+    "installer_extensions": [
+      ".tar.gz"
+    ],
+    "installer_filename_regex": "^mydb-\\d+(?:\\.\\d+)+-macos\\-arm64\\.tar\\.gz$",
+    "aliases": [
+      "MyDB",
+      "HTAP",
+      "向量检索"
+    ]
+  },
+  {
+    "id": "navop",
+    "简介": "Navop（Rust 数据库与服务器工作台，支持 SSH / SFTP）",
+    "分类": "数据库",
+    "enabled": false,
+    "repo_path": "feigeCode/navop",
+    "releases_url": "https://github.com/feigeCode/navop/releases/latest",
+    "run_installer": false,
+    "prefer_api_assets": true,
+    "version_tag_as_on_github": true,
+    "installer_extensions": [
+      ".dmg"
+    ],
+    "installer_filename_regex": "navop-[\\d.]+-macos-(?:arm64|x64)\\.dmg",
+    "use_download_filename": true,
+    "aliases": [
+      "navop",
+      "数据库客户端",
+      "SSH",
+      "SFTP"
     ]
   }
 ]

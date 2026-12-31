@@ -468,5 +468,20 @@
       "发布版本": "6.4.24",
       "发布日期": "2026-10-26"
     }
+  },
+  {
+    "id": "mithka",
+    "简介": "Mithka（开源第三方 Telegram 客户端，App Store）",
+    "分类": "网络与通讯",
+    "子分类": "即时通讯",
+    "enabled": false,
+    "run_installer": false,
+    "repo_path": "iebb/mithka",
+    "aliases": [
+      "Telegram 客户端",
+      "即时通讯"
+    ],
+    "open_page_only": true,
+    "open_page_url": "https://apps.apple.com/us/app/mithka/id6783830742"
   }
 ]

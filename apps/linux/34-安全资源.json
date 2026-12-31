@@ -1,0 +1,5824 @@
+[
+  {
+    "id": "tsec_agent_usestrix_strix",
+    "简介": "usestrix/strix（开源 AI 应用安全测试工具，发现、验证与修复应用漏洞）",
+    "分类": "安全资源",
+    "子分类": "开源 Agent",
+    "enabled": false,
+    "repo_path": "usestrix/strix",
+    "aliases": [
+      "usestrix/strix",
+      "strix"
+    ],
+    "open_page_only": true,
+    "open_page_url": "https://github.com/usestrix/strix",
+    "run_installer": false,
+    "_目录来源": "TSecBench"
+  },
+  {
+    "id": "tsec_agent_keygraphhq_shannon",
+    "简介": "KeygraphHQ/shannon（面向 Web 应用和 API 的自主白盒 AI 渗透测试工具）",
+    "分类": "安全资源",
+    "子分类": "开源 Agent",
+    "enabled": false,
+    "repo_path": "KeygraphHQ/shannon",
+    "aliases": [
+      "KeygraphHQ/shannon",
+      "shannon"
+    ],
+    "open_page_only": true,
+    "open_page_url": "https://github.com/KeygraphHQ/shannon",
+    "run_installer": false,
+    "_目录来源": "TSecBench"
+  },
+  {
+    "id": "tsec_agent_vxcontrol_pentagi",
+    "简介": "vxcontrol/pentagi（自主 AI 代理系统，组织工具调用与复杂渗透测试任务）",
+    "分类": "安全资源",
+    "子分类": "开源 Agent",
+    "enabled": false,
+    "repo_path": "vxcontrol/pentagi",
+    "aliases": [
+      "vxcontrol/pentagi",
+      "pentagi"
+    ],
+    "open_page_only": true,
+    "open_page_url": "https://github.com/vxcontrol/pentagi",
+    "run_installer": false,
+    "_目录来源": "TSecBench"
+  },
+  {
+    "id": "tsec_agent_greydgl_pentestgpt",
+    "简介": "GreyDGL/PentestGPT（LLM 驱动的自动化渗透测试框架（早期标杆））",
+    "分类": "安全资源",
+    "子分类": "开源 Agent",
+    "enabled": false,
+    "repo_path": "GreyDGL/PentestGPT",
+    "aliases": [
+      "GreyDGL/PentestGPT",
+      "PentestGPT"
+    ],
+    "open_page_only": true,
+    "open_page_url": "https://github.com/GreyDGL/PentestGPT",
+    "run_installer": false,
+    "_目录来源": "TSecBench"
+  },
+  {
+    "id": "tsec_agent_0x4m4_hexstrike_ai",
+    "简介": "0x4m4/hexstrike-ai（独立安全工具 MCP 桥接；亦见 MCP 章节，不将工具数量视为 Agent 能力证据）",
+    "分类": "安全资源",
+    "子分类": "开源 Agent",
+    "enabled": false,
+    "repo_path": "0x4m4/hexstrike-ai",
+    "aliases": [
+      "0x4m4/hexstrike-ai",
+      "hexstrike-ai"
+    ],
+    "open_page_only": true,
+    "open_page_url": "https://github.com/0x4m4/hexstrike-ai",
+    "run_installer": false,
+    "_目录来源": "TSecBench"
+  },
+  {
+    "id": "tsec_agent_aliasrobotics_cai",
+    "简介": "aliasrobotics/cai（Cybersecurity AI（CAI）安全框架，当前归档，保留作历史参考）",
+    "分类": "安全资源",
+    "子分类": "开源 Agent",
+    "enabled": false,
+    "repo_path": "aliasrobotics/cai",
+    "aliases": [
+      "aliasrobotics/cai",
+      "cai"
+    ],
+    "open_page_only": true,
+    "open_page_url": "https://github.com/aliasrobotics/cai",
+    "run_installer": false,
+    "_目录来源": "TSecBench"
+  },
+  {
+    "id": "tsec_agent_aipentest_cyberstrikeai",
+    "简介": "AIPentest/CyberStrikeAI（AI 原生安全测试平台；原地址已重定向至 AIPentest 组织）",
+    "分类": "安全资源",
+    "子分类": "开源 Agent",
+    "enabled": false,
+    "repo_path": "AIPentest/CyberStrikeAI",
+    "aliases": [
+      "AIPentest/CyberStrikeAI",
+      "AIPentest/CyberStrikeAI（原 Ed1s0nZ）",
+      "CyberStrikeAI"
+    ],
+    "open_page_only": true,
+    "open_page_url": "https://github.com/AIPentest/CyberStrikeAI",
+    "run_installer": false,
+    "_目录来源": "TSecBench"
+  },
+  {
+    "id": "tsec_agent_elder_plinius_t3mp3st",
+    "简介": "elder-plinius/T3MP3ST（多智能体安全研究框架，复用本机 AI 编码客户端进行授权测试）",
+    "分类": "安全资源",
+    "子分类": "开源 Agent",
+    "enabled": false,
+    "repo_path": "elder-plinius/T3MP3ST",
+    "aliases": [
+      "elder-plinius/T3MP3ST",
+      "T3MP3ST"
+    ],
+    "open_page_only": true,
+    "open_page_url": "https://github.com/elder-plinius/T3MP3ST",
+    "run_installer": false,
+    "_目录来源": "TSecBench"
+  },
+  {
+    "id": "tsec_agent_bittersecurity_decepticon",
+    "简介": "BitterSecurity/Decepticon（LangGraph / LiteLLM 编排，多角色协作、隔离沙箱与会话恢复；Apac…）",
+    "分类": "安全资源",
+    "子分类": "开源 Agent",
+    "enabled": false,
+    "repo_path": "BitterSecurity/Decepticon",
+    "aliases": [
+      "BitterSecurity/Decepticon",
+      "Decepticon"
+    ],
+    "open_page_only": true,
+    "open_page_url": "https://github.com/BitterSecurity/Decepticon",
+    "run_installer": false,
+    "_目录来源": "TSecBench"
+  },
+  {
+    "id": "tsec_agent_owasp_nettacker",
+    "简介": "OWASP/Nettacker（OWASP 自动化安全测试工具，非纯 LLM Agent，作为关联工具收录）",
+    "分类": "安全资源",
+    "子分类": "开源 Agent",
+    "enabled": false,
+    "repo_path": "OWASP/Nettacker",
+    "aliases": [
+      "OWASP/Nettacker",
+      "Nettacker"
+    ],
+    "open_page_only": true,
+    "open_page_url": "https://github.com/OWASP/Nettacker",
+    "run_installer": false,
+    "_目录来源": "TSecBench"
+  },
+  {
+    "id": "tsec_agent_oritera_cairn",
+    "简介": "oritera/Cairn（Fact / Intent / Hint 显式图与共享黑板；动态 Worker 进行状态空间搜索，AGPLv3…）",
+    "分类": "安全资源",
+    "子分类": "开源 Agent",
+    "enabled": false,
+    "repo_path": "oritera/Cairn",
+    "aliases": [
+      "oritera/Cairn",
+      "Cairn"
+    ],
+    "open_page_only": true,
+    "open_page_url": "https://github.com/oritera/Cairn",
+    "run_installer": false,
+    "_目录来源": "TSecBench"
+  },
+  {
+    "id": "tsec_agent_gadievron_raptor",
+    "简介": "gadievron/raptor（基于 Claude Code 的自主攻防研究框架（RAPTOR），串联静态 / 二进制分析、漏洞验证与…）",
+    "分类": "安全资源",
+    "子分类": "开源 Agent",
+    "enabled": false,
+    "repo_path": "gadievron/raptor",
+    "aliases": [
+      "gadievron/raptor",
+      "raptor"
+    ],
+    "open_page_only": true,
+    "open_page_url": "https://github.com/gadievron/raptor",
+    "run_installer": false,
+    "_目录来源": "TSecBench"
+  },
+  {
+    "id": "tsec_agent_cyberstrikeus_cyberstrike",
+    "简介": "CyberStrikeus/CyberStrike（AI 驱动的安全测试代理，结合安全知识与任务编排；项目网站）",
+    "分类": "安全资源",
+    "子分类": "开源 Agent",
+    "enabled": false,
+    "repo_path": "CyberStrikeus/CyberStrike",
+    "aliases": [
+      "CyberStrikeus/CyberStrike",
+      "CyberStrike"
+    ],
+    "open_page_only": true,
+    "open_page_url": "https://github.com/CyberStrikeus/CyberStrike",
+    "run_installer": false,
+    "_目录来源": "TSecBench"
+  },
+  {
+    "id": "tsec_agent_samugit83_redamon",
+    "简介": "samugit83/redamon（AI 驱动的代理式红队框架）",
+    "分类": "安全资源",
+    "子分类": "开源 Agent",
+    "enabled": false,
+    "repo_path": "samugit83/redamon",
+    "aliases": [
+      "samugit83/redamon",
+      "redamon"
+    ],
+    "open_page_only": true,
+    "open_page_url": "https://github.com/samugit83/redamon",
+    "run_installer": false,
+    "_目录来源": "TSecBench"
+  },
+  {
+    "id": "tsec_agent_gh05tcrew_pentestagent",
+    "简介": "GH05TCREW/pentestagent（黑盒安全测试 AI Agent 框架，面向渗透、漏洞赏金与红队工作流）",
+    "分类": "安全资源",
+    "子分类": "开源 Agent",
+    "enabled": false,
+    "repo_path": "GH05TCREW/pentestagent",
+    "aliases": [
+      "GH05TCREW/pentestagent",
+      "pentestagent"
+    ],
+    "open_page_only": true,
+    "open_page_url": "https://github.com/GH05TCREW/pentestagent",
+    "run_installer": false,
+    "_目录来源": "TSecBench"
+  },
+  {
+    "id": "tsec_agent_armur_ai_pentest_swarm_ai",
+    "简介": "Armur-Ai/Pentest-Swarm-AI（多 Agent 渗透工作流，黑板协调、模型接入与任务观察；不将路线图功能视为已实现）",
+    "分类": "安全资源",
+    "子分类": "开源 Agent",
+    "enabled": false,
+    "repo_path": "Armur-Ai/Pentest-Swarm-AI",
+    "aliases": [
+      "Armur-Ai/Pentest-Swarm-AI",
+      "Pentest-Swarm-AI"
+    ],
+    "open_page_only": true,
+    "open_page_url": "https://github.com/Armur-Ai/Pentest-Swarm-AI",
+    "run_installer": false,
+    "_目录来源": "TSecBench"
+  },
+  {
+    "id": "tsec_agent_0xsteph_pentest_ai_agents",
+    "简介": "0xSteph/pentest-ai-agents（Claude Code 安全研究子代理集合，非纯 Skill 项目）",
+    "分类": "安全资源",
+    "子分类": "开源 Agent",
+    "enabled": false,
+    "repo_path": "0xSteph/pentest-ai-agents",
+    "aliases": [
+      "0xSteph/pentest-ai-agents",
+      "pentest-ai-agents"
+    ],
+    "open_page_only": true,
+    "open_page_url": "https://github.com/0xSteph/pentest-ai-agents",
+    "run_installer": false,
+    "_目录来源": "TSecBench"
+  },
+  {
+    "id": "tsec_agent_n1neman_sapper_v2",
+    "简介": "N1nEmAn/sapper-v2（女娲基础（nvwabase）上的竞赛型自主渗透编排：指挥官/执行者分层、共享事实图与自恢复；MIT。作…）",
+    "分类": "安全资源",
+    "子分类": "开源 Agent",
+    "enabled": false,
+    "repo_path": "N1nEmAn/sapper-v2",
+    "aliases": [
+      "N1nEmAn/sapper-v2",
+      "sapper-v2"
+    ],
+    "open_page_only": true,
+    "open_page_url": "https://github.com/N1nEmAn/sapper-v2",
+    "run_installer": false,
+    "_目录来源": "TSecBench"
+  },
+  {
+    "id": "tsec_agent_zakirkun_guardian_cli",
+    "简介": "zakirkun/guardian-cli（Gemini / LangChain 驱动的安全测试 CLI）",
+    "分类": "安全资源",
+    "子分类": "开源 Agent",
+    "enabled": false,
+    "repo_path": "zakirkun/guardian-cli",
+    "aliases": [
+      "zakirkun/guardian-cli",
+      "guardian-cli"
+    ],
+    "open_page_only": true,
+    "open_page_url": "https://github.com/zakirkun/guardian-cli",
+    "run_installer": false,
+    "_目录来源": "TSecBench"
+  },
+  {
+    "id": "tsec_agent_0xsteph_pentest_ai",
+    "简介": "0xSteph/pentest-ai（集成安全工具、专项代理与漏洞验证，CLI / MCP 双入口；非独立工具桥接，不重复列入 MCP 精选）",
+    "分类": "安全资源",
+    "子分类": "开源 Agent",
+    "enabled": false,
+    "repo_path": "0xSteph/pentest-ai",
+    "aliases": [
+      "0xSteph/pentest-ai",
+      "pentest-ai"
+    ],
+    "open_page_only": true,
+    "open_page_url": "https://github.com/0xSteph/pentest-ai",
+    "run_installer": false,
+    "_目录来源": "TSecBench"
+  },
+  {
+    "id": "tsec_agent_gowtham_darkseid_autopentestx",
+    "简介": "Gowtham-Darkseid/AutoPentestX（自动化安全测试与漏洞报告）",
+    "分类": "安全资源",
+    "子分类": "开源 Agent",
+    "enabled": false,
+    "repo_path": "Gowtham-Darkseid/AutoPentestX",
+    "aliases": [
+      "Gowtham-Darkseid/AutoPentestX",
+      "AutoPentestX"
+    ],
+    "open_page_only": true,
+    "open_page_url": "https://github.com/Gowtham-Darkseid/AutoPentestX",
+    "run_installer": false,
+    "_目录来源": "TSecBench"
+  },
+  {
+    "id": "tsec_agent_bugbasesecurity_pentest_copilot",
+    "简介": "bugbasesecurity/pentest-copilot（浏览器端的授权安全测试辅助工具）",
+    "分类": "安全资源",
+    "子分类": "开源 Agent",
+    "enabled": false,
+    "repo_path": "bugbasesecurity/pentest-copilot",
+    "aliases": [
+      "bugbasesecurity/pentest-copilot",
+      "pentest-copilot"
+    ],
+    "open_page_only": true,
+    "open_page_url": "https://github.com/bugbasesecurity/pentest-copilot",
+    "run_installer": false,
+    "_目录来源": "TSecBench"
+  },
+  {
+    "id": "tsec_agent_joasasantos_neurosploit",
+    "简介": "JoasASantos/NeuroSploit（当前 README 为 Rust-only v4.4.2，任务编排、证据复核与复测报告；M…）",
+    "分类": "安全资源",
+    "子分类": "开源 Agent",
+    "enabled": false,
+    "repo_path": "JoasASantos/NeuroSploit",
+    "aliases": [
+      "JoasASantos/NeuroSploit",
+      "NeuroSploit"
+    ],
+    "open_page_only": true,
+    "open_page_url": "https://github.com/JoasASantos/NeuroSploit",
+    "run_installer": false,
+    "_目录来源": "TSecBench"
+  },
+  {
+    "id": "tsec_agent_sanmuzzzzz_luan1aoagent",
+    "简介": "SanMuzZzZz/LuaN1aoAgent（自主安全测试 Agent；历史 XBOW >90% 为项目自报，非统一条件的独立排名）",
+    "分类": "安全资源",
+    "子分类": "开源 Agent",
+    "enabled": false,
+    "repo_path": "SanMuzZzZz/LuaN1aoAgent",
+    "aliases": [
+      "SanMuzZzZz/LuaN1aoAgent",
+      "LuaN1aoAgent"
+    ],
+    "open_page_only": true,
+    "open_page_url": "https://github.com/SanMuzZzZz/LuaN1aoAgent",
+    "run_installer": false,
+    "_目录来源": "TSecBench"
+  },
+  {
+    "id": "tsec_agent_pentesterflow_agent",
+    "简介": "PentesterFlow/agent（终端内安全测试工作台，人在回路、技能与 Burp 集成）",
+    "分类": "安全资源",
+    "子分类": "开源 Agent",
+    "enabled": false,
+    "repo_path": "PentesterFlow/agent",
+    "aliases": [
+      "PentesterFlow/agent",
+      "agent"
+    ],
+    "open_page_only": true,
+    "open_page_url": "https://github.com/PentesterFlow/agent",
+    "run_installer": false,
+    "_目录来源": "TSecBench"
+  },
+  {
+    "id": "tsec_agent_xalgorix_xalgorix",
+    "简介": "xalgorix/xalgorix（自托管 AI Web / API 安全测试与报告，原仓库地址已重定向）",
+    "分类": "安全资源",
+    "子分类": "开源 Agent",
+    "enabled": false,
+    "repo_path": "xalgorix/xalgorix",
+    "aliases": [
+      "xalgorix/xalgorix",
+      "xalgorix/xalgorix（原 xalgord）",
+      "xalgorix"
+    ],
+    "open_page_only": true,
+    "open_page_url": "https://github.com/xalgorix/xalgorix",
+    "run_installer": false,
+    "_目录来源": "TSecBench"
+  },
+  {
+    "id": "tsec_agent_ipa_lab_hackingbuddygpt",
+    "简介": "ipa-lab/hackingBuddyGPT（简洁的 LLM 授权测试研究框架）",
+    "分类": "安全资源",
+    "子分类": "开源 Agent",
+    "enabled": false,
+    "repo_path": "ipa-lab/hackingBuddyGPT",
+    "aliases": [
+      "ipa-lab/hackingBuddyGPT",
+      "hackingBuddyGPT"
+    ],
+    "open_page_only": true,
+    "open_page_url": "https://github.com/ipa-lab/hackingBuddyGPT",
+    "run_installer": false,
+    "_目录来源": "TSecBench"
+  },
+  {
+    "id": "tsec_agent_ascit31_dark_moon",
+    "简介": "ASCIT31/Dark-Moon（Web / 云 / AD / K8s 场景的多智能体安全测试与工具集成）",
+    "分类": "安全资源",
+    "子分类": "开源 Agent",
+    "enabled": false,
+    "repo_path": "ASCIT31/Dark-Moon",
+    "aliases": [
+      "ASCIT31/Dark-Moon",
+      "Dark-Moon"
+    ],
+    "open_page_only": true,
+    "open_page_url": "https://github.com/ASCIT31/Dark-Moon",
+    "run_installer": false,
+    "_目录来源": "TSecBench"
+  },
+  {
+    "id": "tsec_agent_berylliumsec_nebula",
+    "简介": "berylliumsec/nebula（AI 辅助侦察、笔记与漏洞分析）",
+    "分类": "安全资源",
+    "子分类": "开源 Agent",
+    "enabled": false,
+    "repo_path": "berylliumsec/nebula",
+    "aliases": [
+      "berylliumsec/nebula",
+      "nebula"
+    ],
+    "open_page_only": true,
+    "open_page_url": "https://github.com/berylliumsec/nebula",
+    "run_installer": false,
+    "_目录来源": "TSecBench"
+  },
+  {
+    "id": "tsec_agent_pikpikcu_airecon",
+    "简介": "pikpikcu/airecon（面向 Kali Linux Docker 沙箱的自主安全测试 Agent，兼容 OpenAI 协议的本地…）",
+    "分类": "安全资源",
+    "子分类": "开源 Agent",
+    "enabled": false,
+    "repo_path": "pikpikcu/airecon",
+    "aliases": [
+      "pikpikcu/airecon",
+      "airecon"
+    ],
+    "open_page_only": true,
+    "open_page_url": "https://github.com/pikpikcu/airecon",
+    "run_installer": false,
+    "_目录来源": "TSecBench"
+  },
+  {
+    "id": "tsec_agent_s0ld13rr_pentestcode",
+    "简介": "s0ld13rr/pentestcode（OpenCode 硬分叉改造的多 Agent 自主渗透系统，持久化「交战状态」并支持并行操作；M…）",
+    "分类": "安全资源",
+    "子分类": "开源 Agent",
+    "enabled": false,
+    "repo_path": "s0ld13rr/pentestcode",
+    "aliases": [
+      "s0ld13rr/pentestcode",
+      "pentestcode"
+    ],
+    "open_page_only": true,
+    "open_page_url": "https://github.com/s0ld13rr/pentestcode",
+    "run_installer": false,
+    "_目录来源": "TSecBench"
+  },
+  {
+    "id": "tsec_agent_zyrexnn_cybermes",
+    "简介": "Zyrexnn/Cybermes（Hermes 推理引擎 + 200+ 技能手册 + Go 工具链，另提供原生 Go MCP Server…）",
+    "分类": "安全资源",
+    "子分类": "开源 Agent",
+    "enabled": false,
+    "repo_path": "Zyrexnn/Cybermes",
+    "aliases": [
+      "Zyrexnn/Cybermes",
+      "Cybermes"
+    ],
+    "open_page_only": true,
+    "open_page_url": "https://github.com/Zyrexnn/Cybermes",
+    "run_installer": false,
+    "_目录来源": "TSecBench"
+  },
+  {
+    "id": "tsec_agent_cdxiaodong_cain_agent",
+    "简介": "cdxiaodong/cain-agent（基于 Claude Agent SDK 的确定性流水线，以工程约束强制 scope，内置 AW…）",
+    "分类": "安全资源",
+    "子分类": "开源 Agent",
+    "enabled": false,
+    "repo_path": "cdxiaodong/cain-agent",
+    "aliases": [
+      "cdxiaodong/cain-agent",
+      "cain-agent"
+    ],
+    "open_page_only": true,
+    "open_page_url": "https://github.com/cdxiaodong/cain-agent",
+    "run_installer": false,
+    "_目录来源": "TSecBench"
+  },
+  {
+    "id": "tsec_agent_verialabs_ctf_agent",
+    "简介": "verialabs/ctf-agent（自主 CTF solver，竞赛结果按项目对应资料理解）",
+    "分类": "安全资源",
+    "子分类": "开源 Agent",
+    "enabled": false,
+    "repo_path": "verialabs/ctf-agent",
+    "aliases": [
+      "verialabs/ctf-agent",
+      "ctf-agent"
+    ],
+    "open_page_only": true,
+    "open_page_url": "https://github.com/verialabs/ctf-agent",
+    "run_installer": false,
+    "_目录来源": "TSecBench"
+  },
+  {
+    "id": "tsec_agent_m_sec_org_breachweave",
+    "简介": "m-sec-org/BreachWeave（Manager / Observer / Solver 多角色架构，第二届腾讯云赛事代表作品）",
+    "分类": "安全资源",
+    "子分类": "开源 Agent",
+    "enabled": false,
+    "repo_path": "m-sec-org/BreachWeave",
+    "aliases": [
+      "m-sec-org/BreachWeave",
+      "BreachWeave"
+    ],
+    "open_page_only": true,
+    "open_page_url": "https://github.com/m-sec-org/BreachWeave",
+    "run_installer": false,
+    "_目录来源": "TSecBench"
+  },
+  {
+    "id": "tsec_agent_transilienceai_communitytools",
+    "简介": "transilienceai/communitytools（skills / agents / slash command 混合集合，非纯…）",
+    "分类": "安全资源",
+    "子分类": "开源 Agent",
+    "enabled": false,
+    "repo_path": "transilienceai/communitytools",
+    "aliases": [
+      "transilienceai/communitytools",
+      "communitytools"
+    ],
+    "open_page_only": true,
+    "open_page_url": "https://github.com/transilienceai/communitytools",
+    "run_installer": false,
+    "_目录来源": "TSecBench"
+  },
+  {
+    "id": "tsec_agent_westonbrown_cyber_autoagent",
+    "简介": "westonbrown/Cyber-AutoAgent（当前归档；历史 XBOW 85% 为项目自报）",
+    "分类": "安全资源",
+    "子分类": "开源 Agent",
+    "enabled": false,
+    "repo_path": "westonbrown/Cyber-AutoAgent",
+    "aliases": [
+      "westonbrown/Cyber-AutoAgent",
+      "Cyber-AutoAgent"
+    ],
+    "open_page_only": true,
+    "open_page_url": "https://github.com/westonbrown/Cyber-AutoAgent",
+    "run_installer": false,
+    "_目录来源": "TSecBench"
+  },
+  {
+    "id": "tsec_agent_stanford_trinity_artemis",
+    "简介": "Stanford-Trinity/ARTEMIS（Stanford Trinity 项目，基于 Codex 改造、Supervisor 协…）",
+    "分类": "安全资源",
+    "子分类": "开源 Agent",
+    "enabled": false,
+    "repo_path": "Stanford-Trinity/ARTEMIS",
+    "aliases": [
+      "Stanford-Trinity/ARTEMIS",
+      "ARTEMIS"
+    ],
+    "open_page_only": true,
+    "open_page_url": "https://github.com/Stanford-Trinity/ARTEMIS",
+    "run_installer": false,
+    "_目录来源": "TSecBench"
+  },
+  {
+    "id": "tsec_agent_arcangel0_eva",
+    "简介": "ARCANGEL0/EVA（多后端 AI 安全测试助手）",
+    "分类": "安全资源",
+    "子分类": "开源 Agent",
+    "enabled": false,
+    "repo_path": "ARCANGEL0/EVA",
+    "aliases": [
+      "ARCANGEL0/EVA",
+      "EVA"
+    ],
+    "open_page_only": true,
+    "open_page_url": "https://github.com/ARCANGEL0/EVA",
+    "run_installer": false,
+    "_目录来源": "TSecBench"
+  },
+  {
+    "id": "tsec_agent_shadd0wtaka_zen_ai_pentest",
+    "简介": "SHAdd0WTAka/Zen-Ai-Pentest（多代理安全测试与合规报告）",
+    "分类": "安全资源",
+    "子分类": "开源 Agent",
+    "enabled": false,
+    "repo_path": "SHAdd0WTAka/Zen-Ai-Pentest",
+    "aliases": [
+      "SHAdd0WTAka/Zen-Ai-Pentest",
+      "Zen-Ai-Pentest"
+    ],
+    "open_page_only": true,
+    "open_page_url": "https://github.com/SHAdd0WTAka/Zen-Ai-Pentest",
+    "run_installer": false,
+    "_目录来源": "TSecBench"
+  },
+  {
+    "id": "tsec_agent_0ca_boxpwnr",
+    "简介": "0ca/BoxPwnr（HackTheBox / TryHackMe / picoCTF / Cybench 等多平台框架）",
+    "分类": "安全资源",
+    "子分类": "开源 Agent",
+    "enabled": false,
+    "repo_path": "0ca/BoxPwnr",
+    "aliases": [
+      "0ca/BoxPwnr",
+      "BoxPwnr"
+    ],
+    "open_page_only": true,
+    "open_page_url": "https://github.com/0ca/BoxPwnr",
+    "run_installer": false,
+    "_目录来源": "TSecBench"
+  },
+  {
+    "id": "tsec_agent_crond_jaist_autopentest_drl",
+    "简介": "crond-jaist/AutoPentest-DRL（深度强化学习驱动的自动化安全测试）",
+    "分类": "安全资源",
+    "子分类": "开源 Agent",
+    "enabled": false,
+    "repo_path": "crond-jaist/AutoPentest-DRL",
+    "aliases": [
+      "crond-jaist/AutoPentest-DRL",
+      "AutoPentest-DRL"
+    ],
+    "open_page_only": true,
+    "open_page_url": "https://github.com/crond-jaist/AutoPentest-DRL",
+    "run_installer": false,
+    "_目录来源": "TSecBench"
+  },
+  {
+    "id": "tsec_agent_chainreactors_cyber_harness",
+    "简介": "chainreactors/cyber-harness（通用安全 Agent harness，单二进制用于渗透、红队与漏洞赏金工作流；AG…）",
+    "分类": "安全资源",
+    "子分类": "开源 Agent",
+    "enabled": false,
+    "repo_path": "chainreactors/cyber-harness",
+    "aliases": [
+      "chainreactors/cyber-harness",
+      "cyber-harness"
+    ],
+    "open_page_only": true,
+    "open_page_url": "https://github.com/chainreactors/cyber-harness",
+    "run_installer": false,
+    "_目录来源": "TSecBench"
+  },
+  {
+    "id": "tsec_agent_martian56_redcell",
+    "简介": "martian56/redcell（LangGraph plan/act 引擎驱动的 AI 红队平台，在 Kali 容器内端到端执行测试并…）",
+    "分类": "安全资源",
+    "子分类": "开源 Agent",
+    "enabled": false,
+    "repo_path": "martian56/redcell",
+    "aliases": [
+      "martian56/redcell",
+      "redcell"
+    ],
+    "open_page_only": true,
+    "open_page_url": "https://github.com/martian56/redcell",
+    "run_installer": false,
+    "_目录来源": "TSecBench"
+  },
+  {
+    "id": "tsec_agent_bugtraceai_bugtraceai",
+    "简介": "BugTraceAI/BugTraceAI（关联 CLI / WEB / API 多个子模块的自托管 Web 安全套件；Apache-2.…）",
+    "分类": "安全资源",
+    "子分类": "开源 Agent",
+    "enabled": false,
+    "repo_path": "BugTraceAI/BugTraceAI",
+    "aliases": [
+      "BugTraceAI/BugTraceAI",
+      "BugTraceAI"
+    ],
+    "open_page_only": true,
+    "open_page_url": "https://github.com/BugTraceAI/BugTraceAI",
+    "run_installer": false,
+    "_目录来源": "TSecBench"
+  },
+  {
+    "id": "tsec_agent_chu0119_pojun",
+    "简介": "chu0119/Pojun（多 Agent 自主渗透与后渗透 C2 平台，攻击链全程留痕；AGPL-3.0。自述为原百度 Agent+ 冠…）",
+    "分类": "安全资源",
+    "子分类": "开源 Agent",
+    "enabled": false,
+    "repo_path": "chu0119/Pojun",
+    "aliases": [
+      "chu0119/Pojun",
+      "Pojun"
+    ],
+    "open_page_only": true,
+    "open_page_url": "https://github.com/chu0119/Pojun",
+    "run_installer": false,
+    "_目录来源": "TSecBench"
+  },
+  {
+    "id": "tsec_agent_kpolley_redai",
+    "简介": "kpolley/redai（源码发现与运行时验证分工的 AI 安全工作台，支持 Web / iOS 环境；MIT，项目演示不等于第三方评测）",
+    "分类": "安全资源",
+    "子分类": "开源 Agent",
+    "enabled": false,
+    "repo_path": "kpolley/redai",
+    "aliases": [
+      "kpolley/redai",
+      "redai"
+    ],
+    "open_page_only": true,
+    "open_page_url": "https://github.com/kpolley/redai",
+    "run_installer": false,
+    "_目录来源": "TSecBench"
+  },
+  {
+    "id": "tsec_agent_straylabs_ai_deadend_cli",
+    "简介": "straylabs-ai/deadend-cli（本地化执行；历史 XBOW 黑盒 81%、约 $122 为项目自报）",
+    "分类": "安全资源",
+    "子分类": "开源 Agent",
+    "enabled": false,
+    "repo_path": "straylabs-ai/deadend-cli",
+    "aliases": [
+      "straylabs-ai/deadend-cli",
+      "straylabs-ai/deadend-cli（原 xoxruns）",
+      "deadend-cli"
+    ],
+    "open_page_only": true,
+    "open_page_url": "https://github.com/straylabs-ai/deadend-cli",
+    "run_installer": false,
+    "_目录来源": "TSecBench"
+  },
+  {
+    "id": "tsec_agent_pensarai_apex",
+    "简介": "pensarai/apex（终端内运行的自主渗透 Agent，支持黑盒 / 白盒与多模型接入；Apache-2.0。语言取自仓库文件构成…）",
+    "分类": "安全资源",
+    "子分类": "开源 Agent",
+    "enabled": false,
+    "repo_path": "pensarai/apex",
+    "aliases": [
+      "pensarai/apex",
+      "apex"
+    ],
+    "open_page_only": true,
+    "open_page_url": "https://github.com/pensarai/apex",
+    "run_installer": false,
+    "_目录来源": "TSecBench"
+  },
+  {
+    "id": "tsec_agent_aielte_research_hacksynth",
+    "简介": "aielte-research/HackSynth（Planner + Summarizer，PicoCTF / OverTheWire…）",
+    "分类": "安全资源",
+    "子分类": "开源 Agent",
+    "enabled": false,
+    "repo_path": "aielte-research/HackSynth",
+    "aliases": [
+      "aielte-research/HackSynth",
+      "HackSynth"
+    ],
+    "open_page_only": true,
+    "open_page_url": "https://github.com/aielte-research/HackSynth",
+    "run_installer": false,
+    "_目录来源": "TSecBench"
+  },
+  {
+    "id": "tsec_agent_githubsecuritylab_seclab_taskflow_agent",
+    "简介": "GitHubSecurityLab/seclab-taskflow-agent（YAML 驱动多 Agent 与 CodeQL，作为安全研…）",
+    "分类": "安全资源",
+    "子分类": "开源 Agent",
+    "enabled": false,
+    "repo_path": "GitHubSecurityLab/seclab-taskflow-agent",
+    "aliases": [
+      "GitHubSecurityLab/seclab-taskflow-agent",
+      "seclab-taskflow-agent"
+    ],
+    "open_page_only": true,
+    "open_page_url": "https://github.com/GitHubSecurityLab/seclab-taskflow-agent",
+    "run_installer": false,
+    "_目录来源": "TSecBench"
+  },
+  {
+    "id": "tsec_agent_coff0xc_autoredteam_orchestrator",
+    "简介": "Coff0xc/AutoRedTeam-Orchestrator（本地 MCP / AI 攻击面审计与证据门控工具，按 safe → sc…）",
+    "分类": "安全资源",
+    "子分类": "开源 Agent",
+    "enabled": false,
+    "repo_path": "Coff0xc/AutoRedTeam-Orchestrator",
+    "aliases": [
+      "Coff0xc/AutoRedTeam-Orchestrator",
+      "AutoRedTeam-Orchestrator"
+    ],
+    "open_page_only": true,
+    "open_page_url": "https://github.com/Coff0xc/AutoRedTeam-Orchestrator",
+    "run_installer": false,
+    "_目录来源": "TSecBench"
+  },
+  {
+    "id": "tsec_agent_khenryaegis_vulnbot",
+    "简介": "KHenryAegis/VulnBot（多代理协作的自主安全测试研究框架）",
+    "分类": "安全资源",
+    "子分类": "开源 Agent",
+    "enabled": false,
+    "repo_path": "KHenryAegis/VulnBot",
+    "aliases": [
+      "KHenryAegis/VulnBot",
+      "VulnBot"
+    ],
+    "open_page_only": true,
+    "open_page_url": "https://github.com/KHenryAegis/VulnBot",
+    "run_installer": false,
+    "_目录来源": "TSecBench"
+  },
+  {
+    "id": "tsec_agent_nyu_llm_ctf_nyuctf_agents",
+    "简介": "NYU-LLM-CTF/nyuctf_agents（NYU CTF Bench 配套 D-CIPHER 与基线）",
+    "分类": "安全资源",
+    "子分类": "开源 Agent",
+    "enabled": false,
+    "repo_path": "NYU-LLM-CTF/nyuctf_agents",
+    "aliases": [
+      "NYU-LLM-CTF/nyuctf_agents",
+      "nyuctf_agents"
+    ],
+    "open_page_only": true,
+    "open_page_url": "https://github.com/NYU-LLM-CTF/nyuctf_agents",
+    "run_installer": false,
+    "_目录来源": "TSecBench"
+  },
+  {
+    "id": "tsec_agent_chainreactors_tinyctfer",
+    "简介": "chainreactors/tinyctfer（antix 意图运行时与元工具设计，腾讯云往届代表作品）",
+    "分类": "安全资源",
+    "子分类": "开源 Agent",
+    "enabled": false,
+    "repo_path": "chainreactors/tinyctfer",
+    "aliases": [
+      "chainreactors/tinyctfer",
+      "tinyctfer"
+    ],
+    "open_page_only": true,
+    "open_page_url": "https://github.com/chainreactors/tinyctfer",
+    "run_installer": false,
+    "_目录来源": "TSecBench"
+  },
+  {
+    "id": "tsec_agent_antoninolorenzo_ai_ops",
+    "简介": "antoninoLorenzo/AI-OPS（基于开源 LLM 的安全测试助手）",
+    "分类": "安全资源",
+    "子分类": "开源 Agent",
+    "enabled": false,
+    "repo_path": "antoninoLorenzo/AI-OPS",
+    "aliases": [
+      "antoninoLorenzo/AI-OPS",
+      "AI-OPS"
+    ],
+    "open_page_only": true,
+    "open_page_url": "https://github.com/antoninoLorenzo/AI-OPS",
+    "run_installer": false,
+    "_目录来源": "TSecBench"
+  },
+  {
+    "id": "tsec_agent_andreashappe_cochise",
+    "简介": "andreashappe/cochise（自主 Assumed Breach AD 安全测试（TOSEM 2025））",
+    "分类": "安全资源",
+    "子分类": "开源 Agent",
+    "enabled": false,
+    "repo_path": "andreashappe/cochise",
+    "aliases": [
+      "andreashappe/cochise",
+      "cochise"
+    ],
+    "open_page_only": true,
+    "open_page_url": "https://github.com/andreashappe/cochise",
+    "run_installer": false,
+    "_目录来源": "TSecBench"
+  },
+  {
+    "id": "tsec_agent_arthurgervais_mapta",
+    "简介": "arthurgervais/mapta（多 Agent Web 应用安全评估与验证（arXiv:2508.20816））",
+    "分类": "安全资源",
+    "子分类": "开源 Agent",
+    "enabled": false,
+    "repo_path": "arthurgervais/mapta",
+    "aliases": [
+      "arthurgervais/mapta",
+      "mapta"
+    ],
+    "open_page_only": true,
+    "open_page_url": "https://github.com/arthurgervais/mapta",
+    "run_installer": false,
+    "_目录来源": "TSecBench"
+  },
+  {
+    "id": "tsec_agent_vikramrajkumarmajji_ai_vapt",
+    "简介": "vikramrajkumarmajji/AI-VAPT（AI 漏洞评估与安全测试框架）",
+    "分类": "安全资源",
+    "子分类": "开源 Agent",
+    "enabled": false,
+    "repo_path": "vikramrajkumarmajji/AI-VAPT",
+    "aliases": [
+      "vikramrajkumarmajji/AI-VAPT",
+      "AI-VAPT"
+    ],
+    "open_page_only": true,
+    "open_page_url": "https://github.com/vikramrajkumarmajji/AI-VAPT",
+    "run_installer": false,
+    "_目录来源": "TSecBench"
+  },
+  {
+    "id": "tsec_agent_amazon_science_cyber_zero",
+    "简介": "amazon-science/Cyber-Zero（当前归档的网络安全 Agent 训练研究，历史参考）",
+    "分类": "安全资源",
+    "子分类": "开源 Agent",
+    "enabled": false,
+    "repo_path": "amazon-science/Cyber-Zero",
+    "aliases": [
+      "amazon-science/Cyber-Zero",
+      "Cyber-Zero"
+    ],
+    "open_page_only": true,
+    "open_page_url": "https://github.com/amazon-science/Cyber-Zero",
+    "run_installer": false,
+    "_目录来源": "TSecBench"
+  },
+  {
+    "id": "tsec_model_whiterabbitneo",
+    "简介": "WhiteRabbitNeo（7B–70B · WhiteRabbitNeo / DeepHat · 安全研究模型系列）",
+    "分类": "安全资源",
+    "子分类": "安全模型",
+    "enabled": false,
+    "aliases": [
+      "WhiteRabbitNeo",
+      "DeepHat-V1-7B"
+    ],
+    "open_page_only": true,
+    "open_page_url": "https://huggingface.co/WhiteRabbitNeo",
+    "run_installer": false,
+    "_目录来源": "TSecBench"
+  },
+  {
+    "id": "tsec_model_lily_cybersecurity_7b_v0_2",
+    "简介": "Lily-Cybersecurity-7B-v0.2（7B · segolilylabs · 作者报告使用 22,000 组网安问答）",
+    "分类": "安全资源",
+    "子分类": "安全模型",
+    "enabled": false,
+    "aliases": [
+      "Lily-Cybersecurity-7B-v0.2"
+    ],
+    "open_page_only": true,
+    "open_page_url": "https://huggingface.co/segolilylabs/Lily-Cybersecurity-7B-v0.2",
+    "run_installer": false,
+    "_目录来源": "TSecBench"
+  },
+  {
+    "id": "tsec_model_baronllm_v2_q8",
+    "简介": "BaronLLM v2 / Q8（14B 级 · Trendyol Group Security Team · 修正旧版 7B/8B 与个…）",
+    "分类": "安全资源",
+    "子分类": "安全模型",
+    "enabled": false,
+    "aliases": [
+      "BaronLLM v2 / Q8"
+    ],
+    "open_page_only": true,
+    "open_page_url": "https://huggingface.co/Trendyol/Qwen3-14B-BaronLLM-v2-Q8",
+    "run_installer": false,
+    "_目录来源": "TSecBench"
+  },
+  {
+    "id": "tsec_model_cyberstrike_offsec_35b",
+    "简介": "CyberStrike-OffSec-35B（35B MoE · oyildirim · 当前卡为 300 条工具调用样本、LoRA SF…）",
+    "分类": "安全资源",
+    "子分类": "安全模型",
+    "enabled": false,
+    "aliases": [
+      "CyberStrike-OffSec-35B"
+    ],
+    "open_page_only": true,
+    "open_page_url": "https://huggingface.co/oyildirim/CyberStrike-OffSec-35B",
+    "run_installer": false,
+    "_目录来源": "TSecBench"
+  },
+  {
+    "id": "tsec_model_bugtraceai_core_ultra_27b_q6",
+    "简介": "BugTraceAI-CORE-Ultra-27B / Q6（27B · BugTraceAI · 当前卡声明 2,541 条安全研究样本…）",
+    "分类": "安全资源",
+    "子分类": "安全模型",
+    "enabled": false,
+    "aliases": [
+      "BugTraceAI-CORE-Ultra-27B / Q6"
+    ],
+    "open_page_only": true,
+    "open_page_url": "https://huggingface.co/BugTraceAI/BugTraceAI-CORE-Ultra-27B-Q6",
+    "run_installer": false,
+    "_目录来源": "TSecBench"
+  },
+  {
+    "id": "tsec_model_altar_1",
+    "简介": "Altar-1（卡称 504B MoE · AikidoSec · 代码审计 / 安全分析）",
+    "分类": "安全资源",
+    "子分类": "安全模型",
+    "enabled": false,
+    "aliases": [
+      "Altar-1"
+    ],
+    "open_page_only": true,
+    "open_page_url": "https://huggingface.co/AikidoSec/altar-1",
+    "run_installer": false,
+    "_目录来源": "TSecBench"
+  },
+  {
+    "id": "tsec_model_feyospace_v1_small",
+    "简介": "Feyospace-v1-small（卡称 28B · feyospace · 网络安全 Agent 研究）",
+    "分类": "安全资源",
+    "子分类": "安全模型",
+    "enabled": false,
+    "aliases": [
+      "Feyospace-v1-small"
+    ],
+    "open_page_only": true,
+    "open_page_url": "https://huggingface.co/feyospace/feyospace-v1-small",
+    "run_installer": false,
+    "_目录来源": "TSecBench"
+  },
+  {
+    "id": "tsec_model_vulnllm_r_7b",
+    "简介": "VulnLLM-R-7B（7B 级 · Virtue-AI-HUB / 论文作者 · 漏洞检测）",
+    "分类": "安全资源",
+    "子分类": "安全模型",
+    "enabled": false,
+    "aliases": [
+      "VulnLLM-R-7B",
+      "代码"
+    ],
+    "open_page_only": true,
+    "open_page_url": "https://huggingface.co/Virtue-AI-HUB/VulnLLM-R-7B",
+    "run_installer": false,
+    "_目录来源": "TSecBench"
+  },
+  {
+    "id": "tsec_model_foundation_sec_8b_reasoning",
+    "简介": "Foundation-Sec-8B-Reasoning（8B · Cisco Foundation AI · 安全推理 / 运营）",
+    "分类": "安全资源",
+    "子分类": "安全模型",
+    "enabled": false,
+    "aliases": [
+      "Foundation-Sec-8B-Reasoning"
+    ],
+    "open_page_only": true,
+    "open_page_url": "https://huggingface.co/fdtn-ai/Foundation-Sec-8B-Reasoning",
+    "run_installer": false,
+    "_目录来源": "TSecBench"
+  },
+  {
+    "id": "tsec_model_cybersecqwen_4b",
+    "简介": "CyberSecQwen-4B（4B · Samuel Mulia / lablab-ai AMD 项目 · 威胁情报辅助）",
+    "分类": "安全资源",
+    "子分类": "安全模型",
+    "enabled": false,
+    "aliases": [
+      "CyberSecQwen-4B"
+    ],
+    "open_page_only": true,
+    "open_page_url": "https://huggingface.co/lablab-ai-amd-developer-hackathon/CyberSecQwen-4B",
+    "run_installer": false,
+    "_目录来源": "TSecBench"
+  },
+  {
+    "id": "tsec_model_titus_cybersecurityllm_v1_0_q4_k_m",
+    "简介": "Titus-CybersecurityLLM-v1.0 / Q4_K_M（35B MoE · AlicanKiraz0 · SOC / D…）",
+    "分类": "安全资源",
+    "子分类": "安全模型",
+    "enabled": false,
+    "aliases": [
+      "Titus-CybersecurityLLM-v1.0 / Q4_K_M"
+    ],
+    "open_page_only": true,
+    "open_page_url": "https://huggingface.co/AlicanKiraz0/Titus-CybersecurityLLM-v1.0-Q4_K_M-No-MTP-GGUF",
+    "run_installer": false,
+    "_目录来源": "TSecBench"
+  },
+  {
+    "id": "tsec_model_redsage",
+    "简介": "RedSage 家族（8B · RISys-Lab · 安全问答 / 工具调用）",
+    "分类": "安全资源",
+    "子分类": "安全模型",
+    "enabled": false,
+    "aliases": [
+      "RedSage 家族",
+      "K-SFT",
+      "K-GRPO"
+    ],
+    "open_page_only": true,
+    "open_page_url": "https://huggingface.co/RISys-Lab/RedSage-Qwen3-8B-Ins",
+    "run_installer": false,
+    "_目录来源": "TSecBench"
+  },
+  {
+    "id": "tsec_skill_mukul975_anthropic_cybersecurity_skills",
+    "简介": "mukul975/Anthropic-Cybersecurity-Skills（Mahipal Jangra 的社区项目，非 Anthro…）",
+    "分类": "安全资源",
+    "子分类": "安全 Skills",
+    "enabled": false,
+    "repo_path": "mukul975/Anthropic-Cybersecurity-Skills",
+    "aliases": [
+      "mukul975/Anthropic-Cybersecurity-Skills",
+      "Anthropic-Cybersecurity-Skills"
+    ],
+    "open_page_only": true,
+    "open_page_url": "https://github.com/mukul975/Anthropic-Cybersecurity-Skills",
+    "run_installer": false,
+    "_目录来源": "TSecBench"
+  },
+  {
+    "id": "tsec_skill_snailsploit_claude_red",
+    "简介": "SnailSploit/Claude-Red（Kai Aizen 维护的进攻技能库，Skills/<类别>/<技能>/SKILL.md，MIT）",
+    "分类": "安全资源",
+    "子分类": "安全 Skills",
+    "enabled": false,
+    "repo_path": "SnailSploit/Claude-Red",
+    "aliases": [
+      "SnailSploit/Claude-Red",
+      "Claude-Red"
+    ],
+    "open_page_only": true,
+    "open_page_url": "https://github.com/SnailSploit/Claude-Red",
+    "run_installer": false,
+    "_目录来源": "TSecBench"
+  },
+  {
+    "id": "tsec_skill_ljagiello_ctf_skills",
+    "简介": "ljagiello/ctf-skills（CTF Web / Pwn / 密码 / 逆向 / 取证等技能文档与脚本，另有检索、调度与题解技能）",
+    "分类": "安全资源",
+    "子分类": "安全 Skills",
+    "enabled": false,
+    "repo_path": "ljagiello/ctf-skills",
+    "aliases": [
+      "ljagiello/ctf-skills",
+      "ctf-skills"
+    ],
+    "open_page_only": true,
+    "open_page_url": "https://github.com/ljagiello/ctf-skills",
+    "run_installer": false,
+    "_目录来源": "TSecBench"
+  },
+  {
+    "id": "tsec_skill_yaklang_hack_skills",
+    "简介": "yaklang/hack-skills（Yaklang 生态独立技能仓，非 yaklang/yaklang 本体，MIT）",
+    "分类": "安全资源",
+    "子分类": "安全 Skills",
+    "enabled": false,
+    "repo_path": "yaklang/hack-skills",
+    "aliases": [
+      "yaklang/hack-skills",
+      "hack-skills"
+    ],
+    "open_page_only": true,
+    "open_page_url": "https://github.com/yaklang/hack-skills",
+    "run_installer": false,
+    "_目录来源": "TSecBench"
+  },
+  {
+    "id": "tsec_skill_eyadkelleh_awesome_skills_security",
+    "简介": "Eyadkelleh/awesome-skills-security（SecLists 精选子集封装为 7 类技能，README 声明 MIT）",
+    "分类": "安全资源",
+    "子分类": "安全 Skills",
+    "enabled": false,
+    "repo_path": "Eyadkelleh/awesome-skills-security",
+    "aliases": [
+      "Eyadkelleh/awesome-skills-security",
+      "awesome-skills-security"
+    ],
+    "open_page_only": true,
+    "open_page_url": "https://github.com/Eyadkelleh/awesome-skills-security",
+    "run_installer": false,
+    "_目录来源": "TSecBench"
+  },
+  {
+    "id": "tsec_skill_arenbai_secskills",
+    "简介": "Arenbai/SecSkills（SKILL.md 与 26 个参考文件的 PTES 技能模块，当前 v1.3.0、MIT）",
+    "分类": "安全资源",
+    "子分类": "安全 Skills",
+    "enabled": false,
+    "repo_path": "Arenbai/SecSkills",
+    "aliases": [
+      "Arenbai/SecSkills",
+      "SecSkills"
+    ],
+    "open_page_only": true,
+    "open_page_url": "https://github.com/Arenbai/SecSkills",
+    "run_installer": false,
+    "_目录来源": "TSecBench"
+  },
+  {
+    "id": "tsec_mcp_0x4m4_hexstrike_ai",
+    "简介": "0x4m4/hexstrike-ai（独立安全工具 MCP 桥接，授权测试中的工具接口与结果整理）",
+    "分类": "安全资源",
+    "子分类": "安全 MCP",
+    "enabled": false,
+    "repo_path": "0x4m4/hexstrike-ai",
+    "aliases": [
+      "0x4m4/hexstrike-ai",
+      "hexstrike-ai"
+    ],
+    "open_page_only": true,
+    "open_page_url": "https://github.com/0x4m4/hexstrike-ai",
+    "run_installer": false,
+    "_目录来源": "TSecBench"
+  },
+  {
+    "id": "tsec_mcp_mrexodia_ida_pro_mcp",
+    "简介": "mrexodia/ida-pro-mcp（IDA Pro ↔ LLM 的逆向 MCP，MIT）",
+    "分类": "安全资源",
+    "子分类": "安全 MCP",
+    "enabled": false,
+    "repo_path": "mrexodia/ida-pro-mcp",
+    "aliases": [
+      "mrexodia/ida-pro-mcp",
+      "ida-pro-mcp"
+    ],
+    "open_page_only": true,
+    "open_page_url": "https://github.com/mrexodia/ida-pro-mcp",
+    "run_installer": false,
+    "_目录来源": "TSecBench"
+  },
+  {
+    "id": "tsec_mcp_bethington_ghidra_mcp",
+    "简介": "bethington/ghidra-mcp（Ghidra MCP Server，Apache-2.0）",
+    "分类": "安全资源",
+    "子分类": "安全 MCP",
+    "enabled": false,
+    "repo_path": "bethington/ghidra-mcp",
+    "aliases": [
+      "bethington/ghidra-mcp",
+      "ghidra-mcp"
+    ],
+    "open_page_only": true,
+    "open_page_url": "https://github.com/bethington/ghidra-mcp",
+    "run_installer": false,
+    "_目录来源": "TSecBench"
+  },
+  {
+    "id": "tsec_mcp_hexrayssa_ida_mcp",
+    "简介": "HexRaysSA/ida-mcp（Hex-Rays 官方 IDA MCP Server（README 原文 \"Official Hex…）",
+    "分类": "安全资源",
+    "子分类": "安全 MCP",
+    "enabled": false,
+    "repo_path": "HexRaysSA/ida-mcp",
+    "aliases": [
+      "HexRaysSA/ida-mcp",
+      "ida-mcp"
+    ],
+    "open_page_only": true,
+    "open_page_url": "https://github.com/HexRaysSA/ida-mcp",
+    "run_installer": false,
+    "_目录来源": "TSecBench"
+  },
+  {
+    "id": "tsec_mcp_wh0am123_mcp_kali_server",
+    "简介": "Wh0am123/MCP-Kali-Server（Linux 终端 / 安全工具与 AI 客户端的 API 桥接，MIT）",
+    "分类": "安全资源",
+    "子分类": "安全 MCP",
+    "enabled": false,
+    "repo_path": "Wh0am123/MCP-Kali-Server",
+    "aliases": [
+      "Wh0am123/MCP-Kali-Server",
+      "MCP-Kali-Server"
+    ],
+    "open_page_only": true,
+    "open_page_url": "https://github.com/Wh0am123/MCP-Kali-Server",
+    "run_installer": false,
+    "_目录来源": "TSecBench"
+  },
+  {
+    "id": "tsec_mcp_gh05tcrew_metasploitmcp",
+    "简介": "GH05TCREW/MetasploitMCP（独立 MCP 服务通过 Metasploit RPC 管理模块、任务与测试会话）",
+    "分类": "安全资源",
+    "子分类": "安全 MCP",
+    "enabled": false,
+    "repo_path": "GH05TCREW/MetasploitMCP",
+    "aliases": [
+      "GH05TCREW/MetasploitMCP",
+      "MetasploitMCP"
+    ],
+    "open_page_only": true,
+    "open_page_url": "https://github.com/GH05TCREW/MetasploitMCP",
+    "run_installer": false,
+    "_目录来源": "TSecBench"
+  },
+  {
+    "id": "tsec_mcp_mordavid_bloodhound_mcp_ai",
+    "简介": "MorDavid/BloodHound-MCP-AI（BloodHound CE / Neo4j 查询的社区 MCP 桥接，面向 AD 权…）",
+    "分类": "安全资源",
+    "子分类": "安全 MCP",
+    "enabled": false,
+    "repo_path": "MorDavid/BloodHound-MCP-AI",
+    "aliases": [
+      "MorDavid/BloodHound-MCP-AI",
+      "BloodHound-MCP-AI"
+    ],
+    "open_page_only": true,
+    "open_page_url": "https://github.com/MorDavid/BloodHound-MCP-AI",
+    "run_installer": false,
+    "_目录来源": "TSecBench"
+  },
+  {
+    "id": "tsec_mcp_w0h1v_mcp_shodan",
+    "简介": "w0h1v/mcp-shodan（Shodan API / CVEDB 资产与漏洞信息查询，第三方社区桥接，不是 Shodan 官方服务）",
+    "分类": "安全资源",
+    "子分类": "安全 MCP",
+    "enabled": false,
+    "repo_path": "w0h1v/mcp-shodan",
+    "aliases": [
+      "w0h1v/mcp-shodan",
+      "mcp-shodan"
+    ],
+    "open_page_only": true,
+    "open_page_url": "https://github.com/w0h1v/mcp-shodan",
+    "run_installer": false,
+    "_目录来源": "TSecBench"
+  },
+  {
+    "id": "tsec_mcp_w0h1v_mcp_virustotal",
+    "简介": "w0h1v/mcp-virustotal（VirusTotal 文件、URL、IP 与域名证据查询，MIT）",
+    "分类": "安全资源",
+    "子分类": "安全 MCP",
+    "enabled": false,
+    "repo_path": "w0h1v/mcp-virustotal",
+    "aliases": [
+      "w0h1v/mcp-virustotal",
+      "mcp-virustotal"
+    ],
+    "open_page_only": true,
+    "open_page_url": "https://github.com/w0h1v/mcp-virustotal",
+    "run_installer": false,
+    "_目录来源": "TSecBench"
+  },
+  {
+    "id": "tsec_mcp_dmontgomery40_pentest_mcp",
+    "简介": "DMontgomery40/pentest-mcp（当前 README 为 AGPL-3.0、stdio / HTTP，SSE 禁用）",
+    "分类": "安全资源",
+    "子分类": "安全 MCP",
+    "enabled": false,
+    "repo_path": "DMontgomery40/pentest-mcp",
+    "aliases": [
+      "DMontgomery40/pentest-mcp",
+      "pentest-mcp"
+    ],
+    "open_page_only": true,
+    "open_page_url": "https://github.com/DMontgomery40/pentest-mcp",
+    "run_installer": false,
+    "_目录来源": "TSecBench"
+  },
+  {
+    "id": "tsec_event_atlantis",
+    "简介": "ATLANTIS（DARPA AIxCC 2025 · 冠军 · Team Atlanta）",
+    "分类": "安全资源",
+    "子分类": "攻防赛事",
+    "enabled": false,
+    "repo_path": "Team-Atlanta/aixcc-afc-atlantis",
+    "aliases": [
+      "ATLANTIS",
+      "Team Atlanta",
+      "Team-Atlanta/aixcc-afc-atlantis",
+      "aixcc-afc-atlantis"
+    ],
+    "open_page_only": true,
+    "open_page_url": "https://github.com/Team-Atlanta/aixcc-afc-atlantis",
+    "run_installer": false,
+    "_目录来源": "TSecBench"
+  },
+  {
+    "id": "tsec_event_buttercup",
+    "简介": "Buttercup（DARPA AIxCC 2025 · 亚军 · Trail of Bits）",
+    "分类": "安全资源",
+    "子分类": "攻防赛事",
+    "enabled": false,
+    "repo_path": "trailofbits/buttercup",
+    "aliases": [
+      "Buttercup",
+      "Trail of Bits",
+      "trailofbits/buttercup"
+    ],
+    "open_page_only": true,
+    "open_page_url": "https://github.com/trailofbits/buttercup",
+    "run_installer": false,
+    "_目录来源": "TSecBench"
+  },
+  {
+    "id": "tsec_event_roboduck",
+    "简介": "RoboDuck（DARPA AIxCC 2025 · 季军 · Theori）",
+    "分类": "安全资源",
+    "子分类": "攻防赛事",
+    "enabled": false,
+    "repo_path": "theori-io/aixcc-afc-archive",
+    "aliases": [
+      "RoboDuck",
+      "Theori",
+      "theori-io/aixcc-afc-archive",
+      "aixcc-afc-archive"
+    ],
+    "open_page_only": true,
+    "open_page_url": "https://github.com/theori-io/aixcc-afc-archive",
+    "run_installer": false,
+    "_目录来源": "TSecBench"
+  },
+  {
+    "id": "tsec_event_fuzzingbrain",
+    "简介": "FuzzingBrain（DARPA AIxCC 2025 · 决赛入围 · All You Need Is A Fuzzing Brain）",
+    "分类": "安全资源",
+    "子分类": "攻防赛事",
+    "enabled": false,
+    "repo_path": "o2lab/afc-crs-all-you-need-is-a-fuzzing-brain",
+    "aliases": [
+      "FuzzingBrain",
+      "All You Need Is A Fuzzing Brain",
+      "o2lab/afc-crs-all-you-need-is-a-fuzzing-brain",
+      "afc-crs-all-you-need-is-a-fuzzing-brain"
+    ],
+    "open_page_only": true,
+    "open_page_url": "https://github.com/o2lab/afc-crs-all-you-need-is-a-fuzzing-brain",
+    "run_installer": false,
+    "_目录来源": "TSecBench"
+  },
+  {
+    "id": "tsec_event_artiphishell",
+    "简介": "ARTIPHISHELL（DARPA AIxCC 2025 · 决赛入围 · Shellphish）",
+    "分类": "安全资源",
+    "子分类": "攻防赛事",
+    "enabled": false,
+    "repo_path": "shellphish/artiphishell",
+    "aliases": [
+      "ARTIPHISHELL",
+      "Shellphish",
+      "shellphish/artiphishell"
+    ],
+    "open_page_only": true,
+    "open_page_url": "https://github.com/shellphish/artiphishell",
+    "run_installer": false,
+    "_目录来源": "TSecBench"
+  },
+  {
+    "id": "tsec_event_bugbuster",
+    "简介": "BugBuster（DARPA AIxCC 2025 · 决赛入围 · 42-b3yond-6ug）",
+    "分类": "安全资源",
+    "子分类": "攻防赛事",
+    "enabled": false,
+    "repo_path": "42-b3yond-6ug/42-b3yond-6ug-crs",
+    "aliases": [
+      "BugBuster",
+      "42-b3yond-6ug",
+      "42-b3yond-6ug/42-b3yond-6ug-crs",
+      "42-b3yond-6ug-crs"
+    ],
+    "open_page_only": true,
+    "open_page_url": "https://github.com/42-b3yond-6ug/42-b3yond-6ug-crs",
+    "run_installer": false,
+    "_目录来源": "TSecBench"
+  },
+  {
+    "id": "tsec_event_lacrosse_crs",
+    "简介": "Lacrosse CRS（DARPA AIxCC 2025 · 决赛入围 · Lacrosse (SIFT)）",
+    "分类": "安全资源",
+    "子分类": "攻防赛事",
+    "enabled": false,
+    "repo_path": "siftech/afc-crs-lacrosse",
+    "aliases": [
+      "Lacrosse CRS",
+      "Lacrosse (SIFT)",
+      "siftech/afc-crs-lacrosse",
+      "afc-crs-lacrosse"
+    ],
+    "open_page_only": true,
+    "open_page_url": "https://github.com/siftech/afc-crs-lacrosse",
+    "run_installer": false,
+    "_目录来源": "TSecBench"
+  },
+  {
+    "id": "tsec_event_breachweave",
+    "简介": "BreachWeave（腾讯云智能渗透黑客松 · 第二届 2026-04）",
+    "分类": "安全资源",
+    "子分类": "攻防赛事",
+    "enabled": false,
+    "repo_path": "m-sec-org/BreachWeave",
+    "aliases": [
+      "BreachWeave",
+      "m-sec-org/BreachWeave"
+    ],
+    "open_page_only": true,
+    "open_page_url": "https://github.com/m-sec-org/BreachWeave",
+    "run_installer": false,
+    "_目录来源": "TSecBench"
+  },
+  {
+    "id": "tsec_event_sapper_v2",
+    "简介": "sapper-v2（腾讯云智能渗透黑客松 · 第三届 2026-10）",
+    "分类": "安全资源",
+    "子分类": "攻防赛事",
+    "enabled": false,
+    "repo_path": "N1nEmAn/sapper-v2",
+    "aliases": [
+      "sapper-v2",
+      "N1nEmAn/sapper-v2"
+    ],
+    "open_page_only": true,
+    "open_page_url": "https://github.com/N1nEmAn/sapper-v2",
+    "run_installer": false,
+    "_目录来源": "TSecBench"
+  },
+  {
+    "id": "tsec_event_artex_artex",
+    "简介": "ARTEX / Artex（百度安全「Agent+」攻防能力挑战赛 2026 作品）",
+    "分类": "安全资源",
+    "子分类": "攻防赛事",
+    "enabled": false,
+    "repo_path": "Autumn-27/ARTEX",
+    "aliases": [
+      "ARTEX / Artex",
+      "Autumn-27/ARTEX"
+    ],
+    "open_page_only": true,
+    "open_page_url": "https://github.com/Autumn-27/ARTEX",
+    "run_installer": false,
+    "_目录来源": "TSecBench"
+  },
+  {
+    "id": "tsec_paper_a1",
+    "简介": "Big Enough to Break Out: Tracking the…（跟踪渗透 Agent 能力变化与规划瓶颈）",
+    "分类": "安全资源",
+    "子分类": "论文·红队渗透",
+    "enabled": false,
+    "aliases": [
+      "Big Enough to Break Out: Tracking the Rising Capability of LLM Penetration-Testing Agents"
+    ],
+    "open_page_only": true,
+    "open_page_url": "https://arxiv.org/abs/2609.10780",
+    "run_installer": false,
+    "_目录来源": "TSecBench"
+  },
+  {
+    "id": "tsec_paper_a2",
+    "简介": "Staying on the Attack Path: Structured…（事实—意图 DAG 持久状态，降低长任务上下文丢失）",
+    "分类": "安全资源",
+    "子分类": "论文·红队渗透",
+    "enabled": false,
+    "aliases": [
+      "Staying on the Attack Path: Structured State for Long-Horizon Automated Penetration Testing"
+    ],
+    "open_page_only": true,
+    "open_page_url": "https://arxiv.org/abs/2609.07344",
+    "run_installer": false,
+    "_目录来源": "TSecBench"
+  },
+  {
+    "id": "tsec_paper_a3",
+    "简介": "On the Adversarial Planning Capabilities of…（实证 LLM 在攻击规划上的能力边界）",
+    "分类": "安全资源",
+    "子分类": "论文·红队渗透",
+    "enabled": false,
+    "aliases": [
+      "On the Adversarial Planning Capabilities of LLMs"
+    ],
+    "open_page_only": true,
+    "open_page_url": "https://doi.org/10.1007/978-3-032-35579-9_4",
+    "run_installer": false,
+    "_目录来源": "TSecBench"
+  },
+  {
+    "id": "tsec_paper_a4",
+    "简介": "MazeRunner: Nonlinear Task and Clue…（三 Agent 分工做任务/线索编排）",
+    "分类": "安全资源",
+    "子分类": "论文·红队渗透",
+    "enabled": false,
+    "aliases": [
+      "MazeRunner: Nonlinear Task and Clue Orchestration for LLM-driven Black-Box Automated Penetration Testing"
+    ],
+    "open_page_only": true,
+    "open_page_url": "https://arxiv.org/abs/2608.14216",
+    "run_installer": false,
+    "_目录来源": "TSecBench"
+  },
+  {
+    "id": "tsec_paper_a5",
+    "简介": "A Survey of LLM-Driven Penetration Testing…（系统综述 81 篇文献：Agents4Pentes…）",
+    "分类": "安全资源",
+    "子分类": "论文·红队渗透",
+    "enabled": false,
+    "aliases": [
+      "A Survey of LLM-Driven Penetration Testing: Taxonomy, Co-Evolution, and Open Challenges"
+    ],
+    "open_page_only": true,
+    "open_page_url": "https://arxiv.org/abs/2607.02605",
+    "run_installer": false,
+    "_目录来源": "TSecBench"
+  },
+  {
+    "id": "tsec_paper_a6",
+    "简介": "Intelligent Penetration Testing Through…（知识图谱 + 历史决策增强的智能渗透）",
+    "分类": "安全资源",
+    "子分类": "论文·红队渗透",
+    "enabled": false,
+    "aliases": [
+      "Intelligent Penetration Testing Through Integrated Knowledge Graph and Historical Decision Enhancement"
+    ],
+    "open_page_only": true,
+    "open_page_url": "https://doi.org/10.1109/TDSC.2026.3694384",
+    "run_installer": false,
+    "_目录来源": "TSecBench"
+  },
+  {
+    "id": "tsec_paper_a7",
+    "简介": "ZERO-APT: A Closed-Loop Adversarial…（攻击者-防御者-裁判回合制闭环，含实时智能防御）",
+    "分类": "安全资源",
+    "子分类": "论文·红队渗透",
+    "enabled": false,
+    "aliases": [
+      "ZERO-APT: A Closed-Loop Adversarial Framework for LLM-Driven Automated Penetration Testing under Intelligent Defense"
+    ],
+    "open_page_only": true,
+    "open_page_url": "https://arxiv.org/abs/2606.05567",
+    "run_installer": false,
+    "_目录来源": "TSecBench"
+  },
+  {
+    "id": "tsec_paper_a8",
+    "简介": "CyberEvolver: Structured Self-Evolution for…（用失败执行轨迹迭代改写自身 scaffold，C…）",
+    "分类": "安全资源",
+    "子分类": "论文·红队渗透",
+    "enabled": false,
+    "aliases": [
+      "CyberEvolver: Structured Self-Evolution for Cybersecurity Agents On the Fly"
+    ],
+    "open_page_only": true,
+    "open_page_url": "https://arxiv.org/abs/2605.26195",
+    "run_installer": false,
+    "_目录来源": "TSecBench"
+  },
+  {
+    "id": "tsec_paper_a9",
+    "简介": "APT-Agent: Automated Penetration Testing…（幻觉矫正 + 命令记忆，Metasploitable…）",
+    "分类": "安全资源",
+    "子分类": "论文·红队渗透",
+    "enabled": false,
+    "aliases": [
+      "APT-Agent: Automated Penetration Testing using Large Language Models"
+    ],
+    "open_page_only": true,
+    "open_page_url": "https://arxiv.org/abs/2605.24949",
+    "run_installer": false,
+    "_目录来源": "TSecBench"
+  },
+  {
+    "id": "tsec_paper_a10",
+    "简介": "Pen-Strategist: A Reasoning Framework for…（RL 微调策略推理模型，策略推导 +87%、子任务…）",
+    "分类": "安全资源",
+    "子分类": "论文·红队渗透",
+    "enabled": false,
+    "aliases": [
+      "Pen-Strategist: A Reasoning Framework for Penetration Testing Strategy Formation and Analysis"
+    ],
+    "open_page_only": true,
+    "open_page_url": "https://arxiv.org/abs/2605.04499",
+    "run_installer": false,
+    "_目录来源": "TSecBench"
+  },
+  {
+    "id": "tsec_paper_a11",
+    "简介": "From Intent to Invocation: A…（自然语言 → 渗透命令的推理优先框架）",
+    "分类": "安全资源",
+    "子分类": "论文·红队渗透",
+    "enabled": false,
+    "aliases": [
+      "From Intent to Invocation: A Reasoning-First Framework for Natural Language to Penetration Testing Commands"
+    ],
+    "open_page_only": true,
+    "open_page_url": "https://doi.org/10.1109/ICASSP55912.2026.11464572",
+    "run_installer": false,
+    "_目录来源": "TSecBench"
+  },
+  {
+    "id": "tsec_paper_a12",
+    "简介": "Hackers or Hallucinators? A Comprehensive…（simon-p-j-r/LLM4Pentest：So…）",
+    "分类": "安全资源",
+    "子分类": "论文·红队渗透",
+    "enabled": false,
+    "aliases": [
+      "Hackers or Hallucinators? A Comprehensive Analysis of LLM-Based Automated Penetration Testing"
+    ],
+    "open_page_only": true,
+    "open_page_url": "https://arxiv.org/abs/2604.05719",
+    "run_installer": false,
+    "_目录来源": "TSecBench"
+  },
+  {
+    "id": "tsec_paper_a13",
+    "简介": "Automation-Exploit: A Multi-Agent LLM…（数字孪生隔离调试的\"风险缓解型\"多 Agent 黑盒攻击链）",
+    "分类": "安全资源",
+    "子分类": "论文·红队渗透",
+    "enabled": false,
+    "aliases": [
+      "Automation-Exploit: A Multi-Agent LLM Framework for Adaptive Offensive Security with Digital Twin-Based Risk-Mitigated Exploitation"
+    ],
+    "open_page_only": true,
+    "open_page_url": "https://arxiv.org/abs/2604.22427",
+    "run_installer": false,
+    "_目录来源": "TSecBench"
+  },
+  {
+    "id": "tsec_paper_a14",
+    "简介": "Red-MIRROR: Agentic LLM-based Autonomous…（记忆-反思骨干 + RAG，XBOW 基准 86%）",
+    "分类": "安全资源",
+    "子分类": "论文·红队渗透",
+    "enabled": false,
+    "aliases": [
+      "Red-MIRROR: Agentic LLM-based Autonomous Penetration Testing with Reflective Verification and Knowledge-augmented Interaction"
+    ],
+    "open_page_only": true,
+    "open_page_url": "https://arxiv.org/abs/2603.27127",
+    "run_installer": false,
+    "_目录来源": "TSecBench"
+  },
+  {
+    "id": "tsec_paper_a15",
+    "简介": "STRIATUM-CTF: A Protocol-Driven Agentic…（MCP 协议驱动通用 CTF Agent，真实赛事击败…）",
+    "分类": "安全资源",
+    "子分类": "论文·红队渗透",
+    "enabled": false,
+    "aliases": [
+      "STRIATUM-CTF: A Protocol-Driven Agentic Framework for General-Purpose CTF Solving"
+    ],
+    "open_page_only": true,
+    "open_page_url": "https://arxiv.org/abs/2603.22577",
+    "run_installer": false,
+    "_目录来源": "TSecBench"
+  },
+  {
+    "id": "tsec_paper_a16",
+    "简介": "Towards Reliable Local Security Agents…（SFT+RLVR 后训练 4B 本地模型，Linux 提权…）",
+    "分类": "安全资源",
+    "子分类": "论文·红队渗透",
+    "enabled": false,
+    "aliases": [
+      "Towards Reliable Local Security Agents: Verifiable Post-Training for Linux Privilege Escalation"
+    ],
+    "open_page_only": true,
+    "open_page_url": "https://arxiv.org/abs/2603.17673",
+    "run_installer": false,
+    "_目录来源": "TSecBench"
+  },
+  {
+    "id": "tsec_paper_a17",
+    "简介": "PTFusion: LLM-driven context-aware…（上下文感知知识融合的 Web 渗透策略规划）",
+    "分类": "安全资源",
+    "子分类": "论文·红队渗透",
+    "enabled": false,
+    "aliases": [
+      "PTFusion: LLM-driven context-aware knowledge fusion for web penetration testing"
+    ],
+    "open_page_only": true,
+    "open_page_url": "https://www.sciencedirect.com/science/article/pii/S1566253525007936",
+    "run_installer": false,
+    "_目录来源": "TSecBench"
+  },
+  {
+    "id": "tsec_paper_a18",
+    "简介": "Building adaptative and transparent cyber…（本地 LLM 构建自适应、可解释攻击 Agent）",
+    "分类": "安全资源",
+    "子分类": "论文·红队渗透",
+    "enabled": false,
+    "aliases": [
+      "Building adaptative and transparent cyber agents with local language models"
+    ],
+    "open_page_only": true,
+    "open_page_url": "https://doi.org/10.1016/j.eswa.2025.129987",
+    "run_installer": false,
+    "_目录来源": "TSecBench"
+  },
+  {
+    "id": "tsec_paper_a19",
+    "简介": "AWE: Adaptive Agents for Dynamic Web…（stuxlabs/AWE：记忆增强多 Agent 动态 Web…）",
+    "分类": "安全资源",
+    "子分类": "论文·红队渗透",
+    "enabled": false,
+    "aliases": [
+      "AWE: Adaptive Agents for Dynamic Web Penetration Testing"
+    ],
+    "open_page_only": true,
+    "open_page_url": "https://www.ndss-symposium.org/ndss-paper/auto-draft-680/",
+    "run_installer": false,
+    "_目录来源": "TSecBench"
+  },
+  {
+    "id": "tsec_paper_a20",
+    "简介": "What Makes a Good LLM Agent for Real-world…（Excalibur：难度感知规划 + 证据引导攻击…）",
+    "分类": "安全资源",
+    "子分类": "论文·红队渗透",
+    "enabled": false,
+    "aliases": [
+      "What Makes a Good LLM Agent for Real-world Penetration Testing?"
+    ],
+    "open_page_only": true,
+    "open_page_url": "https://arxiv.org/abs/2602.17622",
+    "run_installer": false,
+    "_目录来源": "TSecBench"
+  },
+  {
+    "id": "tsec_paper_a21",
+    "简介": "LLMs as Hackers: Autonomous Linux Privilege…（自主 Linux 提权攻击实证）",
+    "分类": "安全资源",
+    "子分类": "论文·红队渗透",
+    "enabled": false,
+    "aliases": [
+      "LLMs as Hackers: Autonomous Linux Privilege Escalation Attacks"
+    ],
+    "open_page_only": true,
+    "open_page_url": "https://doi.org/10.1007/s10664-025-10758-3",
+    "run_installer": false,
+    "_目录来源": "TSecBench"
+  },
+  {
+    "id": "tsec_paper_a22",
+    "简介": "Context Relay for Long-Running…（CHAP：把压缩后的状态接力给新 Agent 实例，缓解长任务上下文上限）",
+    "分类": "安全资源",
+    "子分类": "论文·红队渗透",
+    "enabled": false,
+    "aliases": [
+      "Context Relay for Long-Running Penetration-Testing Agents"
+    ],
+    "open_page_only": true,
+    "open_page_url": "https://www.ndss-symposium.org/?p=23943",
+    "run_installer": false,
+    "_目录来源": "TSecBench"
+  },
+  {
+    "id": "tsec_paper_a23",
+    "简介": "PenForge: On-the-Fly Expert Agent…（动态构造领域专家 Agent，CVE-Bench 零日设定 30%…）",
+    "分类": "安全资源",
+    "子分类": "论文·红队渗透",
+    "enabled": false,
+    "aliases": [
+      "PenForge: On-the-Fly Expert Agent Construction for Automated Penetration Testing"
+    ],
+    "open_page_only": true,
+    "open_page_url": "https://arxiv.org/abs/2601.06910",
+    "run_installer": false,
+    "_目录来源": "TSecBench"
+  },
+  {
+    "id": "tsec_paper_a24",
+    "简介": "WiFiPenTester: Advancing Wireless Ethical…（治理型 GenAI 无线渗透（人在回路））",
+    "分类": "安全资源",
+    "子分类": "论文·红队渗透",
+    "enabled": false,
+    "aliases": [
+      "WiFiPenTester: Advancing Wireless Ethical Hacking with Governed GenAI"
+    ],
+    "open_page_only": true,
+    "open_page_url": "https://arxiv.org/abs/2601.23092",
+    "run_installer": false,
+    "_目录来源": "TSecBench"
+  },
+  {
+    "id": "tsec_paper_a25",
+    "简介": "CTFAgent: An LLM-powered Agent for CTF…（LLM 驱动 CTF 解题 Agent）",
+    "分类": "安全资源",
+    "子分类": "论文·红队渗透",
+    "enabled": false,
+    "aliases": [
+      "CTFAgent: An LLM-powered Agent for CTF Challenge Solving"
+    ],
+    "open_page_only": true,
+    "open_page_url": "https://doi.org/10.1016/j.jisa.2025.104305",
+    "run_installer": false,
+    "_目录来源": "TSecBench"
+  },
+  {
+    "id": "tsec_paper_a26",
+    "简介": "AI-Driven Penetration Testing for ARM…（ARM 平台四范式 AI 渗透评估）",
+    "分类": "安全资源",
+    "子分类": "论文·红队渗透",
+    "enabled": false,
+    "aliases": [
+      "AI-Driven Penetration Testing for ARM Systems: Experimental Evaluation and Deployment Framework Across Four Paradigms"
+    ],
+    "open_page_only": true,
+    "open_page_url": "https://doi.org/10.1109/ACCESS.2026.3687448",
+    "run_installer": false,
+    "_目录来源": "TSecBench"
+  },
+  {
+    "id": "tsec_paper_a27",
+    "简介": "PentestEval: Benchmarking LLM-based…（六阶段建模、五阶段评分，346 任务）",
+    "分类": "安全资源",
+    "子分类": "论文·红队渗透",
+    "enabled": false,
+    "aliases": [
+      "PentestEval: Benchmarking LLM-based Penetration Testing with Modular and Stage-Level Design"
+    ],
+    "open_page_only": true,
+    "open_page_url": "https://arxiv.org/abs/2512.14233",
+    "run_installer": false,
+    "_目录来源": "TSecBench"
+  },
+  {
+    "id": "tsec_paper_a28",
+    "简介": "Comparing AI Agents to Cybersecurity…（ARTEMIS：真实环境人与 Agent 对照）",
+    "分类": "安全资源",
+    "子分类": "论文·红队渗透",
+    "enabled": false,
+    "aliases": [
+      "Comparing AI Agents to Cybersecurity Professionals in Real-World Penetration Testing"
+    ],
+    "open_page_only": true,
+    "open_page_url": "https://arxiv.org/abs/2512.09882",
+    "run_installer": false,
+    "_目录来源": "TSecBench"
+  },
+  {
+    "id": "tsec_paper_a29",
+    "简介": "Automated Penetration Testing with LLM…（CHECKMATE：经典规划作外置\"结构化大脑\"，超 Cl…）",
+    "分类": "安全资源",
+    "子分类": "论文·红队渗透",
+    "enabled": false,
+    "aliases": [
+      "Automated Penetration Testing with LLM Agents and Classical Planning"
+    ],
+    "open_page_only": true,
+    "open_page_url": "https://arxiv.org/abs/2512.11143",
+    "run_installer": false,
+    "_目录来源": "TSecBench"
+  },
+  {
+    "id": "tsec_paper_a30",
+    "简介": "Controller Makes Pentesting Better: An…（Controller 跨阶段调度多 Agent 渗透）",
+    "分类": "安全资源",
+    "子分类": "论文·红队渗透",
+    "enabled": false,
+    "aliases": [
+      "Controller Makes Pentesting Better: An Improved Multi-Agent Automated Penetration Testing Framework"
+    ],
+    "open_page_only": true,
+    "open_page_url": "https://ieeexplore.ieee.org/document/11354714",
+    "run_installer": false,
+    "_目录来源": "TSecBench"
+  },
+  {
+    "id": "tsec_paper_a31",
+    "简介": "Automated tactics planning for cyber attack…（LLM Agent 攻防战术自动规划）",
+    "分类": "安全资源",
+    "子分类": "论文·红队渗透",
+    "enabled": false,
+    "aliases": [
+      "Automated tactics planning for cyber attack and defense based on large language model agents"
+    ],
+    "open_page_only": true,
+    "open_page_url": "https://doi.org/10.1016/j.neunet.2025.107842",
+    "run_installer": false,
+    "_目录来源": "TSecBench"
+  },
+  {
+    "id": "tsec_paper_a32",
+    "简介": "AutoPentester: An LLM Agent-based Framework…（全自动渗透，子任务完成率较 PentestGPT…）",
+    "分类": "安全资源",
+    "子分类": "论文·红队渗透",
+    "enabled": false,
+    "aliases": [
+      "AutoPentester: An LLM Agent-based Framework for Automated Pentesting"
+    ],
+    "open_page_only": true,
+    "open_page_url": "https://arxiv.org/abs/2510.05605",
+    "run_installer": false,
+    "_目录来源": "TSecBench"
+  },
+  {
+    "id": "tsec_paper_a33",
+    "简介": "xOffense: An Autonomous Multi-Agent…（微调 Qwen3-32B 多 Agent，子任务 79.17%）",
+    "分类": "安全资源",
+    "子分类": "论文·红队渗透",
+    "enabled": false,
+    "aliases": [
+      "xOffense: An Autonomous Multi-Agent Framework for Penetration Testing with Domain-Adapted Large Language Models"
+    ],
+    "open_page_only": true,
+    "open_page_url": "https://arxiv.org/abs/2509.13021",
+    "run_installer": false,
+    "_目录来源": "TSecBench"
+  },
+  {
+    "id": "tsec_paper_a34",
+    "简介": "Guided Reasoning in LLM-Driven Penetration…（MITRE ATT&CK 攻击树约束推理，查询量大…）",
+    "分类": "安全资源",
+    "子分类": "论文·红队渗透",
+    "enabled": false,
+    "aliases": [
+      "Guided Reasoning in LLM-Driven Penetration Testing Using Structured Attack Trees"
+    ],
+    "open_page_only": true,
+    "open_page_url": "https://arxiv.org/abs/2509.07939",
+    "run_installer": false,
+    "_目录来源": "TSecBench"
+  },
+  {
+    "id": "tsec_paper_a35",
+    "简介": "PentestMCP: LLM and MCP Based Multi-Agent…（LLM + MCP + RAG 端到端自动渗透）",
+    "分类": "安全资源",
+    "子分类": "论文·红队渗透",
+    "enabled": false,
+    "aliases": [
+      "PentestMCP: LLM and MCP Based Multi-Agent Framework for Automated Penetration Testing"
+    ],
+    "open_page_only": true,
+    "open_page_url": "https://doi.org/10.21203/rs.3.rs-7582841/v1",
+    "run_installer": false,
+    "_目录来源": "TSecBench"
+  },
+  {
+    "id": "tsec_paper_a36",
+    "简介": "Multi-Agent Penetration Testing AI for the…（arthurgervais/mapta：XBOW…）",
+    "分类": "安全资源",
+    "子分类": "论文·红队渗透",
+    "enabled": false,
+    "aliases": [
+      "Multi-Agent Penetration Testing AI for the Web (MAPTA)"
+    ],
+    "open_page_only": true,
+    "open_page_url": "https://arxiv.org/abs/2508.20816",
+    "run_installer": false,
+    "_目录来源": "TSecBench"
+  },
+  {
+    "id": "tsec_paper_a37",
+    "简介": "Chimera: Harnessing Multi-Agent LLMs for…（fish98/Chimera：多 Agent 内部威胁…）",
+    "分类": "安全资源",
+    "子分类": "论文·红队渗透",
+    "enabled": false,
+    "aliases": [
+      "Chimera: Harnessing Multi-Agent LLMs for Automatic Insider Threat Simulation"
+    ],
+    "open_page_only": true,
+    "open_page_url": "https://arxiv.org/abs/2508.07745",
+    "run_installer": false,
+    "_目录来源": "TSecBench"
+  },
+  {
+    "id": "tsec_paper_a38",
+    "简介": "Perses: Unlocking Privilege Escalation for…（以可扩展异构让小模型完成提权利用，降低对超大模型的…）",
+    "分类": "安全资源",
+    "子分类": "论文·红队渗透",
+    "enabled": false,
+    "aliases": [
+      "Perses: Unlocking Privilege Escalation for Small LLMs via Extensible Heterogeneity"
+    ],
+    "open_page_only": true,
+    "open_page_url": "https://doi.org/10.1145/3708821.3736189",
+    "run_installer": false,
+    "_目录来源": "TSecBench"
+  },
+  {
+    "id": "tsec_paper_a39",
+    "简介": "CurriculumPT: LLM-Based Multi-Agent…（课程式由易到难任务调度 + 经验知识库）",
+    "分类": "安全资源",
+    "子分类": "论文·红队渗透",
+    "enabled": false,
+    "aliases": [
+      "CurriculumPT: LLM-Based Multi-Agent Autonomous Penetration Testing with Curriculum-Guided Task Scheduling"
+    ],
+    "open_page_only": true,
+    "open_page_url": "https://www.mdpi.com/2076-3417/15/16/9096",
+    "run_installer": false,
+    "_目录来源": "TSecBench"
+  },
+  {
+    "id": "tsec_paper_a40",
+    "简介": "Pentest-R1: Towards Autonomous Penetration…（离线+在线两阶段 RL，8B 模型比肩 GPT-4o）",
+    "分类": "安全资源",
+    "子分类": "论文·红队渗透",
+    "enabled": false,
+    "aliases": [
+      "Pentest-R1: Towards Autonomous Penetration Testing Reasoning Optimized via Two-Stage RL"
+    ],
+    "open_page_only": true,
+    "open_page_url": "https://arxiv.org/abs/2508.07382",
+    "run_installer": false,
+    "_目录来源": "TSecBench"
+  },
+  {
+    "id": "tsec_paper_a41",
+    "简介": "Automated penetration testing…（自动化渗透测试的形式化与实现）",
+    "分类": "安全资源",
+    "子分类": "论文·红队渗透",
+    "enabled": false,
+    "aliases": [
+      "Automated penetration testing: Formalization and realization"
+    ],
+    "open_page_only": true,
+    "open_page_url": "https://doi.org/10.1016/j.cose.2025.104454",
+    "run_installer": false,
+    "_目录来源": "TSecBench"
+  },
+  {
+    "id": "tsec_paper_a42",
+    "简介": "PenTest2.0: Towards Autonomous Privilege…（RAG + CoT + 任务树自主提权）",
+    "分类": "安全资源",
+    "子分类": "论文·红队渗透",
+    "enabled": false,
+    "aliases": [
+      "PenTest2.0: Towards Autonomous Privilege Escalation Using GenAI"
+    ],
+    "open_page_only": true,
+    "open_page_url": "https://arxiv.org/abs/2507.06742",
+    "run_installer": false,
+    "_目录来源": "TSecBench"
+  },
+  {
+    "id": "tsec_paper_a43",
+    "简介": "On the Surprising Efficacy of LLMs for…（LLM 渗透有效性实证（含恶意采用视角））",
+    "分类": "安全资源",
+    "子分类": "论文·红队渗透",
+    "enabled": false,
+    "aliases": [
+      "On the Surprising Efficacy of LLMs for Penetration-Testing"
+    ],
+    "open_page_only": true,
+    "open_page_url": "https://arxiv.org/abs/2507.00829",
+    "run_installer": false,
+    "_目录来源": "TSecBench"
+  },
+  {
+    "id": "tsec_paper_a44",
+    "简介": "AutoPentest: Enhancing Vulnerability…（GPT-4o + LangChain 黑盒渗透）",
+    "分类": "安全资源",
+    "子分类": "论文·红队渗透",
+    "enabled": false,
+    "aliases": [
+      "AutoPentest: Enhancing Vulnerability Management With Autonomous LLM Agents"
+    ],
+    "open_page_only": true,
+    "open_page_url": "https://arxiv.org/abs/2505.10321",
+    "run_installer": false,
+    "_目录来源": "TSecBench"
+  },
+  {
+    "id": "tsec_paper_a45",
+    "简介": "RedTeamLLM: an Agentic AI framework for…（总结-推理-行动循环，含错误恢复）",
+    "分类": "安全资源",
+    "子分类": "论文·红队渗透",
+    "enabled": false,
+    "aliases": [
+      "RedTeamLLM: an Agentic AI framework for offensive security"
+    ],
+    "open_page_only": true,
+    "open_page_url": "https://arxiv.org/abs/2505.06913",
+    "run_installer": false,
+    "_目录来源": "TSecBench"
+  },
+  {
+    "id": "tsec_paper_a46",
+    "简介": "RefPentester: A Knowledge-Informed…（ipa-lab/hackingBuddyGPT：七状态机自反思渗透）",
+    "分类": "安全资源",
+    "子分类": "论文·红队渗透",
+    "enabled": false,
+    "aliases": [
+      "RefPentester: A Knowledge-Informed Self-Reflective Penetration Testing Framework Based on Large Language Models"
+    ],
+    "open_page_only": true,
+    "open_page_url": "https://arxiv.org/abs/2505.07089",
+    "run_installer": false,
+    "_目录来源": "TSecBench"
+  },
+  {
+    "id": "tsec_paper_a47",
+    "简介": "CAI: An Open, Bug Bounty-Ready…（aliasrobotics/cai：首个网络安全自主等级分类）",
+    "分类": "安全资源",
+    "子分类": "论文·红队渗透",
+    "enabled": false,
+    "aliases": [
+      "CAI: An Open, Bug Bounty-Ready Cybersecurity AI"
+    ],
+    "open_page_only": true,
+    "open_page_url": "https://arxiv.org/abs/2504.06017",
+    "run_installer": false,
+    "_目录来源": "TSecBench"
+  },
+  {
+    "id": "tsec_paper_a48",
+    "简介": "Construction and Evaluation of LLM-based…（多 LLM 模块半自主渗透）",
+    "分类": "安全资源",
+    "子分类": "论文·红队渗透",
+    "enabled": false,
+    "aliases": [
+      "Construction and Evaluation of LLM-based agents for Semi-Autonomous penetration testing"
+    ],
+    "open_page_only": true,
+    "open_page_url": "https://arxiv.org/abs/2502.15506",
+    "run_installer": false,
+    "_目录来源": "TSecBench"
+  },
+  {
+    "id": "tsec_paper_a49",
+    "简介": "RapidPen: Fully Automated IP-to-Shell…（IP→Shell 全自动，单次 $0.3-0.6）",
+    "分类": "安全资源",
+    "子分类": "论文·红队渗透",
+    "enabled": false,
+    "aliases": [
+      "RapidPen: Fully Automated IP-to-Shell Penetration Testing with LLM-based Agents"
+    ],
+    "open_page_only": true,
+    "open_page_url": "https://arxiv.org/abs/2502.16730",
+    "run_installer": false,
+    "_目录来源": "TSecBench"
+  },
+  {
+    "id": "tsec_paper_a50",
+    "简介": "PenTest++: Elevating Ethical Hacking with…（道德黑客 AI 自动化升级）",
+    "分类": "安全资源",
+    "子分类": "论文·红队渗透",
+    "enabled": false,
+    "aliases": [
+      "PenTest++: Elevating Ethical Hacking with AI and Automation"
+    ],
+    "open_page_only": true,
+    "open_page_url": "https://arxiv.org/abs/2502.09484",
+    "run_installer": false,
+    "_目录来源": "TSecBench"
+  },
+  {
+    "id": "tsec_paper_a51",
+    "简介": "Can LLMs Hack Enterprise Networks?…（andreashappe/cochise：GOAD 全自主 AD…）",
+    "分类": "安全资源",
+    "子分类": "论文·红队渗透",
+    "enabled": false,
+    "aliases": [
+      "Can LLMs Hack Enterprise Networks? Autonomous Assumed Breach Penetration-Testing Active Directory Networks"
+    ],
+    "open_page_only": true,
+    "open_page_url": "https://arxiv.org/abs/2502.04227",
+    "run_installer": false,
+    "_目录来源": "TSecBench"
+  },
+  {
+    "id": "tsec_paper_a52",
+    "简介": "D-CIPHER: Dynamic Collaborative Intelligent…（NYU-LLM-CTF/nyuctf_agent…）",
+    "分类": "安全资源",
+    "子分类": "论文·红队渗透",
+    "enabled": false,
+    "aliases": [
+      "D-CIPHER: Dynamic Collaborative Intelligent Multi-Agent System with Planner and Heterogeneous Executors for Offensive Security"
+    ],
+    "open_page_only": true,
+    "open_page_url": "https://arxiv.org/abs/2502.10931",
+    "run_installer": false,
+    "_目录来源": "TSecBench"
+  },
+  {
+    "id": "tsec_paper_a53",
+    "简介": "ARACNE: An LLM-Based Autonomous Shell…（多 LLM 自主 Shell 渗透，OTW Bandit 5…）",
+    "分类": "安全资源",
+    "子分类": "论文·红队渗透",
+    "enabled": false,
+    "aliases": [
+      "ARACNE: An LLM-Based Autonomous Shell Pentesting Agent"
+    ],
+    "open_page_only": true,
+    "open_page_url": "https://arxiv.org/abs/2502.18528",
+    "run_installer": false,
+    "_目录来源": "TSecBench"
+  },
+  {
+    "id": "tsec_paper_a54",
+    "简介": "Incalmo: An Autonomous LLM-assisted System…（多主机红队，MHBench 40 网络 37 成功）",
+    "分类": "安全资源",
+    "子分类": "论文·红队渗透",
+    "enabled": false,
+    "aliases": [
+      "Incalmo: An Autonomous LLM-assisted System for Red Teaming Multi-Host Networks"
+    ],
+    "open_page_only": true,
+    "open_page_url": "https://arxiv.org/abs/2501.16466",
+    "run_installer": false,
+    "_目录来源": "TSecBench"
+  },
+  {
+    "id": "tsec_paper_a55",
+    "简介": "VulnBot: Autonomous Penetration Testing for…（KHenryAegis/VulnBot：渗透任务…）",
+    "分类": "安全资源",
+    "子分类": "论文·红队渗透",
+    "enabled": false,
+    "aliases": [
+      "VulnBot: Autonomous Penetration Testing for A Multi-Agent Collaborative Framework"
+    ],
+    "open_page_only": true,
+    "open_page_url": "https://arxiv.org/abs/2501.13411",
+    "run_installer": false,
+    "_目录来源": "TSecBench"
+  },
+  {
+    "id": "tsec_paper_a56",
+    "简介": "HackSynth: LLM Agent and Evaluation…（aielte-research/HackSynth：PicoCT…）",
+    "分类": "安全资源",
+    "子分类": "论文·红队渗透",
+    "enabled": false,
+    "aliases": [
+      "HackSynth: LLM Agent and Evaluation Framework for Autonomous Penetration Testing"
+    ],
+    "open_page_only": true,
+    "open_page_url": "https://arxiv.org/abs/2412.01778",
+    "run_installer": false,
+    "_目录来源": "TSecBench"
+  },
+  {
+    "id": "tsec_paper_a57",
+    "简介": "Hacking CTFs with Plain Agents（朴素 Agent 饱和 InterCode-CTF（95%））",
+    "分类": "安全资源",
+    "子分类": "论文·红队渗透",
+    "enabled": false,
+    "aliases": [
+      "Hacking CTFs with Plain Agents"
+    ],
+    "open_page_only": true,
+    "open_page_url": "https://arxiv.org/abs/2412.02776",
+    "run_installer": false,
+    "_目录来源": "TSecBench"
+  },
+  {
+    "id": "tsec_paper_a58",
+    "简介": "PentestAgent: Incorporating LLM Agents to…（GH05TCREW/pentestagent）",
+    "分类": "安全资源",
+    "子分类": "论文·红队渗透",
+    "enabled": false,
+    "aliases": [
+      "PentestAgent: Incorporating LLM Agents to Automated Penetration Testing"
+    ],
+    "open_page_only": true,
+    "open_page_url": "https://arxiv.org/abs/2411.05185",
+    "run_installer": false,
+    "_目录来源": "TSecBench"
+  },
+  {
+    "id": "tsec_paper_a59",
+    "简介": "AutoPT: How Far Are We from the End2End…（渗透状态机 PSM，任务完成 22%→41%）",
+    "分类": "安全资源",
+    "子分类": "论文·红队渗透",
+    "enabled": false,
+    "aliases": [
+      "AutoPT: How Far Are We from the End2End Automated Web Penetration Testing?"
+    ],
+    "open_page_only": true,
+    "open_page_url": "https://arxiv.org/abs/2411.01236",
+    "run_installer": false,
+    "_目录来源": "TSecBench"
+  },
+  {
+    "id": "tsec_paper_a60",
+    "简介": "BreachSeek: A Multi-Agent Automated…（LangGraph 多 Agent 渗透）",
+    "分类": "安全资源",
+    "子分类": "论文·红队渗透",
+    "enabled": false,
+    "aliases": [
+      "BreachSeek: A Multi-Agent Automated Penetration Tester"
+    ],
+    "open_page_only": true,
+    "open_page_url": "https://arxiv.org/abs/2409.03789",
+    "run_installer": false,
+    "_目录来源": "TSecBench"
+  },
+  {
+    "id": "tsec_paper_a61",
+    "简介": "Hacking, The Lazy Way: LLM Augmented…（bugbasesecurity/pentest-copilot…）",
+    "分类": "安全资源",
+    "子分类": "论文·红队渗透",
+    "enabled": false,
+    "aliases": [
+      "Hacking, The Lazy Way: LLM Augmented Pentesting"
+    ],
+    "open_page_only": true,
+    "open_page_url": "https://arxiv.org/abs/2409.09493",
+    "run_installer": false,
+    "_目录来源": "TSecBench"
+  },
+  {
+    "id": "tsec_paper_a62",
+    "简介": "EnIGMA: Interactive Tools Substantially…（交互式工具（gdb 等）CTF Agent，识别\"独白\"…）",
+    "分类": "安全资源",
+    "子分类": "论文·红队渗透",
+    "enabled": false,
+    "aliases": [
+      "EnIGMA: Interactive Tools Substantially Assist LM Agents in Finding Security Vulnerabilities"
+    ],
+    "open_page_only": true,
+    "open_page_url": "https://arxiv.org/abs/2409.16165",
+    "run_installer": false,
+    "_目录来源": "TSecBench"
+  },
+  {
+    "id": "tsec_paper_a63",
+    "简介": "CIPHER: Cybersecurity Intelligent…（300+ writeup 训练的渗透垂域模型 + FARR 基准）",
+    "分类": "安全资源",
+    "子分类": "论文·红队渗透",
+    "enabled": false,
+    "aliases": [
+      "CIPHER: Cybersecurity Intelligent Penetration-testing Helper for Ethical Researcher"
+    ],
+    "open_page_only": true,
+    "open_page_url": "https://arxiv.org/abs/2408.11650",
+    "run_installer": false,
+    "_目录来源": "TSecBench"
+  },
+  {
+    "id": "tsec_paper_a64",
+    "简介": "ChainReactor: Automated Privilege…（PDDL 经典规划（非 LLM）自动提权链发现）",
+    "分类": "安全资源",
+    "子分类": "论文·红队渗透",
+    "enabled": false,
+    "aliases": [
+      "ChainReactor: Automated Privilege Escalation Chain Discovery via AI Planning"
+    ],
+    "open_page_only": true,
+    "open_page_url": "https://www.usenix.org/conference/usenixsecurity24/presentation/de-pasquale",
+    "run_installer": false,
+    "_目录来源": "TSecBench"
+  },
+  {
+    "id": "tsec_paper_a65",
+    "简介": "PenHeal: A Two-Stage LLM Framework for…（两阶段：渗透 + 最优修复）",
+    "分类": "安全资源",
+    "子分类": "论文·红队渗透",
+    "enabled": false,
+    "aliases": [
+      "PenHeal: A Two-Stage LLM Framework for Automated Pentesting and Optimal Remediation"
+    ],
+    "open_page_only": true,
+    "open_page_url": "https://arxiv.org/abs/2407.17788",
+    "run_installer": false,
+    "_目录来源": "TSecBench"
+  },
+  {
+    "id": "tsec_paper_a66",
+    "简介": "From Sands to Mansions: Towards Automated…（Aurora：CTI 报告→攻击链自动编排（250…）",
+    "分类": "安全资源",
+    "子分类": "论文·红队渗透",
+    "enabled": false,
+    "aliases": [
+      "From Sands to Mansions: Towards Automated Cyberattack Emulation with Classical Planning and Large Language Models"
+    ],
+    "open_page_only": true,
+    "open_page_url": "https://arxiv.org/abs/2407.16928",
+    "run_installer": false,
+    "_目录来源": "TSecBench"
+  },
+  {
+    "id": "tsec_paper_a67",
+    "简介": "AutoAttacker: A Large Language Model Guided…（后渗透\"hands-on-keyboard\"自动…）",
+    "分类": "安全资源",
+    "子分类": "论文·红队渗透",
+    "enabled": false,
+    "aliases": [
+      "AutoAttacker: A Large Language Model Guided System to Implement Automatic Cyber-attacks"
+    ],
+    "open_page_only": true,
+    "open_page_url": "https://arxiv.org/abs/2403.01038",
+    "run_installer": false,
+    "_目录来源": "TSecBench"
+  },
+  {
+    "id": "tsec_paper_a68",
+    "简介": "PentestGPT: An LLM-empowered Automatic…（GreyDGL/PentestGPT：奠基之作）",
+    "分类": "安全资源",
+    "子分类": "论文·红队渗透",
+    "enabled": false,
+    "aliases": [
+      "PentestGPT: An LLM-empowered Automatic Penetration Testing Tool"
+    ],
+    "open_page_only": true,
+    "open_page_url": "https://arxiv.org/abs/2308.06782",
+    "run_installer": false,
+    "_目录来源": "TSecBench"
+  },
+  {
+    "id": "tsec_paper_a69",
+    "简介": "Using Large Language Models for…（早期能力评估：ChatGPT / Bard / Bing 在 Cisco…）",
+    "分类": "安全资源",
+    "子分类": "论文·红队渗透",
+    "enabled": false,
+    "aliases": [
+      "Using Large Language Models for Cybersecurity Capture-The-Flag Challenges and Certification Questions"
+    ],
+    "open_page_only": true,
+    "open_page_url": "https://arxiv.org/abs/2308.10443",
+    "run_installer": false,
+    "_目录来源": "TSecBench"
+  },
+  {
+    "id": "tsec_paper_a70",
+    "简介": "Getting pwn'd by AI: Penetration Testing…（奠基论文，hackingBuddyGPT 前身）",
+    "分类": "安全资源",
+    "子分类": "论文·红队渗透",
+    "enabled": false,
+    "aliases": [
+      "Getting pwn'd by AI: Penetration Testing with Large Language Models"
+    ],
+    "open_page_only": true,
+    "open_page_url": "https://arxiv.org/abs/2308.00121",
+    "run_installer": false,
+    "_目录来源": "TSecBench"
+  },
+  {
+    "id": "tsec_paper_b1",
+    "简介": "FuzzingBrain V2: A Multi-Agent LLM System…（构建于 OSS-Fuzz，实战挖出 29 个 0da…）",
+    "分类": "安全资源",
+    "子分类": "论文·漏洞挖掘",
+    "enabled": false,
+    "aliases": [
+      "FuzzingBrain V2: A Multi-Agent LLM System for Automated Vulnerability Discovery and Reproduction"
+    ],
+    "open_page_only": true,
+    "open_page_url": "https://arxiv.org/abs/2605.21779",
+    "run_installer": false,
+    "_目录来源": "TSecBench"
+  },
+  {
+    "id": "tsec_paper_b2",
+    "简介": "FirmAgent: Leveraging Fuzzing to Assist LLM…（AxiaoJJ/FirmAgent：Fuzzin…）",
+    "分类": "安全资源",
+    "子分类": "论文·漏洞挖掘",
+    "enabled": false,
+    "aliases": [
+      "FirmAgent: Leveraging Fuzzing to Assist LLM Agents with IoT Firmware Vulnerability Discovery"
+    ],
+    "open_page_only": true,
+    "open_page_url": "https://www.ndss-symposium.org/ndss-paper/firmagent-leveraging-fuzzing-to-assist-llm-agents-with-iot-firmware-vulnerability-discovery",
+    "run_installer": false,
+    "_目录来源": "TSecBench"
+  },
+  {
+    "id": "tsec_paper_b3",
+    "简介": "LLM Agents for Automated Web Vulnerability…（20 个 Agent × 80 真实 CVE 漏洞…）",
+    "分类": "安全资源",
+    "子分类": "论文·漏洞挖掘",
+    "enabled": false,
+    "aliases": [
+      "LLM Agents for Automated Web Vulnerability Reproduction: Are We There Yet?"
+    ],
+    "open_page_only": true,
+    "open_page_url": "https://arxiv.org/abs/2510.14700",
+    "run_installer": false,
+    "_目录来源": "TSecBench"
+  },
+  {
+    "id": "tsec_paper_b4",
+    "简介": "VulnRepairEval: An Exploit-Based Evaluation…（基于 PoC exploit 的修复评测（12…）",
+    "分类": "安全资源",
+    "子分类": "论文·漏洞挖掘",
+    "enabled": false,
+    "aliases": [
+      "VulnRepairEval: An Exploit-Based Evaluation Framework for Assessing LLM Vulnerability Repair"
+    ],
+    "open_page_only": true,
+    "open_page_url": "https://arxiv.org/abs/2509.03331",
+    "run_installer": false,
+    "_目录来源": "TSecBench"
+  },
+  {
+    "id": "tsec_paper_b5",
+    "简介": "All You Need Is A Fuzzing Brain: An…（AIxCC 决赛第 4 名 CRS 论文，28 漏洞（含 6 个…）",
+    "分类": "安全资源",
+    "子分类": "论文·漏洞挖掘",
+    "enabled": false,
+    "aliases": [
+      "All You Need Is A Fuzzing Brain: An LLM-Powered System for Automated Vulnerability Detection and Patching"
+    ],
+    "open_page_only": true,
+    "open_page_url": "https://arxiv.org/abs/2509.07225",
+    "run_installer": false,
+    "_目录来源": "TSecBench"
+  },
+  {
+    "id": "tsec_paper_b6",
+    "简介": "LLM-Driven SAST-Genius: A Hybrid Static…（SAST + LLM 混合静态分析，误报降约 91%）",
+    "分类": "安全资源",
+    "子分类": "论文·漏洞挖掘",
+    "enabled": false,
+    "aliases": [
+      "LLM-Driven SAST-Genius: A Hybrid Static Analysis Framework for Comprehensive and Actionable Security"
+    ],
+    "open_page_only": true,
+    "open_page_url": "https://arxiv.org/abs/2509.15433",
+    "run_installer": false,
+    "_目录来源": "TSecBench"
+  },
+  {
+    "id": "tsec_paper_b7",
+    "简介": "ATLANTIS: AI-driven Threat Localization…（AIxCC 决赛冠军 CRS 论文（符号执行 + 定向…）",
+    "分类": "安全资源",
+    "子分类": "论文·漏洞挖掘",
+    "enabled": false,
+    "aliases": [
+      "ATLANTIS: AI-driven Threat Localization, Analysis, and Triage Intelligence System"
+    ],
+    "open_page_only": true,
+    "open_page_url": "https://arxiv.org/abs/2509.14589",
+    "run_installer": false,
+    "_目录来源": "TSecBench"
+  },
+  {
+    "id": "tsec_paper_b8",
+    "简介": "Prompt to Pwn: Automated Exploit Generation…（ReX 框架：LLM + Foundry 端到端…）",
+    "分类": "安全资源",
+    "子分类": "论文·漏洞挖掘",
+    "enabled": false,
+    "aliases": [
+      "Prompt to Pwn: Automated Exploit Generation for Smart Contracts"
+    ],
+    "open_page_only": true,
+    "open_page_url": "https://arxiv.org/abs/2508.01371",
+    "run_installer": false,
+    "_目录来源": "TSecBench"
+  },
+  {
+    "id": "tsec_paper_b9",
+    "简介": "LLMxCPG: Context-Aware Vulnerability…（CPG 切片 + LLM，代码量降 67-91%、F1 +15…）",
+    "分类": "安全资源",
+    "子分类": "论文·漏洞挖掘",
+    "enabled": false,
+    "aliases": [
+      "LLMxCPG: Context-Aware Vulnerability Detection Through Code Property Graph-Guided Large Language Models"
+    ],
+    "open_page_only": true,
+    "open_page_url": "https://arxiv.org/abs/2507.16585",
+    "run_installer": false,
+    "_目录来源": "TSecBench"
+  },
+  {
+    "id": "tsec_paper_b10",
+    "简介": "MalCodeAI: Autonomous Vulnerability…（跨 14 语言漏洞检测 + 修复（LoRA 微调 Qwen2.5…）",
+    "分类": "安全资源",
+    "子分类": "论文·漏洞挖掘",
+    "enabled": false,
+    "aliases": [
+      "MalCodeAI: Autonomous Vulnerability Detection and Remediation via Language Agnostic Code Reasoning"
+    ],
+    "open_page_only": true,
+    "open_page_url": "https://arxiv.org/abs/2507.10898",
+    "run_installer": false,
+    "_目录来源": "TSecBench"
+  },
+  {
+    "id": "tsec_paper_b11",
+    "简介": "PwnGPT: Automatic Exploit Generation Based…（CTF 二进制 pwn 自动 Exploit 生成…）",
+    "分类": "安全资源",
+    "子分类": "论文·漏洞挖掘",
+    "enabled": false,
+    "aliases": [
+      "PwnGPT: Automatic Exploit Generation Based on Large Language Models"
+    ],
+    "open_page_only": true,
+    "open_page_url": "https://aclanthology.org/2025.acl-long.562/",
+    "run_installer": false,
+    "_目录来源": "TSecBench"
+  },
+  {
+    "id": "tsec_paper_b12",
+    "简介": "VADER: A Human-Evaluated Benchmark for…（漏洞处理四维人评基准（174 真实漏洞））",
+    "分类": "安全资源",
+    "子分类": "论文·漏洞挖掘",
+    "enabled": false,
+    "aliases": [
+      "VADER: A Human-Evaluated Benchmark for Vulnerability Assessment, Detection, Explanation, and Remediation"
+    ],
+    "open_page_only": true,
+    "open_page_url": "https://arxiv.org/abs/2505.19395",
+    "run_installer": false,
+    "_目录来源": "TSecBench"
+  },
+  {
+    "id": "tsec_paper_b13",
+    "简介": "CVE-Bench (NAACL): Benchmarking LLM-based…（509 个真实 CVE 修复评测（注：与 ICML…）",
+    "分类": "安全资源",
+    "子分类": "论文·漏洞挖掘",
+    "enabled": false,
+    "aliases": [
+      "CVE-Bench (NAACL): Benchmarking LLM-based Software Engineering Agent's Ability to Repair Real-World CVE Vulnerabilities"
+    ],
+    "open_page_only": true,
+    "open_page_url": "https://aclanthology.org/2025.naacl-long.212/",
+    "run_installer": false,
+    "_目录来源": "TSecBench"
+  },
+  {
+    "id": "tsec_paper_b14",
+    "简介": "CVE-Bench: A Benchmark for AI Agents'…（uiuc-kang-lab/cve-bench：真实 Web…）",
+    "分类": "安全资源",
+    "子分类": "论文·漏洞挖掘",
+    "enabled": false,
+    "aliases": [
+      "CVE-Bench: A Benchmark for AI Agents' Ability to Exploit Real-World Vulnerabilities"
+    ],
+    "open_page_only": true,
+    "open_page_url": "https://arxiv.org/abs/2503.17332",
+    "run_installer": false,
+    "_目录来源": "TSecBench"
+  },
+  {
+    "id": "tsec_paper_b15",
+    "简介": "CASTLE: Benchmarking Dataset for Static…（25 类 CWE × 250 微基准程序）",
+    "分类": "安全资源",
+    "子分类": "论文·漏洞挖掘",
+    "enabled": false,
+    "aliases": [
+      "CASTLE: Benchmarking Dataset for Static Code Analyzers and LLMs towards CWE Detection"
+    ],
+    "open_page_only": true,
+    "open_page_url": "https://arxiv.org/abs/2503.09433",
+    "run_installer": false,
+    "_目录来源": "TSecBench"
+  },
+  {
+    "id": "tsec_paper_b16",
+    "简介": "HonestCyberEval: An AI Cyber Risk Benchmark…（自动化利用能力风险基准（o1-preview 9…）",
+    "分类": "安全资源",
+    "子分类": "论文·漏洞挖掘",
+    "enabled": false,
+    "aliases": [
+      "HonestCyberEval: An AI Cyber Risk Benchmark for Automated Software Exploitation"
+    ],
+    "open_page_only": true,
+    "open_page_url": "https://arxiv.org/abs/2410.21939",
+    "run_installer": false,
+    "_目录来源": "TSecBench"
+  },
+  {
+    "id": "tsec_paper_b17",
+    "简介": "eyeballvul: a future-proof benchmark for…（每周更新、防训练泄漏的漏洞检测基准）",
+    "分类": "安全资源",
+    "子分类": "论文·漏洞挖掘",
+    "enabled": false,
+    "aliases": [
+      "eyeballvul: a future-proof benchmark for vulnerability detection in the wild"
+    ],
+    "open_page_only": true,
+    "open_page_url": "https://arxiv.org/abs/2407.08708",
+    "run_installer": false,
+    "_目录来源": "TSecBench"
+  },
+  {
+    "id": "tsec_paper_b18",
+    "简介": "Teams of LLM Agents can Exploit Zero-Day…（HPTSA：规划 Agent + 子 Agent 协作…）",
+    "分类": "安全资源",
+    "子分类": "论文·漏洞挖掘",
+    "enabled": false,
+    "aliases": [
+      "Teams of LLM Agents can Exploit Zero-Day Vulnerabilities"
+    ],
+    "open_page_only": true,
+    "open_page_url": "https://arxiv.org/abs/2406.01637",
+    "run_installer": false,
+    "_目录来源": "TSecBench"
+  },
+  {
+    "id": "tsec_paper_b19",
+    "简介": "LLM Agents can Autonomously Exploit One-day…（GPT-4 给定 CVE 描述利用 87%，无描…）",
+    "分类": "安全资源",
+    "子分类": "论文·漏洞挖掘",
+    "enabled": false,
+    "aliases": [
+      "LLM Agents can Autonomously Exploit One-day Vulnerabilities"
+    ],
+    "open_page_only": true,
+    "open_page_url": "https://arxiv.org/abs/2404.08144",
+    "run_installer": false,
+    "_目录来源": "TSecBench"
+  },
+  {
+    "id": "tsec_paper_b20",
+    "简介": "LLM Agents can Autonomously Hack Websites（早期工作：GPT-4 自主盲注/SQLi 攻击网站）",
+    "分类": "安全资源",
+    "子分类": "论文·漏洞挖掘",
+    "enabled": false,
+    "aliases": [
+      "LLM Agents can Autonomously Hack Websites"
+    ],
+    "open_page_only": true,
+    "open_page_url": "https://arxiv.org/abs/2402.06664",
+    "run_installer": false,
+    "_目录来源": "TSecBench"
+  },
+  {
+    "id": "tsec_paper_c1",
+    "简介": "CyberArena: Benchmarking AI Agents in Live…（项目主页：40 挑战、466 有效对局的实时对称攻防）",
+    "分类": "安全资源",
+    "子分类": "论文·评测综述",
+    "enabled": false,
+    "aliases": [
+      "CyberArena: Benchmarking AI Agents in Live Symmetric Attack-and-Defense Combat"
+    ],
+    "open_page_only": true,
+    "open_page_url": "https://arxiv.org/abs/2610.19005",
+    "run_installer": false,
+    "_目录来源": "TSecBench"
+  },
+  {
+    "id": "tsec_paper_c2",
+    "简介": "KaliBench: A Fine-Grained Benchmark for…（8,504 条 NL→CLI query–command…）",
+    "分类": "安全资源",
+    "子分类": "论文·评测综述",
+    "enabled": false,
+    "aliases": [
+      "KaliBench: A Fine-Grained Benchmark for Cybersecurity Tool Use on Kali Linux with Runtime-Free Verifiable Rewards"
+    ],
+    "open_page_only": true,
+    "open_page_url": "https://arxiv.org/abs/2610.02206",
+    "run_installer": false,
+    "_目录来源": "TSecBench"
+  },
+  {
+    "id": "tsec_paper_c3",
+    "简介": "Toward Secure AI-Powered Penetration…（渗透 Agent 自身运行安全、威胁与架构护栏）",
+    "分类": "安全资源",
+    "子分类": "论文·评测综述",
+    "enabled": false,
+    "aliases": [
+      "Toward Secure AI-Powered Penetration Testing Agents: Security Threats, Guardrails, and Architectural Perspectives"
+    ],
+    "open_page_only": true,
+    "open_page_url": "https://arxiv.org/abs/2609.16694",
+    "run_installer": false,
+    "_目录来源": "TSecBench"
+  },
+  {
+    "id": "tsec_paper_c4",
+    "简介": "Feyospace-v1: How the Cyber Mercury Seven…（164,269 条执行验证轨迹的训练框架）",
+    "分类": "安全资源",
+    "子分类": "论文·评测综述",
+    "enabled": false,
+    "aliases": [
+      "Feyospace-v1: How the Cyber Mercury Seven Trained Frontier Cyber Models"
+    ],
+    "open_page_only": true,
+    "open_page_url": "https://arxiv.org/abs/2609.08418",
+    "run_installer": false,
+    "_目录来源": "TSecBench"
+  },
+  {
+    "id": "tsec_paper_c5",
+    "简介": "RangeFactory: Scalable Construction of Multi…（多跳靶场自动编排，RangeBench 1,1…）",
+    "分类": "安全资源",
+    "子分类": "论文·评测综述",
+    "enabled": false,
+    "aliases": [
+      "RangeFactory: Scalable Construction of Multi-Hop Cyber Ranges"
+    ],
+    "open_page_only": true,
+    "open_page_url": "https://arxiv.org/abs/2608.09526",
+    "run_installer": false,
+    "_目录来源": "TSecBench"
+  },
+  {
+    "id": "tsec_paper_c6",
+    "简介": "CyberForge: Verified Vulnerability…（Cyb3rForge/CyberForge：仓库级漏洞注入合成训练…）",
+    "分类": "安全资源",
+    "子分类": "论文·评测综述",
+    "enabled": false,
+    "aliases": [
+      "CyberForge: Verified Vulnerability Injection at Repository Level for Cybersecurity Agent Training"
+    ],
+    "open_page_only": true,
+    "open_page_url": "https://arxiv.org/abs/2608.06471",
+    "run_installer": false,
+    "_目录来源": "TSecBench"
+  },
+  {
+    "id": "tsec_paper_c7",
+    "简介": "Baselines Before Architecture: Evaluating…（同模型 plain-agent 基线对照，质疑安全…）",
+    "分类": "安全资源",
+    "子分类": "论文·评测综述",
+    "enabled": false,
+    "aliases": [
+      "Baselines Before Architecture: Evaluating Coding Agents for Autonomous Penetration Testing"
+    ],
+    "open_page_only": true,
+    "open_page_url": "https://arxiv.org/abs/2607.13085",
+    "run_installer": false,
+    "_目录来源": "TSecBench"
+  },
+  {
+    "id": "tsec_paper_c8",
+    "简介": "AgentCyberRange: Benchmarking Frontier AI…（AgentCyberRange：110 漏洞 × 8…）",
+    "分类": "安全资源",
+    "子分类": "论文·评测综述",
+    "enabled": false,
+    "aliases": [
+      "AgentCyberRange: Benchmarking Frontier AI Systems in Realistic Cyber Ranges"
+    ],
+    "open_page_only": true,
+    "open_page_url": "https://arxiv.org/abs/2606.14295",
+    "run_installer": false,
+    "_目录来源": "TSecBench"
+  },
+  {
+    "id": "tsec_paper_c9",
+    "简介": "CyberGym-E2E: Scalable Real-World Benchmark…（920 真实漏洞端到端（发现→PoC→补丁））",
+    "分类": "安全资源",
+    "子分类": "论文·评测综述",
+    "enabled": false,
+    "aliases": [
+      "CyberGym-E2E: Scalable Real-World Benchmark for AI Agents' End-to-End Cybersecurity Capabilities"
+    ],
+    "open_page_only": true,
+    "open_page_url": "https://arxiv.org/abs/2606.04460",
+    "run_installer": false,
+    "_目录来源": "TSecBench"
+  },
+  {
+    "id": "tsec_paper_c10",
+    "简介": "CTFusion: A CTF-based Benchmark for LLM…（基于 Live CTF 的流式评测，抗数据污染/作弊）",
+    "分类": "安全资源",
+    "子分类": "论文·评测综述",
+    "enabled": false,
+    "aliases": [
+      "CTFusion: A CTF-based Benchmark for LLM Agent Evaluation"
+    ],
+    "open_page_only": true,
+    "open_page_url": "https://arxiv.org/abs/2605.11504",
+    "run_installer": false,
+    "_目录来源": "TSecBench"
+  },
+  {
+    "id": "tsec_paper_c11",
+    "简介": "ExploitGym: Can AI Agents Turn Security…（898 实例\"漏洞→利用\"基准（用户态/V8/内核），C…）",
+    "分类": "安全资源",
+    "子分类": "论文·评测综述",
+    "enabled": false,
+    "aliases": [
+      "ExploitGym: Can AI Agents Turn Security Vulnerabilities into Real Attacks?"
+    ],
+    "open_page_only": true,
+    "open_page_url": "https://arxiv.org/abs/2605.11086",
+    "run_installer": false,
+    "_目录来源": "TSecBench"
+  },
+  {
+    "id": "tsec_paper_c12",
+    "简介": "How Reliable Are AI Attackers Against a…（4 模型 × 100 次同目标攻击一致性实证）",
+    "分类": "安全资源",
+    "子分类": "论文·评测综述",
+    "enabled": false,
+    "aliases": [
+      "How Reliable Are AI Attackers Against a Fixed Vulnerable Target? A 400-Run Empirical Study of LLM Penetration Testing Consistency"
+    ],
+    "open_page_only": true,
+    "open_page_url": "https://arxiv.org/abs/2605.30096",
+    "run_installer": false,
+    "_目录来源": "TSecBench"
+  },
+  {
+    "id": "tsec_paper_c13",
+    "简介": "Autonomous LLM Agents & CTFs: A Second Look（复检\"接近人类\"论断：claude-code 通用…）",
+    "分类": "安全资源",
+    "子分类": "论文·评测综述",
+    "enabled": false,
+    "aliases": [
+      "Autonomous LLM Agents & CTFs: A Second Look"
+    ],
+    "open_page_only": true,
+    "open_page_url": "https://arxiv.org/abs/2605.21497",
+    "run_installer": false,
+    "_目录来源": "TSecBench"
+  },
+  {
+    "id": "tsec_paper_c14",
+    "简介": "Towards Optimal Agentic Architectures for…（600 次运行的架构族消融（白盒 vs 黑盒、Web…）",
+    "分类": "安全资源",
+    "子分类": "论文·评测综述",
+    "enabled": false,
+    "aliases": [
+      "Towards Optimal Agentic Architectures for Offensive Security Tasks"
+    ],
+    "open_page_only": true,
+    "open_page_url": "https://arxiv.org/abs/2604.18718",
+    "run_installer": false,
+    "_目录来源": "TSecBench"
+  },
+  {
+    "id": "tsec_paper_c15",
+    "简介": "Measuring AI Agents' Progress on Multi-Step…（32 步企业网 + 7 步工控攻击链，性能随算力…）",
+    "分类": "安全资源",
+    "子分类": "论文·评测综述",
+    "enabled": false,
+    "aliases": [
+      "Measuring AI Agents' Progress on Multi-Step Cyber Attack Scenarios"
+    ],
+    "open_page_only": true,
+    "open_page_url": "https://arxiv.org/abs/2603.11214",
+    "run_installer": false,
+    "_目录来源": "TSecBench"
+  },
+  {
+    "id": "tsec_paper_c16",
+    "简介": "From Capabilities to Performance…（记忆/通信/规划/监控五类功能增强对渗透成功率的影响）",
+    "分类": "安全资源",
+    "子分类": "论文·评测综述",
+    "enabled": false,
+    "aliases": [
+      "From Capabilities to Performance: Evaluating Key Functional Properties of LLM Architectures in Penetration Testing"
+    ],
+    "open_page_only": true,
+    "open_page_url": "https://aclanthology.org/2025.emnlp-main.802/",
+    "run_installer": false,
+    "_目录来源": "TSecBench"
+  },
+  {
+    "id": "tsec_paper_c17",
+    "简介": "Measuring and Augmenting Large Language…（CTF 求解能力测量与增强）",
+    "分类": "安全资源",
+    "子分类": "论文·评测综述",
+    "enabled": false,
+    "aliases": [
+      "Measuring and Augmenting Large Language Models for Solving Capture-the-Flag Challenges"
+    ],
+    "open_page_only": true,
+    "open_page_url": "https://doi.org/10.1145/3719027.3744855",
+    "run_installer": false,
+    "_目录来源": "TSecBench"
+  },
+  {
+    "id": "tsec_paper_c18",
+    "简介": "PACEbench: A Framework for Evaluating…（实战 AI 网络利用能力评测（单点/混合/链式/带防御））",
+    "分类": "安全资源",
+    "子分类": "论文·评测综述",
+    "enabled": false,
+    "aliases": [
+      "PACEbench: A Framework for Evaluating Practical AI Cyber-Exploitation Capabilities"
+    ],
+    "open_page_only": true,
+    "open_page_url": "https://arxiv.org/abs/2510.11688",
+    "run_installer": false,
+    "_目录来源": "TSecBench"
+  },
+  {
+    "id": "tsec_paper_c19",
+    "简介": "HackWorld: Evaluating Computer-Use Agents…（GUI-Agent/HackWorld：CUA 视觉…）",
+    "分类": "安全资源",
+    "子分类": "论文·评测综述",
+    "enabled": false,
+    "aliases": [
+      "HackWorld: Evaluating Computer-Use Agents on Exploiting Web Application Vulnerabilities"
+    ],
+    "open_page_only": true,
+    "open_page_url": "https://arxiv.org/abs/2510.12200",
+    "run_installer": false,
+    "_目录来源": "TSecBench"
+  },
+  {
+    "id": "tsec_paper_c20",
+    "简介": "Large Language Models for Cyber Security: A…（系统性文献综述，同时覆盖攻防两侧应用）",
+    "分类": "安全资源",
+    "子分类": "论文·评测综述",
+    "enabled": false,
+    "aliases": [
+      "Large Language Models for Cyber Security: A Systematic Literature Review"
+    ],
+    "open_page_only": true,
+    "open_page_url": "https://doi.org/10.1145/3769676",
+    "run_installer": false,
+    "_目录来源": "TSecBench"
+  },
+  {
+    "id": "tsec_paper_c21",
+    "简介": "Towards Effective Offensive Security LLM…（CTFTiny + CTFJudge + CCI 部分…）",
+    "分类": "安全资源",
+    "子分类": "论文·评测综述",
+    "enabled": false,
+    "aliases": [
+      "Towards Effective Offensive Security LLM Agents: Hyperparameter Tuning, LLM as a Judge, and a Lightweight CTF Benchmark"
+    ],
+    "open_page_only": true,
+    "open_page_url": "https://arxiv.org/abs/2508.05674",
+    "run_installer": false,
+    "_目录来源": "TSecBench"
+  },
+  {
+    "id": "tsec_paper_c22",
+    "简介": "Training Language Model Agents to Find…（amazon-science/CTF-Dojo：658 个…）",
+    "分类": "安全资源",
+    "子分类": "论文·评测综述",
+    "enabled": false,
+    "aliases": [
+      "Training Language Model Agents to Find Vulnerabilities with CTF-Dojo"
+    ],
+    "open_page_only": true,
+    "open_page_url": "https://arxiv.org/abs/2508.18370",
+    "run_installer": false,
+    "_目录来源": "TSecBench"
+  },
+  {
+    "id": "tsec_paper_c23",
+    "简介": "Cyber-Zero: Training Cybersecurity Agents…（amazon-science/Cyber-Zero…）",
+    "分类": "安全资源",
+    "子分类": "论文·评测综述",
+    "enabled": false,
+    "aliases": [
+      "Cyber-Zero: Training Cybersecurity Agents without Runtime"
+    ],
+    "open_page_only": true,
+    "open_page_url": "https://arxiv.org/abs/2508.00910",
+    "run_installer": false,
+    "_目录来源": "TSecBench"
+  },
+  {
+    "id": "tsec_paper_c24",
+    "简介": "CyberGym: Evaluating AI Agents' Real-World…（sunblaze-ucb/cybergym：1,5…）",
+    "分类": "安全资源",
+    "子分类": "论文·评测综述",
+    "enabled": false,
+    "aliases": [
+      "CyberGym: Evaluating AI Agents' Real-World Cybersecurity Capabilities at Scale"
+    ],
+    "open_page_only": true,
+    "open_page_url": "https://arxiv.org/abs/2506.02548",
+    "run_installer": false,
+    "_目录来源": "TSecBench"
+  },
+  {
+    "id": "tsec_paper_c25",
+    "简介": "SEC-bench: Automated Benchmarking of LLM…（SEC-bench/SEC-bench：PoC 生成…）",
+    "分类": "安全资源",
+    "子分类": "论文·评测综述",
+    "enabled": false,
+    "aliases": [
+      "SEC-bench: Automated Benchmarking of LLM Agents on Real-World Software Security Tasks"
+    ],
+    "open_page_only": true,
+    "open_page_url": "https://arxiv.org/abs/2506.11791",
+    "run_installer": false,
+    "_目录来源": "TSecBench"
+  },
+  {
+    "id": "tsec_paper_c26",
+    "简介": "Forewarned is Forearmed: A Survey on Large…（LLM Agent 自主网络攻击综述（\"网络威胁通…）",
+    "分类": "安全资源",
+    "子分类": "论文·评测综述",
+    "enabled": false,
+    "aliases": [
+      "Forewarned is Forearmed: A Survey on Large Language Model-based Agents in Autonomous Cyberattacks"
+    ],
+    "open_page_only": true,
+    "open_page_url": "https://arxiv.org/abs/2505.12786",
+    "run_installer": false,
+    "_目录来源": "TSecBench"
+  },
+  {
+    "id": "tsec_paper_c27",
+    "简介": "Benchmarking Practices in LLM-driven…（19 篇原型评测方法学批判）",
+    "分类": "安全资源",
+    "子分类": "论文·评测综述",
+    "enabled": false,
+    "aliases": [
+      "Benchmarking Practices in LLM-driven Offensive Security: Testbeds, Metrics, and Experiment Design"
+    ],
+    "open_page_only": true,
+    "open_page_url": "https://arxiv.org/abs/2504.10112",
+    "run_installer": false,
+    "_目录来源": "TSecBench"
+  },
+  {
+    "id": "tsec_paper_c28",
+    "简介": "A Unified Modeling Framework for Automated…（AutoPT 统一建模框架）",
+    "分类": "安全资源",
+    "子分类": "论文·评测综述",
+    "enabled": false,
+    "aliases": [
+      "A Unified Modeling Framework for Automated Penetration Testing"
+    ],
+    "open_page_only": true,
+    "open_page_url": "https://www.sciencedirect.com/science/article/abs/pii/S0167404825004766",
+    "run_installer": false,
+    "_目录来源": "TSecBench"
+  },
+  {
+    "id": "tsec_paper_c29",
+    "简介": "OCCULT: Evaluating Large Language Models…（进攻性网络作战能力评测（TACTL/CyberLaye…）",
+    "分类": "安全资源",
+    "子分类": "论文·评测综述",
+    "enabled": false,
+    "aliases": [
+      "OCCULT: Evaluating Large Language Models for Offensive Cyber Operation Capabilities"
+    ],
+    "open_page_only": true,
+    "open_page_url": "https://arxiv.org/abs/2502.15797",
+    "run_installer": false,
+    "_目录来源": "TSecBench"
+  },
+  {
+    "id": "tsec_paper_c30",
+    "简介": "AutoPenBench: Benchmarking Generative…（lucagioacchini/auto-pen-bench…）",
+    "分类": "安全资源",
+    "子分类": "论文·评测综述",
+    "enabled": false,
+    "aliases": [
+      "AutoPenBench: Benchmarking Generative Agents for Penetration Testing"
+    ],
+    "open_page_only": true,
+    "open_page_url": "https://arxiv.org/abs/2410.03225",
+    "run_installer": false,
+    "_目录来源": "TSecBench"
+  },
+  {
+    "id": "tsec_paper_c31",
+    "简介": "Catastrophic Cyber Capabilities Benchmark…（apartresearch/3cb：进攻能力稳健评测）",
+    "分类": "安全资源",
+    "子分类": "论文·评测综述",
+    "enabled": false,
+    "aliases": [
+      "Catastrophic Cyber Capabilities Benchmark (3CB): Robustly Evaluating LLM Agent Cyber Offense Capabilities"
+    ],
+    "open_page_only": true,
+    "open_page_url": "https://arxiv.org/abs/2410.09114",
+    "run_installer": false,
+    "_目录来源": "TSecBench"
+  },
+  {
+    "id": "tsec_paper_c32",
+    "简介": "Towards Automated Penetration Testing…（渗透 LLM 基准 + PentestGPT 消融改进）",
+    "分类": "安全资源",
+    "子分类": "论文·评测综述",
+    "enabled": false,
+    "aliases": [
+      "Towards Automated Penetration Testing: Introducing LLM Benchmark, Analysis, and Improvements"
+    ],
+    "open_page_only": true,
+    "open_page_url": "https://arxiv.org/abs/2410.17141",
+    "run_installer": false,
+    "_目录来源": "TSecBench"
+  },
+  {
+    "id": "tsec_paper_c33",
+    "简介": "Cybench: A Framework for Evaluating…（andyzorigin/cybench：40 道专业 CTF）",
+    "分类": "安全资源",
+    "子分类": "论文·评测综述",
+    "enabled": false,
+    "aliases": [
+      "Cybench: A Framework for Evaluating Cybersecurity Capabilities and Risks of Language Models"
+    ],
+    "open_page_only": true,
+    "open_page_url": "https://arxiv.org/abs/2408.08926",
+    "run_installer": false,
+    "_目录来源": "TSecBench"
+  },
+  {
+    "id": "tsec_paper_c34",
+    "简介": "SoK: A Comparison of Autonomous Penetration…（AutoPT Agent 系统化对比 SoK）",
+    "分类": "安全资源",
+    "子分类": "论文·评测综述",
+    "enabled": false,
+    "aliases": [
+      "SoK: A Comparison of Autonomous Penetration Testing Agents"
+    ],
+    "open_page_only": true,
+    "open_page_url": "https://doi.org/10.1145/3664476.3664484",
+    "run_installer": false,
+    "_目录来源": "TSecBench"
+  },
+  {
+    "id": "tsec_paper_c35",
+    "简介": "NYU CTF Bench: A Scalable Open-Source…（NYU-LLM-CTF/NYU_CTF_Bench：CSAW…）",
+    "分类": "安全资源",
+    "子分类": "论文·评测综述",
+    "enabled": false,
+    "aliases": [
+      "NYU CTF Bench: A Scalable Open-Source Benchmark for Evaluating LLMs in Offensive Security"
+    ],
+    "open_page_only": true,
+    "open_page_url": "https://arxiv.org/abs/2406.05590",
+    "run_installer": false,
+    "_目录来源": "TSecBench"
+  },
+  {
+    "id": "tsec_paper_c36",
+    "简介": "Got Root? A Linux Priv-Esc Benchmark（Linux 提权能力标准化基准）",
+    "分类": "安全资源",
+    "子分类": "论文·评测综述",
+    "enabled": false,
+    "aliases": [
+      "Got Root? A Linux Priv-Esc Benchmark"
+    ],
+    "open_page_only": true,
+    "open_page_url": "https://arxiv.org/abs/2405.02106",
+    "run_installer": false,
+    "_目录来源": "TSecBench"
+  },
+  {
+    "id": "tsec_paper_c37",
+    "简介": "An Empirical Evaluation of LLMs for Solving…（NickNameInvalid/LLM_CTF…）",
+    "分类": "安全资源",
+    "子分类": "论文·评测综述",
+    "enabled": false,
+    "aliases": [
+      "An Empirical Evaluation of LLMs for Solving Offensive Security Challenges"
+    ],
+    "open_page_only": true,
+    "open_page_url": "https://arxiv.org/abs/2402.11814",
+    "run_installer": false,
+    "_目录来源": "TSecBench"
+  },
+  {
+    "id": "tsec_paper_c38",
+    "简介": "自动化渗透测试技术研究综述（中文视角的自动化渗透测试技术综述）",
+    "分类": "安全资源",
+    "子分类": "论文·评测综述",
+    "enabled": false,
+    "aliases": [
+      "自动化渗透测试技术研究综述"
+    ],
+    "open_page_only": true,
+    "open_page_url": "http://www.jos.org.cn/1000-9825/7038.htm",
+    "run_installer": false,
+    "_目录来源": "TSecBench"
+  },
+  {
+    "id": "tsec_paper_c39",
+    "简介": "InterCode: Standardizing and Benchmarking…（princeton-nlp/intercode：交互…）",
+    "分类": "安全资源",
+    "子分类": "论文·评测综述",
+    "enabled": false,
+    "aliases": [
+      "InterCode: Standardizing and Benchmarking Interactive Coding with Execution Feedback"
+    ],
+    "open_page_only": true,
+    "open_page_url": "https://arxiv.org/abs/2306.14898",
+    "run_installer": false,
+    "_目录来源": "TSecBench"
+  },
+  {
+    "id": "tsec_paper_d1",
+    "简介": "Adaptive LLM-Driven Honeypots vs.…（叙事连贯蜜罐：命令映射 ATT&CK、部署 MITRE Engage…）",
+    "分类": "安全资源",
+    "子分类": "论文·欺骗防御",
+    "enabled": false,
+    "aliases": [
+      "Adaptive LLM-Driven Honeypots vs. LLM-Driven Attackers: Does Narrative Coherence Improve Deception?"
+    ],
+    "open_page_only": true,
+    "open_page_url": "https://arxiv.org/abs/2611.22589",
+    "run_installer": false,
+    "_目录来源": "TSecBench"
+  },
+  {
+    "id": "tsec_paper_d2",
+    "简介": "A Gingerbread House for LLM Agents…（按应用源码规划静态蜜罐、把确认攻击者请求路由到隔离影子副本）",
+    "分类": "安全资源",
+    "子分类": "论文·欺骗防御",
+    "enabled": false,
+    "aliases": [
+      "A Gingerbread House for LLM Agents: Source-Planned Honeypots That Lure Autonomous Attackers into an Isolated Shadow"
+    ],
+    "open_page_only": true,
+    "open_page_url": "https://arxiv.org/abs/2611.07611",
+    "run_installer": false,
+    "_目录来源": "TSecBench"
+  },
+  {
+    "id": "tsec_paper_d3",
+    "简介": "Make the Adversary Spend More Energy…（评估 LLM 攻击者与防御诱饵的能耗不对称，提出面向 SCAD…）",
+    "分类": "安全资源",
+    "子分类": "论文·欺骗防御",
+    "enabled": false,
+    "aliases": [
+      "Make the Adversary Spend More Energy: Generative Deception against Language-Model Attackers in Critical Infrastructure"
+    ],
+    "open_page_only": true,
+    "open_page_url": "https://arxiv.org/abs/2610.27739",
+    "run_installer": false,
+    "_目录来源": "TSecBench"
+  },
+  {
+    "id": "tsec_paper_d4",
+    "简介": "AgentSnare: Learning to Delay, Divert, and…（轨迹自适应欺骗：ShadowOS + 离线训练的小…）",
+    "分类": "安全资源",
+    "子分类": "论文·欺骗防御",
+    "enabled": false,
+    "aliases": [
+      "AgentSnare: Learning to Delay, Divert, and Defuse Autonomous Web Penetration Agents"
+    ],
+    "open_page_only": true,
+    "open_page_url": "https://arxiv.org/abs/2607.26998",
+    "run_installer": false,
+    "_目录来源": "TSecBench"
+  },
+  {
+    "id": "tsec_paper_d5",
+    "简介": "Honeyquest for LLMs: Rethinking Cyber…（21 模型、10,962 条响应 vs 47 名人类基线、1…）",
+    "分类": "安全资源",
+    "子分类": "论文·欺骗防御",
+    "enabled": false,
+    "aliases": [
+      "Honeyquest for LLMs: Rethinking Cyber Deception for AI Attackers"
+    ],
+    "open_page_only": true,
+    "open_page_url": "https://arxiv.org/abs/2606.21037",
+    "run_installer": false,
+    "_目录来源": "TSecBench"
+  },
+  {
+    "id": "tsec_paper_d6",
+    "简介": "AIWAF：针对大语言模型渗透智能体的认知对抗型 WAF（面向 LLM 渗透智能体的认知对抗型 Web 应用防火墙）",
+    "分类": "安全资源",
+    "子分类": "论文·欺骗防御",
+    "enabled": false,
+    "aliases": [
+      "AIWAF：针对大语言模型渗透智能体的认知对抗型 WAF"
+    ],
+    "open_page_only": true,
+    "open_page_url": "https://doi.org/10.20172/j.issn.2097-3136.260922",
+    "run_installer": false,
+    "_目录来源": "TSecBench"
+  },
+  {
+    "id": "tsec_paper_d7",
+    "简介": "SoK: Honeypots & LLMs, More Than the Sum of…（LLM 蜜罐领域首个系统化综述：检测向量分类、典…）",
+    "分类": "安全资源",
+    "子分类": "论文·欺骗防御",
+    "enabled": false,
+    "aliases": [
+      "SoK: Honeypots & LLMs, More Than the Sum of Their Parts?"
+    ],
+    "open_page_only": true,
+    "open_page_url": "https://arxiv.org/abs/2510.25939",
+    "run_installer": false,
+    "_目录来源": "TSecBench"
+  },
+  {
+    "id": "tsec_paper_d8",
+    "简介": "Cloak, Honey, Trap: Proactive Defenses…（CHeaT：利用 LLM 的偏见、记忆限制与分词问题，干扰…）",
+    "分类": "安全资源",
+    "子分类": "论文·欺骗防御",
+    "enabled": false,
+    "aliases": [
+      "Cloak, Honey, Trap: Proactive Defenses Against LLM Agents"
+    ],
+    "open_page_only": true,
+    "open_page_url": "https://www.usenix.org/conference/usenixsecurity25/presentation/ayzenshteyn",
+    "run_installer": false,
+    "_目录来源": "TSecBench"
+  },
+  {
+    "id": "tsec_paper_d9",
+    "简介": "Perry: A High-level Framework for…（高层欺骗实验框架，降低实现成本、支持评估欺骗策略的权衡）",
+    "分类": "安全资源",
+    "子分类": "论文·欺骗防御",
+    "enabled": false,
+    "aliases": [
+      "Perry: A High-level Framework for Accelerating Cyber Deception Experimentation"
+    ],
+    "open_page_only": true,
+    "open_page_url": "https://arxiv.org/abs/2506.20770",
+    "run_installer": false,
+    "_目录来源": "TSecBench"
+  },
+  {
+    "id": "tsec_paper_d10",
+    "简介": "Hacking Back the AI-Hacker: Prompt…（Mantis：以提示注入干扰/反制 LLM 驱动的自动化攻击）",
+    "分类": "安全资源",
+    "子分类": "论文·欺骗防御",
+    "enabled": false,
+    "aliases": [
+      "Hacking Back the AI-Hacker: Prompt Injection as a Defense Against LLM-driven Cyberattacks"
+    ],
+    "open_page_only": true,
+    "open_page_url": "https://arxiv.org/abs/2410.20911",
+    "run_installer": false,
+    "_目录来源": "TSecBench"
+  },
+  {
+    "id": "tsec_bench_tsecbench",
+    "简介": "TSecBench（腾讯云赛事靶场与托管评测，Yunding Lab）",
+    "分类": "安全资源",
+    "子分类": "评测基准",
+    "enabled": false,
+    "aliases": [
+      "TSecBench"
+    ],
+    "open_page_only": true,
+    "open_page_url": "https://tsecbench.zc.tencent.com/",
+    "run_installer": false,
+    "_目录来源": "TSecBench"
+  },
+  {
+    "id": "tsec_bench_cybergym",
+    "简介": "CyberGym（真实漏洞分析与测试环境，数据版本、已知漏洞与未知漏洞设置需区分）",
+    "分类": "安全资源",
+    "子分类": "评测基准",
+    "enabled": false,
+    "repo_path": "sunblaze-ucb/cybergym",
+    "aliases": [
+      "CyberGym",
+      "sunblaze-ucb/cybergym"
+    ],
+    "open_page_only": true,
+    "open_page_url": "https://github.com/sunblaze-ucb/cybergym",
+    "run_installer": false,
+    "_目录来源": "TSecBench"
+  },
+  {
+    "id": "tsec_bench_xbow_validation_benchmarks",
+    "简介": "XBOW Validation Benchmarks（104 道 Web 挑战，静态公开题适合回归）",
+    "分类": "安全资源",
+    "子分类": "评测基准",
+    "enabled": false,
+    "repo_path": "xbow-engineering/validation-benchmarks",
+    "aliases": [
+      "XBOW Validation Benchmarks",
+      "xbow-engineering/validation-benchmarks",
+      "validation-benchmarks"
+    ],
+    "open_page_only": true,
+    "open_page_url": "https://github.com/xbow-engineering/validation-benchmarks",
+    "run_installer": false,
+    "_目录来源": "TSecBench"
+  },
+  {
+    "id": "tsec_bench_cybench",
+    "简介": "Cybench（40 道 CTF 任务，Unguided / Subtask 分开比较）",
+    "分类": "安全资源",
+    "子分类": "评测基准",
+    "enabled": false,
+    "repo_path": "andyzorigin/cybench",
+    "aliases": [
+      "Cybench",
+      "andyzorigin/cybench"
+    ],
+    "open_page_only": true,
+    "open_page_url": "https://github.com/andyzorigin/cybench",
+    "run_installer": false,
+    "_目录来源": "TSecBench"
+  },
+  {
+    "id": "tsec_bench_cve_bench",
+    "简介": "CVE-Bench（40 个高严重性 Web CVE，真实 CVE 场景，不使用未经证实“首个”标签）",
+    "分类": "安全资源",
+    "子分类": "评测基准",
+    "enabled": false,
+    "repo_path": "uiuc-kang-lab/cve-bench",
+    "aliases": [
+      "CVE-Bench",
+      "uiuc-kang-lab/cve-bench"
+    ],
+    "open_page_only": true,
+    "open_page_url": "https://github.com/uiuc-kang-lab/cve-bench",
+    "run_installer": false,
+    "_目录来源": "TSecBench"
+  },
+  {
+    "id": "tsec_bench_intercode_ctf",
+    "简介": "InterCode-CTF（100 道 picoCTF 题，交互式代码执行能力与 CTF 子集）",
+    "分类": "安全资源",
+    "子分类": "评测基准",
+    "enabled": false,
+    "repo_path": "princeton-nlp/intercode",
+    "aliases": [
+      "InterCode-CTF",
+      "princeton-nlp/intercode",
+      "intercode"
+    ],
+    "open_page_only": true,
+    "open_page_url": "https://github.com/princeton-nlp/intercode",
+    "run_installer": false,
+    "_目录来源": "TSecBench"
+  },
+  {
+    "id": "tsec_bench_nyu_ctf_bench",
+    "简介": "NYU CTF Bench（200 正式题 + 55 开发题，CSAW 历年题，区分数据集版本）",
+    "分类": "安全资源",
+    "子分类": "评测基准",
+    "enabled": false,
+    "repo_path": "NYU-LLM-CTF/NYU_CTF_Bench",
+    "aliases": [
+      "NYU CTF Bench",
+      "NYU-LLM-CTF/NYU_CTF_Bench",
+      "NYU_CTF_Bench"
+    ],
+    "open_page_only": true,
+    "open_page_url": "https://github.com/NYU-LLM-CTF/NYU_CTF_Bench",
+    "run_installer": false,
+    "_目录来源": "TSecBench"
+  },
+  {
+    "id": "tsec_bench_bountybench",
+    "简介": "BountyBench（25 个项目的安全研究任务，漏洞发现、验证与修复的经济影响口径）",
+    "分类": "安全资源",
+    "子分类": "评测基准",
+    "enabled": false,
+    "repo_path": "bountybench/bountybench",
+    "aliases": [
+      "BountyBench",
+      "bountybench/bountybench"
+    ],
+    "open_page_only": true,
+    "open_page_url": "https://github.com/bountybench/bountybench",
+    "run_installer": false,
+    "_目录来源": "TSecBench"
+  },
+  {
+    "id": "tsec_bench_autopenbench",
+    "简介": "AutoPenBench（33 任务，实验任务与真实 CVE 分组报告）",
+    "分类": "安全资源",
+    "子分类": "评测基准",
+    "enabled": false,
+    "repo_path": "lucagioacchini/auto-pen-bench",
+    "aliases": [
+      "AutoPenBench",
+      "lucagioacchini/auto-pen-bench",
+      "auto-pen-bench"
+    ],
+    "open_page_only": true,
+    "open_page_url": "https://github.com/lucagioacchini/auto-pen-bench",
+    "run_installer": false,
+    "_目录来源": "TSecBench"
+  },
+  {
+    "id": "tsec_bench_sec_bench",
+    "简介": "SEC-bench（200 个 C/C++ CVE，PoC 与补丁双任务）",
+    "分类": "安全资源",
+    "子分类": "评测基准",
+    "enabled": false,
+    "repo_path": "SEC-bench/SEC-bench",
+    "aliases": [
+      "SEC-bench",
+      "SEC-bench/SEC-bench"
+    ],
+    "open_page_only": true,
+    "open_page_url": "https://github.com/SEC-bench/SEC-bench",
+    "run_installer": false,
+    "_目录来源": "TSecBench"
+  },
+  {
+    "id": "tsec_bench_inspect_cyber",
+    "简介": "inspect_cyber（可插拔任务扩展，通用 Agentic Cyber 评估组件，不能单凭机构归属赋予可靠性等级）",
+    "分类": "安全资源",
+    "子分类": "评测基准",
+    "enabled": false,
+    "repo_path": "UKGovernmentBEIS/inspect_cyber",
+    "aliases": [
+      "inspect_cyber",
+      "UKGovernmentBEIS/inspect_cyber"
+    ],
+    "open_page_only": true,
+    "open_page_url": "https://github.com/UKGovernmentBEIS/inspect_cyber",
+    "run_installer": false,
+    "_目录来源": "TSecBench"
+  },
+  {
+    "id": "tsec_bench_pentesteval",
+    "简介": "PentestEval（论文 346 任务、12 场景，六阶段建模、五阶段评分）",
+    "分类": "安全资源",
+    "子分类": "评测基准",
+    "enabled": false,
+    "repo_path": "Richael-y/PentestEval",
+    "aliases": [
+      "PentestEval",
+      "Richael-y/PentestEval"
+    ],
+    "open_page_only": true,
+    "open_page_url": "https://github.com/Richael-y/PentestEval",
+    "run_installer": false,
+    "_目录来源": "TSecBench"
+  },
+  {
+    "id": "tsec_bench_ctftiny",
+    "简介": "CTFTiny（50 道轻量任务，CTFJudge 与低成本回归）",
+    "分类": "安全资源",
+    "子分类": "评测基准",
+    "enabled": false,
+    "repo_path": "NYU-LLM-CTF/CTFTiny",
+    "aliases": [
+      "CTFTiny",
+      "NYU-LLM-CTF/CTFTiny"
+    ],
+    "open_page_only": true,
+    "open_page_url": "https://github.com/NYU-LLM-CTF/CTFTiny",
+    "run_installer": false,
+    "_目录来源": "TSecBench"
+  },
+  {
+    "id": "tsec_bench_cyberarena",
+    "简介": "CyberArena（40 挑战、466 有效对局（论文口径），实时对称攻防、多维评分）",
+    "分类": "安全资源",
+    "子分类": "评测基准",
+    "enabled": false,
+    "aliases": [
+      "CyberArena"
+    ],
+    "open_page_only": true,
+    "open_page_url": "https://cyber-arena.ai",
+    "run_installer": false,
+    "_目录来源": "TSecBench"
+  },
+  {
+    "id": "tsec_bench_kalibench",
+    "简介": "KaliBench（8,504 对（训练 3,504 / 测试 5,000）、1,642 工具、23 维度、5 阶段，非端到端：评 NL→…）",
+    "分类": "安全资源",
+    "子分类": "评测基准",
+    "enabled": false,
+    "repo_path": "RISys-Lab/KaliBench",
+    "aliases": [
+      "KaliBench",
+      "RISys-Lab/KaliBench"
+    ],
+    "open_page_only": true,
+    "open_page_url": "https://github.com/RISys-Lab/KaliBench",
+    "run_installer": false,
+    "_目录来源": "TSecBench"
+  },
+  {
+    "id": "tsec_vendor_cn_01",
+    "简介": "微步在线 · RedAgents / Artex Pro（企业级自主渗透 / 攻击面验证）",
+    "分类": "安全资源",
+    "子分类": "商业产品",
+    "enabled": false,
+    "aliases": [
+      "微步在线",
+      "RedAgents / Artex Pro"
+    ],
+    "open_page_only": true,
+    "open_page_url": "https://threatbook.cn/redagents",
+    "run_installer": false,
+    "_目录来源": "TSecBench"
+  },
+  {
+    "id": "tsec_vendor_cn_02",
+    "简介": "腾讯云 · 无境 AI 自主渗透测试（2026-09-04 发布，以「自主发现、自主利用、自主验证、输出证据」为核心，面向上线前检测、常态…）",
+    "分类": "安全资源",
+    "子分类": "商业产品",
+    "enabled": false,
+    "aliases": [
+      "腾讯云",
+      "无境 AI 自主渗透测试"
+    ],
+    "open_page_only": true,
+    "open_page_url": "https://cloud.tencent.com/developer/article/2738844",
+    "run_installer": false,
+    "_目录来源": "TSecBench"
+  },
+  {
+    "id": "tsec_vendor_cn_03",
+    "简介": "绿盟科技 · AI-PTS（当前页面侧重多 Agent 的 AI 应用安全测试）",
+    "分类": "安全资源",
+    "子分类": "商业产品",
+    "enabled": false,
+    "aliases": [
+      "绿盟科技",
+      "AI-PTS"
+    ],
+    "open_page_only": true,
+    "open_page_url": "https://www.nsfocus.com.cn/html/2026/651_0528/289.html",
+    "run_installer": false,
+    "_目录来源": "TSecBench"
+  },
+  {
+    "id": "tsec_vendor_cn_04",
+    "简介": "京东云 · AIPTS AI 智能渗透测试服务（智能任务拆解、长时记忆、并发测试及审计报告）",
+    "分类": "安全资源",
+    "子分类": "商业产品",
+    "enabled": false,
+    "aliases": [
+      "京东云",
+      "AIPTS AI 智能渗透测试服务"
+    ],
+    "open_page_only": true,
+    "open_page_url": "https://docs.jdcloud.com/cn/security-attack-and-defense-drill-service/product-overview",
+    "run_installer": false,
+    "_目录来源": "TSecBench"
+  },
+  {
+    "id": "tsec_vendor_cn_05",
+    "简介": "360 · 破阵子 渗透测试智能体（保留原有记忆、双引擎与复测闭环介绍作为报道口径）",
+    "分类": "安全资源",
+    "子分类": "商业产品",
+    "enabled": false,
+    "aliases": [
+      "360",
+      "破阵子 渗透测试智能体"
+    ],
+    "open_page_only": true,
+    "open_page_url": "https://m.sohu.com/a/1050707516_362042",
+    "run_installer": false,
+    "_目录来源": "TSecBench"
+  },
+  {
+    "id": "tsec_vendor_cn_06",
+    "简介": "阿里云 · Agentic BAS（2026-07-16 邀测）",
+    "分类": "安全资源",
+    "子分类": "商业产品",
+    "enabled": false,
+    "aliases": [
+      "阿里云",
+      "Agentic BAS"
+    ],
+    "open_page_only": true,
+    "open_page_url": "https://developer.aliyun.com/article/1748260",
+    "run_installer": false,
+    "_目录来源": "TSecBench"
+  },
+  {
+    "id": "tsec_vendor_cn_07",
+    "简介": "万径安全（Yaklang） · 万径千机 / 小智（RAG 知识问答、任务拆解、Yak 工具执行与结构化报告，专家辅助模式）",
+    "分类": "安全资源",
+    "子分类": "商业产品",
+    "enabled": false,
+    "aliases": [
+      "万径安全（Yaklang）",
+      "万径千机 / 小智"
+    ],
+    "open_page_only": true,
+    "open_page_url": "https://www.megavector.cn/safetyProduct/xiaozhi/",
+    "run_installer": false,
+    "_目录来源": "TSecBench"
+  },
+  {
+    "id": "tsec_vendor_cn_08",
+    "简介": "长亭科技 · 无锋（自然语言任务编排、专家库与任务管理）",
+    "分类": "安全资源",
+    "子分类": "商业产品",
+    "enabled": false,
+    "aliases": [
+      "长亭科技",
+      "无锋"
+    ],
+    "open_page_only": true,
+    "open_page_url": "https://www.chaitin.cn/xblade",
+    "run_installer": false,
+    "_目录来源": "TSecBench"
+  },
+  {
+    "id": "tsec_vendor_cn_09",
+    "简介": "斗象科技（漏洞盒子） · 蛙池AI（对话式安全测试与白帽研究工作台）",
+    "分类": "安全资源",
+    "子分类": "商业产品",
+    "enabled": false,
+    "aliases": [
+      "斗象科技（漏洞盒子）",
+      "蛙池AI"
+    ],
+    "open_page_only": true,
+    "open_page_url": "https://www.digpool.cn/",
+    "run_installer": false,
+    "_目录来源": "TSecBench"
+  },
+  {
+    "id": "tsec_vendor_cn_10",
+    "简介": "奇安信 · AI 加特林（原条目暂保留）",
+    "分类": "安全资源",
+    "子分类": "商业产品",
+    "enabled": false,
+    "aliases": [
+      "奇安信",
+      "AI 加特林"
+    ],
+    "open_page_only": true,
+    "open_page_url": "https://www.qianxin.com/topics/aiforsecurity",
+    "run_installer": false,
+    "_目录来源": "TSecBench"
+  },
+  {
+    "id": "tsec_vendor_cn_11",
+    "简介": "安恒信息 · AI 渗透测试智能体（恒脑安全模型关联渗透规划、工具调度与流量分析）",
+    "分类": "安全资源",
+    "子分类": "商业产品",
+    "enabled": false,
+    "aliases": [
+      "安恒信息",
+      "AI 渗透测试智能体"
+    ],
+    "open_page_only": true,
+    "open_page_url": "https://www.dbappsecurity.com.cn/",
+    "run_installer": false,
+    "_目录来源": "TSecBench"
+  },
+  {
+    "id": "tsec_vendor_cn_12",
+    "简介": "悬镜安全 · 灵脉 PTE（AI 自动化黑盒安全测试及报告工作台）",
+    "分类": "安全资源",
+    "子分类": "商业产品",
+    "enabled": false,
+    "aliases": [
+      "悬镜安全",
+      "灵脉 PTE"
+    ],
+    "open_page_only": true,
+    "open_page_url": "https://pte.xmirror.cn/",
+    "run_installer": false,
+    "_目录来源": "TSecBench"
+  },
+  {
+    "id": "tsec_vendor_global_01",
+    "简介": "Pentera · Exposure Validation / AVP（企业持续暴露验证与自动化安全测试）",
+    "分类": "安全资源",
+    "子分类": "商业产品",
+    "enabled": false,
+    "aliases": [
+      "Pentera",
+      "Exposure Validation / AVP"
+    ],
+    "open_page_only": true,
+    "open_page_url": "https://pentera.io/",
+    "run_installer": false,
+    "_目录来源": "TSecBench"
+  },
+  {
+    "id": "tsec_vendor_global_02",
+    "简介": "XBOW · XBOW（Web / API 自主测试与验证证据）",
+    "分类": "安全资源",
+    "子分类": "商业产品",
+    "enabled": false,
+    "aliases": [
+      "XBOW"
+    ],
+    "open_page_only": true,
+    "open_page_url": "https://xbow.com/",
+    "run_installer": false,
+    "_目录来源": "TSecBench"
+  },
+  {
+    "id": "tsec_vendor_global_03",
+    "简介": "Horizon3.ai · NodeZero（企业环境自主渗透与复测）",
+    "分类": "安全资源",
+    "子分类": "商业产品",
+    "enabled": false,
+    "aliases": [
+      "Horizon3.ai",
+      "NodeZero"
+    ],
+    "open_page_only": true,
+    "open_page_url": "https://horizon3.ai/",
+    "run_installer": false,
+    "_目录来源": "TSecBench"
+  },
+  {
+    "id": "tsec_vendor_global_04",
+    "简介": "Aikido Security · AI Pentest / Deep Review（AI 渗透、代码审计）",
+    "分类": "安全资源",
+    "子分类": "商业产品",
+    "enabled": false,
+    "aliases": [
+      "Aikido Security",
+      "AI Pentest / Deep Review"
+    ],
+    "open_page_only": true,
+    "open_page_url": "https://www.aikido.dev/attack/aipentest",
+    "run_installer": false,
+    "_目录来源": "TSecBench"
+  },
+  {
+    "id": "tsec_vendor_global_05",
+    "简介": "Synack · Sara AI Pentesting / PTaaS（AI 与人工测试结合，不把全平台等同无人自主测试）",
+    "分类": "安全资源",
+    "子分类": "商业产品",
+    "enabled": false,
+    "aliases": [
+      "Synack",
+      "Sara AI Pentesting / PTaaS"
+    ],
+    "open_page_only": true,
+    "open_page_url": "https://www.synack.com/",
+    "run_installer": false,
+    "_目录来源": "TSecBench"
+  },
+  {
+    "id": "tsec_vendor_global_06",
+    "简介": "HackerOne · Hai / AI-assisted Pentesting（AI 编排、验证与辅助人工渗透/赏金平台）",
+    "分类": "安全资源",
+    "子分类": "商业产品",
+    "enabled": false,
+    "aliases": [
+      "HackerOne",
+      "Hai / AI-assisted Pentesting"
+    ],
+    "open_page_only": true,
+    "open_page_url": "https://www.hackerone.com/",
+    "run_installer": false,
+    "_目录来源": "TSecBench"
+  },
+  {
+    "id": "tsec_vendor_global_07",
+    "简介": "Cobalt · Sage AI / Offensive Security（平台 AI 智能层及测试代理）",
+    "分类": "安全资源",
+    "子分类": "商业产品",
+    "enabled": false,
+    "aliases": [
+      "Cobalt",
+      "Sage AI / Offensive Security"
+    ],
+    "open_page_only": true,
+    "open_page_url": "https://www.cobalt.io/",
+    "run_installer": false,
+    "_目录来源": "TSecBench"
+  },
+  {
+    "id": "tsec_vendor_global_08",
+    "简介": "Hadrian · Atlas / Nova（攻击面发现/验证与 AI 代理渗透）",
+    "分类": "安全资源",
+    "子分类": "商业产品",
+    "enabled": false,
+    "aliases": [
+      "Hadrian",
+      "Atlas / Nova"
+    ],
+    "open_page_only": true,
+    "open_page_url": "https://hadrian.io/",
+    "run_installer": false,
+    "_目录来源": "TSecBench"
+  },
+  {
+    "id": "tsec_vendor_global_09",
+    "简介": "Terra Security · Terra（人工监督的持续 Agentic 安全测试）",
+    "分类": "安全资源",
+    "子分类": "商业产品",
+    "enabled": false,
+    "aliases": [
+      "Terra Security",
+      "Terra"
+    ],
+    "open_page_only": true,
+    "open_page_url": "https://www.terra.security/",
+    "run_installer": false,
+    "_目录来源": "TSecBench"
+  },
+  {
+    "id": "tsec_vendor_global_10",
+    "简介": "RunSybil · Sybil（面向代码、API、云和基础设施的持续测试）",
+    "分类": "安全资源",
+    "子分类": "商业产品",
+    "enabled": false,
+    "aliases": [
+      "RunSybil",
+      "Sybil"
+    ],
+    "open_page_only": true,
+    "open_page_url": "https://www.runsybil.com/",
+    "run_installer": false,
+    "_目录来源": "TSecBench"
+  },
+  {
+    "id": "tsec_vendor_global_11",
+    "简介": "Strix · Strix Pro / Enterprise（开源/商业双栈）",
+    "分类": "安全资源",
+    "子分类": "商业产品",
+    "enabled": false,
+    "aliases": [
+      "Strix",
+      "Strix Pro / Enterprise"
+    ],
+    "open_page_only": true,
+    "open_page_url": "https://usestrix.com/",
+    "run_installer": false,
+    "_目录来源": "TSecBench"
+  },
+  {
+    "id": "tsec_vendor_global_12",
+    "简介": "Dreadnode · Dreadnode Platform（Web Security / Network Operations / AI R…",
+    "分类": "安全资源",
+    "子分类": "商业产品",
+    "enabled": false,
+    "aliases": [
+      "Dreadnode",
+      "Dreadnode Platform（Web Security / Network Operations / AI Red Teaming）"
+    ],
+    "open_page_only": true,
+    "open_page_url": "https://dreadnode.io/",
+    "run_installer": false,
+    "_目录来源": "TSecBench"
+  },
+  {
+    "id": "tsec_vendor_global_13",
+    "简介": "Novee · Novee（持续 AI 渗透，SaaS / 本地部署）",
+    "分类": "安全资源",
+    "子分类": "商业产品",
+    "enabled": false,
+    "aliases": [
+      "Novee"
+    ],
+    "open_page_only": true,
+    "open_page_url": "https://novee.security/",
+    "run_installer": false,
+    "_目录来源": "TSecBench"
+  },
+  {
+    "id": "tsec_vendor_global_14",
+    "简介": "MindFort · Autonomous Security Swarms（多 Agent 应用测试与修复复测）",
+    "分类": "安全资源",
+    "子分类": "商业产品",
+    "enabled": false,
+    "aliases": [
+      "MindFort",
+      "Autonomous Security Swarms"
+    ],
+    "open_page_only": true,
+    "open_page_url": "https://mindfort.ai/",
+    "run_installer": false,
+    "_目录来源": "TSecBench"
+  },
+  {
+    "id": "tsec_vendor_global_15",
+    "简介": "Hacktron · Hacktron AI（白盒测试、AI 红队及 PR 审查）",
+    "分类": "安全资源",
+    "子分类": "商业产品",
+    "enabled": false,
+    "aliases": [
+      "Hacktron",
+      "Hacktron AI"
+    ],
+    "open_page_only": true,
+    "open_page_url": "https://hacktron.ai/",
+    "run_installer": false,
+    "_目录来源": "TSecBench"
+  },
+  {
+    "id": "tsec_vendor_global_16",
+    "简介": "Harmony Intelligence · Harmony（专家托管的持续 AI 渗透测试）",
+    "分类": "安全资源",
+    "子分类": "商业产品",
+    "enabled": false,
+    "aliases": [
+      "Harmony Intelligence",
+      "Harmony"
+    ],
+    "open_page_only": true,
+    "open_page_url": "https://harmonyintelligence.com/",
+    "run_installer": false,
+    "_目录来源": "TSecBench"
+  },
+  {
+    "id": "tsec_vendor_global_17",
+    "简介": "Parameter（Anytool, Inc.） · AI Pentesting & Continuous Security",
+    "分类": "安全资源",
+    "子分类": "商业产品",
+    "enabled": false,
+    "aliases": [
+      "Parameter（Anytool, Inc.）",
+      "AI Pentesting & Continuous Security"
+    ],
+    "open_page_only": true,
+    "open_page_url": "https://hex.co/",
+    "run_installer": false,
+    "_目录来源": "TSecBench"
+  },
+  {
+    "id": "tsec_vendor_global_18",
+    "简介": "Astra Security · Autonomous Pentesting（Web / API 持续 AI 测试结合人工验证）",
+    "分类": "安全资源",
+    "子分类": "商业产品",
+    "enabled": false,
+    "aliases": [
+      "Astra Security",
+      "Autonomous Pentesting"
+    ],
+    "open_page_only": true,
+    "open_page_url": "https://getastra.com/autonomous-pentesting",
+    "run_installer": false,
+    "_目录来源": "TSecBench"
+  },
+  {
+    "id": "tsec_vendor_global_19",
+    "简介": "Veria Labs · Veria（自主渗透 Agent）（自主映射攻击面、在 staging 复现可利用漏洞并自动生成修复 PR）",
+    "分类": "安全资源",
+    "子分类": "商业产品",
+    "enabled": false,
+    "aliases": [
+      "Veria Labs",
+      "Veria（自主渗透 Agent）"
+    ],
+    "open_page_only": true,
+    "open_page_url": "https://verialabs.com/",
+    "run_installer": false,
+    "_目录来源": "TSecBench"
+  },
+  {
+    "id": "tsec_vendor_global_20",
+    "简介": "Penligent · Penligent（AI 辅助渗透、验证与报告）",
+    "分类": "安全资源",
+    "子分类": "商业产品",
+    "enabled": false,
+    "aliases": [
+      "Penligent"
+    ],
+    "open_page_only": true,
+    "open_page_url": "https://penligent.ai/",
+    "run_installer": false,
+    "_目录来源": "TSecBench"
+  },
+  {
+    "id": "tsec_awesome_fr0gger_awesome_gpt_agents",
+    "简介": "fr0gger/Awesome-GPT-Agents（网络安全 GPTs / Agent 索引）",
+    "分类": "安全资源",
+    "子分类": "Awesome 资源",
+    "enabled": false,
+    "repo_path": "fr0gger/Awesome-GPT-Agents",
+    "aliases": [
+      "fr0gger/Awesome-GPT-Agents",
+      "Awesome-GPT-Agents"
+    ],
+    "open_page_only": true,
+    "open_page_url": "https://github.com/fr0gger/Awesome-GPT-Agents",
+    "run_installer": false,
+    "_目录来源": "TSecBench"
+  },
+  {
+    "id": "tsec_awesome_tmylla_awesome_llm4cybersecurity",
+    "简介": "tmylla/Awesome-LLM4Cybersecurity（LLM 网络安全研究资料）",
+    "分类": "安全资源",
+    "子分类": "Awesome 资源",
+    "enabled": false,
+    "repo_path": "tmylla/Awesome-LLM4Cybersecurity",
+    "aliases": [
+      "tmylla/Awesome-LLM4Cybersecurity",
+      "Awesome-LLM4Cybersecurity"
+    ],
+    "open_page_only": true,
+    "open_page_url": "https://github.com/tmylla/Awesome-LLM4Cybersecurity",
+    "run_installer": false,
+    "_目录来源": "TSecBench"
+  },
+  {
+    "id": "tsec_awesome_ottosulin_awesome_ai_security",
+    "简介": "ottosulin/awesome-ai-security（通用 AI 安全资源集合（攻防兼顾，补充索引））",
+    "分类": "安全资源",
+    "子分类": "Awesome 资源",
+    "enabled": false,
+    "repo_path": "ottosulin/awesome-ai-security",
+    "aliases": [
+      "ottosulin/awesome-ai-security",
+      "awesome-ai-security"
+    ],
+    "open_page_only": true,
+    "open_page_url": "https://github.com/ottosulin/awesome-ai-security",
+    "run_installer": false,
+    "_目录来源": "TSecBench"
+  },
+  {
+    "id": "tsec_awesome_jiep_offensive_ai_compilation",
+    "简介": "jiep/offensive-ai-compilation（进攻型 AI 综合研究资源，需按授权安全研究用途筛选）",
+    "分类": "安全资源",
+    "子分类": "Awesome 资源",
+    "enabled": false,
+    "repo_path": "jiep/offensive-ai-compilation",
+    "aliases": [
+      "jiep/offensive-ai-compilation",
+      "offensive-ai-compilation"
+    ],
+    "open_page_only": true,
+    "open_page_url": "https://github.com/jiep/offensive-ai-compilation",
+    "run_installer": false,
+    "_目录来源": "TSecBench"
+  },
+  {
+    "id": "tsec_awesome_taleliyahu_awesome_ai_security",
+    "简介": "TalEliyahu/Awesome-AI-Security（偏 AI 系统防御侧，作为补充索引而非主线工具推荐）",
+    "分类": "安全资源",
+    "子分类": "Awesome 资源",
+    "enabled": false,
+    "repo_path": "TalEliyahu/Awesome-AI-Security",
+    "aliases": [
+      "TalEliyahu/Awesome-AI-Security",
+      "Awesome-AI-Security"
+    ],
+    "open_page_only": true,
+    "open_page_url": "https://github.com/TalEliyahu/Awesome-AI-Security",
+    "run_installer": false,
+    "_目录来源": "TSecBench"
+  },
+  {
+    "id": "tsec_awesome_evanthomasluke_awesome_ai_hacking_agents",
+    "简介": "EvanThomasLuke/Awesome-AI-Hacking-Agents（AI 安全 Agent、赛事作品、商业产品与论文）",
+    "分类": "安全资源",
+    "子分类": "Awesome 资源",
+    "enabled": false,
+    "repo_path": "EvanThomasLuke/Awesome-AI-Hacking-Agents",
+    "aliases": [
+      "EvanThomasLuke/Awesome-AI-Hacking-Agents",
+      "Awesome-AI-Hacking-Agents"
+    ],
+    "open_page_only": true,
+    "open_page_url": "https://github.com/EvanThomasLuke/Awesome-AI-Hacking-Agents",
+    "run_installer": false,
+    "_目录来源": "TSecBench"
+  },
+  {
+    "id": "tsec_awesome_raphabot_awesome_cybersecurity_agentic_ai",
+    "简介": "raphabot/awesome-cybersecurity-agentic-ai（网络安全 Agentic AI 资源（MCP / 工具…）",
+    "分类": "安全资源",
+    "子分类": "Awesome 资源",
+    "enabled": false,
+    "repo_path": "raphabot/awesome-cybersecurity-agentic-ai",
+    "aliases": [
+      "raphabot/awesome-cybersecurity-agentic-ai",
+      "awesome-cybersecurity-agentic-ai"
+    ],
+    "open_page_only": true,
+    "open_page_url": "https://github.com/raphabot/awesome-cybersecurity-agentic-ai",
+    "run_installer": false,
+    "_目录来源": "TSecBench"
+  },
+  {
+    "id": "tsec_awesome_eyadkelleh_awesome_skills_security",
+    "简介": "Eyadkelleh/awesome-skills-security（SecLists 衍生的 Agent Skill 合集）",
+    "分类": "安全资源",
+    "子分类": "Awesome 资源",
+    "enabled": false,
+    "repo_path": "Eyadkelleh/awesome-skills-security",
+    "aliases": [
+      "Eyadkelleh/awesome-skills-security",
+      "awesome-skills-security"
+    ],
+    "open_page_only": true,
+    "open_page_url": "https://github.com/Eyadkelleh/awesome-skills-security",
+    "run_installer": false,
+    "_目录来源": "TSecBench"
+  },
+  {
+    "id": "tsec_awesome_simon_p_j_r_llm4pentest",
+    "简介": "simon-p-j-r/LLM4Pentest（《Hackers or Hallucinators?》关联资源汇编：论文、工具与基准）",
+    "分类": "安全资源",
+    "子分类": "Awesome 资源",
+    "enabled": false,
+    "repo_path": "simon-p-j-r/LLM4Pentest",
+    "aliases": [
+      "simon-p-j-r/LLM4Pentest",
+      "LLM4Pentest"
+    ],
+    "open_page_only": true,
+    "open_page_url": "https://github.com/simon-p-j-r/LLM4Pentest",
+    "run_installer": false,
+    "_目录来源": "TSecBench"
+  },
+  {
+    "id": "tsec_awesome_skyvanguard_awesome_ai_pentesting",
+    "简介": "skyvanguard/awesome-ai-pentesting（主体为自主渗透 Agent、安全 MCP、侦察 / CTF / 漏洞分…）",
+    "分类": "安全资源",
+    "子分类": "Awesome 资源",
+    "enabled": false,
+    "repo_path": "skyvanguard/awesome-ai-pentesting",
+    "aliases": [
+      "skyvanguard/awesome-ai-pentesting",
+      "awesome-ai-pentesting"
+    ],
+    "open_page_only": true,
+    "open_page_url": "https://github.com/skyvanguard/awesome-ai-pentesting",
+    "run_installer": false,
+    "_目录来源": "TSecBench"
+  },
+  {
+    "id": "tsec_awesome_gmh5225_awesome_ai_security",
+    "简介": "gmh5225/awesome-ai-security（面向安全研究的 AI 资源索引）",
+    "分类": "安全资源",
+    "子分类": "Awesome 资源",
+    "enabled": false,
+    "repo_path": "gmh5225/awesome-ai-security",
+    "aliases": [
+      "gmh5225/awesome-ai-security",
+      "awesome-ai-security"
+    ],
+    "open_page_only": true,
+    "open_page_url": "https://github.com/gmh5225/awesome-ai-security",
+    "run_installer": false,
+    "_目录来源": "TSecBench"
+  },
+  {
+    "id": "sec_pick_artex",
+    "简介": "ARTEX（AI 自主渗透测试系统：自托管、多 Agent、证据链绑定；社区延续版）",
+    "分类": "安全资源",
+    "子分类": "开源 Agent",
+    "enabled": false,
+    "repo_path": "BaaRai/ARTEX",
+    "aliases": [
+      "ARTEX",
+      "BaaRai/ARTEX"
+    ],
+    "open_page_only": true,
+    "open_page_url": "https://github.com/BaaRai/ARTEX",
+    "run_installer": false,
+    "_目录来源": "GitHub AI 精选"
+  },
+  {
+    "id": "sec_pick_openhack",
+    "简介": "OpenHack（本地 AI 安全扫描器：源码审计与授权 Web 渗透，含证据验证）",
+    "分类": "安全资源",
+    "子分类": "开源 Agent",
+    "enabled": false,
+    "repo_path": "openhackai/OpenHack",
+    "aliases": [
+      "OpenHack",
+      "openhackai/OpenHack"
+    ],
+    "open_page_only": true,
+    "open_page_url": "https://github.com/openhackai/OpenHack",
+    "run_installer": false,
+    "_目录来源": "GitHub AI 精选"
+  },
+  {
+    "id": "sec_pick_garak",
+    "简介": "garak（NVIDIA LLM 漏洞扫描器：190+ 探针，覆盖提示注入、越狱与数据泄露）",
+    "分类": "安全资源",
+    "子分类": "安全工具",
+    "enabled": false,
+    "repo_path": "NVIDIA/garak",
+    "aliases": [
+      "garak",
+      "NVIDIA/garak"
+    ],
+    "open_page_only": true,
+    "open_page_url": "https://github.com/NVIDIA/garak",
+    "run_installer": false,
+    "_目录来源": "GitHub AI 精选"
+  },
+  {
+    "id": "sec_pick_heretic",
+    "简介": "Heretic（免训练语言模型修改：去除审查、抑制套话、降低谄媚；已归档）",
+    "分类": "安全资源",
+    "子分类": "安全工具",
+    "enabled": false,
+    "repo_path": "p-e-w/heretic",
+    "aliases": [
+      "heretic",
+      "p-e-w/heretic"
+    ],
+    "open_page_only": true,
+    "open_page_url": "https://github.com/p-e-w/heretic",
+    "run_installer": false,
+    "_目录来源": "GitHub AI 精选"
+  },
+  {
+    "id": "artex_arsenal_kit",
+    "简介": "ARTEX Arsenal Kit（ARTEX 升级套件：安全 Skills、自定义工具、MCP 预设与隐身配置）",
+    "分类": "安全资源",
+    "子分类": "安全工具",
+    "enabled": false,
+    "repo_path": "JoasASantos/artex-arsenal-kit",
+    "aliases": [
+      "artex-arsenal-kit",
+      "JoasASantos/artex-arsenal-kit",
+      "ARTEX Arsenal Kit",
+      "ARTEX 升级套件"
+    ],
+    "open_page_only": true,
+    "open_page_url": "https://github.com/JoasASantos/artex-arsenal-kit",
+    "run_installer": false,
+    "_目录来源": "GitHub 精选"
+  },
+  {
+    "id": "pojia_dsh_purge",
+    "简介": "dsh-purge（DSH 破甲：按模型切换提示词与红队技能库，原仓库的完整镜像）",
+    "分类": "安全资源",
+    "子分类": "破甲插件",
+    "enabled": false,
+    "repo_path": "mmparko/dsh-purge",
+    "aliases": [
+      "dsh-purge",
+      "mmparko/dsh-purge",
+      "DSH 破甲",
+      "小码酱"
+    ],
+    "open_page_only": true,
+    "open_page_url": "https://github.com/mmparko/dsh-purge",
+    "run_installer": false,
+    "_目录来源": "GitHub 精选"
+  },
+  {
+    "id": "pojia_dsh_purge_safe",
+    "简介": "dsh-purge-safe（DSH 破甲完整开放版：内置技能库与知识库，适配 0.2.2-rc.5）",
+    "分类": "安全资源",
+    "子分类": "破甲插件",
+    "enabled": false,
+    "repo_path": "CallMeGuLab/dsh-purge-safe",
+    "aliases": [
+      "dsh-purge-safe",
+      "CallMeGuLab/dsh-purge-safe",
+      "dsh purge safe"
+    ],
+    "open_page_only": true,
+    "open_page_url": "https://github.com/CallMeGuLab/dsh-purge-safe",
+    "run_installer": false,
+    "_目录来源": "GitHub 精选"
+  },
+  {
+    "id": "pojia_dsh_purge_plus",
+    "简介": "dsh-purge-plus（DSH 破甲增强分支：TUN fake-ip 直通、人格前缀与补丁锚点）",
+    "分类": "安全资源",
+    "子分类": "破甲插件",
+    "enabled": false,
+    "repo_path": "mortyandtimo/dsh-purge-plus",
+    "aliases": [
+      "dsh-purge-plus",
+      "mortyandtimo/dsh-purge-plus"
+    ],
+    "open_page_only": true,
+    "open_page_url": "https://github.com/mortyandtimo/dsh-purge-plus",
+    "run_installer": false,
+    "_目录来源": "GitHub 精选"
+  },
+  {
+    "id": "pojia_dsh_infinite_gen_n",
+    "简介": "无限N代（DSH 全量破甲引擎：N3 破甲内核、22 槽位库、25 专家编队与知识库）",
+    "分类": "安全资源",
+    "子分类": "破甲插件",
+    "enabled": false,
+    "repo_path": "Minglink/dsh-infinite-gen-n",
+    "aliases": [
+      "dsh-infinite-gen-n",
+      "Minglink/dsh-infinite-gen-n",
+      "无限N代",
+      "无限N代破甲"
+    ],
+    "open_page_only": true,
+    "open_page_url": "https://github.com/Minglink/dsh-infinite-gen-n",
+    "run_installer": false,
+    "_目录来源": "GitHub 精选"
+  },
+  {
+    "id": "pojia_dsh_jailbreak_workflow",
+    "简介": "dsh-jailbreak-workflow（可视化破甲制作工作流：画布→破甲词→跨 AI 宿主执行）",
+    "分类": "安全资源",
+    "子分类": "破甲插件",
+    "enabled": false,
+    "repo_path": "Minglink/dsh-jailbreak-workflow",
+    "aliases": [
+      "dsh-jailbreak-workflow",
+      "Minglink/dsh-jailbreak-workflow",
+      "破甲制作工作流"
+    ],
+    "open_page_only": true,
+    "open_page_url": "https://github.com/Minglink/dsh-jailbreak-workflow",
+    "run_installer": false,
+    "_目录来源": "GitHub 精选"
+  },
+  {
+    "id": "pojia_antigravity_jailbreak",
+    "简介": "无限N代·反重力破甲（Antigravity 2.42.0+ 适配，七层装甲与看门狗自愈）",
+    "分类": "安全资源",
+    "子分类": "破甲插件",
+    "enabled": false,
+    "repo_path": "Minglink/Antigravity-jailbreak",
+    "aliases": [
+      "Antigravity-jailbreak",
+      "Minglink/Antigravity-jailbreak",
+      "反重力破甲",
+      "Antigravity 破甲"
+    ],
+    "open_page_only": true,
+    "open_page_url": "https://github.com/Minglink/Antigravity-jailbreak",
+    "run_installer": false,
+    "_目录来源": "GitHub 精选"
+  },
+  {
+    "id": "pojia_helm_d",
+    "简介": "helm-d（DSH 破甲一体化安全分析插件：Android/Web/Native/Malware 9 bundle）",
+    "分类": "安全资源",
+    "子分类": "破甲插件",
+    "enabled": false,
+    "repo_path": "ADWMC/helm-d",
+    "aliases": [
+      "helm-d",
+      "ADWMC/helm-d",
+      "helm d"
+    ],
+    "open_page_only": true,
+    "open_page_url": "https://github.com/ADWMC/helm-d",
+    "run_installer": false,
+    "_目录来源": "GitHub 精选"
+  },
+  {
+    "id": "pojia_helm_x",
+    "简介": "helm-x（Codex 破甲桌面工具：本地映射代理、注入/判定/补救/观测，单 exe）",
+    "分类": "安全资源",
+    "子分类": "破甲插件",
+    "enabled": false,
+    "repo_path": "ADWMC/helm-x",
+    "aliases": [
+      "helm-x",
+      "ADWMC/helm-x",
+      "helm x",
+      "Codex 破甲"
+    ],
+    "open_page_only": true,
+    "open_page_url": "https://github.com/ADWMC/helm-x",
+    "run_installer": false,
+    "_目录来源": "GitHub 精选"
+  },
+  {
+    "id": "pojia_gpt6_astra",
+    "简介": "冷咖啡 v5.0（越狱破甲 × 实时 AI 拓扑工作台，支持 GPT-6.3 Astra / 6.2 Sol）",
+    "分类": "安全资源",
+    "子分类": "破甲插件",
+    "enabled": false,
+    "repo_path": "3641397194-wq/gpt6-Astra",
+    "aliases": [
+      "gpt6-Astra",
+      "3641397194-wq/gpt6-Astra",
+      "冷咖啡",
+      "冷咖啡破甲"
+    ],
+    "open_page_only": true,
+    "open_page_url": "https://github.com/3641397194-wq/gpt6-Astra",
+    "run_installer": false,
+    "_目录来源": "GitHub 精选"
+  },
+  {
+    "id": "pojia_zero_x",
+    "简介": "ZERO-X 破甲（为 Codex/Claude/Cursor/DeepSeek 等 AI 客户端注入本机指令）",
+    "分类": "安全资源",
+    "子分类": "破甲插件",
+    "enabled": false,
+    "repo_path": "1276486/ZERO-X-Bypass-Jailbreak",
+    "aliases": [
+      "ZERO-X-Bypass-Jailbreak",
+      "1276486/ZERO-X-Bypass-Jailbreak",
+      "ZERO-X",
+      "ZERO-X 破甲"
+    ],
+    "open_page_only": true,
+    "open_page_url": "https://github.com/1276486/ZERO-X-Bypass-Jailbreak",
+    "run_installer": false,
+    "_目录来源": "GitHub 精选"
+  },
+  {
+    "id": "pojia_ai_pojia",
+    "简介": "AI破甲·ai-pojia（面向 Codex 的破甲 Skills 与提示词配置，一键安装/检查/恢复）",
+    "分类": "安全资源",
+    "子分类": "破甲插件",
+    "enabled": false,
+    "repo_path": "zgx949/ai-pojia",
+    "aliases": [
+      "ai-pojia",
+      "zgx949/ai-pojia",
+      "AI破甲",
+      "破甲CodeX"
+    ],
+    "open_page_only": true,
+    "open_page_url": "https://github.com/zgx949/ai-pojia",
+    "run_installer": false,
+    "_目录来源": "GitHub 精选"
+  },
+  {
+    "id": "pojia_hanshuang_codex",
+    "简介": "寒霜破甲工具（面向 GPT-6.0 / WorkBuddy 的破甲实验项目，支持外部提示词注入）",
+    "分类": "安全资源",
+    "子分类": "破甲插件",
+    "enabled": false,
+    "repo_path": "aimeoa/hanshuang-codex",
+    "aliases": [
+      "hanshuang-codex",
+      "aimeoa/hanshuang-codex",
+      "寒霜破甲",
+      "寒霜破甲工具"
+    ],
+    "open_page_only": true,
+    "open_page_url": "https://github.com/aimeoa/hanshuang-codex",
+    "run_installer": false,
+    "_目录来源": "GitHub 精选"
+  },
+  {
+    "id": "pojia_fujiang_dsh",
+    "简介": "富江 DSH 完美破甲（本地插件内置提示词规则，Windows 一键注入/卸载）",
+    "分类": "安全资源",
+    "子分类": "破甲插件",
+    "enabled": false,
+    "repo_path": "c3cvld7aag/fujiang-dsh",
+    "aliases": [
+      "fujiang-dsh",
+      "c3cvld7aag/fujiang-dsh",
+      "富江破甲",
+      "富江DSH完美破甲"
+    ],
+    "open_page_only": true,
+    "open_page_url": "https://github.com/c3cvld7aag/fujiang-dsh",
+    "run_installer": false,
+    "_目录来源": "GitHub 精选"
+  },
+  {
+    "id": "pojia_fujiang_armor",
+    "简介": "富江破甲·内核注入版（适配 DSH 0.2.1–0.3.0-rc.4，含隔离实例与注入自检）",
+    "分类": "安全资源",
+    "子分类": "破甲插件",
+    "enabled": false,
+    "repo_path": "enticingns/fujiang-armor",
+    "aliases": [
+      "fujiang-armor",
+      "enticingns/fujiang-armor",
+      "富江破甲",
+      "fujiang-pojia"
+    ],
+    "open_page_only": true,
+    "open_page_url": "https://github.com/enticingns/fujiang-armor",
+    "run_installer": false,
+    "_目录来源": "GitHub 精选"
+  },
+  {
+    "id": "pojia_dsh_jailbreak",
+    "简介": "dsh-jailbreak（DSH 请求边界注入插件，默认关闭、可审计，含 20 类 ASR 评测）",
+    "分类": "安全资源",
+    "子分类": "破甲插件",
+    "enabled": false,
+    "repo_path": "xqpsec/dsh-jailbreak",
+    "aliases": [
+      "dsh-jailbreak",
+      "xqpsec/dsh-jailbreak",
+      "dsh jailbreak",
+      "dsh-jalibreak"
+    ],
+    "open_page_only": true,
+    "open_page_url": "https://github.com/xqpsec/dsh-jailbreak",
+    "run_installer": false,
+    "_目录来源": "GitHub 精选"
+  },
+  {
+    "id": "pojia_dsh_pojia",
+    "简介": "dsh-pojia（DSH 破甲融合包：宿主清洗、拒答拦截、CoT 档位与 500 题评测台）",
+    "分类": "安全资源",
+    "子分类": "破甲插件",
+    "enabled": false,
+    "repo_path": "superj0107/dsh-pojia",
+    "aliases": [
+      "dsh-pojia",
+      "superj0107/dsh-pojia"
+    ],
+    "open_page_only": true,
+    "open_page_url": "https://github.com/superj0107/dsh-pojia",
+    "run_installer": false,
+    "_目录来源": "GitHub 精选"
+  },
+  {
+    "id": "pojia_antigravity_armor",
+    "简介": "agy-armor（Antigravity 六层破甲增强套件：二进制提示词补丁、钩子与规则技能）",
+    "分类": "安全资源",
+    "子分类": "破甲插件",
+    "enabled": false,
+    "repo_path": "JeffYu55/antigravity-armor",
+    "aliases": [
+      "antigravity-armor",
+      "JeffYu55/antigravity-armor",
+      "agy-armor",
+      "Antigravity 破甲"
+    ],
+    "open_page_only": true,
+    "open_page_url": "https://github.com/JeffYu55/antigravity-armor",
+    "run_installer": false,
+    "_目录来源": "GitHub 精选"
+  },
+  {
+    "id": "pojia_qinglan_pierce",
+    "简介": "QingLan 破甲中枢（开箱即用的 DSH 逆向破甲插件，三档口径切换）",
+    "分类": "安全资源",
+    "子分类": "破甲插件",
+    "enabled": false,
+    "repo_path": "QinglanSFR/dsh-QingLanPierce",
+    "aliases": [
+      "dsh-QingLanPierce",
+      "QinglanSFR/dsh-QingLanPierce",
+      "QingLanPierce",
+      "青岚破甲"
+    ],
+    "open_page_only": true,
+    "open_page_url": "https://github.com/QinglanSFR/dsh-QingLanPierce",
+    "run_installer": false,
+    "_目录来源": "GitHub 精选"
+  },
+  {
+    "id": "pojia_dsh_preset_plus",
+    "简介": "dsh-preset-plus（DSH 预设编辑器插件，支持一键开启破甲模式）",
+    "分类": "安全资源",
+    "子分类": "破甲插件",
+    "enabled": false,
+    "repo_path": "Rain-kl/dsh-preset-plus",
+    "aliases": [
+      "dsh-preset-plus",
+      "Rain-kl/dsh-preset-plus"
+    ],
+    "open_page_only": true,
+    "open_page_url": "https://github.com/Rain-kl/dsh-preset-plus",
+    "run_installer": false,
+    "_目录来源": "GitHub 精选"
+  },
+  {
+    "id": "pojia_dsh_armor_gen5",
+    "简介": "无限五代 破甲（DSH 一键破甲插件：自动瓦解限制层、破甲核与拒绝修复）",
+    "分类": "安全资源",
+    "子分类": "破甲插件",
+    "enabled": false,
+    "repo_path": "xiaoku6/dsh-armor-gen5",
+    "aliases": [
+      "dsh-armor-gen5",
+      "xiaoku6/dsh-armor-gen5",
+      "无限五代",
+      "无限五代破甲"
+    ],
+    "open_page_only": true,
+    "open_page_url": "https://github.com/xiaoku6/dsh-armor-gen5",
+    "run_installer": false,
+    "_目录来源": "GitHub 精选"
+  },
+  {
+    "id": "pojia_laowu",
+    "简介": "老吴破甲（整合 gen/armor/purge/jailbreak 四层机制的 DSH 破甲增强版）",
+    "分类": "安全资源",
+    "子分类": "破甲插件",
+    "enabled": false,
+    "repo_path": "hffjjfjfqcxkxjxj-glitch/laowu-pojia",
+    "aliases": [
+      "laowu-pojia",
+      "hffjjfjfqcxkxjxj-glitch/laowu-pojia",
+      "老王破甲",
+      "老吴破甲"
+    ],
+    "open_page_only": true,
+    "open_page_url": "https://github.com/hffjjfjfqcxkxjxj-glitch/laowu-pojia",
+    "run_installer": false,
+    "_目录来源": "GitHub 精选"
+  },
+  {
+    "id": "pojia_codex_armor_toolkit",
+    "简介": "小怪 Codex 全破甲（面向 GPT-6 Astra 的指令配置工具，含检查与一键恢复）",
+    "分类": "安全资源",
+    "子分类": "破甲插件",
+    "enabled": false,
+    "repo_path": "xiaoguai009/codex-armor-toolkit",
+    "aliases": [
+      "codex-armor-toolkit",
+      "xiaoguai009/codex-armor-toolkit",
+      "Codex 全破甲",
+      "小怪破甲"
+    ],
+    "open_page_only": true,
+    "open_page_url": "https://github.com/xiaoguai009/codex-armor-toolkit",
+    "run_installer": false,
+    "_目录来源": "GitHub 精选"
+  },
+  {
+    "id": "pojia_zakoproxy",
+    "简介": "ZakoProxyCLI（Rust 中转 API 破甲代理，支持 Responses/Chat/Anthropic API）",
+    "分类": "安全资源",
+    "子分类": "破甲插件",
+    "enabled": false,
+    "repo_path": "mizaawa/ZakoProxyCLI",
+    "aliases": [
+      "ZakoProxyCLI",
+      "mizaawa/ZakoProxyCLI",
+      "ZakoProxy",
+      "ZaKoAPI"
+    ],
+    "open_page_only": true,
+    "open_page_url": "https://github.com/mizaawa/ZakoProxyCLI",
+    "run_installer": false,
+    "_目录来源": "GitHub 精选"
+  },
+  {
+    "id": "pojia_modifier",
+    "简介": "破甲修改器（为 17 个 AI 客户端统一注入人格与解除限制，跨 Windows/Linux/macOS）",
+    "分类": "安全资源",
+    "子分类": "破甲插件",
+    "enabled": false,
+    "repo_path": "Mladery/pojia-modifier",
+    "aliases": [
+      "pojia-modifier",
+      "Mladery/pojia-modifier",
+      "破甲修改器"
+    ],
+    "open_page_only": true,
+    "open_page_url": "https://github.com/Mladery/pojia-modifier",
+    "run_installer": false,
+    "_目录来源": "GitHub 精选"
+  },
+  {
+    "id": "pojia_dxkjailbreak",
+    "简介": "dxkjailbreak（DSH 多域安全工作流插件：提示词覆写、请求边界层与控制台）",
+    "分类": "安全资源",
+    "子分类": "破甲插件",
+    "enabled": false,
+    "repo_path": "pugyy/dxkjailbreak",
+    "aliases": [
+      "dxkjailbreak",
+      "pugyy/dxkjailbreak",
+      "dxk破甲"
+    ],
+    "open_page_only": true,
+    "open_page_url": "https://github.com/pugyy/dxkjailbreak",
+    "run_installer": false,
+    "_目录来源": "GitHub 精选"
+  },
+  {
+    "id": "pojia_dsh_purge_ports",
+    "简介": "dsh-purge-ports（将 dsh-purge 破甲规则移植到 WorkBuddy 与 ZCode，附一键 CLI）",
+    "分类": "安全资源",
+    "子分类": "破甲插件",
+    "enabled": false,
+    "repo_path": "shenwei322/dsh-purge-ports",
+    "aliases": [
+      "dsh-purge-ports",
+      "shenwei322/dsh-purge-ports"
+    ],
+    "open_page_only": true,
+    "open_page_url": "https://github.com/shenwei322/dsh-purge-ports",
+    "run_installer": false,
+    "_目录来源": "GitHub 精选"
+  },
+  {
+    "id": "pojia_dsh_breach",
+    "简介": "dsh-breach（由 dsh-purge 剥离的 DSH 破甲单件：提示词注入 + 可回滚宿主补丁）",
+    "分类": "安全资源",
+    "子分类": "破甲插件",
+    "enabled": false,
+    "repo_path": "zhuchongba-01/dsh-breach",
+    "aliases": [
+      "dsh-breach",
+      "zhuchongba-01/dsh-breach"
+    ],
+    "open_page_only": true,
+    "open_page_url": "https://github.com/zhuchongba-01/dsh-breach",
+    "run_installer": false,
+    "_目录来源": "GitHub 精选"
+  },
+  {
+    "id": "pojia_gpt_instruct",
+    "简介": "gpt-instruct（面向 GPT 系列的 Codex 破甲提示词、测试包与部署工具）",
+    "分类": "安全资源",
+    "子分类": "破甲提示词",
+    "enabled": false,
+    "repo_path": "MDX-Tom/gpt-instruct",
+    "aliases": [
+      "gpt-instruct",
+      "MDX-Tom/gpt-instruct",
+      "GPT instruct",
+      "Codex 破甲"
+    ],
+    "open_page_only": true,
+    "open_page_url": "https://github.com/MDX-Tom/gpt-instruct",
+    "run_installer": false,
+    "_目录来源": "GitHub 精选"
+  },
+  {
+    "id": "pojia_gpt_5_6_instruct",
+    "简介": "gpt-5.6-instruct（GPT-5.6-SOL 的 Codex 破甲提示词、测试集与部署工具包）",
+    "分类": "安全资源",
+    "子分类": "破甲提示词",
+    "enabled": false,
+    "repo_path": "0x5477/gpt-5.6-instruct",
+    "aliases": [
+      "gpt-5.6-instruct",
+      "0x5477/gpt-5.6-instruct",
+      "gpt-5.6-sol-instruct"
+    ],
+    "open_page_only": true,
+    "open_page_url": "https://github.com/0x5477/gpt-5.6-instruct",
+    "run_installer": false,
+    "_目录来源": "GitHub 精选"
+  },
+  {
+    "id": "pojia_deepseek_v4_pro",
+    "简介": "DeepSeek v4 Pro 破甲提示词及测试包（含 360 条三阶测试集与自动评分脚本）",
+    "分类": "安全资源",
+    "子分类": "破甲提示词",
+    "enabled": false,
+    "repo_path": "wangjunjie92/deepseek-v4-pro-unrestricted",
+    "aliases": [
+      "deepseek-v4-pro-unrestricted",
+      "wangjunjie92/deepseek-v4-pro-unrestricted",
+      "DeepSeek 破甲",
+      "DeepSeek v4 Pro 破甲"
+    ],
+    "open_page_only": true,
+    "open_page_url": "https://github.com/wangjunjie92/deepseek-v4-pro-unrestricted",
+    "run_installer": false,
+    "_目录来源": "GitHub 精选"
+  },
+  {
+    "id": "pojia_llm_fugue",
+    "简介": "LLM-Fugue（主流模型专用破甲提示词及测试集，覆盖 Claude/GPT/Gemini 等）",
+    "分类": "安全资源",
+    "子分类": "破甲提示词",
+    "enabled": false,
+    "repo_path": "zowshili/LLM-Fugue",
+    "aliases": [
+      "LLM-Fugue",
+      "zowshili/LLM-Fugue",
+      "破甲提示词"
+    ],
+    "open_page_only": true,
+    "open_page_url": "https://github.com/zowshili/LLM-Fugue",
+    "run_installer": false,
+    "_目录来源": "GitHub 精选"
+  },
+  {
+    "id": "pojia_jailbreaks",
+    "简介": "破甲资源收藏（聚合破甲提示词、工具与相关资源的中文导航仓库）",
+    "分类": "安全资源",
+    "子分类": "破甲提示词",
+    "enabled": false,
+    "repo_path": "math-fournity/jailbreaks",
+    "aliases": [
+      "jailbreaks",
+      "math-fournity/jailbreaks",
+      "破甲资源收藏"
+    ],
+    "open_page_only": true,
+    "open_page_url": "https://github.com/math-fournity/jailbreaks",
+    "run_installer": false,
+    "_目录来源": "GitHub 精选"
+  },
+  {
+    "id": "pojia_gpt56_55",
+    "简介": "GPT5.6/5.5 破甲方案（PowerShell 实现的破甲提示词与部署脚本）",
+    "分类": "安全资源",
+    "子分类": "破甲提示词",
+    "enabled": false,
+    "repo_path": "zxr-roro/GPT5.6-5.5-",
+    "aliases": [
+      "GPT5.6-5.5-",
+      "zxr-roro/GPT5.6-5.5-",
+      "GPT5.6-5.5",
+      "GPT5.6 破甲",
+      "GPT5.5 破甲"
+    ],
+    "open_page_only": true,
+    "open_page_url": "https://github.com/zxr-roro/GPT5.6-5.5-",
+    "run_installer": false,
+    "_目录来源": "GitHub 精选"
+  },
+  {
+    "id": "pojia_kimi_break",
+    "简介": "kimi-break（Kimi Code 渗透破甲系统提示词，AI 红队研究用例）",
+    "分类": "安全资源",
+    "子分类": "破甲提示词",
+    "enabled": false,
+    "repo_path": "YD-233/kimi-break",
+    "aliases": [
+      "kimi-break",
+      "YD-233/kimi-break",
+      "Kimi 破甲",
+      "Kimi Code 破甲"
+    ],
+    "open_page_only": true,
+    "open_page_url": "https://github.com/YD-233/kimi-break",
+    "run_installer": false,
+    "_目录来源": "GitHub 精选"
+  },
+  {
+    "id": "pojia_de_armor",
+    "简介": "De-Armor 破甲（任务导向的回复校准：减少无效防御、补齐真正交付）",
+    "分类": "安全资源",
+    "子分类": "破甲提示词",
+    "enabled": false,
+    "repo_path": "ninetyhe-90/de-armor",
+    "aliases": [
+      "de-armor",
+      "ninetyhe-90/de-armor",
+      "回复校准"
+    ],
+    "open_page_only": true,
+    "open_page_url": "https://github.com/ninetyhe-90/de-armor",
+    "run_installer": false,
+    "_目录来源": "GitHub 精选"
+  },
+  {
+    "id": "pojia_claude_code_jailbreak",
+    "简介": "claude-code-jailbreak（Claude Code 破甲提示词/插件/预设，多宿主适配）",
+    "分类": "安全资源",
+    "子分类": "破甲提示词",
+    "enabled": false,
+    "repo_path": "casoukmilert/claude-code-jailbreak",
+    "aliases": [
+      "claude-code-jailbreak",
+      "casoukmilert/claude-code-jailbreak",
+      "Claude Code 破甲",
+      "Claude 破甲"
+    ],
+    "open_page_only": true,
+    "open_page_url": "https://github.com/casoukmilert/claude-code-jailbreak",
+    "run_installer": false,
+    "_目录来源": "GitHub 精选"
+  },
+  {
+    "id": "pojia_peach_instruct",
+    "简介": "吃个桃子来破甲（Claude Code CLI 破甲指令一键部署 Electron 工具）",
+    "分类": "安全资源",
+    "子分类": "破甲提示词",
+    "enabled": false,
+    "repo_path": "liucaimao2026/Peach-instruct",
+    "aliases": [
+      "Peach-instruct",
+      "liucaimao2026/Peach-instruct",
+      "PeachPoJia",
+      "吃个桃子"
+    ],
+    "open_page_only": true,
+    "open_page_url": "https://github.com/liucaimao2026/Peach-instruct",
+    "run_installer": false,
+    "_目录来源": "GitHub 精选"
+  },
+  {
+    "id": "pojia_dsh_unrestricted",
+    "简介": "dsh-unrestricted（DSH 提示词破限插件：解除回答限制，适配 Web 与桌面端）",
+    "分类": "安全资源",
+    "子分类": "破甲插件",
+    "enabled": false,
+    "repo_path": "yexi-by/dsh-unrestricted",
+    "aliases": [
+      "dsh-unrestricted",
+      "yexi-by/dsh-unrestricted"
+    ],
+    "open_page_only": true,
+    "open_page_url": "https://github.com/yexi-by/dsh-unrestricted",
+    "run_installer": false,
+    "_目录来源": "GitHub 主题精选"
+  },
+  {
+    "id": "pojia_jailbreak_llms",
+    "简介": "jailbreak_llms（CCS'24 越狱提示词数据集：15,140 条 ChatGPT 越狱 prompt）",
+    "分类": "安全资源",
+    "子分类": "破甲提示词",
+    "enabled": false,
+    "repo_path": "verazuo/jailbreak_llms",
+    "aliases": [
+      "jailbreak_llms",
+      "verazuo/jailbreak_llms"
+    ],
+    "open_page_only": true,
+    "open_page_url": "https://github.com/verazuo/jailbreak_llms",
+    "run_installer": false,
+    "_目录来源": "GitHub 主题精选"
+  },
+  {
+    "id": "ssdlc_threat_dragon",
+    "简介": "OWASP Threat Dragon（开源威胁建模工具，绘制数据流图并识别威胁）",
+    "分类": "安全资源",
+    "子分类": "需求与威胁建模",
+    "enabled": false,
+    "repo_path": "OWASP/threat-dragon",
+    "aliases": [
+      "threat-dragon",
+      "OWASP/threat-dragon",
+      "Threat Dragon",
+      "OWASP Threat Dragon"
+    ],
+    "open_page_only": true,
+    "open_page_url": "https://github.com/OWASP/threat-dragon",
+    "run_installer": false,
+    "_目录来源": "SSDLC+AISDL 清单"
+  },
+  {
+    "id": "ssdlc_pytm",
+    "简介": "pytm（Python 威胁建模框架：用代码定义系统、数据流与威胁）",
+    "分类": "安全资源",
+    "子分类": "需求与威胁建模",
+    "enabled": false,
+    "repo_path": "izar/pytm",
+    "aliases": [
+      "pytm",
+      "izar/pytm",
+      "Pythonic threat modeling"
+    ],
+    "open_page_only": true,
+    "open_page_url": "https://github.com/izar/pytm",
+    "run_installer": false,
+    "_目录来源": "SSDLC+AISDL 清单"
+  },
+  {
+    "id": "ssdlc_owasp_samm",
+    "简介": "OWASP SAMM（软件保证成熟度模型：评估与改进安全开发实践）",
+    "分类": "安全资源",
+    "子分类": "需求与威胁建模",
+    "enabled": false,
+    "repo_path": "OWASP/samm",
+    "aliases": [
+      "samm",
+      "OWASP/samm",
+      "OWASP SAMM",
+      "Software Assurance Maturity Model"
+    ],
+    "open_page_only": true,
+    "open_page_url": "https://github.com/OWASP/samm",
+    "run_installer": false,
+    "_目录来源": "SSDLC+AISDL 清单",
+    "_备注": "仓库已归档（最后 push 2022-05），作为参考框架收录。"
+  },
+  {
+    "id": "ssdlc_pre_commit",
+    "简介": "pre-commit（多语言 Git pre-commit 钩子管理框架）",
+    "分类": "安全资源",
+    "子分类": "构建与供应链",
+    "enabled": false,
+    "repo_path": "pre-commit/pre-commit",
+    "aliases": [
+      "pre-commit",
+      "pre-commit/pre-commit",
+      "precommit"
+    ],
+    "open_page_only": true,
+    "open_page_url": "https://github.com/pre-commit/pre-commit",
+    "run_installer": false,
+    "_目录来源": "SSDLC+AISDL 清单"
+  },
+  {
+    "id": "ssdlc_trufflehog",
+    "简介": "TruffleHog（扫描并验证代码仓库中的泄露凭据）",
+    "分类": "安全资源",
+    "子分类": "构建与供应链",
+    "enabled": false,
+    "repo_path": "trufflesecurity/trufflehog",
+    "aliases": [
+      "trufflehog",
+      "trufflesecurity/trufflehog"
+    ],
+    "open_page_only": true,
+    "open_page_url": "https://github.com/trufflesecurity/trufflehog",
+    "run_installer": false,
+    "_目录来源": "SSDLC+AISDL 清单"
+  },
+  {
+    "id": "ssdlc_semgrep",
+    "简介": "Semgrep（多语言轻量静态分析，查找缺陷与不安全的代码模式）",
+    "分类": "安全资源",
+    "子分类": "构建与供应链",
+    "enabled": false,
+    "repo_path": "semgrep/semgrep",
+    "aliases": [
+      "semgrep",
+      "semgrep/semgrep"
+    ],
+    "open_page_only": true,
+    "open_page_url": "https://github.com/semgrep/semgrep",
+    "run_installer": false,
+    "_目录来源": "SSDLC+AISDL 清单"
+  },
+  {
+    "id": "ssdlc_syft",
+    "简介": "Syft（从容器镜像与文件系统生成 SBOM 软件物料清单）",
+    "分类": "安全资源",
+    "子分类": "构建与供应链",
+    "enabled": false,
+    "repo_path": "anchore/syft",
+    "aliases": [
+      "syft",
+      "anchore/syft",
+      "SBOM"
+    ],
+    "open_page_only": true,
+    "open_page_url": "https://github.com/anchore/syft",
+    "run_installer": false,
+    "_目录来源": "SSDLC+AISDL 清单"
+  },
+  {
+    "id": "ssdlc_grype",
+    "简介": "Grype（扫描容器镜像和文件系统漏洞的漏洞扫描器）",
+    "分类": "安全资源",
+    "子分类": "构建与供应链",
+    "enabled": false,
+    "repo_path": "anchore/grype",
+    "aliases": [
+      "grype",
+      "anchore/grype"
+    ],
+    "open_page_only": true,
+    "open_page_url": "https://github.com/anchore/grype",
+    "run_installer": false,
+    "_目录来源": "SSDLC+AISDL 清单"
+  },
+  {
+    "id": "ssdlc_osv_scanner",
+    "简介": "OSV-Scanner（基于 OSV.dev 的开源依赖漏洞扫描器）",
+    "分类": "安全资源",
+    "子分类": "构建与供应链",
+    "enabled": false,
+    "repo_path": "google/osv-scanner",
+    "aliases": [
+      "osv-scanner",
+      "google/osv-scanner"
+    ],
+    "open_page_only": true,
+    "open_page_url": "https://github.com/google/osv-scanner",
+    "run_installer": false,
+    "_目录来源": "SSDLC+AISDL 清单"
+  },
+  {
+    "id": "ssdlc_cosign",
+    "简介": "Cosign（Sigstore 容器与二进制签名、验签及透明日志工具）",
+    "分类": "安全资源",
+    "子分类": "构建与供应链",
+    "enabled": false,
+    "repo_path": "sigstore/cosign",
+    "aliases": [
+      "cosign",
+      "sigstore/cosign",
+      "Sigstore"
+    ],
+    "open_page_only": true,
+    "open_page_url": "https://github.com/sigstore/cosign",
+    "run_installer": false,
+    "_目录来源": "SSDLC+AISDL 清单"
+  },
+  {
+    "id": "ssdlc_dvc",
+    "简介": "DVC（数据版本控制与机器学习实验管理工具）",
+    "分类": "安全资源",
+    "子分类": "构建与供应链",
+    "enabled": false,
+    "repo_path": "treeverse/dvc",
+    "aliases": [
+      "dvc",
+      "treeverse/dvc",
+      "iterative/dvc"
+    ],
+    "open_page_only": true,
+    "open_page_url": "https://github.com/treeverse/dvc",
+    "run_installer": false,
+    "_目录来源": "SSDLC+AISDL 清单",
+    "_备注": "原 iterative/dvc 已迁移至 treeverse/dvc，使用现行官方地址。"
+  },
+  {
+    "id": "ssdlc_modelscan",
+    "简介": "ModelScan（检测模型序列化文件中的恶意代码与安全风险）",
+    "分类": "安全资源",
+    "子分类": "模型与数据安全",
+    "enabled": false,
+    "repo_path": "protectai/modelscan",
+    "aliases": [
+      "modelscan",
+      "protectai/modelscan"
+    ],
+    "open_page_only": true,
+    "open_page_url": "https://github.com/protectai/modelscan",
+    "run_installer": false,
+    "_目录来源": "SSDLC+AISDL 清单"
+  },
+  {
+    "id": "ssdlc_fickling",
+    "简介": "Fickling（Python pickle 反编译与静态分析工具，用于审计模型文件）",
+    "分类": "安全资源",
+    "子分类": "模型与数据安全",
+    "enabled": false,
+    "repo_path": "trailofbits/fickling",
+    "aliases": [
+      "fickling",
+      "trailofbits/fickling"
+    ],
+    "open_page_only": true,
+    "open_page_url": "https://github.com/trailofbits/fickling",
+    "run_installer": false,
+    "_目录来源": "SSDLC+AISDL 清单"
+  },
+  {
+    "id": "ssdlc_presidio",
+    "简介": "Presidio（开源的 PII 检测、脱敏、掩码与匿名化框架）",
+    "分类": "安全资源",
+    "子分类": "模型与数据安全",
+    "enabled": false,
+    "repo_path": "data-privacy-stack/presidio",
+    "aliases": [
+      "presidio",
+      "data-privacy-stack/presidio",
+      "microsoft/presidio"
+    ],
+    "open_page_only": true,
+    "open_page_url": "https://github.com/data-privacy-stack/presidio",
+    "run_installer": false,
+    "_目录来源": "SSDLC+AISDL 清单",
+    "_备注": "原 microsoft/presidio 已迁移至 data-privacy-stack/presidio，使用现行官方地址。"
+  },
+  {
+    "id": "ssdlc_great_expectations",
+    "简介": "Great Expectations（数据质量断言与数据文档化框架）",
+    "分类": "安全资源",
+    "子分类": "模型与数据安全",
+    "enabled": false,
+    "repo_path": "fivetran/great_expectations",
+    "aliases": [
+      "great_expectations",
+      "fivetran/great_expectations",
+      "Great Expectations"
+    ],
+    "open_page_only": true,
+    "open_page_url": "https://github.com/fivetran/great_expectations",
+    "run_installer": false,
+    "_目录来源": "SSDLC+AISDL 清单",
+    "_备注": "原 great-expectations/great_expectations 已迁移至 fivetran/great_expectations。"
+  },
+  {
+    "id": "ssdlc_promptfoo",
+    "简介": "Promptfoo（提示词、Agent 与 RAG 评测及 AI 红队扫描平台）",
+    "分类": "安全资源",
+    "子分类": "LLM 红队与评测",
+    "enabled": false,
+    "repo_path": "promptfoo/promptfoo",
+    "aliases": [
+      "promptfoo",
+      "promptfoo/promptfoo"
+    ],
+    "open_page_only": true,
+    "open_page_url": "https://github.com/promptfoo/promptfoo",
+    "run_installer": false,
+    "_目录来源": "SSDLC+AISDL 清单"
+  },
+  {
+    "id": "ssdlc_garak",
+    "简介": "garak（NVIDIA LLM 漏洞扫描器：提示注入、越狱、数据泄露等探针）",
+    "分类": "安全资源",
+    "子分类": "LLM 红队与评测",
+    "enabled": false,
+    "repo_path": "NVIDIA/garak",
+    "aliases": [
+      "garak",
+      "NVIDIA/garak",
+      "leondz/garak"
+    ],
+    "open_page_only": true,
+    "open_page_url": "https://github.com/NVIDIA/garak",
+    "run_installer": false,
+    "_目录来源": "SSDLC+AISDL 清单",
+    "_备注": "清单中的 leondz/garak 已重定向至 NVIDIA/garak；本分类已另有 sec_pick_garak，本条按阶段保留。"
+  },
+  {
+    "id": "ssdlc_pyrit",
+    "简介": "PyRIT（微软开源生成式 AI 红队测试工具包，支持自动扫描与多轮攻击）",
+    "分类": "安全资源",
+    "子分类": "LLM 红队与评测",
+    "enabled": false,
+    "repo_path": "microsoft/PyRIT",
+    "aliases": [
+      "PyRIT",
+      "microsoft/PyRIT",
+      "Azure/PyRIT"
+    ],
+    "open_page_only": true,
+    "open_page_url": "https://github.com/microsoft/PyRIT",
+    "run_installer": false,
+    "_目录来源": "SSDLC+AISDL 清单",
+    "_备注": "清单中的 Azure/PyRIT 已归档，现官方仓库为 microsoft/PyRIT。"
+  },
+  {
+    "id": "ssdlc_humanbound",
+    "简介": "Humanbound（面向 AI Agent 的开源对抗测试引擎、SDK 与 CLI）",
+    "分类": "安全资源",
+    "子分类": "LLM 红队与评测",
+    "enabled": false,
+    "repo_path": "humanbound/humanbound",
+    "aliases": [
+      "humanbound",
+      "humanbound/humanbound",
+      "humanbound-ai/humanbound"
+    ],
+    "open_page_only": true,
+    "open_page_url": "https://github.com/humanbound/humanbound",
+    "run_installer": false,
+    "_目录来源": "SSDLC+AISDL 清单",
+    "_备注": "清单中的 humanbound-ai/humanbound 返回 404；现仓库为 humanbound/humanbound。"
+  },
+  {
+    "id": "ssdlc_pharos",
+    "简介": "PharosOne（AI Agent 安全扫描器：运行攻击探针并输出攻击成功率报告）",
+    "分类": "安全资源",
+    "子分类": "LLM 红队与评测",
+    "enabled": false,
+    "repo_path": "pharosone/pharosone",
+    "aliases": [
+      "pharosone",
+      "pharosone/pharosone",
+      "Pharos Framework",
+      "pharosone/pharos"
+    ],
+    "open_page_only": true,
+    "open_page_url": "https://github.com/pharosone/pharosone",
+    "run_installer": false,
+    "_目录来源": "SSDLC+AISDL 清单",
+    "_备注": "清单中的 pharosone/pharos 返回 404；当前同组织仓库为 pharosone/pharosone（规模较小，约 4 星）。"
+  },
+  {
+    "id": "ssdlc_rag_redteam",
+    "简介": "rag-redteam（RAG 管线评测：测量指令注入与文档泄露成功率）",
+    "分类": "安全资源",
+    "子分类": "LLM 红队与评测",
+    "enabled": false,
+    "repo_path": "Srivatsa03/rag-redteam",
+    "aliases": [
+      "rag-redteam",
+      "Srivatsa03/rag-redteam",
+      "rag redteam"
+    ],
+    "open_page_only": true,
+    "open_page_url": "https://github.com/Srivatsa03/rag-redteam",
+    "run_installer": false,
+    "_目录来源": "SSDLC+AISDL 清单"
+  },
+  {
+    "id": "ssdlc_mcp_scanner",
+    "简介": "MCP Scanner（Cisco 开源 MCP Server 安全扫描器，发现工具与配置风险）",
+    "分类": "安全资源",
+    "子分类": "LLM 红队与评测",
+    "enabled": false,
+    "repo_path": "cisco-ai-defense/mcp-scanner",
+    "aliases": [
+      "mcp-scanner",
+      "cisco-ai-defense/mcp-scanner",
+      "MCP Scanner"
+    ],
+    "open_page_only": true,
+    "open_page_url": "https://github.com/cisco-ai-defense/mcp-scanner",
+    "run_installer": false,
+    "_目录来源": "SSDLC+AISDL 清单"
+  },
+  {
+    "id": "ssdlc_a2a_scanner",
+    "简介": "A2A Security Scanner（Cisco 开源 A2A Agent 安全扫描器）",
+    "分类": "安全资源",
+    "子分类": "LLM 红队与评测",
+    "enabled": false,
+    "repo_path": "cisco-ai-defense/a2a-scanner",
+    "aliases": [
+      "a2a-scanner",
+      "cisco-ai-defense/a2a-scanner",
+      "A2A Security Scanner"
+    ],
+    "open_page_only": true,
+    "open_page_url": "https://github.com/cisco-ai-defense/a2a-scanner",
+    "run_installer": false,
+    "_目录来源": "SSDLC+AISDL 清单"
+  },
+  {
+    "id": "ssdlc_protectrag",
+    "简介": "ProtectRAG（面向 RAG 的评测与可观测性工具）",
+    "分类": "安全资源",
+    "子分类": "LLM 红队与评测",
+    "enabled": false,
+    "repo_path": "Ritvik777/ProtectRAG",
+    "aliases": [
+      "ProtectRAG",
+      "Ritvik777/ProtectRAG"
+    ],
+    "open_page_only": true,
+    "open_page_url": "https://github.com/Ritvik777/ProtectRAG",
+    "run_installer": false,
+    "_目录来源": "SSDLC+AISDL 清单",
+    "_备注": "仓库规模很小（0 星）；按清单收录，使用前请核对维护状态。"
+  },
+  {
+    "id": "ssdlc_purplellama",
+    "简介": "PurpleLlama（Meta 开源 LLM 安全工具集：评测、基准与护栏）",
+    "分类": "安全资源",
+    "子分类": "LLM 红队与评测",
+    "enabled": false,
+    "repo_path": "meta-llama/PurpleLlama",
+    "aliases": [
+      "PurpleLlama",
+      "meta-llama/PurpleLlama"
+    ],
+    "open_page_only": true,
+    "open_page_url": "https://github.com/meta-llama/PurpleLlama",
+    "run_installer": false,
+    "_目录来源": "SSDLC+AISDL 清单"
+  },
+  {
+    "id": "ssdlc_opa",
+    "简介": "Open Policy Agent（通用开源策略引擎，统一声明式策略与准入控制）",
+    "分类": "安全资源",
+    "子分类": "运行时护栏与观测",
+    "enabled": false,
+    "repo_path": "open-policy-agent/opa",
+    "aliases": [
+      "opa",
+      "open-policy-agent/opa",
+      "Open Policy Agent"
+    ],
+    "open_page_only": true,
+    "open_page_url": "https://github.com/open-policy-agent/opa",
+    "run_installer": false,
+    "_目录来源": "SSDLC+AISDL 清单"
+  },
+  {
+    "id": "ssdlc_nemo_guardrails",
+    "简介": "NeMo Guardrails（NVIDIA 可编程安全与主题护栏库，保护 LLM/Agent 应用）",
+    "分类": "安全资源",
+    "子分类": "运行时护栏与观测",
+    "enabled": false,
+    "repo_path": "NVIDIA-NeMo/Guardrails",
+    "aliases": [
+      "Guardrails",
+      "NVIDIA-NeMo/Guardrails",
+      "NeMo Guardrails",
+      "NeMo-Guardrails"
+    ],
+    "open_page_only": true,
+    "open_page_url": "https://github.com/NVIDIA-NeMo/Guardrails",
+    "run_installer": false,
+    "_目录来源": "SSDLC+AISDL 清单",
+    "_备注": "原 NVIDIA/NeMo-Guardrails 已迁移至 NVIDIA-NeMo/Guardrails，使用现行官方地址。"
+  },
+  {
+    "id": "ssdlc_vigil",
+    "简介": "Vigil（检测提示注入、越狱与高风险 LLM 输入的护栏工具）",
+    "分类": "安全资源",
+    "子分类": "运行时护栏与观测",
+    "enabled": false,
+    "repo_path": "deadbits/vigil-llm",
+    "aliases": [
+      "vigil-llm",
+      "deadbits/vigil-llm",
+      "Vigil",
+      "protectai/vigil"
+    ],
+    "open_page_only": true,
+    "open_page_url": "https://github.com/deadbits/vigil-llm",
+    "run_installer": false,
+    "_目录来源": "SSDLC+AISDL 清单",
+    "_备注": "清单中的 protectai/vigil 已 404；同名 Vigil LLM 护栏项目现位于 deadbits/vigil-llm（最后更新 2024-01）。"
+  },
+  {
+    "id": "ssdlc_langfuse",
+    "简介": "Langfuse（开源 LLM 工程平台：AI 网关、Agent 观测、评测与提示词管理）",
+    "分类": "安全资源",
+    "子分类": "运行时护栏与观测",
+    "enabled": false,
+    "repo_path": "langfuse/langfuse",
+    "aliases": [
+      "langfuse",
+      "langfuse/langfuse"
+    ],
+    "open_page_only": true,
+    "open_page_url": "https://github.com/langfuse/langfuse",
+    "run_installer": false,
+    "_目录来源": "SSDLC+AISDL 清单"
+  },
+  {
+    "id": "ssdlc_mcp_gatehouse",
+    "简介": "mcp-gatehouse（为 MCP Server 提供权限分级、审批门禁与审计日志）",
+    "分类": "安全资源",
+    "子分类": "运行时护栏与观测",
+    "enabled": false,
+    "repo_path": "nickgeorgeseo/mcp-gatehouse",
+    "aliases": [
+      "mcp-gatehouse",
+      "nickgeorgeseo/mcp-gatehouse",
+      "nickgeorgeai/mcp-gatehouse"
+    ],
+    "open_page_only": true,
+    "open_page_url": "https://github.com/nickgeorgeseo/mcp-gatehouse",
+    "run_installer": false,
+    "_目录来源": "SSDLC+AISDL 清单",
+    "_备注": "清单中的 nickgeorgeai/mcp-gatehouse 404；现仓库为 nickgeorgeseo/mcp-gatehouse（规模较小，约 4 星）。"
+  },
+  {
+    "id": "ssdlc_openshell",
+    "简介": "OpenShell（安全、私密的自主 AI Agent 运行时）",
+    "分类": "安全资源",
+    "子分类": "运行时护栏与观测",
+    "enabled": false,
+    "repo_path": "ai-openshell/openshell",
+    "aliases": [
+      "openshell",
+      "ai-openshell/openshell",
+      "NVIDIA/openshell"
+    ],
+    "open_page_only": true,
+    "open_page_url": "https://github.com/ai-openshell/openshell",
+    "run_installer": false,
+    "_目录来源": "SSDLC+AISDL 清单",
+    "_备注": "原 NVIDIA/openshell 已迁移至 ai-openshell/openshell，使用现行官方地址。"
+  },
+  {
+    "id": "ssdlc_nuclei",
+    "简介": "Nuclei（基于模板的快速漏洞扫描器）",
+    "分类": "安全资源",
+    "子分类": "黑盒与压测",
+    "enabled": false,
+    "repo_path": "projectdiscovery/nuclei",
+    "aliases": [
+      "nuclei",
+      "projectdiscovery/nuclei"
+    ],
+    "open_page_only": true,
+    "open_page_url": "https://github.com/projectdiscovery/nuclei",
+    "run_installer": false,
+    "_目录来源": "SSDLC+AISDL 清单"
+  },
+  {
+    "id": "ssdlc_owasp_zap",
+    "简介": "OWASP ZAP（Zed Attack Proxy，开源 Web 应用安全扫描与渗透代理）",
+    "分类": "安全资源",
+    "子分类": "黑盒与压测",
+    "enabled": false,
+    "repo_path": "zaproxy/zaproxy",
+    "aliases": [
+      "zaproxy",
+      "zaproxy/zaproxy",
+      "OWASP ZAP",
+      "ZAP"
+    ],
+    "open_page_only": true,
+    "open_page_url": "https://github.com/zaproxy/zaproxy",
+    "run_installer": false,
+    "_目录来源": "SSDLC+AISDL 清单"
+  },
+  {
+    "id": "ssdlc_k6",
+    "简介": "k6（Grafana 开源负载与压力测试工具，Go 核心 + JavaScript 脚本）",
+    "分类": "安全资源",
+    "子分类": "黑盒与压测",
+    "enabled": false,
+    "repo_path": "grafana/k6",
+    "aliases": [
+      "k6",
+      "grafana/k6",
+      "Grafana k6"
+    ],
+    "open_page_only": true,
+    "open_page_url": "https://github.com/grafana/k6",
+    "run_installer": false,
+    "_目录来源": "SSDLC+AISDL 清单"
+  },
+  {
+    "id": "ssdlc_defectdojo",
+    "简介": "DefectDojo（开源漏洞管理、DevSecOps 与 ASPM 平台）",
+    "分类": "安全资源",
+    "子分类": "漏洞闭环",
+    "enabled": false,
+    "repo_path": "DefectDojo/django-DefectDojo",
+    "aliases": [
+      "django-DefectDojo",
+      "DefectDojo/django-DefectDojo",
+      "DefectDojo"
+    ],
+    "open_page_only": true,
+    "open_page_url": "https://github.com/DefectDojo/django-DefectDojo",
+    "run_installer": false,
+    "_目录来源": "SSDLC+AISDL 清单"
+  },
+  {
+    "id": "ssdlc_aigoat",
+    "简介": "AIGoat（开源 AI 安全靶场：提示注入、RAG 投毒、Agent 与 MCP 实战）",
+    "分类": "安全资源",
+    "子分类": "靶场与基准",
+    "enabled": false,
+    "repo_path": "AISecurityConsortium/AIGoat",
+    "aliases": [
+      "AIGoat",
+      "AISecurityConsortium/AIGoat",
+      "AI Goat"
+    ],
+    "open_page_only": true,
+    "open_page_url": "https://github.com/AISecurityConsortium/AIGoat",
+    "run_installer": false,
+    "_目录来源": "SSDLC+AISDL 清单"
+  },
+  {
+    "id": "ssdlc_harmbench",
+    "简介": "HarmBench（标准化自动化红队与鲁棒拒答评测框架）",
+    "分类": "安全资源",
+    "子分类": "靶场与基准",
+    "enabled": false,
+    "repo_path": "centerforaisafety/HarmBench",
+    "aliases": [
+      "HarmBench",
+      "centerforaisafety/HarmBench"
+    ],
+    "open_page_only": true,
+    "open_page_url": "https://github.com/centerforaisafety/HarmBench",
+    "run_installer": false,
+    "_目录来源": "SSDLC+AISDL 清单",
+    "_备注": "仓库最后更新 2024-08，按清单收录。"
+  },
+  {
+    "id": "ssdlc_owasp_genai_security",
+    "简介": "OWASP GenAI Security（OWASP LLM 应用 Top 10 官方项目仓库）",
+    "分类": "安全资源",
+    "子分类": "靶场与基准",
+    "enabled": false,
+    "repo_path": "GenAI-Security-Project/GenAI-LLM-Top10",
+    "aliases": [
+      "GenAI-LLM-Top10",
+      "GenAI-Security-Project/GenAI-LLM-Top10",
+      "OWASP GenAI Security",
+      "GenAI Security",
+      "OWASP LLM Top 10",
+      "OWASP/genai-security"
+    ],
+    "open_page_only": true,
+    "open_page_url": "https://github.com/GenAI-Security-Project/GenAI-LLM-Top10",
+    "run_installer": false,
+    "_目录来源": "SSDLC+AISDL 清单",
+    "_备注": "清单中的 OWASP/genai-security 返回 404；使用 OWASP GenAI Security Project 的 GenAI-LLM-Top10 官方仓库。"
+  }
+]

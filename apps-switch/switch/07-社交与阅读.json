@@ -52,7 +52,7 @@
   },
   {
     "id": "sporegram",
-    "简介": "用另一款 Switch 客户端访问 Telegram",
+    "简介": "sporegram｜用另一款 Switch 客户端访问 Telegram",
     "分类": "社交与阅读",
     "enabled": false,
     "aliases": [
@@ -61,7 +61,7 @@
       "电报"
     ],
     "repo_path": "fungalspores/sporegram",
-    "releases_url": "https://github.com/fungalspores/sporegram/releases",
+    "releases_url": "https://github.com/fungalspores/sporegram/releases/latest",
     "run_installer": false,
     "kill_before_install": false,
     "windows_installer": false,
@@ -73,8 +73,7 @@
       ".nro"
     ],
     "installer_markers": [
-      "sporegram",
-      ".nro"
+      "sporegram.nro"
     ],
     "installer_markers_match_all": true,
     "use_download_filename": true,
@@ -102,7 +101,9 @@
     },
     "download_names": [
       "sporegram.nro"
-    ]
+    ],
+    "installer_filename_regex": "^sporegram\\.nro$",
+    "_目录来源": "BoleSync"
   },
   {
     "id": "qq-for-switch",

@@ -331,13 +331,14 @@
     "repo_path": "25H/MayeNano",
     "windows_installer": true,
     "installer_extensions": [
-      ".exe",
-      ".msi"
+      ".zip"
     ],
     "process_name": "",
     "kill_before_install": false,
     "run_installer": false,
-    "url_hint": "maye"
+    "url_hint": "maye",
+    "installer_filename_regex": "MayeNano-[\\d.]+\\.zip",
+    "use_download_filename": true
   },
   {
     "id": "copytranslator",
@@ -535,71 +536,48 @@
     "enabled": false,
     "prefer_api_assets": true,
     "version_tag_as_on_github": true,
-    "releases_url": "https://bgithub.xyz/UniClipboard/UniClipboard/releases",
+    "releases_url": "https://github.com/UniClipboard/UniClipboard/releases/tag/desktop%2Fv2.3.0-build.10",
     "repo_path": "UniClipboard/UniClipboard",
-    "installer_markers_match_all": true,
-    "installer_markers": [
-      "UniClipboard_",
-      "_x64-setup.exe"
-    ],
-    "href_exclude_substrings": [
-      "arm64",
-      "portable",
-      ".sig",
-      "SHA256",
-      "cli-",
-      "darwin",
-      "linux",
-      "AppImage",
-      ".deb",
-      ".rpm"
-    ],
+    "installer_filename_regex": "uniclipboard-.+-windows-amd64-setup\\.exe",
     "windows_installer": true,
-    "download_names": [
-      "UniClipboard_{ver}_x64-setup.exe"
-    ],
-    "save_name": "UniClipboard_{ver}_x64-setup.exe",
+    "use_download_filename": true,
     "process_name": "",
     "kill_before_install": false,
-    "run_installer": true
+    "run_installer": true,
+    "installer_extensions": [
+      ".exe"
+    ],
+    "pinned_release_tag": "desktop/v2.3.0-build.10",
+    "open_page_url": "https://github.com/UniClipboard/UniClipboard/releases/tag/desktop%2Fv2.3.0-build.10"
   },
   {
     "id": "pixpin",
     "简介": "PixPin（截图/贴图/长截图/OCR；官方 CDN down.pixpin.cn，非 GitHub Release）",
     "分类": "效率",
     "enabled": false,
-    "releases_url": "https://pixpin.cn/download/",
+    "releases_url": "https://pixpin.cn/",
     "repo_path": "pixpin-cn/desktop",
     "prefer_api_assets": false,
     "version_tag_as_on_github": true,
     "installer_markers_match_all": true,
-    "installer_markers": [
-      "PixPin_cn_zh-cn_",
-      ".exe"
-    ],
     "href_exclude_substrings": [
       "dmg",
       "_uni",
       "portable"
     ],
-    "download_url_templates": [
-      "https://down.pixpin.cn/PixPin_cn_zh-cn_{ver_plain}.exe"
-    ],
     "windows_installer": true,
-    "download_names": [
-      "PixPin_cn_zh-cn_{ver}.exe"
-    ],
-    "save_name": "PixPin_cn_zh-cn_{ver}.exe",
     "process_name": "PixPin.exe",
     "kill_before_install": true,
-    "run_installer": true,
-    "url_hint": "PixPin"
+    "run_installer": false,
+    "url_hint": "PixPin",
+    "open_page_only": true,
+    "open_page_url": "https://pixpin.cn/"
   },
   {
     "id": "snipaste",
     "简介": "Snipaste（截图/贴图/OCR；官方 CDN download.snipaste.com）",
     "分类": "效率",
-    "releases_url": "https://zh.snipaste.com/download.html",
+    "releases_url": "https://www.snipaste.com/",
     "repo_path": "snipaste-cn/desktop",
     "enabled": false,
     "prefer_api_assets": false,
@@ -609,10 +587,6 @@
     "kill_before_install": false,
     "run_installer": false,
     "installer_markers_match_all": true,
-    "installer_markers": [
-      "Snipaste-",
-      "-x64.zip"
-    ],
     "href_exclude_substrings": [
       "-x86.zip",
       "arm64",
@@ -625,14 +599,9 @@
       "Snipaste-2.8",
       "Snipaste-2.7"
     ],
-    "download_url_templates": [
-      "https://download.snipaste.com/archives/Snipaste-{ver_plain}-x64.zip"
-    ],
-    "download_names": [
-      "Snipaste-{ver}-x64.zip"
-    ],
-    "save_name": "Snipaste-{ver}-x64.zip",
-    "url_hint": "Snipaste"
+    "url_hint": "Snipaste",
+    "open_page_only": true,
+    "open_page_url": "https://www.snipaste.com/"
   },
   {
     "id": "sunny_capturer",
@@ -1559,7 +1528,7 @@
   {
     "id": "handy",
     "简介": "Handy（开源语音输入；Windows x64 安装包）",
-    "分类": "效率",
+    "分类": "输入法",
     "enabled": false,
     "prefer_api_assets": true,
     "version_tag_as_on_github": true,
@@ -1602,10 +1571,14 @@
     ],
     "aliases": [
       "handy",
-      "Handy"
+      "Handy",
+      "输入法",
+      "AI 语音输入",
+      "语音输入"
     ],
     "releases_url": "https://bgithub.xyz/cjpais/Handy/releases",
-    "repo_path": "cjpais/Handy"
+    "repo_path": "cjpais/Handy",
+    "子分类": "AI 语音输入"
   },
   {
     "id": "pot",
@@ -1857,5 +1830,89 @@
     "open_page_only": true,
     "open_page_url": "https://tiez.name666.top/zh/",
     "releases_url": "https://tiez.name666.top/zh/"
+  },
+  {
+    "id": "damaihelper",
+    "简介": "DamaiHelper（大麦、淘票票、缤玩岛购票脚本）",
+    "分类": "效率",
+    "子分类": "票务工具",
+    "enabled": false,
+    "repo_path": "Guyungy/damaihelper",
+    "open_page_only": true,
+    "open_page_url": "https://github.com/Guyungy/damaihelper",
+    "run_installer": false,
+    "aliases": [
+      "damaihelper",
+      "多平台抢票",
+      "演唱会",
+      "大麦",
+      "淘票票",
+      "缤玩岛"
+    ]
+  },
+  {
+    "id": "damai-ticket-purchase",
+    "简介": "Ticket Purchase（大麦 Web 与移动端购票自动化脚本）",
+    "分类": "效率",
+    "子分类": "票务工具",
+    "enabled": false,
+    "repo_path": "WECENG/ticket-purchase",
+    "open_page_only": true,
+    "open_page_url": "https://github.com/WECENG/ticket-purchase",
+    "run_installer": false,
+    "aliases": [
+      "ticket-purchase",
+      "大麦抢票",
+      "Web 购票",
+      "移动端购票"
+    ]
+  },
+  {
+    "id": "selfuse-ticket-bot",
+    "简介": "Self-use Ticket Bot（海外场次余票辅助项目）",
+    "分类": "效率",
+    "子分类": "票务工具",
+    "enabled": false,
+    "repo_path": "brokenleg13/selfuse-ticket-bot",
+    "open_page_only": true,
+    "open_page_url": "https://github.com/brokenleg13/selfuse-ticket-bot",
+    "run_installer": false,
+    "aliases": [
+      "selfuse-ticket-bot",
+      "捡漏",
+      "余票",
+      "YES24",
+      "Melon Ticket",
+      "Interpark"
+    ]
+  },
+  {
+    "id": "blurt",
+    "简介": "Blurt / 口喷鸡（语音输入与远程控制，Windows x64 测试版，安装程序未签名）",
+    "分类": "输入法",
+    "repo_path": "AGIHunt/blurt",
+    "enabled": false,
+    "run_installer": false,
+    "prefer_api_assets": true,
+    "version_tag_as_on_github": true,
+    "use_download_filename": true,
+    "installer_extensions": [
+      ".exe"
+    ],
+    "installer_markers": [
+      "Blurt_",
+      "x64-setup.exe"
+    ],
+    "installer_markers_match_all": true,
+    "releases_url": "https://github.com/AGIHunt/blurt/releases",
+    "aliases": [
+      "Blurt",
+      "口喷鸡",
+      "语音输入",
+      "输入法",
+      "AI 语音输入"
+    ],
+    "pinned_release_tag": "v1.2.0",
+    "子分类": "AI 语音输入"
   }
 ]
