@@ -8537,19 +8537,29 @@
   },
   {
     "id": "local_llm_locally_uncensored",
-    "简介": "Locally Uncensored（本地 AI 工作室：对话、图像/视频生成与编程 Agent）",
+    "简介": "Locally Uncensored（本地 AI 工作室：对话、图像/视频生成与编程 Agent） · Windows x64",
     "分类": "AI",
     "子分类": "本地模型",
     "enabled": false,
     "repo_path": "PurpleDoubleD/locally-uncensored",
     "aliases": [
       "locally-uncensored",
-      "PurpleDoubleD/locally-uncensored"
+      "PurpleDoubleD/locally-uncensored",
+      "本地AI工作室",
+      "图像生成",
+      "视频生成"
     ],
-    "open_page_only": true,
-    "open_page_url": "https://github.com/PurpleDoubleD/locally-uncensored",
     "run_installer": false,
-    "_目录来源": "本地大模型精选"
+    "_目录来源": "本地大模型精选",
+    "releases_url": "https://github.com/PurpleDoubleD/locally-uncensored/releases",
+    "prefer_api_assets": true,
+    "version_tag_as_on_github": true,
+    "use_download_filename": true,
+    "installer_extensions": [
+      ".exe"
+    ],
+    "installer_filename_regex": "^Locally\\.Uncensored_[0-9][0-9.]*_x64\\-setup\\.exe$",
+    "url_hint": "locally.uncensored_"
   },
   {
     "id": "local_llm_ods",
@@ -12948,5 +12958,47 @@
       "模型下载",
       "向量与知识库模型"
     ]
+  },
+  {
+    "id": "kokon",
+    "简介": "Kokon（本地 AI 修图，自然语言编辑照片，支持 MCP） · Windows x64",
+    "分类": "AI",
+    "子分类": "图像与视频生成",
+    "aliases": [
+      "AI修图",
+      "图片编辑",
+      "Qwen-Image",
+      "MCP"
+    ],
+    "enabled": false,
+    "repo_path": "GabrieleLozupone/kokon",
+    "releases_url": "https://github.com/GabrieleLozupone/kokon/releases",
+    "prefer_api_assets": true,
+    "version_tag_as_on_github": true,
+    "use_download_filename": true,
+    "run_installer": false,
+    "installer_extensions": [
+      ".exe"
+    ],
+    "installer_filename_regex": "^Kokon_[0-9][0-9.]*_x64\\-setup\\.exe$",
+    "url_hint": "kokon_"
+  },
+  {
+    "id": "graphless",
+    "简介": "Graphless（本地 AI 生图、姿态控制、局部重绘与视频生成，源码安装）",
+    "分类": "AI",
+    "子分类": "图像与视频生成",
+    "repo_path": "brandofsacrifice/graphless",
+    "aliases": [
+      "SDXL",
+      "ControlNet",
+      "Wan 2.2",
+      "WSL2",
+      "局部修图"
+    ],
+    "open_page_only": true,
+    "open_page_url": "https://github.com/brandofsacrifice/graphless",
+    "enabled": false,
+    "run_installer": false
   }
 ]
