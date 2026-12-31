@@ -10995,5 +10995,24 @@
       "Qwen3-ASR",
       "千问语音识别"
     ]
+  },
+  {
+    "id": "ai_pick_dsh_go",
+    "简介": "DSH Go（把 DeepSeek Harness、Claude Code、Codex 等 Agent 装进口袋；手机运行，也能远程控电脑）",
+    "分类": "AI",
+    "子分类": "Agent 工作台",
+    "enabled": false,
+    "repo_path": "ccch1mneyyy/dsh-go",
+    "aliases": [
+      "dsh-go",
+      "ccch1mneyyy/dsh-go",
+      "DSH Go",
+      "DSH Run",
+      "手机 Agent"
+    ],
+    "open_page_only": true,
+    "open_page_url": "https://github.com/ccch1mneyyy/dsh-go",
+    "run_installer": false,
+    "_目录来源": "GitHub AI 精选"
   }
 ]

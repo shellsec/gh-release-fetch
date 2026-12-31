@@ -4403,14 +4403,15 @@
   },
   {
     "id": "sec_pick_artex",
-    "简介": "ARTEX（AI 自主渗透测试系统：自托管、多 Agent、证据链绑定；社区延续版）",
+    "简介": "ARTEX（BaaRai 社区延续版：多智能体双图谱、MITM 流量证据、审批、范围控制、沙箱与 Kubernetes）",
     "分类": "安全资源",
     "子分类": "开源 Agent",
     "enabled": false,
     "repo_path": "BaaRai/ARTEX",
     "aliases": [
       "ARTEX",
-      "BaaRai/ARTEX"
+      "BaaRai/ARTEX",
+      "BaaRai ARTEX"
     ],
     "open_page_only": true,
     "open_page_url": "https://github.com/BaaRai/ARTEX",
@@ -5820,5 +5821,41 @@
     "run_installer": false,
     "_目录来源": "SSDLC+AISDL 清单",
     "_备注": "清单中的 OWASP/genai-security 返回 404；使用 OWASP GenAI Security Project 的 GenAI-LLM-Top10 官方仓库。"
+  },
+  {
+    "id": "sec_pick_brtex",
+    "简介": "BRTEX（ARTEX 自用魔改版：保留双图谱与流量证据，增加断流续写、故障重试、主 Agent 有界续跑和模型轮转）",
+    "分类": "安全资源",
+    "子分类": "开源 Agent",
+    "enabled": false,
+    "repo_path": "ThanatosXingYu/BRTEX",
+    "aliases": [
+      "BRTEX",
+      "ThanatosXingYu/BRTEX",
+      "ARTEX 魔改版",
+      "ARTEX 自用魔改版"
+    ],
+    "open_page_only": true,
+    "open_page_url": "https://github.com/ThanatosXingYu/BRTEX",
+    "run_installer": false,
+    "_目录来源": "GitHub AI 精选"
+  },
+  {
+    "id": "sec_pick_ruoji6_artex",
+    "简介": "RuoJi6/ARTEX（ARTEX 原作者维护版：Docker 沙箱、网关、审批记录、UA 随机化，保留完整 Planner/Worker）",
+    "分类": "安全资源",
+    "子分类": "开源 Agent",
+    "enabled": false,
+    "repo_path": "RuoJi6/ARTEX",
+    "aliases": [
+      "ARTEX",
+      "RuoJi6/ARTEX",
+      "RuoJi6",
+      "ARTEX 原作者维护版"
+    ],
+    "open_page_only": true,
+    "open_page_url": "https://github.com/RuoJi6/ARTEX",
+    "run_installer": false,
+    "_目录来源": "GitHub AI 精选"
   }
 ]
