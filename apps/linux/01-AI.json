@@ -4582,66 +4582,82 @@
   },
   {
     "id": "locmodel-linux-x64-appimage",
-    "简介": "LocModel 3.3.0（本地模型、GGUF 与图像视频生成 · Linux x64 AppImage）",
+    "简介": "LocModel 3.9.8（Linux x64 AppImage · 免安装）",
     "分类": "AI",
     "子分类": "本地模型",
     "enabled": false,
-    "open_page_url": "https://locmodel.com/",
-    "run_installer": false,
-    "aliases": [
-      "LocModel",
-      "本地大模型",
-      "GGUF"
-    ],
-    "open_page_only": true,
-    "releases_url": "https://locmodel.com/"
-  },
-  {
-    "id": "locmodel-linux-arm64-appimage",
-    "简介": "LocModel 3.3.0（本地模型、GGUF 与图像视频生成 · Linux ARM64 AppImage）",
-    "分类": "AI",
-    "子分类": "本地模型",
-    "enabled": false,
-    "open_page_url": "https://locmodel.com/",
-    "run_installer": false,
-    "aliases": [
-      "LocModel",
-      "本地大模型",
-      "GGUF"
-    ],
-    "open_page_only": true,
-    "releases_url": "https://locmodel.com/"
-  },
-  {
-    "id": "locmodel-linux-x64-deb",
-    "简介": "LocModel 3.3.0（本地模型、GGUF 与图像视频生成 · Linux x64 DEB）",
-    "分类": "AI",
-    "子分类": "本地模型",
-    "enabled": false,
-    "fixed_download_url": "https://locmodel.com/LocModel_3.3.0_amd64.deb",
-    "open_page_url": "https://locmodel.com/",
+    "fixed_download_url": "https://dl.locmodel.com/LocModel_3.9.8_amd64.AppImage",
+    "open_page_url": "https://locmodel.com/#download",
     "run_installer": false,
     "use_download_filename": true,
     "aliases": [
       "LocModel",
+      "Loc Model",
       "本地大模型",
-      "GGUF"
+      "GGUF",
+      "本地 AI 工作室",
+      "amd64",
+      "x86_64",
+      "portable"
+    ]
+  },
+  {
+    "id": "locmodel-linux-arm64-appimage",
+    "简介": "LocModel 3.8.0（Linux ARM64 AppImage · 免安装）",
+    "分类": "AI",
+    "子分类": "本地模型",
+    "enabled": false,
+    "fixed_download_url": "https://dl.locmodel.com/LocModel_3.8.0_aarch64.AppImage",
+    "open_page_url": "https://locmodel.com/#download",
+    "run_installer": false,
+    "use_download_filename": true,
+    "aliases": [
+      "LocModel",
+      "Loc Model",
+      "本地大模型",
+      "GGUF",
+      "本地 AI 工作室",
+      "aarch64",
+      "portable"
+    ]
+  },
+  {
+    "id": "locmodel-linux-x64-deb",
+    "简介": "LocModel 3.9.8（Linux x64 DEB · Ubuntu / Debian）",
+    "分类": "AI",
+    "子分类": "本地模型",
+    "enabled": false,
+    "fixed_download_url": "https://dl.locmodel.com/LocModel_3.9.8_amd64.deb",
+    "open_page_url": "https://locmodel.com/#download",
+    "run_installer": false,
+    "use_download_filename": true,
+    "aliases": [
+      "LocModel",
+      "Loc Model",
+      "本地大模型",
+      "GGUF",
+      "本地 AI 工作室",
+      "amd64",
+      "x86_64"
     ]
   },
   {
     "id": "locmodel-linux-arm64-deb",
-    "简介": "LocModel 3.3.0（本地模型、GGUF 与图像视频生成 · Linux ARM64 DEB）",
+    "简介": "LocModel 3.8.0（Linux ARM64 DEB · Ubuntu / Debian）",
     "分类": "AI",
     "子分类": "本地模型",
     "enabled": false,
-    "fixed_download_url": "https://locmodel.com/LocModel_3.3.0_arm64.deb",
-    "open_page_url": "https://locmodel.com/",
+    "fixed_download_url": "https://dl.locmodel.com/LocModel_3.8.0_arm64.deb",
+    "open_page_url": "https://locmodel.com/#download",
     "run_installer": false,
     "use_download_filename": true,
     "aliases": [
       "LocModel",
+      "Loc Model",
       "本地大模型",
-      "GGUF"
+      "GGUF",
+      "本地 AI 工作室",
+      "aarch64"
     ]
   },
   {

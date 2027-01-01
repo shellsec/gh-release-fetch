@@ -4810,18 +4810,91 @@
   },
   {
     "id": "locmodel-windows-x64",
-    "简介": "LocModel 3.3.0（本地模型、GGUF 与图像视频生成 · Windows x64 安装包）",
+    "简介": "LocModel 3.9.8（Windows x64 安装版 · 本地大模型、GGUF、图像、视频与音频）",
     "分类": "AI",
     "子分类": "本地模型",
     "enabled": false,
-    "fixed_download_url": "https://locmodel.com/LocModel_3.3.0_x64-setup.exe",
-    "open_page_url": "https://locmodel.com/",
+    "fixed_download_url": "https://dl.locmodel.com/LocModel_3.9.8_x64-setup.exe",
+    "open_page_url": "https://locmodel.com/#download",
     "run_installer": false,
     "use_download_filename": true,
     "aliases": [
       "LocModel",
+      "Loc Model",
       "本地大模型",
-      "GGUF"
+      "GGUF",
+      "本地 AI 工作室",
+      "Windows 10/11",
+      "安装包",
+      "setup"
+    ]
+  },
+  {
+    "id": "locmodel_windows_arm64",
+    "简介": "LocModel 3.9.8（Windows ARM64 安装版 · 本地模型与 GGUF 对话）",
+    "分类": "AI",
+    "子分类": "本地模型",
+    "enabled": false,
+    "fixed_download_url": "https://dl.locmodel.com/LocModel_3.9.8_arm64-setup.exe",
+    "open_page_url": "https://locmodel.com/#download",
+    "run_installer": false,
+    "use_download_filename": true,
+    "aliases": [
+      "LocModel",
+      "Loc Model",
+      "本地大模型",
+      "GGUF",
+      "本地 AI 工作室",
+      "骁龙",
+      "Snapdragon",
+      "Windows on ARM",
+      "aarch64",
+      "locmodel-windows-arm64"
+    ]
+  },
+  {
+    "id": "locmodel_windows_x64_offline",
+    "简介": "LocModel 3.9.8（Windows x64 离线安装版 · 内置 WebView2）",
+    "分类": "AI",
+    "子分类": "本地模型",
+    "enabled": false,
+    "fixed_download_url": "https://offline.locmodel.com/LocModel_3.9.8_x64-offline-setup.exe",
+    "open_page_url": "https://locmodel.com/#download",
+    "run_installer": false,
+    "use_download_filename": true,
+    "aliases": [
+      "LocModel",
+      "Loc Model",
+      "本地大模型",
+      "GGUF",
+      "本地 AI 工作室",
+      "离线安装包",
+      "offline",
+      "WebView2",
+      "locmodel-windows-x64-offline"
+    ]
+  },
+  {
+    "id": "locmodel_windows_x64_portable",
+    "简介": "LocModel 3.9.8（Windows x64 便携版 ZIP · 解压即用，数据保存在程序目录）",
+    "分类": "AI",
+    "子分类": "本地模型",
+    "enabled": false,
+    "fixed_download_url": "https://offline.locmodel.com/LocModel_3.9.8_x64-portable.zip",
+    "open_page_url": "https://locmodel.com/#download",
+    "run_installer": false,
+    "use_download_filename": true,
+    "aliases": [
+      "LocModel",
+      "Loc Model",
+      "本地大模型",
+      "GGUF",
+      "本地 AI 工作室",
+      "免安装",
+      "绿色版",
+      "portable",
+      "U 盘",
+      "locmodel-windows-x64-portable"
     ]
   },
   {

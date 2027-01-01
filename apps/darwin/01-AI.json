@@ -4992,18 +4992,26 @@
   },
   {
     "id": "locmodel-macos-universal",
-    "简介": "LocModel 3.3.0（本地模型、GGUF 与图像视频生成 · macOS Universal DMG，未签名）",
+    "简介": "LocModel 3.9.8（macOS 通用版 DMG · 支持 Apple 芯片与 Intel Mac）",
     "分类": "AI",
     "子分类": "本地模型",
     "enabled": false,
-    "fixed_download_url": "https://locmodel.com/LocModel_3.3.0_universal.dmg",
-    "open_page_url": "https://locmodel.com/",
+    "fixed_download_url": "https://dl.locmodel.com/LocModel_3.9.8_universal.dmg",
+    "open_page_url": "https://locmodel.com/#download",
     "run_installer": false,
     "use_download_filename": true,
     "aliases": [
       "LocModel",
+      "Loc Model",
       "本地大模型",
-      "GGUF"
+      "GGUF",
+      "本地 AI 工作室",
+      "Universal",
+      "Apple Silicon",
+      "Intel Mac",
+      "MLX",
+      "arm64",
+      "x64"
     ]
   },
   {
