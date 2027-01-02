@@ -2,6 +2,8 @@
 from __future__ import annotations
 
 from concurrent.futures import ThreadPoolExecutor
+from contextlib import nullcontext
+import errno
 import hashlib
 import json
 import os
@@ -12,6 +14,8 @@ import time
 from urllib.parse import urlsplit
 
 import requests
+from tools.download_checks import PARALLEL_THRESHOLD, require_space
+from tools.gui_language import tr
 
 # Candidate services, not a promise of availability. Direct is always included.
 ROUTES = (
@@ -86,6 +90,8 @@ def failure_details(exc):
                 else "connection"}
     if isinstance(exc, ValueError):
         return {"reason": "validation"}
+    if isinstance(exc, OSError) and exc.errno == errno.ENOSPC:
+        return {"reason": "space"}
     if isinstance(exc, OSError):
         return {"reason": "storage"}
     return {"reason": "other"}
@@ -104,12 +110,13 @@ def check_pause(cancelled):
         raise DownloadPaused("已暂停，分片已保留")
 
 
-def available_target(path):
-    """Keep existing files and other tasks' partial downloads intact."""
+def available_target(path, *, extract=False):
+    """Keep existing files, extraction directories and other tasks' partial downloads intact."""
     path = Path(path)
     candidate = path
     counter = 1
-    while candidate.exists() or candidate.with_name(candidate.name + ".parts").exists():
+    while (os.path.lexists(candidate) or os.path.lexists(candidate.with_name(candidate.name + ".parts"))
+           or (extract and os.path.lexists(candidate.with_suffix("")))):
         counter += 1
         candidate = path.with_name(f"{path.stem} ({counter}){path.suffix}")
     return candidate
@@ -181,16 +188,59 @@ def _range_info(response, start, end=None, total=None):
     return size
 
 
+def _publish(source, destination, *, preserve):
+    """Make the completed file visible without overwriting a late arrival."""
+    if not preserve:
+        os.replace(source, destination)
+        return
+    try:
+        if os.name == "nt":
+            os.rename(source, destination)  # Windows refuses an existing destination.
+        else:
+            try:
+                os.link(source, destination)
+            except FileExistsError:
+                raise
+            except OSError as exc:
+                if exc.errno not in (errno.EPERM, errno.EOPNOTSUPP, errno.ENOSYS):
+                    raise
+                # FAT and some network drives cannot create hard links.
+                with destination.open("xb"):
+                    pass
+                os.replace(source, destination)
+            else:
+                source.unlink()
+    except FileExistsError as exc:
+        raise FileExistsError(tr("目标文件已出现，已保留原文件。请重试。")) from exc
+
+
+def _reuse(guard, digest, validator, report, cancelled, on_status, **metadata):
+    if guard is None:
+        return None
+    match = guard.existing(digest, lambda: check_pause(cancelled), **metadata)
+    if not match:
+        return None
+    path, reason = match
+    if validator:
+        validator(path)
+    check_pause(cancelled)
+    if on_status:
+        on_status("reused", reason, path.stat().st_size)
+    report(tr("已校验并复用本地文件：{name}").format(name=path.name))
+    return path
+
+
 def download_url(url, destination, *, threads=4, digest=None, validator=None, report=print,
-                 request=None, min_parallel_size=4 * 1048576, cancelled=None, _stream=False,
-                 work_dir=None, on_status=None):
+                 request=None, min_parallel_size=PARALLEL_THRESHOLD, cancelled=None, _stream=False,
+                 work_dir=None, on_status=None, guard=None):
     """Resume only against the same URL, size and strong ETag; never mix routes."""
     check_pause(cancelled)
+    if digest and (existing := _reuse(guard, digest, validator, report, cancelled, on_status)):
+        return existing
     request = request or requests.get
     destination = Path(destination)
     destination.parent.mkdir(parents=True, exist_ok=True)
     work = Path(work_dir) if work_dir else destination.with_name(destination.name + ".parts")
-    work.mkdir(parents=True, exist_ok=True)
     meta_path = work / "state.json"
     with request(url, headers=HEADERS if _stream else {**HEADERS, "Range": "bytes=0-0"},
                       stream=True, timeout=(8, 20)) as response:
@@ -206,7 +256,10 @@ def download_url(url, destination, *, threads=4, digest=None, validator=None, re
             if probe:
                 total = int(probe[1])
         etag = response.headers.get("ETag", "")
-    strong = bool(etag and not etag.startswith("W/"))
+    if not digest and (existing := _reuse(guard, None, validator, report, cancelled, on_status,
+                                         url=url, etag=etag, size=total)):
+        return existing
+    strong = bool(re.fullmatch(r'"[^"]+"', etag))
     count = min(max(1, threads), 8, total) if ranged and total >= min_parallel_size else 1
     state = dict(url=url, total=total, etag=etag, count=count)
     old = None
@@ -216,18 +269,26 @@ def download_url(url, destination, *, threads=4, digest=None, validator=None, re
         pass
     resume = ranged and strong and old == state
     if not resume:
-        for part in work.glob("*.part"):
+        for part in work.glob("[0-7].part"):
             part.unlink()
-    atomic_json(meta_path, state)
-    report(f"下载：{count} 连接；" + ("恢复已有进度" if resume else "新任务"))
     progress_lock = threading.Lock()
     progress = {"parts": [0] * count, "last": 0.0}
     if resume:
         for index in range(count):
             part = work / f"{index}.part"
+            length = total * (index + 1) // count - total * index // count
+            if part.exists() and part.stat().st_size > length:
+                part.unlink()
             progress["parts"][index] = part.stat().st_size if part.exists() else 0
     started = time.monotonic()
     resumed_bytes = sum(progress["parts"])
+    # Recheck the destination, not the system drive. Never charge for valid
+    # partial bytes twice. Unknown-length streams are checked as they grow.
+    require_space(work, total or (guard.size if guard else None), threads=count,
+                  parallel_threshold=min_parallel_size, resumed=resumed_bytes, on_status=on_status)
+    work.mkdir(parents=True, exist_ok=True)
+    atomic_json(meta_path, state)
+    report(f"下载：{count} 连接；" + ("恢复已有进度" if resume else "新任务"))
     if on_status:
         on_status("resume", resumed_bytes)
 
@@ -266,8 +327,12 @@ def download_url(url, destination, *, threads=4, digest=None, validator=None, re
                         if strong and response.headers.get("ETag") != etag:
                             raise ValueError("文件已变化，请重新下载")
                     with part.open("ab" if offset else "wb") as output:
+                        next_check = 0
                         for chunk in response.iter_content(65536):
                             check_pause(cancelled)
+                            if not total and output.tell() >= next_check:
+                                require_space(work, len(chunk))
+                                next_check = output.tell() + 8 * 1024 * 1024
                             output.write(chunk)
                             with progress_lock:
                                 progress["parts"][index] = output.tell()
@@ -295,36 +360,53 @@ def download_url(url, destination, *, threads=4, digest=None, validator=None, re
         return download_url(url, destination, threads=1, digest=digest,
                             validator=validator, report=report, request=request,
                             min_parallel_size=min_parallel_size, cancelled=cancelled, _stream=True,
-                            work_dir=work, on_status=on_status)
+                            work_dir=work, on_status=on_status, guard=guard)
     if on_status:
         on_status("verify")
-    assembled = work / "assembled"
+    assembled = work / "assembled" if count > 1 else parts[0]
     sha = hashlib.sha256()
-    with assembled.open("wb") as output:
-        for part in parts:
-            with part.open("rb") as source:
-                while chunk := source.read(1048576):
-                    check_pause(cancelled)
-                    sha.update(chunk)
-                    output.write(chunk)
-    if not assembled.stat().st_size:
-        raise ValueError("空文件")
-    if digest and sha.hexdigest() != digest.removeprefix("sha256:").lower():
-        # A bad completed part must not be reused indefinitely.
-        for part in parts:
-            part.unlink()
-        raise ValueError("SHA256 校验失败，已清理损坏分片")
-    if validator:
-        try:
-            validator(assembled)
-        except (ValueError, OSError) as exc:
+    if count > 1:
+        require_space(work, total)
+    try:
+        with (assembled.open("wb") if count > 1 else nullcontext()) as output:
+            for part in parts:
+                with part.open("rb") as source:
+                    while chunk := source.read(1048576):
+                        check_pause(cancelled)
+                        sha.update(chunk)
+                        if output is not None:
+                            output.write(chunk)
+        if not assembled.stat().st_size:
+            raise ValueError("空文件")
+        if digest and sha.hexdigest() != digest.removeprefix("sha256:").lower():
+            # A bad completed part must not be reused indefinitely.
             for part in parts:
                 part.unlink()
-            raise ValueError(f"文件内容校验失败：{exc}") from exc
-    check_pause(cancelled)
-    os.replace(assembled, destination)
+            raise ValueError("SHA256 校验失败，已清理损坏分片")
+        if validator:
+            try:
+                validator(assembled)
+            except (ValueError, OSError) as exc:
+                if isinstance(exc, OSError) and exc.errno == errno.ENOSPC:
+                    raise
+                for part in parts:
+                    part.unlink()
+                raise ValueError(f"文件内容校验失败：{exc}") from exc
+        check_pause(cancelled)
+        _publish(assembled, destination, preserve=guard is not None)
+    finally:
+        # A merge is reproducible from the parts. Keep only the resumable bytes
+        # on cancellation, failed integrity checks or disk-full errors.
+        if count > 1:
+            assembled.unlink(missing_ok=True)
+    if guard:
+        try:
+            guard.record(destination, url, etag, destination.stat().st_size, sha.hexdigest())
+        except OSError:
+            report(tr("文件已保存，未能写入本地校验记录。"))
     for part in parts:
-        part.unlink()
+        if part != assembled:
+            part.unlink()
     meta_path.unlink()
     if not any(work.iterdir()):
         work.rmdir()
@@ -332,7 +414,10 @@ def download_url(url, destination, *, threads=4, digest=None, validator=None, re
 
 
 def download(url, destination, *, route="auto", threads=4, digest=None, validator=None, report=print,
-             cancelled=None, on_status=None, history=None):
+             cancelled=None, on_status=None, history=None, guard=None):
+    check_pause(cancelled)
+    if digest and (existing := _reuse(guard, digest, validator, report, cancelled, on_status)):
+        return existing
     route = normalize_route(route)
     failures = []
     destination = Path(destination)
@@ -372,7 +457,7 @@ def download(url, destination, *, route="auto", threads=4, digest=None, validato
         try:
             work = primary if not previous or target == previous else primary / ("route-" + name)
             result = download_url(target, destination, threads=threads, digest=digest, validator=validator,
-                                  report=report, cancelled=cancelled, work_dir=work, on_status=on_status)
+                                  report=report, cancelled=cancelled, work_dir=work, on_status=on_status, guard=guard)
             if learn:
                 history.record(url, name)
             return result

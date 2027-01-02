@@ -14,6 +14,7 @@ from tools import app_list, custom_catalog
 from tools import page_index_update
 from tools.download_engine import atomic_json
 from tools.gui_tasks import extract_links
+from tools.release_choices import tag_channel
 from tools.gui_copy import CopyMenu, project as copy_project, select_target
 from tools.gui_language import tr
 from tools.gui_link_converter import LinkConverter
@@ -503,11 +504,15 @@ class Library:
         tasks = []
         for old in selected:
             task = dict(old, id=uuid4().hex, state="waiting", message="", output=output, target=None)
-            for field in ("result", "resolved_url", "reserved_target"):
+            for field in ("result", "resolved_url", "reserved_target", "reused", "conflict", "space",
+                          "transfer_attempts", "force_download", "mcp"):
                 task.pop(field, None)
             kind = task["kind"]
             if latest:
                 task.pop("catalog_asset", None)
+                if kind in ("release", "release-latest") or old.get("release_asset"):
+                    task.pop("digest", None)
+                    task.pop("asset_size", None)
             if not latest and old.get("resolved_url"):
                 task.update(kind="direct", source=old["resolved_url"], target=str(Path(output) / (task.get("platform") or "repository") / Path(old.get("result") or "download").name))
                 if kind in ("release", "release-latest"):
@@ -604,6 +609,13 @@ class Library:
                             and row["app"]["id"] == task.get("source")), task)
         if repo := self.watchlist.repo_for(project):
             tag = project.get("pinned_release_tag") or project.get("release_tag_hint") or ""
+            if not tag and (task.get("release_asset") or task["kind"] in ("release", "release-latest")):
+                try:
+                    tag = parse_repository(task.get("resolved_url") or task["source"])["ref"]
+                except ValueError:
+                    pass
+            actions.append((tr("历史版本"), lambda: self.app.release_history(repo, task.get("platform"),
+                                                                             channel=tag_channel(tag))))
             actions.append((tr("关注项目"), lambda: self.watchlist.add(repo, task.get("platform"), tag)))
         return self.app.popup(event, actions)
 

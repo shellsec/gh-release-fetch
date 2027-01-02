@@ -1,10 +1,10 @@
 """Public model metadata and safe file routing for the desktop MCP worker."""
 import re
-from urllib.parse import quote, unquote, urlsplit
+from urllib.parse import quote
 
 import requests
 
-from tools.gui_link_converter import HF_MIRROR, direct_only, model_file
+from tools.link_formats import HF_MIRROR, REPO, model_file, model_location, public_url
 
 PAGE = {"type": "integer", "minimum": 1}
 SIZE = dict(PAGE, maximum=100)
@@ -12,7 +12,6 @@ PROVIDER = {"type": "string", "enum": ["huggingface", "modelscope"]}
 ROUTE = {"type": "string", "enum": ["auto", "direct", HF_MIRROR]}
 HF = "https://huggingface.co"
 MS = "https://modelscope.cn"
-REPO = re.compile(r"[\w-][\w.-]*/[\w-][\w.-]*")
 QUANT = re.compile(r"(?i)(?<![a-z0-9])(?:i?q[0-9](?:_[a-z0-9]+)*|[bf]?f(?:16|32)|int[48]|fp[48]|awq|gptq)(?![a-z0-9])")
 
 
@@ -28,22 +27,6 @@ def paginate(items, args):
     end = page * size
     return dict(page=page, page_size=size, total=len(items), has_more=end < len(items),
                 items=items[end-size:end])
-
-
-def public_url(url):
-    if not isinstance(url, str) or len(url) > 8192:
-        raise ValueError("Expected a public HTTPS URL.")
-    parsed = urlsplit(url)
-    decoded = unquote(unquote(url))
-    if (parsed.scheme != "https" or not parsed.hostname or parsed.username is not None
-            or parsed.fragment or "\\" in decoded or any(c.isspace() for c in url)
-            or any(ord(c) < 32 for c in decoded)
-            or re.search(r"(?i)(?:hf_|gh[pousr]_|github_pat_)[a-z0-9_]{12,}|https?://[^/]*@", decoded)
-            or "?" in unquote(unquote(parsed.path)) or "#" in unquote(unquote(parsed.path))
-            or parsed.query not in ("", "download=true", "download=1")
-            or direct_only(parsed._replace(query="").geturl())):
-        raise ValueError("Only public links without credentials, signatures or extra parameters are accepted.")
-    return parsed
 
 
 def metadata(url, **kwargs):
@@ -116,43 +99,60 @@ def files(source, repo, revision=None):
     for path, size, digest in rows:
         if any(p in ("", ".", "..") for p in path.split("/")) or any(c in path for c in "\\?#"):
             continue
+        try:
+            model_location(base + quote(path))
+        except ValueError:
+            continue
         match = QUANT.search(path)
         result[path] = dict(path=path, size_bytes=size, sha256=digest, url=base + quote(path),
                             quantization=match[0].upper() if match else None)
     return result
 
 
+def repository_files(url):
+    loc = model_location(url)
+    if not loc or loc[3]:
+        raise ValueError("Use a Hugging Face or ModelScope model repository URL.")
+    source, repo, revision, _, prefix = loc
+    entries = files(source, repo, revision)
+    return source, repo, {p: item for p, item in entries.items() if p.startswith(prefix)}
+
+
 def preview(args):
-    source = provider(args)
     paging(args)
     query = args.get("filter", "").casefold()
-    items = files(source, args["model_id"])
-    return dict(provider=source, model_id=args["model_id"],
+    url = args.get("url")
+    if url:
+        if "model_id" in args or "provider" in args:
+            raise ValueError("Use url alone or provider and model_id.")
+        source, repo, items = repository_files(url)
+    else:
+        source, repo = provider(args), args.get("model_id")
+        if not isinstance(repo, str):
+            raise ValueError("Provide url or model_id.")
+        items = files(source, repo)
+    return dict(provider=source, model_id=repo,
                 **paginate([items[p] for p in sorted(items) if query in p.casefold()], args))
 
 
 def model_target(url, route, cache):
-    address = public_url(url)
+    public_url(url)
     if route not in ROUTE["enum"]:
         raise ValueError("Unknown model route.")
-    if address.hostname == "modelscope.cn":
-        if address.netloc != "modelscope.cn" or not address.path.startswith("/models/") or route == HF_MIRROR:
-            raise ValueError("Use a ModelScope resolve file URL and direct route.")
-        source, path = "modelscope", address.path[len("/models/"):]
-    elif model_file(url, False) is not None:
-        source, path = "huggingface", address.path[1:]
-    else:
+    loc = model_location(url)
+    if not loc:
         if route == HF_MIRROR:
             raise ValueError("Mirror supports Hugging Face model files only.")
         return None
-    parts = path.split("/", 4)
-    if (len(parts) != 5 or parts[2] not in ("resolve", "blob")
-            or not re.fullmatch(r"[\w-][\w.-]*", parts[3])):
+    source, repo, revision, path, _ = loc
+    if not path:
         raise ValueError("Select a specific model file.")
-    key = (source, "/".join(parts[:2]), parts[3])
+    if source == "modelscope" and route == HF_MIRROR:
+        raise ValueError("ModelScope supports direct download only.")
+    key = (source, repo, revision)
     if key not in cache:
         cache[key] = files(*key)
-    item = cache[key].get(unquote(parts[4]))
+    item = cache[key].get(path)
     if not item:
         raise ValueError("Model file not found.")
     official = item["url"]

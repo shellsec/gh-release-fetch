@@ -1,4 +1,4 @@
-"""Manual GitHub and Hugging Face link conversion and local QR generation."""
+"""Manual GitHub, ModelScope and Hugging Face link conversion and local QR generation."""
 from concurrent.futures import ThreadPoolExecutor
 from io import BytesIO
 import os
@@ -19,69 +19,10 @@ import requests
 from tools.download_engine import HEADERS, ROUTES
 from tools.gui_language import tr
 from tools.gui_link_history import LinkHistory
-
-
-GITHUB_HOSTS = {
-    "github.com", "raw.githubusercontent.com", "gist.github.com",
-    "gist.githubusercontent.com", "codeload.github.com",
-    "release-assets.githubusercontent.com", "objects.githubusercontent.com",
-}
-
-
-HF_MIRROR = "hf-mirror.com"
-HF_HOSTS = {"huggingface.co", HF_MIRROR}
-
-
-def model_file(value, mirror=True, *, allow_page=False):
-    """Return a public model file URL, never forward credentials or model pages."""
-    raw = value.strip()
-    parsed = urlsplit(raw)
-    if parsed.hostname not in HF_HOSTS:
-        return None
-    if (parsed.scheme != "https" or parsed.netloc.lower() != parsed.hostname
-            or parsed.query not in ("", "download=true", "download=1")
-            or parsed.fragment or len(raw) > 8192
-            or any(c.isspace() or ord(c) < 32 for c in raw)):
-        raise ValueError(tr("仅支持公开模型文件，请移除签名、令牌和额外参数。"))
-    parts = parsed.path.split("/")[1:]
-    if len(parts) < 5 or parts[2] not in ("blob", "resolve"):
-        if allow_page:
-            return ""
-        raise ValueError(tr("请在模型的 Files 页面选择具体文件，原链接可直接打开。"))
-    for part in parts:
-        decoded = unquote(part)
-        if (decoded in ("", ".", "..") or any(c in decoded for c in "/\\?#")
-                or any(ord(c) < 32 for c in decoded)):
-            raise ValueError(tr("模型文件路径无效。"))
-    parts[2] = "resolve"
-    host = HF_MIRROR if mirror else "huggingface.co"
-    return parsed._replace(netloc=host, path="/" + "/".join(parts)).geturl()
-
-
-def original_url(value):
-    url = value.strip()
-    for _, prefix in ROUTES:
-        if prefix and url.startswith(prefix):
-            url = url[len(prefix):]
-            break
-    if not url or len(url) > 8192 or any(c.isspace() or ord(c) < 32 for c in url) or "\\" in url:
-        raise ValueError(tr("请输入 GitHub HTTPS 链接或 Hugging Face 模型文件链接。"))
-    try:
-        address = urlsplit(url)
-        valid = (address.scheme == "https" and address.hostname in GITHUB_HOSTS
-                 and address.username is None and address.port in (None, 443))
-    except ValueError:
-        valid = False
-    if not valid:
-        raise ValueError(tr("请输入 GitHub HTTPS 链接或 Hugging Face 模型文件链接。"))
-    return url
-
-
-def direct_only(url):
-    # Queries can carry access tokens or signed credentials.
-    return bool(urlsplit(url).query) or urlsplit(url).hostname in {
-        "release-assets.githubusercontent.com", "objects.githubusercontent.com",
-    }
+from tools.gui_link_picker import LinkPicker
+from tools.gui_tasks import extract_links
+from tools.link_formats import (GITHUB_HOSTS, HF_HOSTS, HF_MIRROR, MODEL_HOSTS, MS_HOSTS,
+                                direct_only, github_file, model_file, original_url, public_url)
 
 
 def test_route(target, url):
@@ -174,9 +115,10 @@ class LinkConverter(ttk.LabelFrame):
         self.link_actions(7, self.result)
         self.input.trace_add("write", self.changed)
         self.route.trace_add("write", self.changed)
+        self.input_box.bind("<<Paste>>", lambda _: self.paste(from_entry=True))
         self.input_box.bind("<Return>", lambda _: self.convert_now())
         if self.register_drop():
-            self.status.set(tr("可拖入 GitHub 链接或 Hugging Face 公开模型文件"))
+            self.status.set(tr("可拖入 GitHub、Hugging Face 或魔搭链接"))
 
     def register_drop(self):
         if os.name != "nt":
@@ -194,6 +136,9 @@ class LinkConverter(ttk.LabelFrame):
     def drop_link(self, event):
         # The browser URL format can include a title after the first line.
         value = event.data.rstrip("\0").strip()
+        if len(extract_links(value, preserve_urls=True)) > 1:
+            LinkPicker(self, self, text=value)
+            return "copy"
         candidate = value.splitlines()[0] if value else ""
         try:
             url = candidate if model_file(candidate, allow_page=True) is not None else original_url(candidate)
@@ -206,17 +151,21 @@ class LinkConverter(ttk.LabelFrame):
 
     def link_actions(self, row, source):
         bar = ttk.Frame(self)
-        bar.grid(row=row, column=0, sticky="w")
+        bar.grid(row=row, column=0, columnspan=2, sticky="ew")
         ttk.Button(bar, text=tr("打开"), width=7, command=lambda: self.act(source, False)).pack(side="left")
         ttk.Button(bar, text=tr("复制"), width=7, command=lambda: self.act(source, True)).pack(side="left", padx=(4, 0))
         if source is self.result:
             ttk.Button(bar, text=tr("下载"), width=7, command=self.download_link).pack(side="left", padx=(4, 0))
+        else:
+            ttk.Button(bar, text=tr("批量转换"), command=lambda: LinkPicker(self, self)).pack(side="left", padx=(4, 0))
+            self.files_button = ttk.Button(bar, text=tr("选择文件"), command=self.pick_files, state="disabled")
+            self.files_button.pack(side="left", padx=(4, 0))
         accelerated = source is self.result
         qr_button = ttk.Button(
-            self, text=tr("加速链接转二维码" if accelerated else "转二维码"),
+            bar, text=tr("加速链接转二维码" if accelerated else "转二维码"),
             command=lambda: self.show_qr(source),
         )
-        qr_button.grid(row=row, column=1, sticky="e", padx=(4, 0))
+        qr_button.pack(side="right", padx=(4, 0))
         if accelerated:
             def update_qr_button(*_):
                 qr_button.state(["!disabled"] if source.get() else ["disabled"])
@@ -224,15 +173,31 @@ class LinkConverter(ttk.LabelFrame):
             source.trace_add("write", update_qr_button)
             update_qr_button()
 
+    def batch_route(self):
+        selected = self.route.get()
+        if selected == self.direct:
+            selected = "direct"
+        if selected in dict(ROUTES):
+            return lambda url: (selected, dict(ROUTES)[selected] + url)
+        return choose_route
+
+    def pick_files(self):
+        return LinkPicker(self, self, repo=self.input.get().strip(), mirror=self.route.get() == HF_MIRROR)
+
     def download_link(self):
         try:
-            target = model_file(self.input.get(), self.route.get() != "huggingface.co")
+            target = model_file(self.input.get(), self.route.get() == HF_MIRROR, allow_page=True)
+            if target == "":
+                self.pick_files()
+                return
             if target:
                 filename = unquote(urlsplit(target).path.rsplit("/", 1)[-1])
                 self.app.enqueue([self.app.make_task(filename, "direct", target, route="direct")])
                 self.status.set(tr("已加入下载队列"))
                 return
-            url = original_url(self.input.get())
+            url = github_file(original_url(self.input.get()))
+            if not direct_only(url):
+                public_url(url)
             selected = self.route.get()
             route = "auto" if selected == self.auto else "direct" if selected == self.direct else selected
             if selected == self.auto and self.result.get():
@@ -242,16 +207,23 @@ class LinkConverter(ttk.LabelFrame):
         except (OSError, ValueError) as exc:
             self.status.set(str(exc))
 
-    def paste(self, *, copy=False):
+    def paste(self, *, copy=False, from_entry=False):
         try:
             value = self.clipboard_get()
         except tk.TclError:
             self.status.set(tr("剪贴板没有文本。"))
-            return
-        self.input.set(value.strip())
+            return "break"
+        links = extract_links(value, preserve_urls=True)
+        if len(links) > 1:
+            LinkPicker(self, self, text=value)
+            return "break"
+        if from_entry and not links:
+            return None
+        self.input.set(links[0] if links else value.strip())
         if copy:
             self.copy_request = value
         self.convert_now()
+        return "break"
 
     def changed(self, *_):
         if self.refilling:
@@ -259,6 +231,7 @@ class LinkConverter(ttk.LabelFrame):
         self.generation += 1
         self.pending = None
         self.copy_request = None
+        self.files_button.state(["disabled"])
         self.result.set("")
         self.original.set("")
         self.status.set("")
@@ -266,8 +239,12 @@ class LinkConverter(ttk.LabelFrame):
             self.after_cancel(self.timer)
         self.timer = self.after(300, self.convert_now)
 
-    def configure_routes(self, is_model):
-        values = (HF_MIRROR, "huggingface.co") if is_model else self.github_routes
+    def configure_routes(self, host):
+        values = self.github_routes
+        if host in HF_HOSTS:
+            values = (HF_MIRROR, "huggingface.co")
+        elif host in MS_HOSTS:
+            values = ("modelscope.cn",)
         self.route_box.configure(values=values)
         if self.route.get() not in values:
             previous = self.refilling
@@ -290,9 +267,12 @@ class LinkConverter(ttk.LabelFrame):
             self.original.set(row["url"])
             self.result.set(row.get("result", ""))
             name = row.get("route", "")
-            is_model = urlsplit(row["url"]).hostname in HF_HOSTS
-            self.configure_routes(is_model)
-            if is_model:
+            host = urlsplit(row["url"]).hostname
+            self.configure_routes(host)
+            self.files_button.state(["disabled"])
+            if host in MS_HOSTS:
+                self.route.set("modelscope.cn")
+            elif host in HF_HOSTS:
                 self.route.set(name if name in HF_HOSTS else "huggingface.co")
             else:
                 self.route.set(self.direct if name == "direct" else name if name in dict(ROUTES) else self.auto)
@@ -306,24 +286,28 @@ class LinkConverter(ttk.LabelFrame):
             self.timer = None
         raw = self.input.get().strip()
         if not raw:
-            self.configure_routes(False)
+            self.configure_routes(None)
             return
         try:
-            is_model = urlsplit(raw).hostname in HF_HOSTS
-            self.configure_routes(is_model)
-            if is_model:
+            host = urlsplit(raw).hostname
+            self.configure_routes(host)
+            if host in MODEL_HOSTS:
                 target = model_file(raw, self.route.get() == HF_MIRROR, allow_page=True)
                 self.original.set(raw)
                 if not target:
-                    self.status.set(tr("请在模型的 Files 页面选择具体文件，原链接可直接打开。"))
+                    self.files_button.state(["!disabled"])
+                    self.status.set(tr("点击「选择文件」预览仓库，可多选下载。"))
                     return
                 self.complete(self.route.get(), target, tr("公开模型单文件，下载整套模型请查看项目说明。"))
                 return
-            url = original_url(raw)
+            original = original_url(raw)
+            url = github_file(original)
+            if not direct_only(url):
+                public_url(url)
         except ValueError as exc:
             self.status.set(str(exc))
             return
-        self.original.set(url)
+        self.original.set(original)
         selected = self.route.get()
         if direct_only(url):
             self.complete("direct", url, tr("带参数或签名的链接使用直连。"))
@@ -362,12 +346,14 @@ class LinkConverter(ttk.LabelFrame):
 
     def complete(self, name, url, message=""):
         self.result.set(url)
-        history_status = self.history.record(self.original.get(), result=url, route=name)
+        history_status = None
+        if not (name == "direct" and direct_only(self.original.get())):
+            history_status = self.history.record(self.original.get(), result=url, route=name)
         self.status.set(message or tr("当前线路：{route}").format(route=self.direct if name == "direct" else name))
         clipboard = self.copy_request
         self.copy_request = None
         if clipboard is not None:
-            if name == "direct":
+            if name == "direct" and url == self.original.get():
                 self.status.set(self.status.get() + " " + tr("剪贴板保留原链接。"))
             else:
                 try:

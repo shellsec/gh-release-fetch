@@ -23,6 +23,14 @@ GH Release Fetch 是按平台浏览和下载软件的工具，支持 GitHub Rele
 - 英文适用于桌面控件和对话框。软件目录简介、上游报错和已有日志保留原文。
 
 
+## 选版本、选附件与检查空间
+
+1. **工具 → 本机硬件与模型选型** 可查看系统架构、CPU、内存、每张显卡及下载盘可用空间。检测在本机完成，按需打开清单中的推理工具和选型页面。多张显卡分别估算，统一内存只算一次。显存不足整档时采用较低一档。模型能否运行还取决于量化方式、上下文和推理引擎。
+2. 在 **平台目录**、**链接加速下载** 和 **我的关注** 预览 GitHub 附件。列表标出平台、架构、安装包或便携版和大小。单选后可勾选「记住此附件偏好」再加入队列，按仓库、发布标签前缀、目标平台和架构保存在本机。点击「忘记偏好」即可移除。预览推荐可改选，批量下载仍遵循清单规则。
+3. 点击「历史版本」，或在目录、关注和下载历史中右键选择该入口。默认看正式版，关注项目沿用其预发布设置。双击版本查看附件，再选择文件入队。切换版本不会更改关注的已读状态。每页按需加载，筛选后可能出现空页。
+4. 预览按顺序估算所选文件的空间峰值。下载前根据实际连接数、可续传字节和合并空间复核，单连接直接移动已校验的分片。空间不足时暂停，释放空间后点「继续 / 重试」。大小未知的流在写入过程中检查，ZIP 解压前再核对展开所需空间。
+5. 已有文件通过官方 SHA-256 校验后可直接复用。无上游哈希时，需同一地址的强 ETag 与长度一致，并重新核对本地保存的 SHA-256。仅同名的文件会保留并另存新文件。在队列右键「任务诊断」查看原因，需要另一份时对已完成文件点「重新下载副本」。
+
 ## 软件导航网站
 
 新增独立的 [`website/`](website/README.md)：按平台、用途与场景浏览精选工具，支持搜索、官方获取入口及静态页面 SEO。与本地下载器共用软件清单，可部署 GitHub Pages 并绑定子域名。
@@ -46,21 +54,29 @@ GH Release Fetch 是按平台浏览和下载软件的工具，支持 GitHub Rele
 
 ## 本地 MCP
 
+`hardware_info` 返回本机硬件和下载盘可用空间。用 `release_versions` 分页查版本，传 `channel` 可按标签前缀筛选，传 `prereleases=true` 可包含预发布版。将选中的 `tag` 和 `repository` 交给 `release_assets` 查看建议及附件。`download_space` 接受 `size_bytes` 或公开文件 `url`，`download_exists` 按 `url` 检查目标目录。检查和下载请使用相同的 `platform`。确认后用 `download` 提交 `repository`、`tag` 和准确的 `asset_name`。只有明确需要时才传 `remember_preference=true` 或 `force_download=true`。只读查询不会发起下载。
+
 `catalog_search` 传入 `page`（从 1 开始）或 `page_size`（1～100）可查看去重结果、适用平台、总数和是否还有下一页。不传分页参数时仍返回最多 40 条的列表。
 
 用 `model_search` 按关键词查模型，`provider` 默认 `huggingface`，魔搭填 `modelscope`。再用同一来源和 `model_id`（作者/模型名）调用 `model_files`，可用 `filter` 筛选 GGUF 等文件。量化标记从文件名推断。核对大小、确认所选文件后，将文件链接传给 `download`，沿用桌面下载队列和原有暂停、续传、状态查询。Hugging Face 搜索最多浏览前 1000 项。`convert_link` 和 `download` 默认将公开 Hugging Face 文件转往 hf-mirror.com，设置 `model_route=direct` 可直连官方。魔搭走官方直连。仅提交公开文件链接，请勿携带凭据或签名参数。
+
+### 批量转换和模型文件选择
+
+在「加速链接转换 → 批量转换」粘贴文章或多个链接，每批最多处理 100 个不同的公开链接。GitHub 文件页自动转 Raw 直链。可复制全部结果，也可选中文件加入下载队列。双击仓库先预览附件或模型文件。在原链接栏粘贴 Hugging Face 或魔搭仓库地址后，点击「选择文件」，按路径筛选，核对量化和大小，用 Ctrl 或 Shift 多选。只下载选中的文件，魔搭使用官方直连。
+
+MCP 用 `extract_links` 单独提取，或调用 `convert_links` 传入 `text` 或 `urls` 批量转换。遇到 `model_repo`，将 `direct_url` 作为 `url` 传给 `model_files`。GitHub 仓库页先选发布附件。确认文件后，将文件地址（批量结果用 `direct_url`）每次最多 30 条交给 `download`。转换本身不会启动下载。
 
 在「工具 → 本地 MCP」点「复制安装指令」。同机连接使用当前单 EXE 和 `--mcp-stdio`。另一台电脑连接时，开启局域网访问并应用，再选局域网 IP 复制 HTTP 指令。指令包含令牌，请妥善保管。
 
 ## 下载与加速下载
 
-Windows 桌面版 **20261231.4** · [版本说明](https://github.com/shellsec/gh-release-fetch/releases/tag/20261231.4)
+Windows 桌面版 **20270102.1** · [版本说明](https://github.com/shellsec/gh-release-fetch/releases/tag/20270102.1)
 
 MCP 支持清单去重分页、Hugging Face 与魔搭模型搜索、文件预览和加速下载。
 
 | 运行平台 | GitHub 原始下载 | ghfast.top | cors.isteed.cc | gh.monlor.com | gh-proxy.com |
 | --- | --- | --- | --- | --- | --- |
-| Windows x64 | [EXE](https://github.com/shellsec/gh-release-fetch/releases/download/20261231.4/GHReleaseFetch.exe) · [ZIP](https://github.com/shellsec/gh-release-fetch/releases/download/20261231.4/gh-release-fetch-windows-20261231.4.zip) · [SHA-256](https://github.com/shellsec/gh-release-fetch/releases/download/20261231.4/SHA256SUMS-20261231.4.txt) | [EXE](https://ghfast.top/https://github.com/shellsec/gh-release-fetch/releases/download/20261231.4/GHReleaseFetch.exe) · [ZIP](https://ghfast.top/https://github.com/shellsec/gh-release-fetch/releases/download/20261231.4/gh-release-fetch-windows-20261231.4.zip) | [EXE](https://cors.isteed.cc/https://github.com/shellsec/gh-release-fetch/releases/download/20261231.4/GHReleaseFetch.exe) · [ZIP](https://cors.isteed.cc/https://github.com/shellsec/gh-release-fetch/releases/download/20261231.4/gh-release-fetch-windows-20261231.4.zip) | [EXE](https://gh.monlor.com/https://github.com/shellsec/gh-release-fetch/releases/download/20261231.4/GHReleaseFetch.exe) · [ZIP](https://gh.monlor.com/https://github.com/shellsec/gh-release-fetch/releases/download/20261231.4/gh-release-fetch-windows-20261231.4.zip) | [EXE](https://gh-proxy.com/https://github.com/shellsec/gh-release-fetch/releases/download/20261231.4/GHReleaseFetch.exe) · [ZIP](https://gh-proxy.com/https://github.com/shellsec/gh-release-fetch/releases/download/20261231.4/gh-release-fetch-windows-20261231.4.zip) |
+| Windows x64 | [EXE](https://github.com/shellsec/gh-release-fetch/releases/download/20270102.1/GHReleaseFetch.exe) · [ZIP](https://github.com/shellsec/gh-release-fetch/releases/download/20270102.1/gh-release-fetch-windows-20270102.1.zip) · [SHA-256](https://github.com/shellsec/gh-release-fetch/releases/download/20270102.1/SHA256SUMS-20270102.1.txt) | [EXE](https://ghfast.top/https://github.com/shellsec/gh-release-fetch/releases/download/20270102.1/GHReleaseFetch.exe) · [ZIP](https://ghfast.top/https://github.com/shellsec/gh-release-fetch/releases/download/20270102.1/gh-release-fetch-windows-20270102.1.zip) | [EXE](https://cors.isteed.cc/https://github.com/shellsec/gh-release-fetch/releases/download/20270102.1/GHReleaseFetch.exe) · [ZIP](https://cors.isteed.cc/https://github.com/shellsec/gh-release-fetch/releases/download/20270102.1/gh-release-fetch-windows-20270102.1.zip) | [EXE](https://gh.monlor.com/https://github.com/shellsec/gh-release-fetch/releases/download/20270102.1/GHReleaseFetch.exe) · [ZIP](https://gh.monlor.com/https://github.com/shellsec/gh-release-fetch/releases/download/20270102.1/gh-release-fetch-windows-20270102.1.zip) | [EXE](https://gh-proxy.com/https://github.com/shellsec/gh-release-fetch/releases/download/20270102.1/GHReleaseFetch.exe) · [ZIP](https://gh-proxy.com/https://github.com/shellsec/gh-release-fetch/releases/download/20270102.1/gh-release-fetch-windows-20270102.1.zip) |
 | macOS ARM64 / Apple Silicon | [tar.gz](https://github.com/shellsec/gh-release-fetch/releases/download/20261028/gh-release-fetch-6bd1991-macos-arm64.tar.gz) | [tar.gz](https://ghfast.top/https://github.com/shellsec/gh-release-fetch/releases/download/20261028/gh-release-fetch-6bd1991-macos-arm64.tar.gz) | [tar.gz](https://cors.isteed.cc/https://github.com/shellsec/gh-release-fetch/releases/download/20261028/gh-release-fetch-6bd1991-macos-arm64.tar.gz) | [tar.gz](https://gh.monlor.com/https://github.com/shellsec/gh-release-fetch/releases/download/20261028/gh-release-fetch-6bd1991-macos-arm64.tar.gz) | [tar.gz](https://gh-proxy.com/https://github.com/shellsec/gh-release-fetch/releases/download/20261028/gh-release-fetch-6bd1991-macos-arm64.tar.gz) |
 | Linux x86_64 | [tar.gz](https://github.com/shellsec/gh-release-fetch/releases/download/20261028/gh-release-fetch-6bd1991-linux-x86_64.tar.gz) | [tar.gz](https://ghfast.top/https://github.com/shellsec/gh-release-fetch/releases/download/20261028/gh-release-fetch-6bd1991-linux-x86_64.tar.gz) | [tar.gz](https://cors.isteed.cc/https://github.com/shellsec/gh-release-fetch/releases/download/20261028/gh-release-fetch-6bd1991-linux-x86_64.tar.gz) | [tar.gz](https://gh.monlor.com/https://github.com/shellsec/gh-release-fetch/releases/download/20261028/gh-release-fetch-6bd1991-linux-x86_64.tar.gz) | [tar.gz](https://gh-proxy.com/https://github.com/shellsec/gh-release-fetch/releases/download/20261028/gh-release-fetch-6bd1991-linux-x86_64.tar.gz) |
 | Linux ARM64 | [tar.gz](https://github.com/shellsec/gh-release-fetch/releases/download/20261028/gh-release-fetch-6bd1991-linux-arm64.tar.gz) | [tar.gz](https://ghfast.top/https://github.com/shellsec/gh-release-fetch/releases/download/20261028/gh-release-fetch-6bd1991-linux-arm64.tar.gz) | [tar.gz](https://cors.isteed.cc/https://github.com/shellsec/gh-release-fetch/releases/download/20261028/gh-release-fetch-6bd1991-linux-arm64.tar.gz) | [tar.gz](https://gh.monlor.com/https://github.com/shellsec/gh-release-fetch/releases/download/20261028/gh-release-fetch-6bd1991-linux-arm64.tar.gz) | [tar.gz](https://gh-proxy.com/https://github.com/shellsec/gh-release-fetch/releases/download/20261028/gh-release-fetch-6bd1991-linux-arm64.tar.gz) |

@@ -633,7 +633,7 @@ def asset_targets_app(asset_name, asset_url, app):
     return href_allowed_for_app(href, app)
 
 
-def fetch_release_via_api(app, verify=True, version_hint=None):
+def fetch_release_via_api(app, verify=True, version_hint=None, *, asset_info=None):
     version_hint = version_hint or pinned_release_tag(app)
     url = api_release_tag_url(app, version_hint) if version_hint else api_latest_release_url(app)
     logger.info("[%s] 尝试使用 GitHub API: %s", app["id"], url)
@@ -656,6 +656,8 @@ def fetch_release_via_api(app, verify=True, version_hint=None):
         asset_name = asset.get("name") or ""
         if asset_targets_app(asset_name, asset_url, app):
             download_url = asset_url
+            if asset_info is not None:
+                asset_info.update(size=asset.get("size"), digest=asset.get("digest"))
             logger.info("[%s] 从 GitHub API 中找到下载链接: %s", app["id"], download_url)
             break
     if app.get("custom_update_mode") == "github" and not download_url:
@@ -812,7 +814,7 @@ def link_targets_app(href, text, app):
     return True
 
 
-def check_latest_version(app, debug_html_path, verify=True, cfg=None, platform_key=None):
+def check_latest_version(app, debug_html_path, verify=True, cfg=None, platform_key=None, *, asset_info=None):
     if app.get("fixed_download_url"):
         return "fixed", app["fixed_download_url"]
     if uses_github_pages_manifest(app):
@@ -827,7 +829,7 @@ def check_latest_version(app, debug_html_path, verify=True, cfg=None, platform_k
     api_rate_limited = False
     if app.get("prefer_api_assets"):
         try:
-            return fetch_release_via_api(app, verify=verify)
+            return fetch_release_via_api(app, verify=verify, asset_info=asset_info)
         except requests.HTTPError as e:
             if github_rate_limited(e):
                 api_rate_limited = True
@@ -962,7 +964,7 @@ def check_latest_version(app, debug_html_path, verify=True, cfg=None, platform_k
                 api_version, api_download_url = fetch_release_via_api(
                     app,
                     verify=verify,
-                    version_hint=version,
+                    version_hint=version, asset_info=asset_info,
                 )
                 if not version:
                     version = api_version or version
@@ -985,7 +987,7 @@ def check_latest_version(app, debug_html_path, verify=True, cfg=None, platform_k
             raise
         logger.warning("[%s] 发布页解析失败，准备回退 GitHub API: %s", app["id"], e)
         try:
-            return fetch_release_via_api(app, verify=verify)
+            return fetch_release_via_api(app, verify=verify, asset_info=asset_info)
         except Exception as api_error:
             logger.error("[%s] 检查版本时出错: %s", app["id"], api_error)
             import traceback
@@ -1427,11 +1429,18 @@ def update_one(app, download_root, verify=True, platform_key=None, cfg=None, dow
         if address.scheme not in ("http", "https") or not address.hostname or address.username is not None:
             raise ValueError("附件下载地址无效。")
         app = dict(app, use_download_filename=False, save_name=selected_asset["name"])
-        transfer = dict(transfer, digest=selected_asset.get("digest"))
+        asset_info = selected_asset
     else:
+        asset_info = {}
         version, dl_url = check_latest_version(
-            app, debug_html, verify=verify, cfg=cfg, platform_key=plat
+            app, debug_html, verify=verify, cfg=cfg, platform_key=plat, asset_info=asset_info
         )
+    if transfer is not None and asset_info:
+        from tools.download_checks import sha256_value
+
+        transfer = dict(transfer, digest=sha256_value(asset_info.get("digest")))
+        if transfer.get("guard"):
+            transfer["guard"].size = asset_info.get("size")
     version_plain = version.lstrip("v")
     if version_plain.lower().startswith("release-"):
         version_plain = version_plain[8:]

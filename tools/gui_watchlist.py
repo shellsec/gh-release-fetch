@@ -14,6 +14,8 @@ from tools import repository_download as github
 from tools.download_engine import atomic_json
 from tools.gui_copy import CopyMenu, project as copy_project, select_target
 from tools.gui_language import tr
+from tools.gui_releases import ReleasePicker, queue_files
+from tools.release_choices import latest_release, tag_channel
 
 
 DEFAULT_INTERVAL_HOURS = 24
@@ -25,25 +27,6 @@ INTERVAL_LABELS = {
     168: "每 7 天",
 }
 DESKTOP_PLATFORMS = ("windows", "darwin", "linux")
-
-
-def latest_release(repo, channel="", prereleases=False):
-    if not channel and not prereleases:
-        release = github.api(f"{repo}/releases/latest")
-    else:
-        release = None
-        for page in range(1, 4):
-            batch = github.api(f"{repo}/releases?per_page=30&page={page}")
-            if not isinstance(batch, list):
-                raise ValueError(tr("无法读取 GitHub 发行列表。"))
-            release = next((item for item in batch if not item.get("draft")
-                            and (prereleases or not item.get("prerelease"))
-                            and item.get("tag_name", "").startswith(channel)), None)
-            if release or len(batch) < 30:
-                break
-    if not isinstance(release, dict) or not release.get("tag_name"):
-        raise ValueError(tr("没有符合条件的发布。"))
-    return release
 
 
 def update_release(item, release):
@@ -199,7 +182,7 @@ class Watchlist:
             self.refresh(key)
             self.tabs.select(self.frame)
             return True
-        channel = tag.rpartition("/")[0] + "/" if "/" in tag else ""
+        channel = tag_channel(tag)
         self.items[key] = {"repo": repo, "platforms": [platform] if platform else [], "channel": channel,
                            "prereleases": False}
         if not self.save():
@@ -292,6 +275,7 @@ class Watchlist:
         menu = self.repository_menu
         menu.delete(0, "end")
         menu.add_command(label=tr("打开 GitHub 仓库"), command=lambda: webbrowser.open(url))
+        menu.add_command(label=tr("历史版本"), command=lambda: self.preview(history=True, key=key))
         self.copy_menu.populate(menu)
         try:
             menu.tk_popup(event.x_root, event.y_root)
@@ -362,49 +346,25 @@ class Watchlist:
             self.preview()
         return "break"
 
-    def preview(self):
-        item = self.items.get(self.selection())
+    def preview(self, *, history=False, key=None):
+        item = self.items.get(key or self.selection())
         if not item:
             return
         assets = self.downloadable_assets(item)
-        if not assets:
-            messagebox.showinfo(tr("预览附件"), tr("没有发布附件，请先检查项目更新。"), parent=self.app.window)
-            return
-        dialog = tk.Toplevel(self.app.window)
-        dialog.title(f'{tr("预览附件")} · {item["repo"]} · {item["tag"]}')
-        dialog.geometry("670x390")
-        dialog.transient(self.app.window)
-        heading = ttk.Frame(dialog, padding=8)
-        heading.pack(fill="x")
         platforms = dict.fromkeys((*item.get("platforms", []), *DESKTOP_PLATFORMS, "repository"))
-        display = {self.labels.get(key, tr("仓库") if key == "repository" else key): key for key in platforms}
-        selection = tk.StringVar(value=next(iter(display)) if item.get("platforms") else next(reversed(display)))
-        ttk.Label(heading, text=tr("保存到平台目录")).pack(side="left")
-        ttk.Combobox(heading, textvariable=selection, values=list(display), state="readonly").pack(side="left", padx=6)
-        listing = tk.Listbox(dialog, selectmode="extended")
-        listing.pack(fill="both", expand=True, padx=8)
-        for asset in assets:
-            listing.insert("end", asset["name"])
+        display = {self.labels.get(p, tr("仓库") if p == "repository" else p): p for p in platforms}
+        initial = next(iter(platforms)) if item.get("platforms") else "repository"
 
-        def enqueue():
-            if not listing.curselection():
-                return
-            try:
-                if self.enqueue_assets(assets, listing.curselection(), display[selection.get()]):
-                    dialog.destroy()
-            except (OSError, ValueError) as exc:
-                messagebox.showerror(tr("无法加入下载队列"), str(exc), parent=dialog)
+        def submit(_tag, selected, platform):
+            return self.enqueue_assets(selected, range(len(selected)), platform)
 
-        def copy_selected():
-            urls = [assets[index]["browser_download_url"] for index in listing.curselection()]
-            if urls:
-                self.app.copy_link("\n".join(urls))
-
-        buttons = ttk.Frame(dialog)
-        buttons.pack(pady=7)
-        ttk.Button(buttons, text=tr("复制附件链接"), command=copy_selected).pack(side="left", padx=4)
-        ttk.Button(buttons, text=tr("加入下载队列"), command=enqueue).pack(side="left", padx=4)
-        listing.bind("<Return>", lambda _: enqueue())
+        picker = ReleasePicker(self.app, item["repo"], submit, destinations=display, platform=initial,
+                               channel=item.get("channel", ""), prereleases=item.get("prereleases", False))
+        if history or not assets:
+            picker.show_history()
+        else:
+            picker.show_assets(item.get("tag", ""), assets)
+        return picker
 
     @staticmethod
     def downloadable_assets(item):
@@ -418,12 +378,4 @@ class Watchlist:
         return assets
 
     def enqueue_assets(self, assets, indices, platform):
-        tasks = []
-        for index in indices:
-            asset = assets[index]
-            name = github.safe_name(asset["name"])
-            task = self.app.make_task(name, "direct", asset["browser_download_url"], route="auto",
-                                      release_asset=True, digest=asset.get("digest"))
-            task["target"] = str(Path(task["output"]) / platform / name)
-            tasks.append(task)
-        return self.app.enqueue(tasks)
+        return queue_files(self.app, [assets[index] for index in indices], platform)

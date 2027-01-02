@@ -14,7 +14,7 @@ import tkinter as tk
 from time import monotonic
 from threading import Thread
 from tkinter import messagebox, ttk
-from urllib.parse import quote, unquote, urlsplit
+from urllib.parse import unquote, urlsplit
 
 import requests
 
@@ -24,11 +24,16 @@ from tools.app_download import resolve_open_page_url
 from tools.download_engine import atomic_json
 from tools.gui_language import tr
 from tools.gui_link_converter import choose_route, original_url
-from tools.gui_tasks import extract_links
+from tools.link_batch import convert_batch, public_links
+from tools.link_formats import github_file, model_location
 from tools.local_mcp import PRIVATE, Server
 from tools.mcp_client_config import CLIENTS, configure_client
 from tools.mcp_pipe import LocalPipe, request_pipe
-from tools.repository_download import api, parse_repository
+from tools.repository_download import api
+from tools import mcp_downloads as plans
+from tools.device_info import hardware_info
+from tools.download_checks import disk_free
+from tools.release_choices import AssetPreferences
 
 PORT = 18765
 
@@ -66,23 +71,6 @@ def lan_addresses():
         pass
     return [address for address in dict.fromkeys(addresses)
             if any(IPv4Address(address) in network for network in PRIVATE)]
-PLATFORMS = ["windows", "darwin", "linux", "android", "android_tv", "switch", "ps4", "ps5",
-             "vita", "xbox", "linux_handheld"]
-ARCHITECTURES = {
-    "x64": r"x86[-_]64|x64|amd64",
-    "arm64": r"aarch64|arm64",
-    "x86": r"x86(?![-_]64)|i[3-6]86|win32",
-    "universal": r"universal2?",
-}
-PACKAGE_TYPES = ("tar.gz", "tar.xz", "appimage", "msix", "exe", "msi", "dmg", "pkg", "zip",
-                 "7z", "deb", "rpm", "apk", "ipa", "nro")
-PLATFORM_HINTS = {
-    "windows": r"windows|win(?:32|64)?",
-    "darwin": r"darwin|macos|osx|mac",
-    "linux": r"linux",
-    "android": r"android",
-    "switch": r"switch",
-}
 
 
 def tool(name, description, required=(), **fields):
@@ -97,20 +85,36 @@ TOOLS = {t["name"]: t for t in (
          query="string", platform="string", category="string", subcategory="string", page=models.PAGE, page_size=models.SIZE),
     tool("model_search", "Search public models. Default huggingface, or modelscope. Page starts at 1.",
          ("query",), query="string", provider=models.PROVIDER, page=models.PAGE, page_size=models.SIZE),
-    tool("model_files", "Preview public model files, sizes, quantization and download URLs. Optional path substring filter.",
-         ("model_id",), model_id="string", provider=models.PROVIDER, filter="string", page=models.PAGE, page_size=models.SIZE),
+    tool("model_files", "Preview files, sizes, quantization and URLs. Supply a public repository/tree url OR model_id plus provider. Optional path substring filter.",
+         url="string", model_id="string", provider=models.PROVIDER, filter="string", page=models.PAGE, page_size=models.SIZE),
     tool("github_search", "Search GitHub repositories using official qualifiers such as language: and pushed:.",
          ("query",), query="string"),
-    tool("release_assets", "List the latest or specified GitHub release attachments. Select an exact URL before downloading.",
-         ("repository",), repository="string"),
+    tool("hardware_info", "Read local OS, CPU, RAM, individual GPU memory and free download space. No serial numbers.",
+         refresh="boolean"),
+    tool("release_versions", "Page through public GitHub releases. Stable releases by default. Optional tag prefix (channel).",
+         ("repository",), repository="string", page=models.PAGE, page_size=models.SIZE,
+         prereleases="boolean", channel="string"),
+    tool("release_assets", "Preview a GitHub release, with attachment details and an advisory recommendation. "
+         "Use the returned version as tag and exact asset_name when downloading.",
+         ("repository",), repository="string", tag="string", **plans.CRITERIA),
+    tool("download_space", "Check free space in the configured destination. Optional size_bytes estimates peak "
+         "space including parallel assembly before resume, or pass a public file URL for inspection.",
+         platform=plans.PLATFORM, size_bytes={"type": "integer", "minimum": 0}, url="string", force_download="boolean"),
+    tool("download_exists", "Check a public file URL against the configured destination. Only verified means "
+         "that the local file hash matches public metadata. Same names and partial files are retained.",
+         ("url",), url="string", platform=plans.PLATFORM),
     tool("convert_link", "Select an acceleration route for GitHub or public model files. model_route applies only to models.", ("url",), url="string", model_route=models.ROUTE),
+    tool("convert_links", "Convert public GitHub, Hugging Face and ModelScope URLs from prose or a list. "
+         "Up to 100 unique links. No download. Use model_files for model_repo and download with direct_url for chosen files.",
+         text="string", urls={"type": "array", "items": {"type": "string"}, "minItems": 1, "maxItems": 100},
+         model_route=models.ROUTE),
     tool("extract_links", "Extract and deduplicate download links.", ("text",), text="string"),
-    tool("download", "Queue exact HTTPS URLs, or provide a repository plus platform, architecture and package_type. "
-         "A repository queues an attachment only when exactly one match remains. Submit only after user approval.",
+    tool("download", "Queue approved public file URLs or a GitHub repository with tag and exact asset_name. "
+         "Alternatively supply platform, architecture and package_type for a unique match. "
+         "Only remember a preference or force an extra copy if explicitly requested.",
          model_route=models.ROUTE, urls={"type": "array", "items": {"type": "string"}, "minItems": 1, "maxItems": 30},
-         repository="string", platform={"type": "string", "enum": PLATFORMS},
-         architecture={"type": "string", "enum": list(ARCHITECTURES)},
-         package_type={"type": "string", "enum": list(PACKAGE_TYPES)}),
+         repository="string", tag="string", asset_name="string", remember_preference="boolean",
+         force_download="boolean", **plans.CRITERIA),
     tool("download_status", "Check a task submitted through MCP.", ("task_id",), task_id="string"),
     tool("download_pause", "Pause an MCP download.", ("task_id",), task_id="string"),
     tool("download_resume", "Resume or retry an MCP download.", ("task_id",), task_id="string"),
@@ -119,38 +123,16 @@ TOOLS = {t["name"]: t for t in (
 )}
 
 for name in ("catalog_categories", "catalog_search", "extract_links", "download_status", "catalog_status",
-             "github_search", "release_assets", "convert_link", "model_search", "model_files"):
+             "hardware_info", "release_versions", "download_exists", "download_space",
+             "github_search", "release_assets", "convert_link", "convert_links", "model_search", "model_files"):
     TOOLS[name]["annotations"] = {
         "readOnlyHint": True,
-        "openWorldHint": name in ("github_search", "release_assets", "convert_link", "model_search", "model_files"),
+        "openWorldHint": name in ("github_search", "release_versions", "download_space", "download_exists", "release_assets", "convert_link", "convert_links", "model_search", "model_files"),
     }
 
 
-def asset_details(asset):
-    name = asset["name"].casefold()
-    package = next((extension for extension in PACKAGE_TYPES if name.endswith("." + extension)), None)
-    platforms = [platform for platform, pattern in PLATFORM_HINTS.items()
-                 if re.search(rf"(?<![a-z0-9])(?:{pattern})(?![a-z0-9])", name)]
-    implied = {"exe": "windows", "msi": "windows", "msix": "windows", "dmg": "darwin", "pkg": "darwin",
-               "deb": "linux", "rpm": "linux", "appimage": "linux", "apk": "android", "nro": "switch"}
-    platform = platforms[0] if len(platforms) == 1 else implied.get(package) if not platforms else None
-    architectures = [arch for arch, pattern in ARCHITECTURES.items()
-                     if re.search(rf"(?<![a-z0-9])(?:{pattern})(?![a-z0-9])", name)]
-    return dict(name=asset["name"], url=asset["browser_download_url"], size=asset.get("size"),
-                platform=platform, architecture=architectures[0] if len(architectures) == 1 else None,
-                package_type=package)
-
-
-def get_release_assets(repository):
-    source = parse_repository(repository)
-    if source["kind"] == "source":
-        raise ValueError("Enter a repository or release URL.")
-    tag = source["ref"]
-    release = api(source["repo"] + "/releases/" + ("tags/" + quote(tag, safe="") if tag else "latest"))
-    return dict(version=release["tag_name"], assets=[
-        asset_details(asset) for asset in release["assets"]
-        if not source["asset"] or asset["name"] == source["asset"]
-    ])
+def get_release_assets(repository, **options):
+    return plans.release_assets(repository, fetch=api, **options)
 
 
 @lru_cache(maxsize=32)
@@ -431,52 +413,93 @@ class DesktopMCP:
             if not 0 < len(query) <= 256:
                 raise ValueError("Enter a repository search query of up to 256 characters.")
             return search_github(query, int(monotonic() // 60))
+        if name in ("hardware_info", "release_versions", "release_assets", "download_space", "download_exists", "download"):
+            plans.validate_options(args)
+        if name == "hardware_info":
+            info = hardware_info(refresh=args.get("refresh", False))
+            output, _, _ = self._snapshot()
+            try:
+                free = disk_free(output) if output.strip() else None
+            except (OSError, ValueError):
+                free = None
+            return dict(info, free_bytes=free)
+        if name == "release_versions":
+            return plans.versions(args, fetch=api)
         if name == "release_assets":
-            return get_release_assets(args["repository"])
+            return self._release(args)
+        if name in ("download_space", "download_exists"):
+            if name == "download_exists" and not args.get("url"):
+                raise ValueError("Provide a public file URL.")
+            if args.get("url"):
+                args = dict(args, url=github_file(args["url"]))
+            return plans.inspect_download(self.path.parent, self._snapshot(), args, fetch=api)
+        if name == "convert_links":
+            return convert_batch(args, choose_route)
         if name == "convert_link":
-            target = models.model_target(args["url"], args.get("model_route", "auto"), {})
+            value = github_file(args["url"])
+            loc = model_location(value)
+            if loc and not loc[3]:
+                return dict(kind="model_repo", original=value, route=None, url=None,
+                            provider=loc[0], model_id=loc[1], next_tool="model_files")
+            target = models.model_target(value, args.get("model_route", "auto"), {})
             if target:
                 return target
-            url = original_url(args["url"])
+            url = github_file(original_url(value))
             models.public_url(url)
             if urlsplit(url).query:
                 return dict(original=url, route="direct", url=url)
             route, converted = choose_route(url)
-            return {"original": url, "route": route, "url": converted}
+            return dict(original=args["url"], direct_url=url, route=route, url=converted)
         if name == "extract_links":
-            links = []
-            for link in extract_links(args["text"]):
-                try:
-                    models.public_url(link)
-                except ValueError:
-                    continue
-                links.append(link)
-            return links[:100]
-        if name == "download" and "repository" in args:
-            if "urls" in args:
-                raise ValueError("Provide either URLs or a repository.")
-            criteria = {key: args.get(key) for key in ("platform", "architecture", "package_type")}
-            release = get_release_assets(args["repository"])
-            matches = [asset for asset in release["assets"] if all(
-                not value or asset[key] == value for key, value in criteria.items()
-            )]
-            if len(matches) != 1 or not all(criteria.values()):
-                return dict(state="select_attachment", version=release["version"], matching=matches,
-                            assets=release["assets"] if not matches else matches)
-            args = dict(urls=[matches[0]["url"]], platform=criteria["platform"])
+            return list(public_links(args["text"]))[:100]
         if name == "download":
             if not self.config["downloads"]:
                 raise ValueError("MCP downloads are disabled.")
-            urls = args.get("urls")
+            selection, release = None, None
+            if "repository" in args:
+                if "urls" in args:
+                    raise ValueError("Provide either URLs or a repository.")
+                release = self._release(args)
+                selection, pending = plans.select_release(args, release)
+                if pending:
+                    return pending
+                urls = [selection["url"]]
+            else:
+                if any(key in args for key in ("tag", "asset_name", "remember_preference", "architecture", "package_type")):
+                    raise ValueError("Release options require a repository.")
+                urls = args.get("urls")
             if not isinstance(urls, list) or not 1 <= len(urls) <= 30:
                 raise ValueError("Provide 1..30 exact public file URLs.")
+            if not all(isinstance(url, str) for url in urls):
+                raise ValueError("Expected public URL strings.")
+            urls = [github_file(url) for url in urls]
             for url in urls:
                 models.public_url(url)
             targets, cache = {}, {}
             for url in dict.fromkeys(urls):
                 info = models.model_target(url, args.get("model_route", "auto"), cache)
                 targets[info["url"] if info else url] = info
-            args = dict(urls=list(targets), platform=args.get("platform"), targets=targets)
+            submitted = self._gui(name, dict(urls=list(targets), platform=args.get("platform"), targets=targets,
+                                             asset=selection, force_download=args.get("force_download", False)))
+            if (selection and selection["eligible"] and args.get("remember_preference")
+                    and submitted and submitted[0].get("id")):
+                try:
+                    AssetPreferences(self.path.parent).set(release["repository"], args.get("platform"),
+                                                           selection, release["version"], args.get("architecture"))
+                    submitted[0]["preference_saved"] = True
+                except OSError:
+                    submitted[0]["preference_saved"] = False
+            return submitted
+        return self._gui(name, args)
+
+    def _release(self, args):
+        return get_release_assets(args["repository"], profile=self.path.parent, tag=args.get("tag", ""),
+                                  **{key: args.get(key) for key in plans.CRITERIA})
+
+    def _snapshot(self):
+        return self._gui("_snapshot", {})
+
+    def _gui(self, name, args):
         result = Future()
         self.app.events.put(("mcp", result, (name, args)))
         try:
@@ -486,6 +509,10 @@ class DesktopMCP:
 
     def on_gui(self, name, args):
         app = self.app
+        if name == "_snapshot":
+            return app.output.get(), int(app.threads.get()), [
+                (task["source"], task["output"]) for task in app.tasks
+                if task["state"] in ("waiting", "active", "paused") and task["kind"] == "direct"]
         if name in ("catalog_categories", "catalog_search"):
             rows = [row for row in app.entries.values() if row["group"] != "custom"]
             if name == "catalog_categories":
@@ -548,7 +575,10 @@ class DesktopMCP:
                     raise ValueError("Preview the GitHub release and select an attachment URL first.")
                 filename = unquote(address.path.rsplit("/", 1)[-1]) or "download"
                 info = args.get("targets", {}).get(url)
-                task = app.make_task(filename, "direct", url, route="direct" if info else "auto", mcp=True)
+                task = app.make_task(filename, "direct", url, route="direct" if info else "auto", mcp=True,
+                                     force_download=args.get("force_download", False))
+                if asset := args.get("asset"):
+                    task.update(release_asset=True, digest=asset["sha256"], asset_size=asset["size"])
                 if info:
                     task.update(digest=info["sha256"], model_route=info["route"], model_size=info["size_bytes"])
                 if platform:
@@ -573,4 +603,6 @@ class DesktopMCP:
                     speed_mib_s=task.get("speed_mib_s") if task["state"] == "active" else None,
                     percent=100 if task["state"] == "done" else
                     min(100, downloaded * 100 / total) if total and downloaded is not None else None,
-                    error=task["message"] if task["state"] == "failed" else None)
+                    reused=task.get("reused"), space=task.get("space"), conflict=task.get("conflict"),
+                    failure=task.get("transfer_error"),
+                    error=task["message"] if task["state"] == "failed" or task.get("transfer_error") else None)

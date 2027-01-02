@@ -19,6 +19,14 @@ Use **Check for app updates** to check the installed EXE. A newer build is insta
 - English applies to the desktop controls and dialogs. Catalog descriptions, upstream messages, and previous log entries keep their original language.
 
 
+## Choose a release and check the download
+
+1. **Tools → Hardware and model selection** shows the OS, architecture, CPU, memory, individual GPUs and free space on the download drive. Detection runs locally. Open related catalog items on demand. Suggestions use conservative per-GPU memory tiers and avoid double-counting unified memory. Runtime requirements depend on quantization, context and engine.
+2. Preview GitHub files in **Platform catalog**, **Accelerated downloads** or **Following**. Select a single file, enable **Remember this choice** and queue it to save a local preference for its repository, tag prefix, platform and architecture. Use **Forget preference** to remove it. You can override suggestions. Catalog batch downloads still follow catalog rules.
+3. Use **Release history** in the picker or right-click a project in the catalog, Following or Download history. Pages load on demand and can be empty after filtering. Stable releases are the default. Followed projects use their existing prerelease setting. Double-click a version to inspect its assets without changing read status, then queue the selected files.
+4. The preview estimates peak disk usage for a serial batch. The worker checks actual connection count, reusable partial bytes and space for assembly. Single streams move the verified part directly. For low space, free space and use **Resume / Retry**. Unknown-length streams are checked during transfer. ZIP extraction checks expanded size.
+5. Existing files can be reused after a fresh SHA-256 check against upstream metadata. Without an upstream hash, reuse requires a fresh matching strong ETag for the same URL, the same size and a recheck against a local SHA-256 receipt. Name collisions keep the original and save a numbered file. Use **Task diagnostics** for details or **Download another copy** on a completed file.
+
 ## Software directory website
 
 The independent [`website/`](website/README.md) adds platform guides, curated tools, use-case collections, search, official download entry points and static-page SEO. It reuses the existing catalogs and supports GitHub Pages with a custom domain. The initial website content is in Simplified Chinese.
@@ -42,21 +50,29 @@ For example, a solo developer can research competitors, build a prototype, and p
 
 ## Local MCP
 
+Use `hardware_info` for local specifications and free disk space. Page through `release_versions` with an optional tag prefix (`channel`) and `prereleases=true` to include previews. Pass `repository` and `tag` to `release_assets` for an advisory selection. `download_space` accepts `size_bytes` or a public file `url`. Check for a verified copy with `download_exists` and `url`. Use the same `platform` for the check and the download. After approval, submit `repository`, `tag` and the exact `asset_name` to `download`. Enable `remember_preference` or `force_download` only on explicit request. Read-only calls never enqueue files.
+
 Use `catalog_search` with `page` (from 1) and `page_size` (1–100) for deduplicated results, platforms, total and has_more. Without paging it returns a list of up to 40 entries.
 
 Use `model_search` with a query and provider (`huggingface` by default, or `modelscope`), then `model_files` with the same provider, `model_id` (owner/model) and optional filename filter such as GGUF. Check size and filename-derived quantization before submitting selected URLs to `download` after approval. Hugging Face search covers the first 1,000 hits. Both `convert_link` and `download` use hf-mirror.com by default for public Hugging Face files. Set `model_route=direct` to use the official source. ModelScope uses direct downloads. Use public file links only, without credentials or signed parameters. Downloads share the desktop queue, pause/resume and status tools.
+
+### Batch conversion and model files
+
+Paste prose or multiple links under **Accelerated link converter → Batch convert**. Each batch accepts up to 100 distinct public links. GitHub file views become Raw URLs. Select files to copy or queue them. Double-click a repository to preview attachments or choose model files. Paste a Hugging Face or ModelScope repository URL and click **Select files** to filter by path, check quantization and size, then use Ctrl or Shift to select files. Only selected files are downloaded. ModelScope uses its official endpoint.
+
+For MCP, use `extract_links` for extraction only or `convert_links` with either `text` or `urls`. For `model_repo` pass `direct_url` to `model_files` as `url`. For `page` select a release asset first. Send approved file URLs (`direct_url` for batch results) to `download` in groups of up to 30. Conversion never starts a download.
 
 Open **Tools → Local MCP**. For a client on the same Windows computer, copy the setup instruction to register the current executable with `--mcp-stdio`. To connect from another computer, enable LAN access, apply it, and select the LAN address before copying the HTTP setup instruction. The instruction includes a token. Keep it private.
 
 ## Downloads
 
-Windows desktop release **20261231.4** · [Release notes](https://github.com/shellsec/gh-release-fetch/releases/tag/20261231.4)
+Windows desktop release **20270102.1** · [Release notes](https://github.com/shellsec/gh-release-fetch/releases/tag/20270102.1)
 
 MCP now supports paged catalog results, Hugging Face and ModelScope search, file previews and queued model downloads.
 
 | Host platform | Accelerated (gh-proxy.com) | GitHub direct |
 | --- | --- | --- |
-| Windows x64 | [EXE](https://gh-proxy.com/https://github.com/shellsec/gh-release-fetch/releases/download/20261231.4/GHReleaseFetch.exe) · [ZIP](https://gh-proxy.com/https://github.com/shellsec/gh-release-fetch/releases/download/20261231.4/gh-release-fetch-windows-20261231.4.zip) | [EXE](https://github.com/shellsec/gh-release-fetch/releases/download/20261231.4/GHReleaseFetch.exe) · [ZIP](https://github.com/shellsec/gh-release-fetch/releases/download/20261231.4/gh-release-fetch-windows-20261231.4.zip) · [SHA-256](https://github.com/shellsec/gh-release-fetch/releases/download/20261231.4/SHA256SUMS-20261231.4.txt) |
+| Windows x64 | [EXE](https://gh-proxy.com/https://github.com/shellsec/gh-release-fetch/releases/download/20270102.1/GHReleaseFetch.exe) · [ZIP](https://gh-proxy.com/https://github.com/shellsec/gh-release-fetch/releases/download/20270102.1/gh-release-fetch-windows-20270102.1.zip) | [EXE](https://github.com/shellsec/gh-release-fetch/releases/download/20270102.1/GHReleaseFetch.exe) · [ZIP](https://github.com/shellsec/gh-release-fetch/releases/download/20270102.1/gh-release-fetch-windows-20270102.1.zip) · [SHA-256](https://github.com/shellsec/gh-release-fetch/releases/download/20270102.1/SHA256SUMS-20270102.1.txt) |
 | macOS ARM64 / Apple Silicon | [tar.gz](https://gh-proxy.com/https://github.com/shellsec/gh-release-fetch/releases/download/20261028/gh-release-fetch-6bd1991-macos-arm64.tar.gz) | [tar.gz](https://github.com/shellsec/gh-release-fetch/releases/download/20261028/gh-release-fetch-6bd1991-macos-arm64.tar.gz) |
 | Linux x86_64 | [tar.gz](https://gh-proxy.com/https://github.com/shellsec/gh-release-fetch/releases/download/20261028/gh-release-fetch-6bd1991-linux-x86_64.tar.gz) | [tar.gz](https://github.com/shellsec/gh-release-fetch/releases/download/20261028/gh-release-fetch-6bd1991-linux-x86_64.tar.gz) |
 | Linux ARM64 | [tar.gz](https://gh-proxy.com/https://github.com/shellsec/gh-release-fetch/releases/download/20261028/gh-release-fetch-6bd1991-linux-arm64.tar.gz) | [tar.gz](https://github.com/shellsec/gh-release-fetch/releases/download/20261028/gh-release-fetch-6bd1991-linux-arm64.tar.gz) |

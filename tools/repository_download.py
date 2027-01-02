@@ -89,6 +89,9 @@ def api(path):
                       headers={"Accept": "application/vnd.github+json", "User-Agent": "GH-Release-Fetch"},
                       timeout=(8, 25)) as response:
         if response.status_code in (403, 429):
+            if "/releases?" in path:
+                from tools.gui_language import tr
+                raise ValueError(tr("GitHub 暂时限制了版本查询，请稍后重试。"))
             print("GitHub API 限流或拒绝访问，改用官方网页。")
             return github_page_metadata(path)
         response.raise_for_status()
@@ -176,6 +179,8 @@ def validate_zip(path):
 
 
 def extract_zip(path):
+    from tools.download_checks import require_space
+
     target = Path(path).with_suffix("")
     if target.exists():
         raise ValueError(f"解压目录已存在，请另选目录：{target}")
@@ -186,6 +191,7 @@ def extract_zip(path):
                 raise ValueError("压缩包包含不安全路径")
             if (item.external_attr >> 16) & 0o170000 == 0o120000:
                 raise ValueError("压缩包包含符号链接")
+        require_space(target.parent, sum(item.file_size for item in archive.infolist()))
         target.mkdir()
         archive.extractall(target)
     children = list(target.iterdir())
@@ -430,6 +436,8 @@ def run(*, source="", kind=None, ref="", output=None, route="auto", threads=4,
             asset = assets[choose("选择附件", labels)] if len(assets) > 1 else assets[0]
             url, name = asset["browser_download_url"], safe_name(asset["name"])
             digest = asset.get("digest")
+            if transfer and transfer.get("guard"):
+                transfer["guard"].size = asset.get("size")
             if digest and not digest.startswith("sha256:"):
                 digest = None
             task.update(ref=release["tag_name"], asset=asset["name"])
